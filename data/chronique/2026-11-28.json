@@ -1,0 +1,421 @@
+{
+ "titre": "Samedi 28 novembre : Acte VII",
+ "chapeau": "Le mouvement continue avec l’Acte VII : 45 000 manifestants en France selon l'Intérieur (non recoupé à ce stade), et la presse suit les suites de la journée.",
+ "chiffres": [
+  {
+   "valeur": "45 000",
+   "libelle": "manifestants en France",
+   "detail": "selon l'Intérieur (non recoupé à ce stade)",
+   "sources": [
+    17
+   ]
+  },
+  {
+   "valeur": "44 500",
+   "libelle": "manifestants en France",
+   "detail": "selon le ministère de (non recoupé à ce stade)",
+   "sources": [
+    47
+   ]
+  },
+  {
+   "valeur": "12 500",
+   "libelle": "manifestants en France",
+   "detail": "selon les autorités (non recoupé à ce stade)",
+   "sources": [
+    7,
+    48
+   ]
+  }
+ ],
+ "points": [],
+ "recit": [
+  {
+   "texte": "Selon Le Monde.fr, A un banquet du Canon français, à Biarritz, des manifestants bloquent les participants ; des policiers blessés. Selon ladepeche.fr, Blocage des lycées : à Bayonne, la lycéenne qui disait avoir été violentée par des CRS parce qu’elle parlait basque reconnaît avoir menti. Selon Le Monde, L’interdiction de la vente des mortiers d’artifice, utilisés dans les manifestations et dans certains lycées, prolongée jusqu’au 12 décembre. Selon Yahoo Actualités, Manifestation du 28 novembre : Face aux gaz lacrymogènes, « je me sécurise comme je peux », témoigne une femme CRS.",
+   "sources": [
+    15,
+    16,
+    22,
+    23
+   ],
+   "theme": "Répression"
+  },
+  {
+   "texte": "Selon Boursorama, Nouvelle journée de mobilisation samedi, contre les violences faites aux femmes (repris par 6 médias). Selon rts.ch, Violences faites aux femmes : forte mobilisation à travers la France (repris par 5 médias). Selon Europe 1, Mobilisation contre les violences faites aux femmes : deux cortèges à Paris, des manifestations partout en France (repris par 4 médias). Selon Europe 1, Mobilisations du 28 novembre : 44.500 personnes ont défilé en France contre les violences faites aux femmes et la vie chère (repris par 4 médias).",
+   "sources": [
+    1,
+    2,
+    4,
+    5
+   ],
+   "theme": "Le mouvement"
+  },
+  {
+   "texte": "Selon Jean-Marc Morandini, EN DIRECT - Manifs 28 nov : 44.500 personnes ont défilé en France ce samedi contre les violences faites aux femmes et la vie chère, dont 12.500 à Paris, selon les autorités (repris par 3 médias). Selon stephanelarue.com, Chambéry (Savoie) : le rassemblement contre la vie chère aurait tourné court.",
+   "sources": [
+    7,
+    14
+   ],
+   "theme": "Colère sociale"
+  },
+  {
+   "texte": "Selon Sud Ouest, Présidentielle 2027 : Marine Le Pen appelle les jeunes du Rassemblement national à ne « jamais » se poser en « victimes » (repris par 4 médias). Selon Le Monde, Présidentielle 2027 : Gabriel Attal souhaite que les « modalités de départage » de la primaire soient fixées avant Noël. Selon 20 Minutes, EN DIRECT Présidentielle 2027 : François Hollande prendra sa décision « au mois de janvier ou février ». Selon France 24, Présidentielle 2027 : \"Jordan Bardella reste un atout précieux pour Marine Le Pen\".",
+   "sources": [
+    3,
+    10,
+    20,
+    24
+   ],
+   "theme": "Politique"
+  }
+ ],
+ "a_suivre": {
+  "texte": "Le prochain rendez-vous du mouvement est le samedi suivant ; les chiffres de chaque journée sont mis à jour au Baromètre.",
+  "sources": []
+ },
+ "date": "2026-11-28",
+ "numero": 58,
+ "jour_long": "samedi 28 novembre",
+ "acte": "Acte VII",
+ "auteur": "automatique",
+ "essais_ia": 1,
+ "sources": [
+  {
+   "n": 1,
+   "nom": "Boursorama",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOY2JkRUZyUWZwdDRKdFFhb0k2SnRmc09pcVVqOWtkekI2UlEyOTB3NG5PT2cwV0lsU0RwV2IxNEJlenlXaFVLTDlrU1RIMUlnT0NWX0dXYW9aNVlPYXM1bXZtSzdvem1kdHpFYTRPYTAtaTNXeUtDLVcxZ0dYU2txQWZKM29jSnBZUGxJSVRuWHhHU2l5MWZ1enNscW8zeDQzSW5oUldqQ1RYQ3dmM1ZJT0g2UGVsQlpGRFVibXZncDlQTEQ5aXB0YkdOUEZtNDNBTU15UlQ4VFZ6UkczMFliVWZxWHY0bWpna0ZycVdUM2c3X0xlVTRKeGVLc3AtVDM4TDlPZdIBhAJBVV95cUxOY2JkRUZyUWZwdDRKdFFhb0k2SnRmc09pcVVqOWtkekI2UlEyOTB3NG5PT2cwV0lsU0RwV2IxNEJlenlXaFVLTDlrU1RIMUlnT0NWX0dXYW9aNVlPYXM1bXZtSzdvem1kdHpFYTRPYTAtaTNXeUtDLVcxZ0dYU2txQWZKM29jSnBZUGxJSVRuWHhHU2l5MWZ1enNscW8zeDQzSW5oUldqQ1RYQ3dmM1ZJT0g2UGVsQlpGRFVibXZncDlQTEQ5aXB0YkdOUEZtNDNBTU15UlQ4VFZ6UkczMFliVWZxWHY0bWpna0ZycVdUM2c3X0xlVTRKeGVLc3AtVDM4TDlPZQ?oc=5",
+   "titre": "Nouvelle journée de mobilisation samedi, contre les violences faites aux femmes",
+   "date": "2026-11-28"
+  },
+  {
+   "n": 2,
+   "nom": "rts.ch",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYlNpNUpDUnJURTEtaDgxMkpJZUZtbUptalcwMkNLX0NzT3hvSjlSeXRDaDhlMG1qc1FBNzZlRWNlWmw4WGVLMzNJWTE1bUpfUkM3VE1mcVFuR01tTkN3RjVVZVR6Nlk5NGtYVUJMSTNDSDNOVXdHVFJmMUJvWkpIRmdCTHpydWN6ZzFLcGNDSlhjSVl5NFdhSzYzcFJhMDhXc0VwbGlhcmd6ZG1RZFZ1OVl3c25aN1VFWk9ZbFl1QXI?oc=5",
+   "titre": "Violences faites aux femmes : forte mobilisation à travers la France",
+   "date": "2026-11-28"
+  },
+  {
+   "n": 3,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-appelle-les-jeunes-du-rassemblement-national-a-ne-jamais-se-poser-en-victimes-31711432.php",
+   "titre": "Présidentielle 2027 : Marine Le Pen appelle les jeunes du Rassemblement national à ne « jamais » se poser en « victimes »",
+   "date": "2026-11-28"
+  },
+  {
+   "n": 4,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/societe/mobilisation-contre-les-violences-faites-aux-femmes-deux-corteges-a-paris-des-manifestations-partout-en-france-1246768?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "Mobilisation contre les violences faites aux femmes : deux cortèges à Paris, des manifestations partout en France",
+   "date": "2026-11-28"
+  },
+  {
+   "n": 5,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/societe/mobilisations-du-28-novembre-44500-personnes-ont-defile-en-france-contre-les-violences-faites-aux-femmes-et-la-vie-chere-1246783?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "Mobilisations du 28 novembre : 44.500 personnes ont défilé en France contre les violences faites aux femmes et la vie chère",
+   "date": "2026-11-28"
+  },
+  {
+   "n": 6,
+   "nom": "Le Journal des Français",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbzVHY0plQ1ZBS0RKaU1UaDV2M0hwU2VWVXFkUkQ1dDZkQm14ekhKbjMxVEI1VkZkcWlxWXlFWXoyd042UHgzekxNN2ZWamMyMy1BaWM5QVJydHUzdGdvdEU2QUJ4Y3Z1SnFYWWVQMGI5MDdVUXloS2pKN2JlejZ6clQ4S3puTDRYZHdJ?oc=5",
+   "titre": "44 500 manifestants contre les violences faites aux femmes",
+   "date": "2026-11-28"
+  },
+  {
+   "n": 7,
+   "nom": "Jean-Marc Morandini",
+   "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxONHVEY1dKOFRWajRJTzVDRGU2X1FkaEZGbzNBYW85cHNwQUZjcVVVSE10TjlUczVacHNNUFZuSkQzNk1mNE5DNFlQbnN6YXVpOFUtT05XOUE0Q1E3RW02ZzZjOGoza1VOSjNWSS1lUjRzVU5XWTNpZFVBc1ZvVWVRQURjNnFvM0tucllZUzlVMjNpcDFqdkhhdUhwVXB6Wm83ZldwRFdyeElGMUtic25yNnhNMFYxc3RYRTZlYXZkUFY0WnNtYjhRZjNHZVZBZWxqbFE1Y29qX0FPcmVMY3dQc3NRTjcyRk9yUjNZamtMZlBFb1BKQlhWZkVjYU9GYU9JZldvS3RsWVBIeERsOVBYdEl3MjNVTHZZTGI2UkhUZmJpSVZpN1RNd3RKVUlCQXN3YkY3WG1XMHkwWDNCcGFr?oc=5",
+   "titre": "EN DIRECT - Manifs 28 nov : 44.500 personnes ont défilé en France ce samedi contre les violences faites aux femmes et la vie chère, dont 12.500 à Paris, selon les autorités",
+   "date": "2026-11-28"
+  },
+  {
+   "n": 8,
+   "nom": "Zonebourse",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQT1pCVE9Xbk4xeFJKcF9ZdjVORktQbFR6UkhoZ1BwWEdqZHJ4VDRCbjdBVHpvcmk4ZHBqTDcxbTVNNTcybW1Ba1lWWDFUVklxbnhUc1lEbExtV1M3QTFBSHhaM0J1VEhvdkZQUHA1UjdIWUFmREFCbW1kS29kWGUycS1QSE4zVHAycDhvVG9JNkkyaTByY20zSGZRbzJOMzVZeXljLXRHQVYtcVZXV3BHancxR1lUNXQ2bUlCSVA2UGtMcEUzTGJHQw?oc=5",
+   "titre": "France-Manifestations pour les femmes et contre la vie chère à Paris",
+   "date": "2026-11-28"
+  },
+  {
+   "n": 9,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/economie/social/violences-faites-aux-femmes-de-nouvelles-manifestations-prevues-samedi-partout-en-france-31702224.php",
+   "titre": "Violences faites aux femmes : de nouvelles manifestations prévues samedi partout en France",
+   "date": "2026-11-28"
+  },
+  {
+   "n": 10,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/11/28/presidentielle-2027-gabriel-attal-souhaite-que-les-modalites-de-departage-de-la-primaire-soient-fixees-avant-noel_6816145_6205049.html",
+   "titre": "Présidentielle 2027 : Gabriel Attal souhaite que les « modalités de départage » de la primaire soient fixées avant Noël",
+   "date": "2026-11-28"
+  },
+  {
+   "n": 11,
+   "nom": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOMXRmQ3NCb09oQVAxTVpMbUc1c1F1amh3TS1TYTZOVVVOaWF6bzEzVU5SQUpmYUFkMEtCY3hOQ1JHZ2xRTEtFb2hpM09CTGMxTDFGTWN1b19kWTBhVmdMZUZ2LWhlUkRnV0NXZlF6NDhzY3BMY0RqQ1hkbW51SXEtamlBQ2lvWFhuRW9mMmhpa2l6V0g1aWtoaFRqTFVYT2FBTVNMVXg4ZDY1OVZBelZKYWNaZ3NXTjFIUm1CMGxrMHNpRjdMZWpkQnFLUFEzN0xrRE9EMmJmb2Jvam95UkJBSnR6NlRzOVdEVFVnNng4SUw1TDREZWhTQl9ZN29tel9lQUs1TTdqUndFdXpJaUloSWVIRE1ZZ0stUzlJYkZ1bkc4SUwzbkU3NG9KY3l3OVFWbEE?oc=5",
+   "titre": "EN IMAGES. Contre les violences faites aux femmes ou la vie chère, des milliers de manifestants se sont mobilisés en France",
+   "date": "2026-11-28"
+  },
+  {
+   "n": 12,
+   "nom": "ladepeche.fr",
+   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOUDBrM2JOdllCUHREc0pYZm1MQXhUTVE5bVA0X25Ub0JoZ2xaSmtDZE5vVVBFN2Q2NTNKVzNPYlQybDAxOWExQzh0WmVDM1JUeUY3SF9zdmdJNndaZkVIQTBnUkw0T3MwUGtYZ05EQmtkYzJNbEtLMHI1YlFrRDUwYkFJZjlmTHdjeWtLRnhLQXpBakdwM3NoYnpPLWpWUmlycDdEXzVnRUU4MUpQQ1drWG9RNDk0WFRNNzBkUWowZmZKNG9laWNWcFF6d3g0S1JHSTdCMDhJSVNXZXU5Z01PZU1IVE1vVTBVTU5TNGQ5WElEWGJTVG9qcDc3YThWQnNYNlZpMnFoa1VCOGp6WFZRWUdJdFFrYkJqOW5XWXB1V1FuaWdaMkE?oc=5",
+   "titre": "Manifestation contre la vie chère à Toulouse : un \"acte VII\" dispersé où les manifestants ont tenté de porter leurs revendications malgré l'interdiction de la préfecture de la Haute-Garonne",
+   "date": "2026-11-28"
+  },
+  {
+   "n": 13,
+   "nom": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQY1ZxN2tIZ2F4RWQ2SEdSdlBOWmF2R0ZJemx1RC1hNTVYLXNTOWZ1bVpjdWZaT2h1bFhoZjNSNGJ3X1YzbFYybFpaWk5DUVpWSTJxTnhUSElWTXZCMzlxSGF0OVF6OGEzanU0XzZ2M1ZWdm9PbU91ajUyN2dEX0wtT2xkYkozR1dkb3E4Wkoyd0I5c05lRW1TQ0N6aVg2eU5jbEQzaFZVY0RmODFWWVJ1S29NYllsSWg2WnhRWjVNek5QaENTclV1UTRsS1ZueWdNR3NUbjdNSUxXYk96MWU1QWpmdU01enV2YTZYTXE1RWEwbXExOEZYckxRY1RZdWo0clJKMTRJa2pEdGRfcjlVOFZBdmtia3Y4c0dmMDZ2S1MxVW1MYjBMcDhtclJWR1VDLXI3SGpPTQ?oc=5",
+   "titre": "Mobilisation contre la vie chère : à Caen, 800 manifestants crient leur colère au milieu des passants en pleines courses de Noël",
+   "date": "2026-11-28"
+  },
+  {
+   "n": 14,
+   "nom": "stephanelarue.com",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQ09td3g5QmRoU2ppQTB0eDZvMmZfVGZpNV9XRXlEWmZtQWpFb0xTbmhrZGhUMmU0RWUyYkp4RThRTGxGQVJsWWFGX29VYjNqNjhJUWNyRFdwVXlfTjJESlloQlVlblBKb19jcDhDNTBTMzUzbkZnVmZ5cFZaSHMtQThmMUxiT1V2SEl1Z21Gbmh5eEVSZnFsS21Ja1h6U0lQ?oc=5",
+   "titre": "Chambéry (Savoie) : le rassemblement contre la vie chère aurait tourné court",
+   "date": "2026-11-28"
+  },
+  {
+   "n": 15,
+   "nom": "Le Monde.fr",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNNDNSZkFndWZyRWFFdnJzd3dIVlloX2pxV1dhaFBEeVFLUktWXzVET0pweFVwUHozUjFBUHVCVHJzeXVXRU1qUTkxUmhwaVhndjF0YldHOG1lUFhqdUNKYUxzVU1rOXVLUl8tWXZ3ZjJJSXZWcFRvYTBTdGNRbTlHcGlfakV0LXhjbWJQcDBYZ3BoTmgtdGY2NDloQTRiRGxUZmJpTHRLMU9iNi1Db251S05OMm1IUnNCT1N4UzNQN29DbExYVHFkWkxsQkdTTkVoN0ExeTQzV2VBSmhaWnNiaGxpaThVYUZ6eXhSU3FsV3lTLWxPNENlNnZqV1U0SE8zYnRJZA?oc=5",
+   "titre": "A un banquet du Canon français, à Biarritz, des manifestants bloquent les participants ; des policiers blessés",
+   "date": "2026-11-28"
+  },
+  {
+   "n": 16,
+   "nom": "ladepeche.fr",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQSDdKTXA0c2tRRjhRcEhpZHozcjRfa2pFNkJDb1JLaW1sbWJmRG5fbFpVaUhmaWV1T2hHNld6X0l0b3VqdG4zenVXeS04OTNoZTFtbEFsUkM0X3o4NjFVbUdwdExxWDJKdGxMX29pVjdJTGVvMEtSUmhncmRkbkFITjBhVWdqT0FDLU11WlAzS0pTdDlHMGFJMW9YX0lKWG0xWmZaREZoS09JdnJ5eWdUdktkemVSeXdOMkNVTGVySlZ1Y1NPaWhncmktMnR3YTROdXNBckR1QUJTTGxBNnoycTU4V1Q5RHZnVzFLTl9pNzNscE4wbEFCSllwcFpnZ2Qzbmo1QjVuR3ZwX0RUVVNF?oc=5",
+   "titre": "Blocage des lycées : à Bayonne, la lycéenne qui disait avoir été violentée par des CRS parce qu’elle parlait basque reconnaît avoir menti",
+   "date": "2026-11-28"
+  },
+  {
+   "n": 17,
+   "nom": "RFI",
+   "url": "https://www.rfi.fr/fr/france/20261128-direct-france-journ%C3%A9e-de-mobilisation-pour-un-acte-vii-ralli%C3%A9-par-la-lutte-contre-les-violences-faites-aux-femmes",
+   "titre": "DIRECT - France: journée de mobilisation pour un acte VII rallié par la lutte contre les violences faites aux femmes",
+   "date": "2026-11-28"
+  },
+  {
+   "n": 18,
+   "nom": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOcXg2S2c5dHpIUFBsOV9jeG14aHV2RG1fXzU3VzNtY0lISEY4UHo0UHFqZXR0NjBqSXYyMmFaYWlyNWJSaGtjckxiM0VHMDcybGtWQ0p5S1g3MDRoeEVkN3FBM1prNDN3QlRRNVVSWUo2U3hjZFhBWE1YbWNGcjk0dUt5WF95dUt2aWJKQ3Q0UHZVaXg0YmxucDk5NTBtQUYwQWpFVTZBU2lISEVGRWxkUEVYVm5XcDd3b1NpQkVLZGE2WDVDYlVJbk5RQUc4UEtaMmc2SDREWXU2WTdFXzB4NEZYeFZyck1ueGlUeWl4d3NhOUpibHlGanMtTVE1Z0hkWGJ0U0VxV3E1VkVRYUNtT2RmaWs2S1F5LTJLYlc0VFdxemlUTURZVE5n?oc=5",
+   "titre": "Mobilisation lycéenne : la préfète d’Ille-et-Vilaine interdit la vente et l’achat d’artifices et articles pyrotechniques",
+   "date": "2026-11-28"
+  },
+  {
+   "n": 19,
+   "nom": "L’Écho Républicain",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOSjd2WFpYRUZfZnZsUmttN1hISDY5bzZPeEV3V19vRkRXSTBKek1wbUluWFpoQmR5ZGVmRTJYU21Lc2RsZTh1STgzMWl4c1FscXRxM1cyUEdkZDJPbGkyQVFhTWVlYTd2WGFBMmVPcWFZUFNCd3pDdzNjOEk0MTFzb0hZcmhkX0w1T0NsSTQtb2k5UVduNDJpU0FNOTlTM0l3Y0pMb2tQTGY3dFllR09JdS1GVEk4QU1NdjNuckF6ZDF5WFBiMGNSYXVVa1F5a1c4ZnFrdmV6bm51bnNZRGd2WHUwRXlyRmZmWGtGY1NDQ3kweW4yODhxMzA2VXM5MWkxQkE?oc=5",
+   "titre": "EN DIRECT | Syndicats, Gilets jaunes, antifas, associations… Tous mobilisés contre les violences sexistes et l’extrême droite",
+   "date": "2026-11-28"
+  },
+  {
+   "n": 20,
+   "nom": "20 Minutes",
+   "url": "https://www.20minutes.fr/politique/4266444-20261128-direct-presidentielle-2027-plan-pen-outre-mer-melenchon-veut-nouvelle-relation-franco-allemande?at_medium=display&at_campaign=149",
+   "titre": "EN DIRECT Présidentielle 2027 : François Hollande prendra sa décision « au mois de janvier ou février »...",
+   "date": "2026-11-28"
+  },
+  {
+   "n": 21,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/idees/article/2026/11/28/pourquoi-la-mobilisation-lyceenne-est-une-reponse-a-la-rhetorique-du-declin-de-l-occident_6816065_3232.html",
+   "titre": "Pourquoi la mobilisation lycéenne est une réponse à la rhétorique du « déclin de l’Occident »",
+   "date": "2026-11-28"
+  },
+  {
+   "n": 22,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/societe/article/2026/11/28/l-interdiction-de-la-vente-des-mortiers-d-artifice-utilises-dans-les-manifestations-et-dans-certains-lycees-prolongee-jusqu-au-12-decembre_6816139_3224.html",
+   "titre": "L’interdiction de la vente des mortiers d’artifice, utilisés dans les manifestations et dans certains lycées, prolongée jusqu’au 12 décembre",
+   "date": "2026-11-28"
+  },
+  {
+   "n": 23,
+   "nom": "Yahoo Actualités",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQby1zQkZfcG5YU0pQUkRDU1Q0OUxBLXFtMDBqX0ZRNk9HOTA5aVBxY0FTZkJVRXM5SG85eTNadzJZNEt3M2dEeTBNalV4SGhGMWtNVE5YNDZWMlJTOEg3RTRXalFQaTM5NGpneG1OZmFUbEpDR1pRWHByT25YcGtyRQ?oc=5",
+   "titre": "Manifestation du 28 novembre : Face aux gaz lacrymogènes, « je me sécurise comme je peux », témoigne une femme CRS",
+   "date": "2026-11-28"
+  },
+  {
+   "n": 24,
+   "nom": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261128-pr%C3%A9sidentielle-2027-jordan-bardella-reste-un-atout-pr%C3%A9cieux-pour-marine-le-pen",
+   "titre": "Présidentielle 2027 : \"Jordan Bardella reste un atout précieux pour Marine Le Pen\"",
+   "date": "2026-11-28"
+  },
+  {
+   "n": 25,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-jordan-bardella-presidentielle-2027-l-interview-de-bernard-henri-levy-ecrivain-et-philosophe_VN-202611280468.html",
+   "titre": "Jordan Bardella, présidentielle 2027: l'interview de Bernard Henri-Lévy, écrivain et philosophe",
+   "date": "2026-11-28"
+  },
+  {
+   "n": 26,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/societe/manifestations/manifestations-le-gouvernement-prolonge-l-interdiction-de-la-vente-de-mortiers-d-artifice-jusqu-au-12-decembre_AD-202611280463.html",
+   "titre": "Manifestations: le gouvernement prolonge l'interdiction de la vente de mortiers d'artifice jusqu'au 12 décembre",
+   "date": "2026-11-28"
+  },
+  {
+   "n": 27,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/video-manifestation-contre-le-banquet-du-canon-francais-les-reactions-de-jordan-bardella-marine-le-pen-bruno-retailleau-et-eric-zemmour_VN-202611280459.html",
+   "titre": "Manifestation contre le banquet du Canon français: les réactions de Jordan Bardella, Marine Le Pen, Bruno Retailleau et Éric Zemmour",
+   "date": "2026-11-28"
+  },
+  {
+   "n": 28,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-quelques-dizaines-de-manifestants-se-sont-regroupes-autour-du-chalet-du-lac-avant-le-discours-a-la-jeunesse-de-marine-le-pen_VN-202611280444.html",
+   "titre": "Quelques dizaines de manifestants se sont regroupés autour du Chalet du Lac avant le discours à la jeunesse de Marine Le Pen",
+   "date": "2026-11-28"
+  },
+  {
+   "n": 29,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/politique/presidentielle-2027-le-rn-reste-un-parti-refuge-pour-les-identitaires-selon-le-president-du-crif-31713070.php",
+   "titre": "Présidentielle 2027 : le RN reste un « parti refuge pour les identitaires », selon le président du Crif",
+   "date": "2026-11-28"
+  },
+  {
+   "n": 30,
+   "nom": "RFI",
+   "url": "https://www.rfi.fr/fr/europe/20261128-g%C3%A9orgie-une-grande-manifestation-pro-europ%C3%A9enne-et-contre-le-gouvernement-accus%C3%A9-d-%C3%AAtre-pro-russe",
+   "titre": "Géorgie: une grande manifestation pro-européenne et contre le gouvernement accusé d'être pro-russe",
+   "date": "2026-11-28"
+  },
+  {
+   "n": 31,
+   "nom": "Stéphane Larue News",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTzZsWlRaakZwazVOZkFZeVNEUVNMd1FiUlg5T2d5RFJEZ0ZBZEpjWEM0SWxqdi1aZ2lnVGZIZmlWWXdVLUlTM2dmNlk5M1RhY2F3Sm13OTgzckxOWVlkMTZVVjFNcWJxSXg0ZjluVnVybzk5ZzVlR09PaE5KNDdSVWc0RHF0UWRNM3NndmppaDIwMUNKMGZjZ2xZM2IycUJsbEx1YmxoSE1KUDF3?oc=5",
+   "titre": "Biarritz : Nuñez compte 2 300 opposants au Canon français et sept policiers blessés",
+   "date": "2026-11-28"
+  },
+  {
+   "n": 32,
+   "nom": "Sud Ouest",
+   "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNX1ZYdXJ0VVFZd2lIb3M3MExfNG15akdsczdDa2IyUFBWSjNfcGJwYWlNdHo5Ri1xcTVVMEJrcFg0RUxOeE5XeDhzb1Z3VGg3emFsSWlHaXQxZ1lGc3JueHFhaGxEX192UXhwekx6Z0swVzBIY1dPZGtVMlRxMzNRVlBPOGcxYmNwYjBmMW9uclU1cVBkMjFxaXdNUkY2Wmk4djJrazNGWTl5aTBZT0h1Rk5yaVVRZFl5UjUxeEtUUWY3cGsydGhEZkpkMlFTR0FDQURYTmdSTmNGZjBxbHpSQU9XMk9kVkNZVFAzeXFMV2duOElnUDVnQmROUWE1MDZ0bjFxUmVfRXVwaHppSVNaM1JuOU5MVmtTUm5xRnZ2UTdnQlVMZW9mTUxfaw?oc=5",
+   "titre": "Banquet du Canon français à Biarritz. Scènes de chaos, bousculades, policiers et manifestants blessés : récit d’une journée sous haute tension",
+   "date": "2026-11-28"
+  },
+  {
+   "n": 33,
+   "nom": "Mediapart",
+   "url": "https://www.mediapart.fr/journal/france/281126/au-bout-du-compte-se-bat-toutes-contre-le-patriarcat-paris-deux-manifestations-feministes-pour-symboliser",
+   "titre": "«Au bout du compte, on se bat toutes contre le patriarcat»: à Paris, deux manifestations féministes pour symboliser les désaccords",
+   "date": "2026-11-28"
+  },
+  {
+   "n": 34,
+   "nom": "Le Journal des Français",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQWxYN3hna0NxR29NdlJBeWVtVnBfNHlqcXhoRmdoV1ktemg5N2FKa2JycFVvT1JXLWFrak4wWDZwTXZWZ2hxNG1KYnZfdmowT0VtOGlnR2VDbFpoemJpXy0xbjNrQ0JqTkd4Q3lZTjNsRGNKNHQ0YWNhWGVLX2xhS1FUX3hMb2MtcE1zRXlXbURXckRZNmc?oc=5",
+   "titre": "De 550 000 à 44 500 manifestants : le mouvement s’essouffle, la facture reste",
+   "date": "2026-11-28"
+  },
+  {
+   "n": 35,
+   "nom": "France 24",
+   "url": "https://www.france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261128-emmanuelle-piet-la-prescription-n-a-aucun-sens-pour-les-crimes-sexuels",
+   "titre": "Emmanuelle Piet : \"la prescription n'a aucun sens pour les crimes sexuels\"",
+   "date": "2026-11-28"
+  },
+  {
+   "n": 36,
+   "nom": "Actu17",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRnhIYWo3ZXZJLTRMRWtTREhkVkJ6VGhIb0phZ1Y3OTFwT3A4S2Z1Z1BWdHlQUGg4SEpMb0MxaTEzeDdHenp2dkZGY0hTdUI2dXNZd0h1Y2VMRGlpSUNmOVU1TG9PR1ZkLVMxUTJoSWxtR1RKVEdKSDduUEpPZVc5U3Z5b3pldm1YRlpvMmhKRWFUVDZwVkZhWk5XOVFTYnA5Z0VETWdwa3lXY1FSczNvNk9wWUR0YVA4SlFXdGdDcUp5am1pdHo5M2RPTVRtbkVDc3hwZ3hTX19YZ2gwZUE?oc=5",
+   "titre": "Bayonne : La lycéenne qui accusait des CRS de l'avoir matraquée parce qu'elle parlait basque avait tout inventé",
+   "date": "2026-11-28"
+  },
+  {
+   "n": 37,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-je-prefere-raphael-glucksmann-a-david-lisnard-declare-bernard-henri-levy-ecrivain-et-philosophe_VN-202611280427.html",
+   "titre": "Présidentielle 2027: \"Je préfère Raphaël Glucksmann à David Lisnard\", déclare Bernard Henri-Lévy, écrivain et philosophe",
+   "date": "2026-11-28"
+  },
+  {
+   "n": 38,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/police-justice/mouvement-lyceen-et-etudiant-linterdiction-des-mortiers-dartifice-prolongee-jusquau-12-decembre-1246858?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "Mouvement lycéen et étudiant : l'interdiction des mortiers d'artifice prolongée jusqu'au 12 décembre",
+   "date": "2026-11-28"
+  },
+  {
+   "n": 39,
+   "nom": "La Croix",
+   "url": "https://www.la-croix.com/affrontements-en-marge-d-un-banquet-du-canon-francais-a-biarritz-un-policier-blesse-20261128",
+   "titre": "Au banquet du Canon français à Biarritz, des affrontements ont fait plusieurs blessés",
+   "date": "2026-11-28"
+  },
+  {
+   "n": 40,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/politique/en-albanie-des-milliers-de-personnes-manifestent-contre-le-pouvoir-de-nouveaux-heurts-avec-la-police_8305065.html#xtor=RSS-3-[lestitres]",
+   "titre": "En Albanie, des milliers de personnes manifestent contre le pouvoir, de nouveaux heurts avec la police",
+   "date": "2026-11-28"
+  },
+  {
+   "n": 41,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/elections/presidentielle-2027-francois-hollande-pret-a-se-declarer-candidat_8305059.html#xtor=RSS-3-%5Bpolitique%5D",
+   "titre": "Présidentielle 2027 : François Hollande prêt à se déclarer candidat ?",
+   "date": "2026-11-28"
+  },
+  {
+   "n": 42,
+   "nom": "Le Figaro",
+   "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-jean-luc-melenchon-promet-de-ne-pas-aider-les-americains-a-faire-la-guerre-aux-chinois-20261128",
+   "titre": "EN DIRECT - Présidentielle 2027 : Gabriel Attal affirme ne «pas du tout» envisager de retirer sa candidature",
+   "date": "2026-11-28"
+  },
+  {
+   "n": 43,
+   "nom": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQNVAwT19PT1c3RkgzWlpwYkprYkVjV1dRNm4teXlXaTlyNmRfODRxT1hlU2JMQXNxM09MWUJ4UzNOZUR3UVVRRWVYdUd1elBYa19CclVERUd5M2NLeWRPSFp6S3JkNVBpcG1ueC1uY21kRlVPWkpYNjN3OUtNWm1Bd01hYktBSkZXNEI0SFBiNnc1TGJBZ0JaZUY4UE00c0NMdmtFZl8xeDFhRWtBa3NndlpzYWZBTHRqOXQ2MndsbWFEN3FkUUxGUTJQa0VFeGM2T2U4QVE1a1FZd0dVRHNBMHFNa3BtUWRMSUw1OG9PREJaRE9aQmVyOUtkRVNRdEp6OU9PRU81dHB4Nl9xSlJFVWtjZ0szUWhKTUs0bXF5TWc1dnRHWGhLU0E4cGYwQTFNeXk0S21VbThtYVg1SVE?oc=5",
+   "titre": "Mobilisation en berne en Loire-Atlantique, mais pour des lycéens irréductibles, « il faut que ça continue malgré la répression »",
+   "date": "2026-11-28"
+  },
+  {
+   "n": 44,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/11/28/en-georgie-des-dizaines-de-milliers-de-manifestants-pro-europeens-se-reunissent-dans-la-capitale_6816143_3210.html",
+   "titre": "En Géorgie, des dizaines de milliers de manifestants pro-européens se réunissent dans la capitale",
+   "date": "2026-11-28"
+  },
+  {
+   "n": 45,
+   "nom": "Les Voitures",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMdHVNbXE1bFdYcWliNWJkSE0yR0RKYmJNRXQ1cDVWZmNvT1JLUlpDUVp5U2xIV3hiWlpHRjN1cXRScEdjMzZrV3dlVzFjX0ZUZnJNMjYtN0NRaVZK?oc=5",
+   "titre": "Manifestations du samedi 28 novembre 2026 : la carte des marches et des gilets jaunes, villes, lieux et horaires",
+   "date": "2026-11-28"
+  },
+  {
+   "n": 46,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/societe/droits-des-femmes/dans-la-manifestation-feministe-a-paris-le-masculinisme-est-une-menace-reelle-20261128_PHVCZJJ4OJDWXDJXO3VHOIF63I/",
+   "titre": "Dans la manifestation féministe à Paris : «Le masculinisme est une menace réelle»",
+   "date": "2026-11-28"
+  },
+  {
+   "n": 47,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/societe/manifestations/direct-manifestations-nouvelle-journee-de-mobilisation-samedi-notamment-contre-les-violences-faites-aux-femmes_8304345.html#xtor=RSS-3-[lestitres]",
+   "titre": "Manifestations : 44 500 personnes ont défilé en France contre les violences faites aux femmes et la vie chère, selon le ministère de l'Intérieur",
+   "date": "2026-11-28"
+  },
+  {
+   "n": 48,
+   "nom": "BFM",
+   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNdGVqMkNDZVkwSmlvdWpPWFNyWTZydi1aYXNPWHZlRHJBZThfTlpyMHk0MmNZU0RaWkZ3dGhjeTFObVBVZEN3TV9KQ0ZVMHhYXzdWbXVIY3d0cTlPRlpzTHF2UUk2STFIc1o4Nl9rSUQtZWdtX3JCam85eEpVcHhSelF2bjNCWW5fVWFoSE5KUG5UWTVUOHVoNDJwTkVFTm1ZZzhOOU1QQ0FFMXZBVENqdHpzR1d2eW5Hd3Vxb0ZrZ2NMQ2U0SXR6YWVUUmdjMkMzMW9QbUVSWGUweXpPUGxDMEU5UHI3YjVkcTlQRlc2OEoxSGdYUTRFWlgzZHlZZTdCaldtUkhiR05qNl9TSG81NjNyZnJTUDQ?oc=5",
+   "titre": "44.500 personnes ont défilé en France ce samedi contre les violences faites aux femmes et la vie chère, dont 12.500 à Paris, selon les autorités",
+   "date": "2026-11-28"
+  }
+ ],
+ "genere": "2026-11-29T09:19:28.413410+00:00"
+}
