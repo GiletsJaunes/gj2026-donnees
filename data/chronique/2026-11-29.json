@@ -1,0 +1,392 @@
+{
+ "titre": "Dimanche 29 novembre : ce que dit la presse",
+ "chapeau": "Le mouvement continue : 44 500 manifestants en France selon le ministère de (non recoupé à ce stade), et la presse suit les suites de la journée.",
+ "chiffres": [
+  {
+   "valeur": "44 500",
+   "libelle": "manifestants en France",
+   "detail": "selon le ministère de (non recoupé à ce stade)",
+   "sources": [
+    46
+   ]
+  }
+ ],
+ "points": [],
+ "recit": [
+  {
+   "texte": "Selon Le Monde, Manifestation contre les violences faites aux femmes : le collectif Nous vivrons, qui combat l’antisémitisme, porte plainte contre le service d’ordre de la CGT (repris par 4 médias). Selon franceinfo, Violents affrontements, sept policiers blessés, une enquête ouverte... Ce que l'on sait de la manifestation contre le banquet du Canon français à Biarritz (repris par 3 médias). Selon Le Figaro, Violences contre le banquet du «Canon français» : quatre personnes placées en garde à vue. Selon BFMTV, Sainte-Soline: une centaine de manifestants anti-bassines ont organisé un convoi à vélo contre un possible remplissage.",
+   "sources": [
+    2,
+    4,
+    9,
+    13
+   ],
+   "theme": "Répression"
+  },
+  {
+   "texte": "Selon DHnet, Tunisie : manifestation à Sfax contre la vie chère et le recul des libertés (repris par 4 médias). Selon Europe 1, Mobilisation du 1er décembre : «pas d'impact» sur les transports, selon la SNCF et la RATP (repris par 3 médias). Selon Ouest-France, Grève dans le périscolaire, manifestation contre la vie chère, hommage à Babacar Gueye : nouvelle semaine de mobilisation annoncée à Rennes. Selon RFI, Birmanie: une cinquantaine de morts après des frappes aériennes.",
+   "sources": [
+    1,
+    3,
+    6,
+    7
+   ],
+   "theme": "Le mouvement"
+  },
+  {
+   "texte": "Selon FSU-SNUipp, Pour nos revendications, pour l’abandon du projet de budget Macron-Lecornu de 54 milliards de coupes. Selon Ouest-France, Budget 2027 : le Sénat adopte la partie recettes avant une semaine de tractations décisives pour le Premier ministre. Selon franceinfo, Le Sénat donne un premier feu vert au budget, avant une semaine de négociations politiques pour trouver un compromis. Selon Sud Ouest, Budget 2027 : premier feu vert au Sénat, avant une longue semaine de négociation.",
+   "sources": [
+    25,
+    26,
+    29,
+    32
+   ],
+   "theme": "Argent et crise"
+  },
+  {
+   "texte": "Selon Sud Ouest, Présidentielle 2027 : Teddy Riner assure qu’il ira « au bout » de sa candidature. Selon Ouest-France, Présidentielle 2027 : les candidats appelés à la rescousse pour réformer le modèle de l’eau. Selon 20 Minutes, EN DIRECT Présidentielle 2027 : Le président du Crif tacle le RN sur l’antisémitisme…. Selon BFMTV, Législatives anticipées en Espagne: la droite obtient la majorité absolue avec l'extrême droite, après dépouillement de près de 75% des bulletins.",
+   "sources": [
+    5,
+    11,
+    12,
+    18
+   ],
+   "theme": "Politique"
+  }
+ ],
+ "a_suivre": {
+  "texte": "Le prochain rendez-vous du mouvement est le samedi suivant ; les chiffres de chaque journée sont mis à jour au Baromètre.",
+  "sources": []
+ },
+ "date": "2026-11-29",
+ "numero": 59,
+ "jour_long": "dimanche 29 novembre",
+ "acte": "",
+ "auteur": "automatique",
+ "essais_ia": 1,
+ "sources": [
+  {
+   "n": 1,
+   "nom": "DHnet",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOeDRiTlBMSmcxOU1Wel9GUjBsYlBRX0xnODFrdEsxdlNReDhFc1gzaWpjcjh0RnBqV3lUNzdZWGNGRUNnSGNOcmZKSnozdmlMbnlKX0M3cWRWU1p3Yk1fdmJWMm4yMjdWSnBBOXJhTkd0eS1NdXlNM1ZUNTRGRjV5U2h5TV90VmVsXzNmSWFlLXNkWktDSnNEanJUamc5UWgtS1o1Rzc2bG9VNnY2LU41M2drM2VJZFFJTHJBWnE1bXN1ci14VzZYNl9tRWFjYlNwMHBWbTRBNmo1Rjg1SWdySWUwWDU4U3M?oc=5",
+   "titre": "Tunisie : manifestation à Sfax contre la vie chère et le recul des libertés",
+   "date": "2026-11-29"
+  },
+  {
+   "n": 2,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/societe/article/2026/11/29/manifestation-contre-les-violences-faites-aux-femmes-le-collectif-nous-vivrons-porte-plainte-contre-le-service-d-ordre-de-la-cgt_6816357_3224.html",
+   "titre": "Manifestation contre les violences faites aux femmes : le collectif Nous vivrons, qui combat l’antisémitisme, porte plainte contre le service d’ordre de la CGT",
+   "date": "2026-11-29"
+  },
+  {
+   "n": 3,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/societe/mobilisation-du-1er-decembre-pas-dimpact-sur-les-transports-selon-la-sncf-et-la-ratp-1247161?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "Mobilisation du 1er décembre : «pas d'impact» sur les transports, selon la SNCF et la RATP",
+   "date": "2026-11-29"
+  },
+  {
+   "n": 4,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/politique/violents-affrontements-sept-policiers-blesses-une-enquete-ouverte-ce-que-l-on-sait-de-la-manifestation-contre-le-banquet-du-canon-francais-a-biarritz_8305512.html#xtor=RSS-3-[lestitres]",
+   "titre": "Violents affrontements, sept policiers blessés, une enquête ouverte... Ce que l'on sait de la manifestation contre le banquet du Canon français à Biarritz",
+   "date": "2026-11-29"
+  },
+  {
+   "n": 5,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/politique/presidentielle-2027-teddy-riner-assure-qu-il-ira-au-bout-de-sa-candidature-31725592.php",
+   "titre": "Présidentielle 2027 : Teddy Riner assure qu’il ira « au bout » de sa candidature",
+   "date": "2026-11-29"
+  },
+  {
+   "n": 6,
+   "nom": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQWi1PblRpVVRXMFduZThEMExibFBfNGZ2LWhLaDl5Z3BoWW5vbW1jRUxpMXB0eF95NDRFSGVCQ2RPZDk2czNUTWFXbjJFN3dreG5pcW9tbFJEX1FhcFVCWU5PbFFBUWszQVNTN2xZV3Q0VnBHMDlfYlVpOUVraTMxN0hKdUNHQ2N1Z19MclRTWmVXWmxjRHpHMlE2MzRTR2dabmlmTkJOUGdPc3g5TmhkN2lkYUFQVGw3bE1CUXljaWRtM0M5MGpwSkNBcXZRdE5IN1ozSjZ6SkdZMm1VNUlRN25uUmRoUjVudWEwMXJ1Sm9DN04zc2NQU3VrSmNjc1hvc1dvZjMxTi1CaVFBVzd0a0F5c0V0MGc3akJYN3FNREpwaXF6YmhsZWd0V3p1c0o1MWx6aFg1ZVh2bUR0T2pCRHcydXM?oc=5",
+   "titre": "Grève dans le périscolaire, manifestation contre la vie chère, hommage à Babacar Gueye : nouvelle semaine de mobilisation annoncée à Rennes",
+   "date": "2026-11-29"
+  },
+  {
+   "n": 7,
+   "nom": "RFI",
+   "url": "https://www.rfi.fr/fr/asie-pacifique/20261129-birmanie-une-cinquantaine-de-morts-apr%C3%A8s-des-frappes-a%C3%A9riennes",
+   "titre": "Birmanie: une cinquantaine de morts après des frappes aériennes",
+   "date": "2026-11-29"
+  },
+  {
+   "n": 8,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/11/29/mobilisation-du-1-decembre-pas-d-impact-sur-le-trafic-sncf-et-ratp-assurent-les-deux-transporteurs_6816351_823448.html",
+   "titre": "Mobilisation du 1ᵉʳ décembre : « pas d’impact » sur le trafic SNCF et RATP, assurent les deux transporteurs",
+   "date": "2026-11-29"
+  },
+  {
+   "n": 9,
+   "nom": "Le Figaro",
+   "url": "https://www.lefigaro.fr/faits-divers/violences-contre-le-banquet-du-canon-francais-quatre-personnes-placees-en-garde-a-vue-20261129",
+   "titre": "Violences contre le banquet du «Canon français» : quatre personnes placées en garde à vue",
+   "date": "2026-11-29"
+  },
+  {
+   "n": 10,
+   "nom": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPZHp5RUsxWUtIOV9lOHI0VVVPN3ozUG02TVNLbTZCUlVWbkw2WmIyYk5HWHJCUmtwSkNvMTRwby1Ibm9YTmszRjgzN1I0aEdzN1ZDNkt0R0RoUWt3b3NydW41Q3o2cC1QVG1FXzF4QWpwdUloNzNEZS0tZjhLVWNFb1QzbkdsLU5qaFo2d3pBSEdGRnVkNU00eFE3RDlNQzl5MTlucDQ4UXc5M3FtVm5SbDBGQ0ZXcTRWUF93VjB5X2ZRb0hYemh0WnREQkNzWHl1NmdQaFF3aWI5NkR0NHJmeVR2MjNSR1ZXZlFRd0pYTDQxUTJjRUxNSDZqTTk2RnhMME1ZZmQyUDA4WWVEZEZPSw?oc=5",
+   "titre": "« Nous puisons dans nos économies » : face aux blocus des lycées, les cours particuliers ont le vent en poupe",
+   "date": "2026-11-29"
+  },
+  {
+   "n": 11,
+   "nom": "Ouest-France",
+   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-les-candidats-appeles-a-la-rescousse-pour-reformer-le-modele-de-leau-1146e7f6-ebd1-11f1-bb2d-c71dc7920c2a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+   "titre": "Présidentielle 2027 : les candidats appelés à la rescousse pour réformer le modèle de l’eau",
+   "date": "2026-11-29"
+  },
+  {
+   "n": 12,
+   "nom": "20 Minutes",
+   "url": "https://www.20minutes.fr/politique/4266554-20261129-direct-presidentielle-2027-president-crif-tacle-rn-antisemitisme?at_medium=display&at_campaign=149",
+   "titre": "EN DIRECT Présidentielle 2027 : Le président du Crif tacle le RN sur l’antisémitisme…",
+   "date": "2026-11-29"
+  },
+  {
+   "n": 13,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/societe/manifestations/sainte-soline-une-centaine-de-manifestants-anti-bassines-ont-organise-un-convoi-a-velo-contre-un-possible-remplissage_AD-202611290462.html",
+   "titre": "Sainte-Soline: une centaine de manifestants anti-bassines ont organisé un convoi à vélo contre un possible remplissage",
+   "date": "2026-11-29"
+  },
+  {
+   "n": 14,
+   "nom": "France 24",
+   "url": "https://www.france24.com/fr/europe/20261129-deuxieme-journee-consecutive-affrontements-entre-police-et-manifestants-albanie-edi-rama-arrestations-lacrymogenes",
+   "titre": "Deuxième journée consécutive d'affrontements entre police et manifestants en Albanie",
+   "date": "2026-11-29"
+  },
+  {
+   "n": 15,
+   "nom": "Hassan KOHEN",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWE5KcjY2cDhXMFZBdG1pQ3oxc215U0xOSmxTYVVxRHB3UDVpd3QzWjMzaG5qZ0xqN1p2VHVsekd2bmVBVDJqM21aZnBFcF9RWjhmaW5Uc2pIYmFPUHZBRUJDM2twNlVVd1NycUJyMDlVcHNWNmlFRl9wRjlzRG9WZlRqcFpWMTV5b0FWUnlwUFlyXzJLdG91MlEyZXU2ODlaYXltSXZQblB2WDE1TldBZnRZNkItcHNfMmdXRUNBV3NXeW1pTEV3?oc=5",
+   "titre": "Référendum d'initiative citoyenne (RIC) après la présidentielle 2027 : législatif, révocatoire ou constituant, ce que proposent les candidats et ce que permettrait la Constitution",
+   "date": "2026-11-29"
+  },
+  {
+   "n": 16,
+   "nom": "Le Figaro",
+   "url": "https://www.lefigaro.fr/abandon-de-parcoursup-l-impossible-selection-apres-le-bac-pour-tous-20261129",
+   "titre": "Abandon de Parcoursup : l’impossible sélection après le bac « pour tous »",
+   "date": "2026-11-29"
+  },
+  {
+   "n": 17,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/la-france-insoumise/une-valorisation-du-nazisme-mathilde-panot-demande-l-interdiction-des-banquets-du-canon-francais_AD-202611290437.html",
+   "titre": "\"Une valorisation du nazisme\": Mathilde Panot demande l'interdiction des banquets du Canon français",
+   "date": "2026-11-29"
+  },
+  {
+   "n": 18,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/international/europe/espagne/video-legislatives-anticipees-en-espagne-la-droite-obtient-la-majorite-absolue-avec-l-extreme-droite-apres-depouillement-de-pres-de-75-des-bulletins_VN-202611290432.html",
+   "titre": "Législatives anticipées en Espagne: la droite obtient la majorité absolue avec l'extrême droite, après dépouillement de près de 75% des bulletins",
+   "date": "2026-11-29"
+  },
+  {
+   "n": 19,
+   "nom": "20 Minutes",
+   "url": "https://www.20minutes.fr/politique/4266594-20261129-presidentielle-2027-teddy-riner-affirme-avoir-centaine-parrainages-president-crif-mefie-rn?at_medium=display&at_campaign=149",
+   "titre": "Présidentielle 2027 : Teddy Riner affirme avoir une centaine de parrainages, le président du Crif se méfie du RN",
+   "date": "2026-11-29"
+  },
+  {
+   "n": 20,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/elections/video-presidentielle-2027-je-savais-que-ce-n-etait-pas-le-meme-tatami-teddy-riner-revient-sur-les-debuts-de-sa-campagne_8306133.html#xtor=RSS-3-[lestitres]",
+   "titre": "Présidentielle 2027 : \"Je savais que ce n'était pas le même tatami\" : Teddy Riner revient sur ses débuts en politique et sa campagne",
+   "date": "2026-11-29"
+  },
+  {
+   "n": 21,
+   "nom": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261129-espagne-il-semblerait-que-la-mobilisation-ait-%C3%A9t%C3%A9-plus-importante-%C3%A0-droite-qu-%C3%A0-gauche",
+   "titre": "Espagne : \"Il semblerait que la mobilisation ait été plus importante à droite qu'à gauche\"",
+   "date": "2026-11-29"
+  },
+  {
+   "n": 22,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/elections/presidentielle-2027-des-enquetes-j-en-ai-vu-un-certain-nombre-tomber-dans-les-poubelles-affirme-marine-le-pen-en-pleine-affaire-des-fuites-au-profit-du-rn_8306103.html#xtor=RSS-3-[lestitres]",
+   "titre": "Présidentielle 2027 : \"Des enquêtes, j'en ai vu un certain nombre tomber dans les poubelles\", affirme Marine Le Pen en pleine affaire des \"fuites\" au profit du RN",
+   "date": "2026-11-29"
+  },
+  {
+   "n": 23,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/societe/article/2026/11/29/canon-francais-mathilde-panot-cheffe-de-file-des-deputes-lfi-prone-l-interdiction-de-ces-banquets_6816379_3224.html",
+   "titre": "Canon français : Mathilde Panot, cheffe de file des députés LFI, prône l’interdiction de ces banquets, où se pratique selon elle « une valorisation du nazisme »",
+   "date": "2026-11-29"
+  },
+  {
+   "n": 24,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/le-grand-enjeu/presidentielle-2027-eric-zemmour-se-dit-le-seul-a-vouloir-l-union-des-droites_8306058.html#xtor=RSS-3-%5Bpolitique%5D",
+   "titre": "Présidentielle 2027 : Éric Zemmour se dit \"le seul à vouloir l’union des droites\"",
+   "date": "2026-11-29"
+  },
+  {
+   "n": 25,
+   "nom": "FSU-SNUipp",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWm02MWFiMnExbnRaMmNwcG1venhoUGdKZlA5LWZwVHQtMWdIU01FZ2RXUjdjLXh5ME9TQmdZZk45Zk1ndmtNLW1YUU1KSUZwSC1UUnRESXhnOWoyTUp2NElITk9WUVowVHlhSGpiOUZvY3FicGZyRzZrdlZRM2dpT25HR1c2aE1IWnduazEwaWZxS0FjcG91OTlvMnk0TjlhMnVESHcyLTdFWV84cHRpLWk2cmVtdUNfelAyTzQ0bUNQWUxvNDRoM3gya3k?oc=5",
+   "titre": "Pour nos revendications, pour l’abandon du projet de budget Macron-Lecornu de 54 milliards de coupes",
+   "date": "2026-11-29"
+  },
+  {
+   "n": 26,
+   "nom": "Ouest-France",
+   "url": "https://www.ouest-france.fr/economie/budget-collectivites-etat/budget-2027-le-senat-adopte-la-partie-recettes-avant-une-semaine-de-tractations-decisives-pour-le-premier-ministre-0ce89726-ec1d-11f1-8e4e-f44a9b15a834?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+   "titre": "Budget 2027 : le Sénat adopte la partie recettes avant une semaine de tractations décisives pour le Premier ministre",
+   "date": "2026-11-29"
+  },
+  {
+   "n": 27,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/international/europe/espagne/elections-legislatives-en-espagne-dans-un-pays-polarise-mobilisation-record-des-electeurs-pour-un-scrutin-crucial-31723406.php",
+   "titre": "Élections législatives en Espagne : dans un pays polarisé, mobilisation record des électeurs pour un scrutin crucial",
+   "date": "2026-11-29"
+  },
+  {
+   "n": 28,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/11/29/il-na-pu-franchir-la-ligne-darrivee-un-traileur-de-68-ans-retrouve-mort-lors-dune-competition-a-la-reunion-lhomme-a-chute-apres-un-arret-cardiaque-13677426.php",
+   "titre": "\"Il n'a pu franchir la ligne d'arrivée...\" : un traileur de 68 ans retrouvé mort lors d'une compétition à La Réunion, l'homme a chuté après un arrêt cardiaque",
+   "date": "2026-11-29"
+  },
+  {
+   "n": 29,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/economie/budget/le-senat-donne-un-premier-feu-vert-au-budget-a-l-aube-d-une-semaine-de-negociations-politiques-pour-trouver-un-compromis_8306064.html#xtor=RSS-3-[lestitres]",
+   "titre": "Le Sénat donne un premier feu vert au budget, avant une semaine de négociations politiques pour trouver un compromis",
+   "date": "2026-11-29"
+  },
+  {
+   "n": 30,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/11/29/direct-presidentielle-2027-gabriel-attal-veut-que-les-modalites-de-departage-de-la-primaire-de-droite-soient-fixees-avant-noel-13676925.php",
+   "titre": "DIRECT. Présidentielle 2027 : \"Les militaires français n'ont rien à faire sur le terrain\", Fabien Roussel \"comprend\" les propos de Teddy Rinner",
+   "date": "2026-11-29"
+  },
+  {
+   "n": 31,
+   "nom": "Le Figaro",
+   "url": "https://www.lefigaro.fr/international/spacex-dit-n-avoir-aucune-preuve-que-l-iran-a-utilise-le-reseau-starlink-pour-frapper-les-etats-unis-apres-les-revelations-du-washington-post-20261129",
+   "titre": "SpaceX dit n’avoir aucune preuve que l’Iran a utilisé le réseau Starlink pour frapper les États-Unis, après les révélations du Washington Post",
+   "date": "2026-11-29"
+  },
+  {
+   "n": 32,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/economie/budget-2027-premier-feu-vert-au-senat-avant-une-longue-semaine-de-negociation-31722961.php",
+   "titre": "Budget 2027 : premier feu vert au Sénat, avant une longue semaine de négociation",
+   "date": "2026-11-29"
+  },
+  {
+   "n": 33,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/societe/video-sainte-soline-une-centaine-d-opposants-manifestent-contre-un-possible-remplissage-de-la-megabassine_VN-202611290354.html",
+   "titre": "Sainte-Soline: une centaine d'opposants manifestent contre un possible remplissage de la mégabassine",
+   "date": "2026-11-29"
+  },
+  {
+   "n": 34,
+   "nom": "Le Figaro",
+   "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-de-marine-le-pen-a-teddy-riner-la-prime-a-l-inexperience-ou-quand-n-avoir-jamais-gouverne-devient-un-atout-20261129",
+   "titre": "Présidentielle 2027 : de Marine Le Pen à Teddy Riner, la « prime à l’inexpérience » ou quand n’avoir jamais gouverné devient un atout",
+   "date": "2026-11-29"
+  },
+  {
+   "n": 35,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/international/asie/russie/video-des-milliers-de-manifestants-reunis-en-georgie-pour-defendre-une-adhesion-a-l-union-europeenne_VN-202611290339.html",
+   "titre": "Des milliers de manifestants réunis en Géorgie pour défendre une adhésion à l’Union européenne",
+   "date": "2026-11-29"
+  },
+  {
+   "n": 36,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/international/birmanie-au-moins-cinquante-morts-apres-des-frappes-aeriennes-ce-week-end-31720978.php",
+   "titre": "Birmanie : au moins cinquante morts après des frappes aériennes ce week-end",
+   "date": "2026-11-29"
+  },
+  {
+   "n": 37,
+   "nom": "La Croix",
+   "url": "https://www.la-croix.com/international/espagne-vers-une-mobilisation-record-aux-elections-legislatives-20261129",
+   "titre": "Espagne : vers une mobilisation record aux élections législatives",
+   "date": "2026-11-29"
+  },
+  {
+   "n": 38,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/11/29/presidentielle-2027-je-nai-jamais-fait-allegeance-a-un-parti-pourquoi-le-chanteur-vianney-refuse-de-prendre-position-13677343.php",
+   "titre": "Présidentielle 2027 : \"Je n'ai jamais fait allégeance à un parti\", pourquoi le chanteur Vianney refuse de prendre position",
+   "date": "2026-11-29"
+  },
+  {
+   "n": 39,
+   "nom": "lejdd.fr",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa2ZlSGZBUE96ZFVFbVo0NUZXdFVLVHNYMUs0dV9DNk90Uy1mdDdQZldGVHg0TkRBSmtzZ0o5X01LejZGWVVmNFpXVEJIYXMzUTI1SWZWaUFVWW9Pa2c2VVl1cnJnOXh3TGpINmlBQ3BHNU5Sa29vbk1lYnpQNXB5TkM2SV8yNkpCX1BYRHdMU2RPMTdxajhRNTJ5Q0JrNGZheDNnVFhDTEh5WkVYYTBJMUJ3Q091OUJJbWc?oc=5",
+   "titre": "Val-de-Marne : un lycéen menacé de mort pour avoir dénoncé les attaques aux mortiers",
+   "date": "2026-11-29"
+  },
+  {
+   "n": 40,
+   "nom": "ladepeche.fr",
+   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOWi03dnBXYkdIN05nR1QxVFlmWkxpRG9MTXVzbFJidkotR2tvUGFidklWckRrTWE4Y1ZnOG53b0x5RnJWWjRuU2JpNm5UWVBoR3JpS1lUVHVlUDBjM3dPWVlJeHNvREE4Yl9WUXpKODBCMVRyZ3ZCZEN0RlFBVEhNd1dxSy02R3dZZEMwRWdOZ2lJZ3ZJR3FKZ3Y3Z1lIOTdaS2E5enYwbXVfcldoUFdINXhGb1lybnBCQW41NFptdzk5eTBoYm94ZzZjZnlIbjJYMjFkT190R2JMbW00MXNuNFptU3NjWXllc3FLTkFFRGp4RUVibU45dVlMWjJ6VUdOeC02VFl5bGpTN2tha0FBUEVyQzhSeUhCYzVrMjcyRDVnZw?oc=5",
+   "titre": "Manifestation du 1er décembre à Montauban : l'intersyndicale appelle à une nouvelle journée de mobilisation ce mardi en Tarn-et-Garonne... le parcours et les revendications",
+   "date": "2026-11-29"
+  },
+  {
+   "n": 41,
+   "nom": "RFI",
+   "url": "https://www.rfi.fr/fr/asie-pacifique/20261129-c-est-une-question-d-humanit%C3%A9-en-malaisie-des-manifestations-de-soutien-%C3%A0-la-palestine",
+   "titre": "«C'est une question d'humanité»: en Malaisie, des manifestations de soutien à la Palestine",
+   "date": "2026-11-29"
+  },
+  {
+   "n": 42,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/11/29/polemique-du-canon-francais-a-biarritz-sans-antecedents-judiciaires-en-possession-de-matraque-qui-sont-les-quatre-personnes-interpellees-et-que-leur-13677387.php",
+   "titre": "Polémique du canon français à Biarritz : sans antécédents judiciaires, en possession de matraque… qui sont les quatre personnes interpellées et que leur est-il reproché ?",
+   "date": "2026-11-29"
+  },
+  {
+   "n": 43,
+   "nom": "20 Minutes",
+   "url": "https://www.20minutes.fr/politique/4266588-20261129-presidentielle-2027-porte-parole-ps-affirme-glucksmann-pret-soutenir-francois-hollande?at_medium=display&at_campaign=149",
+   "titre": "Présidentielle 2027 : Le porte-parole du PS affirme que Glucksmann serait prêt à soutenir François Hollande",
+   "date": "2026-11-29"
+  },
+  {
+   "n": 44,
+   "nom": "20 Minutes",
+   "url": "https://www.20minutes.fr/justice/4262332-20261129-systeme-abus-sexuels-voyeurisme-etalant-plusieurs-annees-instituteur-juge-bordeaux?at_medium=display&at_campaign=149",
+   "titre": "« Un système d’abus sexuels et de voyeurisme s’étalant sur plusieurs années », un instituteur jugé à Bordeaux",
+   "date": "2026-11-29"
+  },
+  {
+   "n": 45,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/economie/greve-du-1er-decembre-pas-de-perturbations-prevues-dans-les-transports-a-la-sncf-et-a-la-ratp-31720159.php",
+   "titre": "Grève du 1er décembre : pas de perturbations prévues dans les transports à la SNCF et à la RATP",
+   "date": "2026-11-29"
+  },
+  {
+   "n": 46,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/societe/manifestations/direct-manifestations-nouvelle-journee-de-mobilisation-samedi-notamment-contre-les-violences-faites-aux-femmes_8304345.html#xtor=RSS-3-%5Bsociete%5D",
+   "titre": "Manifestations : quelque 44 500 personnes ont défilé en France contre les violences faites aux femmes et la vie chère, selon le ministère de l'Intérieur",
+   "date": "2026-11-29"
+  }
+ ],
+ "genere": "2026-11-30T09:44:08.159568+00:00"
+}
