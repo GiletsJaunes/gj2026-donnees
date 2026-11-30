@@ -23,7 +23,7 @@
    "libelle": "manifestants en France",
    "detail": "selon les autorités (non recoupé à ce stade)",
    "sources": [
-    7,
+    8,
     48
    ]
   }
@@ -41,19 +41,19 @@
    "theme": "Répression"
   },
   {
-   "texte": "Selon Boursorama, Nouvelle journée de mobilisation samedi, contre les violences faites aux femmes (repris par 7 médias). Selon rts.ch, Violences faites aux femmes : forte mobilisation à travers la France (repris par 6 médias). Selon Le Journal des Français, 44 500 manifestants contre les violences faites aux femmes (repris par 5 médias). Selon Europe 1, Mobilisation contre les violences faites aux femmes : deux cortèges à Paris, des manifestations partout en France (repris par 4 médias).",
+   "texte": "Selon Boursorama, Nouvelle journée de mobilisation samedi, contre les violences faites aux femmes (repris par 7 médias). Selon Le Journal des Français, 44 500 manifestants contre les violences faites aux femmes (repris par 6 médias). Selon rts.ch, Violences faites aux femmes : forte mobilisation à travers la France (repris par 6 médias). Selon Europe 1, Mobilisation contre les violences faites aux femmes : deux cortèges à Paris, des manifestations partout en France (repris par 5 médias).",
    "sources": [
     1,
     2,
     3,
-    5
+    4
    ],
    "theme": "Le mouvement"
   },
   {
    "texte": "Selon Jean-Marc Morandini, EN DIRECT - Manifs 28 nov : 44.500 personnes ont défilé en France ce samedi contre les violences faites aux femmes et la vie chère, dont 12.500 à Paris, selon les autorités (repris par 3 médias). Selon stephanelarue.com, Chambéry (Savoie) : le rassemblement contre la vie chère aurait tourné court. Selon ici.fr, \"Aux cotés des jeunes, tant que je peux\" : une quarantaine de personnes au Mans pour l'Acte VII contre la vie chère.",
    "sources": [
-    7,
+    8,
     15,
     30
    ],
@@ -62,8 +62,8 @@
   {
    "texte": "Selon Sud Ouest, Présidentielle 2027 : Marine Le Pen appelle les jeunes du Rassemblement national à ne « jamais » se poser en « victimes » (repris par 4 médias). Selon Le Monde, Présidentielle 2027 : Gabriel Attal souhaite que les « modalités de départage » de la primaire soient fixées avant Noël. Selon 20 Minutes, EN DIRECT Présidentielle 2027 : François Hollande prendra sa décision « au mois de janvier ou février ». Selon France 24, Présidentielle 2027 : \"Jordan Bardella reste un atout précieux pour Marine Le Pen\".",
    "sources": [
-    4,
-    10,
+    5,
+    11,
     21,
     25
    ],
@@ -79,7 +79,7 @@
  "jour_long": "samedi 28 novembre",
  "acte": "Acte VII",
  "auteur": "automatique",
- "essais_ia": 2,
+ "essais_ia": 3,
  "sources": [
   {
    "n": 1,
@@ -90,30 +90,30 @@
   },
   {
    "n": 2,
-   "nom": "rts.ch",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYlNpNUpDUnJURTEtaDgxMkpJZUZtbUptalcwMkNLX0NzT3hvSjlSeXRDaDhlMG1qc1FBNzZlRWNlWmw4WGVLMzNJWTE1bUpfUkM3VE1mcVFuR01tTkN3RjVVZVR6Nlk5NGtYVUJMSTNDSDNOVXdHVFJmMUJvWkpIRmdCTHpydWN6ZzFLcGNDSlhjSVl5NFdhSzYzcFJhMDhXc0VwbGlhcmd6ZG1RZFZ1OVl3c25aN1VFWk9ZbFl1QXI?oc=5",
-   "titre": "Violences faites aux femmes : forte mobilisation à travers la France",
-   "date": "2026-11-28"
-  },
-  {
-   "n": 3,
    "nom": "Le Journal des Français",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbzVHY0plQ1ZBS0RKaU1UaDV2M0hwU2VWVXFkUkQ1dDZkQm14ekhKbjMxVEI1VkZkcWlxWXlFWXoyd042UHgzekxNN2ZWamMyMy1BaWM5QVJydHUzdGdvdEU2QUJ4Y3Z1SnFYWWVQMGI5MDdVUXloS2pKN2JlejZ6clQ4S3puTDRYZHdJ?oc=5",
    "titre": "44 500 manifestants contre les violences faites aux femmes",
    "date": "2026-11-28"
   },
   {
+   "n": 3,
+   "nom": "rts.ch",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYlNpNUpDUnJURTEtaDgxMkpJZUZtbUptalcwMkNLX0NzT3hvSjlSeXRDaDhlMG1qc1FBNzZlRWNlWmw4WGVLMzNJWTE1bUpfUkM3VE1mcVFuR01tTkN3RjVVZVR6Nlk5NGtYVUJMSTNDSDNOVXdHVFJmMUJvWkpIRmdCTHpydWN6ZzFLcGNDSlhjSVl5NFdhSzYzcFJhMDhXc0VwbGlhcmd6ZG1RZFZ1OVl3c25aN1VFWk9ZbFl1QXI?oc=5",
+   "titre": "Violences faites aux femmes : forte mobilisation à travers la France",
+   "date": "2026-11-28"
+  },
+  {
    "n": 4,
-   "nom": "Sud Ouest",
-   "url": "https://www.sudouest.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-appelle-les-jeunes-du-rassemblement-national-a-ne-jamais-se-poser-en-victimes-31711432.php",
-   "titre": "Présidentielle 2027 : Marine Le Pen appelle les jeunes du Rassemblement national à ne « jamais » se poser en « victimes »",
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/societe/mobilisation-contre-les-violences-faites-aux-femmes-deux-corteges-a-paris-des-manifestations-partout-en-france-1246768?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "Mobilisation contre les violences faites aux femmes : deux cortèges à Paris, des manifestations partout en France",
    "date": "2026-11-28"
   },
   {
    "n": 5,
-   "nom": "Europe 1",
-   "url": "https://www.europe1.fr/societe/mobilisation-contre-les-violences-faites-aux-femmes-deux-corteges-a-paris-des-manifestations-partout-en-france-1246768?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
-   "titre": "Mobilisation contre les violences faites aux femmes : deux cortèges à Paris, des manifestations partout en France",
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-appelle-les-jeunes-du-rassemblement-national-a-ne-jamais-se-poser-en-victimes-31711432.php",
+   "titre": "Présidentielle 2027 : Marine Le Pen appelle les jeunes du Rassemblement national à ne « jamais » se poser en « victimes »",
    "date": "2026-11-28"
   },
   {
@@ -125,37 +125,37 @@
   },
   {
    "n": 7,
+   "nom": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOMXRmQ3NCb09oQVAxTVpMbUc1c1F1amh3TS1TYTZOVVVOaWF6bzEzVU5SQUpmYUFkMEtCY3hOQ1JHZ2xRTEtFb2hpM09CTGMxTDFGTWN1b19kWTBhVmdMZUZ2LWhlUkRnV0NXZlF6NDhzY3BMY0RqQ1hkbW51SXEtamlBQ2lvWFhuRW9mMmhpa2l6V0g1aWtoaFRqTFVYT2FBTVNMVXg4ZDY1OVZBelZKYWNaZ3NXTjFIUm1CMGxrMHNpRjdMZWpkQnFLUFEzN0xrRE9EMmJmb2Jvam95UkJBSnR6NlRzOVdEVFVnNng4SUw1TDREZWhTQl9ZN29tel9lQUs1TTdqUndFdXpJaUloSWVIRE1ZZ0stUzlJYkZ1bkc4SUwzbkU3NG9KY3l3OVFWbEE?oc=5",
+   "titre": "EN IMAGES. Contre les violences faites aux femmes ou la vie chère, des milliers de manifestants se sont mobilisés en France",
+   "date": "2026-11-28"
+  },
+  {
+   "n": 8,
    "nom": "Jean-Marc Morandini",
    "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxONHVEY1dKOFRWajRJTzVDRGU2X1FkaEZGbzNBYW85cHNwQUZjcVVVSE10TjlUczVacHNNUFZuSkQzNk1mNE5DNFlQbnN6YXVpOFUtT05XOUE0Q1E3RW02ZzZjOGoza1VOSjNWSS1lUjRzVU5XWTNpZFVBc1ZvVWVRQURjNnFvM0tucllZUzlVMjNpcDFqdkhhdUhwVXB6Wm83ZldwRFdyeElGMUtic25yNnhNMFYxc3RYRTZlYXZkUFY0WnNtYjhRZjNHZVZBZWxqbFE1Y29qX0FPcmVMY3dQc3NRTjcyRk9yUjNZamtMZlBFb1BKQlhWZkVjYU9GYU9JZldvS3RsWVBIeERsOVBYdEl3MjNVTHZZTGI2UkhUZmJpSVZpN1RNd3RKVUlCQXN3YkY3WG1XMHkwWDNCcGFr?oc=5",
    "titre": "EN DIRECT - Manifs 28 nov : 44.500 personnes ont défilé en France ce samedi contre les violences faites aux femmes et la vie chère, dont 12.500 à Paris, selon les autorités",
    "date": "2026-11-28"
   },
   {
-   "n": 8,
+   "n": 9,
    "nom": "Zonebourse",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQT1pCVE9Xbk4xeFJKcF9ZdjVORktQbFR6UkhoZ1BwWEdqZHJ4VDRCbjdBVHpvcmk4ZHBqTDcxbTVNNTcybW1Ba1lWWDFUVklxbnhUc1lEbExtV1M3QTFBSHhaM0J1VEhvdkZQUHA1UjdIWUFmREFCbW1kS29kWGUycS1QSE4zVHAycDhvVG9JNkkyaTByY20zSGZRbzJOMzVZeXljLXRHQVYtcVZXV3BHancxR1lUNXQ2bUlCSVA2UGtMcEUzTGJHQw?oc=5",
    "titre": "France-Manifestations pour les femmes et contre la vie chère à Paris",
    "date": "2026-11-28"
   },
   {
-   "n": 9,
+   "n": 10,
    "nom": "Sud Ouest",
    "url": "https://www.sudouest.fr/economie/social/violences-faites-aux-femmes-de-nouvelles-manifestations-prevues-samedi-partout-en-france-31702224.php",
    "titre": "Violences faites aux femmes : de nouvelles manifestations prévues samedi partout en France",
    "date": "2026-11-28"
   },
   {
-   "n": 10,
+   "n": 11,
    "nom": "Le Monde",
    "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/11/28/presidentielle-2027-gabriel-attal-souhaite-que-les-modalites-de-departage-de-la-primaire-soient-fixees-avant-noel_6816145_6205049.html",
    "titre": "Présidentielle 2027 : Gabriel Attal souhaite que les « modalités de départage » de la primaire soient fixées avant Noël",
-   "date": "2026-11-28"
-  },
-  {
-   "n": 11,
-   "nom": "Ouest-France",
-   "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOMXRmQ3NCb09oQVAxTVpMbUc1c1F1amh3TS1TYTZOVVVOaWF6bzEzVU5SQUpmYUFkMEtCY3hOQ1JHZ2xRTEtFb2hpM09CTGMxTDFGTWN1b19kWTBhVmdMZUZ2LWhlUkRnV0NXZlF6NDhzY3BMY0RqQ1hkbW51SXEtamlBQ2lvWFhuRW9mMmhpa2l6V0g1aWtoaFRqTFVYT2FBTVNMVXg4ZDY1OVZBelZKYWNaZ3NXTjFIUm1CMGxrMHNpRjdMZWpkQnFLUFEzN0xrRE9EMmJmb2Jvam95UkJBSnR6NlRzOVdEVFVnNng4SUw1TDREZWhTQl9ZN29tel9lQUs1TTdqUndFdXpJaUloSWVIRE1ZZ0stUzlJYkZ1bkc4SUwzbkU3NG9KY3l3OVFWbEE?oc=5",
-   "titre": "EN IMAGES. Contre les violences faites aux femmes ou la vie chère, des milliers de manifestants se sont mobilisés en France",
    "date": "2026-11-28"
   },
   {
@@ -391,9 +391,9 @@
   },
   {
    "n": 45,
-   "nom": "Ouest-France",
-   "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQNVAwT19PT1c3RkgzWlpwYkprYkVjV1dRNm4teXlXaTlyNmRfODRxT1hlU2JMQXNxM09MWUJ4UzNOZUR3UVVRRWVYdUd1elBYa19CclVERUd5M2NLeWRPSFp6S3JkNVBpcG1ueC1uY21kRlVPWkpYNjN3OUtNWm1Bd01hYktBSkZXNEI0SFBiNnc1TGJBZ0JaZUY4UE00c0NMdmtFZl8xeDFhRWtBa3NndlpzYWZBTHRqOXQ2MndsbWFEN3FkUUxGUTJQa0VFeGM2T2U4QVE1a1FZd0dVRHNBMHFNa3BtUWRMSUw1OG9PREJaRE9aQmVyOUtkRVNRdEp6OU9PRU81dHB4Nl9xSlJFVWtjZ0szUWhKTUs0bXF5TWc1dnRHWGhLU0E4cGYwQTFNeXk0S21VbThtYVg1SVE?oc=5",
-   "titre": "Mobilisation en berne en Loire-Atlantique, mais pour des lycéens irréductibles, « il faut que ça continue malgré la répression »",
+   "nom": "Periskopi",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTWNJNU82YkxiYmtCY1JKTTRyb2c4VmZ5UGtnY1BSZ3pYSUI3Tm9fTXNJSFY4ZGxVc2lBd1BFRUFKZGVXeUFyVjJPdWcwWVBaSmM3UFppNVc2WTJQTE1sUGROZjJSd2IwQWM2eFhnSXFVOUJDVDNuSUNQX1FpbEE3WGJ2bmF1aXV5SWZ4a0tEeS1NaXE2RG1SM0lydk03SWhVeWlB?oc=5",
+   "titre": "Bilan de la manifestation : 35 blessés dans les hôpitaux, dont 12 manifestants et 12 policiers",
    "date": "2026-11-28"
   },
   {
@@ -425,5 +425,5 @@
    "date": "2026-11-28"
   }
  ],
- "genere": "2026-11-29T18:10:39.513322+00:00"
+ "genere": "2026-11-30T00:41:12.682811+00:00"
 }
