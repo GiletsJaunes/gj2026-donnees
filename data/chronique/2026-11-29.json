@@ -36,10 +36,10 @@
   {
    "texte": "Selon FSU-SNUipp, Pour nos revendications, pour l’abandon du projet de budget Macron-Lecornu de 54 milliards de coupes. Selon Ouest-France, Budget 2027 : le Sénat adopte la partie recettes avant une semaine de tractations décisives pour le Premier ministre. Selon franceinfo, Le Sénat donne un premier feu vert au budget, avant une semaine de négociations politiques pour trouver un compromis. Selon Sud Ouest, Budget 2027 : premier feu vert au Sénat, avant une longue semaine de négociation.",
    "sources": [
-    25,
     26,
-    29,
-    32
+    27,
+    30,
+    33
    ],
    "theme": "Argent et crise"
   },
@@ -63,7 +63,7 @@
  "jour_long": "dimanche 29 novembre",
  "acte": "",
  "auteur": "automatique",
- "essais_ia": 2,
+ "essais_ia": 3,
  "sources": [
   {
    "n": 1,
@@ -235,149 +235,149 @@
   },
   {
    "n": 25,
+   "nom": "Le Poing",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMTRXTXc0U3hUR3pKTkNYdUFhbjZtc3piUXlTRTQ3b3JWeUR3bkFEZDNUTGZKdVNjY2hLdmd6ZVhFOEI0Y2JsSmJwU0VUUU4tdUlXNWN1bWVEcWd1VHFreUhYLXRyb2lVWGpNN2UzSk5wejBPZWlTNzBUbFhkUi1KaFpqM3I4dEdFa3Bia2ZJOHdYZjNwRXV1RVlvVTlaS1FqNWFrZlJ5cnlvNk51WHNrZkRidVpKVjhk?oc=5",
+   "titre": "Montpellier : des militants d'extrême droite malmenés par des antifascistes en fin de manifestation",
+   "date": "2026-11-29"
+  },
+  {
+   "n": 26,
    "nom": "FSU-SNUipp",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWm02MWFiMnExbnRaMmNwcG1venhoUGdKZlA5LWZwVHQtMWdIU01FZ2RXUjdjLXh5ME9TQmdZZk45Zk1ndmtNLW1YUU1KSUZwSC1UUnRESXhnOWoyTUp2NElITk9WUVowVHlhSGpiOUZvY3FicGZyRzZrdlZRM2dpT25HR1c2aE1IWnduazEwaWZxS0FjcG91OTlvMnk0TjlhMnVESHcyLTdFWV84cHRpLWk2cmVtdUNfelAyTzQ0bUNQWUxvNDRoM3gya3k?oc=5",
    "titre": "Pour nos revendications, pour l’abandon du projet de budget Macron-Lecornu de 54 milliards de coupes",
    "date": "2026-11-29"
   },
   {
-   "n": 26,
+   "n": 27,
    "nom": "Ouest-France",
    "url": "https://www.ouest-france.fr/economie/budget-collectivites-etat/budget-2027-le-senat-adopte-la-partie-recettes-avant-une-semaine-de-tractations-decisives-pour-le-premier-ministre-0ce89726-ec1d-11f1-8e4e-f44a9b15a834?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
    "titre": "Budget 2027 : le Sénat adopte la partie recettes avant une semaine de tractations décisives pour le Premier ministre",
    "date": "2026-11-29"
   },
   {
-   "n": 27,
+   "n": 28,
    "nom": "Sud Ouest",
    "url": "https://www.sudouest.fr/international/europe/espagne/elections-legislatives-en-espagne-dans-un-pays-polarise-mobilisation-record-des-electeurs-pour-un-scrutin-crucial-31723406.php",
    "titre": "Élections législatives en Espagne : dans un pays polarisé, mobilisation record des électeurs pour un scrutin crucial",
    "date": "2026-11-29"
   },
   {
-   "n": 28,
+   "n": 29,
    "nom": "La Dépêche",
    "url": "https://www.ladepeche.fr/2026/11/29/il-na-pu-franchir-la-ligne-darrivee-un-traileur-de-68-ans-retrouve-mort-lors-dune-competition-a-la-reunion-lhomme-a-chute-apres-un-arret-cardiaque-13677426.php",
    "titre": "\"Il n'a pu franchir la ligne d'arrivée...\" : un traileur de 68 ans retrouvé mort lors d'une compétition à La Réunion, l'homme a chuté après un arrêt cardiaque",
    "date": "2026-11-29"
   },
   {
-   "n": 29,
+   "n": 30,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/economie/budget/le-senat-donne-un-premier-feu-vert-au-budget-a-l-aube-d-une-semaine-de-negociations-politiques-pour-trouver-un-compromis_8306064.html#xtor=RSS-3-[lestitres]",
    "titre": "Le Sénat donne un premier feu vert au budget, avant une semaine de négociations politiques pour trouver un compromis",
    "date": "2026-11-29"
   },
   {
-   "n": 30,
+   "n": 31,
    "nom": "La Dépêche",
    "url": "https://www.ladepeche.fr/2026/11/29/direct-presidentielle-2027-gabriel-attal-veut-que-les-modalites-de-departage-de-la-primaire-de-droite-soient-fixees-avant-noel-13676925.php",
    "titre": "DIRECT. Présidentielle 2027 : \"Les militaires français n'ont rien à faire sur le terrain\", Fabien Roussel \"comprend\" les propos de Teddy Rinner",
    "date": "2026-11-29"
   },
   {
-   "n": 31,
+   "n": 32,
    "nom": "Le Figaro",
    "url": "https://www.lefigaro.fr/international/spacex-dit-n-avoir-aucune-preuve-que-l-iran-a-utilise-le-reseau-starlink-pour-frapper-les-etats-unis-apres-les-revelations-du-washington-post-20261129",
    "titre": "SpaceX dit n’avoir aucune preuve que l’Iran a utilisé le réseau Starlink pour frapper les États-Unis, après les révélations du Washington Post",
    "date": "2026-11-29"
   },
   {
-   "n": 32,
+   "n": 33,
    "nom": "Sud Ouest",
    "url": "https://www.sudouest.fr/economie/budget-2027-premier-feu-vert-au-senat-avant-une-longue-semaine-de-negociation-31722961.php",
    "titre": "Budget 2027 : premier feu vert au Sénat, avant une longue semaine de négociation",
    "date": "2026-11-29"
   },
   {
-   "n": 33,
+   "n": 34,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/societe/video-sainte-soline-une-centaine-d-opposants-manifestent-contre-un-possible-remplissage-de-la-megabassine_VN-202611290354.html",
    "titre": "Sainte-Soline: une centaine d'opposants manifestent contre un possible remplissage de la mégabassine",
    "date": "2026-11-29"
   },
   {
-   "n": 34,
+   "n": 35,
    "nom": "Le Figaro",
    "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-de-marine-le-pen-a-teddy-riner-la-prime-a-l-inexperience-ou-quand-n-avoir-jamais-gouverne-devient-un-atout-20261129",
    "titre": "Présidentielle 2027 : de Marine Le Pen à Teddy Riner, la « prime à l’inexpérience » ou quand n’avoir jamais gouverné devient un atout",
    "date": "2026-11-29"
   },
   {
-   "n": 35,
+   "n": 36,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/international/asie/russie/video-des-milliers-de-manifestants-reunis-en-georgie-pour-defendre-une-adhesion-a-l-union-europeenne_VN-202611290339.html",
    "titre": "Des milliers de manifestants réunis en Géorgie pour défendre une adhésion à l’Union européenne",
    "date": "2026-11-29"
   },
   {
-   "n": 36,
+   "n": 37,
    "nom": "Sud Ouest",
    "url": "https://www.sudouest.fr/international/birmanie-au-moins-cinquante-morts-apres-des-frappes-aeriennes-ce-week-end-31720978.php",
    "titre": "Birmanie : au moins cinquante morts après des frappes aériennes ce week-end",
    "date": "2026-11-29"
   },
   {
-   "n": 37,
+   "n": 38,
    "nom": "La Croix",
    "url": "https://www.la-croix.com/international/espagne-vers-une-mobilisation-record-aux-elections-legislatives-20261129",
    "titre": "Espagne : vers une mobilisation record aux élections législatives",
    "date": "2026-11-29"
   },
   {
-   "n": 38,
+   "n": 39,
    "nom": "La Dépêche",
    "url": "https://www.ladepeche.fr/2026/11/29/presidentielle-2027-je-nai-jamais-fait-allegeance-a-un-parti-pourquoi-le-chanteur-vianney-refuse-de-prendre-position-13677343.php",
    "titre": "Présidentielle 2027 : \"Je n'ai jamais fait allégeance à un parti\", pourquoi le chanteur Vianney refuse de prendre position",
    "date": "2026-11-29"
   },
   {
-   "n": 39,
+   "n": 40,
    "nom": "lejdd.fr",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa2ZlSGZBUE96ZFVFbVo0NUZXdFVLVHNYMUs0dV9DNk90Uy1mdDdQZldGVHg0TkRBSmtzZ0o5X01LejZGWVVmNFpXVEJIYXMzUTI1SWZWaUFVWW9Pa2c2VVl1cnJnOXh3TGpINmlBQ3BHNU5Sa29vbk1lYnpQNXB5TkM2SV8yNkpCX1BYRHdMU2RPMTdxajhRNTJ5Q0JrNGZheDNnVFhDTEh5WkVYYTBJMUJ3Q091OUJJbWc?oc=5",
    "titre": "Val-de-Marne : un lycéen menacé de mort pour avoir dénoncé les attaques aux mortiers",
    "date": "2026-11-29"
   },
   {
-   "n": 40,
+   "n": 41,
    "nom": "ladepeche.fr",
    "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOWi03dnBXYkdIN05nR1QxVFlmWkxpRG9MTXVzbFJidkotR2tvUGFidklWckRrTWE4Y1ZnOG53b0x5RnJWWjRuU2JpNm5UWVBoR3JpS1lUVHVlUDBjM3dPWVlJeHNvREE4Yl9WUXpKODBCMVRyZ3ZCZEN0RlFBVEhNd1dxSy02R3dZZEMwRWdOZ2lJZ3ZJR3FKZ3Y3Z1lIOTdaS2E5enYwbXVfcldoUFdINXhGb1lybnBCQW41NFptdzk5eTBoYm94ZzZjZnlIbjJYMjFkT190R2JMbW00MXNuNFptU3NjWXllc3FLTkFFRGp4RUVibU45dVlMWjJ6VUdOeC02VFl5bGpTN2tha0FBUEVyQzhSeUhCYzVrMjcyRDVnZw?oc=5",
    "titre": "Manifestation du 1er décembre à Montauban : l'intersyndicale appelle à une nouvelle journée de mobilisation ce mardi en Tarn-et-Garonne... le parcours et les revendications",
    "date": "2026-11-29"
   },
   {
-   "n": 41,
+   "n": 42,
    "nom": "RFI",
    "url": "https://www.rfi.fr/fr/asie-pacifique/20261129-c-est-une-question-d-humanit%C3%A9-en-malaisie-des-manifestations-de-soutien-%C3%A0-la-palestine",
    "titre": "«C'est une question d'humanité»: en Malaisie, des manifestations de soutien à la Palestine",
    "date": "2026-11-29"
   },
   {
-   "n": 42,
+   "n": 43,
    "nom": "La Dépêche",
    "url": "https://www.ladepeche.fr/2026/11/29/polemique-du-canon-francais-a-biarritz-sans-antecedents-judiciaires-en-possession-de-matraque-qui-sont-les-quatre-personnes-interpellees-et-que-leur-13677387.php",
    "titre": "Polémique du canon français à Biarritz : sans antécédents judiciaires, en possession de matraque… qui sont les quatre personnes interpellées et que leur est-il reproché ?",
    "date": "2026-11-29"
   },
   {
-   "n": 43,
+   "n": 44,
    "nom": "20 Minutes",
    "url": "https://www.20minutes.fr/politique/4266588-20261129-presidentielle-2027-porte-parole-ps-affirme-glucksmann-pret-soutenir-francois-hollande?at_medium=display&at_campaign=149",
    "titre": "Présidentielle 2027 : Le porte-parole du PS affirme que Glucksmann serait prêt à soutenir François Hollande",
    "date": "2026-11-29"
   },
   {
-   "n": 44,
+   "n": 45,
    "nom": "20 Minutes",
    "url": "https://www.20minutes.fr/justice/4262332-20261129-systeme-abus-sexuels-voyeurisme-etalant-plusieurs-annees-instituteur-juge-bordeaux?at_medium=display&at_campaign=149",
    "titre": "« Un système d’abus sexuels et de voyeurisme s’étalant sur plusieurs années », un instituteur jugé à Bordeaux",
-   "date": "2026-11-29"
-  },
-  {
-   "n": 45,
-   "nom": "Sud Ouest",
-   "url": "https://www.sudouest.fr/economie/greve-du-1er-decembre-pas-de-perturbations-prevues-dans-les-transports-a-la-sncf-et-a-la-ratp-31720159.php",
-   "titre": "Grève du 1er décembre : pas de perturbations prévues dans les transports à la SNCF et à la RATP",
    "date": "2026-11-29"
   },
   {
@@ -388,5 +388,5 @@
    "date": "2026-11-29"
   }
  ],
- "genere": "2026-11-30T23:17:46.234674+00:00"
+ "genere": "2026-12-01T12:06:11.987015+00:00"
 }

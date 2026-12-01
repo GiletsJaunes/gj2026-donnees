@@ -1,0 +1,377 @@
+{
+ "titre": "Lundi 30 novembre : ce que dit la presse",
+ "chapeau": "45 articles ont parlé du mouvement ce jour-là ; aucun chiffre n’a pu être recoupé par des médias de bords différents.",
+ "chiffres": [],
+ "points": [],
+ "recit": [
+  {
+   "texte": "Selon - INITIATIVE COMMUNISTE, Pour l’amnistie des lycéens ! face à la répression, unité et solidarité !.",
+   "sources": [
+    45
+   ],
+   "theme": "Répression"
+  },
+  {
+   "texte": "Selon franceinfo, 18 mois de prison ferme pour un jeune homme de 21 ans jugé pour l'incendie d'un lycée à Salon-de-Provence. Selon franceinfo, Manifestations, transports, écoles… A quoi faut-il s'attendre pour la mobilisation du mardi 1er décembre ?. Selon Le Monde, Mobilisation lycéenne : comment le droit de vote à 16 ans dès 2027 est devenu la revendication phare des jeunes mobilisés. Selon dna.fr, Mathieu, 41 ans. Cet ancien gilet jaune craint que l'élection n’accouche d’une « guerre civile plutôt qu’une révolution ».",
+   "sources": [
+    2,
+    4,
+    6,
+    7
+   ],
+   "theme": "Le mouvement"
+  },
+  {
+   "texte": "Selon La Dépêche, \"La parole de l’État doit être respectée\" : les agriculteurs producteurs d'énergie solaire menacés par un amendement, un député du Gers demande le retrait du texte.",
+   "sources": [
+    33
+   ],
+   "theme": "Argent et crise"
+  },
+  {
+   "texte": "Selon Le Figaro, Présidentielle 2027 : Marine Tondelier annonce qu’un «accord» a été trouvé avec les Insoumis (repris par 3 médias). Selon Sud Ouest, Présidentielle 2027 : un nouveau membre de l’équipe de Teddy Riner quitte la campagne du judoka. Selon Sud Ouest, Présidentielle 2027 : Gérard Larcher réunit ce lundi Gabriel Attal, David Lisnard, Édouard Philippe et Bruno Retailleau pour tenter de sortir de l’impasse. Selon Libération, Présidentielle 2027 : l’accord Ecologistes-LFI salué par Mélenchon mais étrillé par Jadot et Glucksmann.",
+   "sources": [
+    1,
+    3,
+    5,
+    10
+   ],
+   "theme": "Politique"
+  }
+ ],
+ "a_suivre": {
+  "texte": "Le prochain rendez-vous du mouvement est le samedi suivant ; les chiffres de chaque journée sont mis à jour au Baromètre.",
+  "sources": []
+ },
+ "date": "2026-11-30",
+ "numero": 60,
+ "jour_long": "lundi 30 novembre",
+ "acte": "",
+ "auteur": "automatique",
+ "essais_ia": 1,
+ "sources": [
+  {
+   "n": 1,
+   "nom": "Le Figaro",
+   "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-marine-tondelier-annonce-qu-un-accord-a-ete-trouve-avec-les-insoumis-20261130",
+   "titre": "Présidentielle 2027 : Marine Tondelier annonce qu’un «accord» a été trouvé avec les Insoumis",
+   "date": "2026-11-30"
+  },
+  {
+   "n": 2,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/faits-divers/justice-proces/18-mois-de-prison-ferme-pour-un-jeune-homme-de-21-ans-juge-pour-l-incendie-d-un-lycee-a-salon-de-provence_8307564.html#xtor=RSS-3-[lestitres]",
+   "titre": "18 mois de prison ferme pour un jeune homme de 21 ans jugé pour l'incendie d'un lycée à Salon-de-Provence",
+   "date": "2026-11-30"
+  },
+  {
+   "n": 3,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/elections/presidentielle/presidentielle-2027-un-nouveau-membre-de-l-equipe-de-teddy-riner-quitte-la-campagne-du-judoka-31735283.php",
+   "titre": "Présidentielle 2027 : un nouveau membre de l’équipe de Teddy Riner quitte la campagne du judoka",
+   "date": "2026-11-30"
+  },
+  {
+   "n": 4,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/economie/pouvoir-achat/manifestations-transports-ecoles-a-quoi-faut-il-s-attendre-pour-la-mobilisation-du-mardi-1er-decembre_8306931.html#xtor=RSS-3-[lestitres]",
+   "titre": "Manifestations, transports, écoles… A quoi faut-il s'attendre pour la mobilisation du mardi 1er décembre ?",
+   "date": "2026-11-30"
+  },
+  {
+   "n": 5,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/elections/presidentielle/presidentielle-2027-gerard-larcher-reunit-ce-lundi-gabriel-attal-david-lisnard-edouard-philippe-et-bruno-retailleau-pour-tenter-de-sortir-de-l-impasse-31727680.php",
+   "titre": "Présidentielle 2027 : Gérard Larcher réunit ce lundi Gabriel Attal, David Lisnard, Édouard Philippe et Bruno Retailleau pour tenter de sortir de l’impasse",
+   "date": "2026-11-30"
+  },
+  {
+   "n": 6,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/societe/article/2026/11/30/mouvement-lyceen-comment-le-droit-de-vote-a-16-ans-est-devenu-la-revendication-phare-des-jeunes-mobilises_6816589_3224.html",
+   "titre": "Mobilisation lycéenne : comment le droit de vote à 16 ans dès 2027 est devenu la revendication phare des jeunes mobilisés",
+   "date": "2026-11-30"
+  },
+  {
+   "n": 7,
+   "nom": "dna.fr",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSl9fWUlIQi1CSGJHVlVIODBwSkxaMDd6LUpQVW9EbFc5Umlady0yNGRKWXRvSGtEdWVNc1FoRVpRX0VlbXZVY0RTcnNBTUg5M3JvMG9XR3Atb3I4QnMxMTNNWllYdUVoaGhzdXZTZnlKclpEY2RVMjh6Nko2UzlqME5zVzY1ZTFJMFVlRWl2OWlrOEtRUFRVWFZzWmQ1eTFLY2s0QU40WjM0LTBuUlhrN256eGtCSWt0QWd3Q2NoMEZCM1dIcmF5YjRHRXl4Zjdkb2FmSkFtcw?oc=5",
+   "titre": "Mathieu, 41 ans. Cet ancien gilet jaune craint que l'élection n’accouche d’une « guerre civile plutôt qu’une révolution »",
+   "date": "2026-11-30"
+  },
+  {
+   "n": 8,
+   "nom": "NPA - L’Anticapitaliste",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPY0liMXlQVVRsQXlRNWprc0xZR1hiZjQ4SXFiRlJ5VDE2NFoyR0hCTWNJY1BvNWEtQ0h0RTZnYkptWUJXSnNSaXU3VjdxRHc2Qi1ZenluUHVhcE83QkVHd1dvY3hkTnFDMzhVUmtnNDFQTzBSb3RJR1NRYUk2aFlvYWIxSkZRU0FqdURNQ2tHX3NnMDFxb1VHeWdB?oc=5",
+   "titre": "Mobilisation sociale : se réorienter pour gagner",
+   "date": "2026-11-30"
+  },
+  {
+   "n": 9,
+   "nom": "France 24",
+   "url": "https://www.france24.com/fr/france/20261130-associations-lutte-contre-sida-on-se-sent-ignor%C3%A9s-d%C3%A9munis-moyens-vih",
+   "titre": "Associations de lutte contre le sida : \"On se sent ignorés et démunis de moyens\"",
+   "date": "2026-11-30"
+  },
+  {
+   "n": 10,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/politique/elections/presidentielle-2027-laccord-ecologistes-lfi-salue-par-melenchon-mais-etrille-par-jadot-et-glucksmann-20261130_4YSFIADAFJDAFPIRRJV747QLE4/",
+   "titre": "Présidentielle 2027 : l’accord Ecologistes-LFI salué par Mélenchon mais étrillé par Jadot et Glucksmann",
+   "date": "2026-11-30"
+  },
+  {
+   "n": 11,
+   "nom": "Revolution Permanente",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbWhmWmhQR1hubmFVQ1NrdE9KRWNSbWhVYkkzWjYweFRjcG5MeElvVnhJRC1saDZNd1BTNmdkUFRvcndyQWR0amlRSG1xY256cDNLNHRkOVk0NkYyYVhNQTJUd3lsZThMQ3FBWWl2VXJ6LU1qYnZaMm82NXBQbGZLSzVlQjRwTXJEX01WSDM3VmhGNm8zX1J3c0tRWWcwNUs4RnpUQjd4aUtFUHcxNXZKMzhlOFg2TmN0SEhWN00wTGtNLXlDMG9sSjBIQk_SAdQBQVVfeXFMT291Z01UN2lEWUl3cGNCNlVoQmoxYlZhMmlObW8tYWV6bnZCZUNUU3lnOGVBSG9ZZEk1Z0RaMlFyREIyNHBJY2l1Y0drWGNzS3k2XzBqWVd5MllaekxBZzBnZGw5SjJOV1FudDRaakt6aXo1eUVaUWgxRFVlTUpOeGJVYnlrYjBibzUyczdobHJubmlzcWVrSWZWVjlJN1ZobE9aUEI5dE5aMlFnZzJWcHNSTDRIRzZWYVItRkZueXF2RnlIeWJJT3NrQ29seXBZek1TOHE?oc=5",
+   "titre": "Attouchements, agressions, mises à nu : des manifestant.e.s dénoncent les VSS commises par la police",
+   "date": "2026-11-30"
+  },
+  {
+   "n": 12,
+   "nom": "20 Minutes",
+   "url": "https://www.20minutes.fr/politique/4266999-20261130-presidentielle-2027-mario-barravecchia-finaliste-premiere-star-academy-engage-soutenir-david-lisnard?at_medium=display&at_campaign=149",
+   "titre": "Présidentielle 2027 : Mario Barravecchia, finaliste de la première Star Academy, s’engage pour soutenir David Lisnard",
+   "date": "2026-11-30"
+  },
+  {
+   "n": 13,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/elections/presidentielle/presidentielle-2027-faire-campagne-pour-que-jean-luc-melenchon-gagne-marine-tondelier-assure-qu-un-accord-a-ete-trouve-avec-la-france-insoumise-31736372.php",
+   "titre": "Présidentielle 2027. « Faire campagne pour que Jean-Luc Mélenchon gagne » : Marine Tondelier assure qu’un accord a été trouvé avec La France insoumise",
+   "date": "2026-11-30"
+  },
+  {
+   "n": 14,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/elections/presidentielle/presidentielle-2027-edouard-philippe-refuse-toujours-la-primaire-mais-propose-un-systeme-de-departage-pour-la-droite-et-le-centre-31736345.php",
+   "titre": "Présidentielle 2027 : Édouard Philippe refuse toujours la primaire mais propose un « système de départage » pour la droite et le centre",
+   "date": "2026-11-30"
+  },
+  {
+   "n": 15,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/11/30/presidentielle-2027-marine-tondelier-annonce-un-accord-de-coalition-avec-lfi-qui-sera-soumis-au-vote-des-adherents_6816687_823448.html",
+   "titre": "Présidentielle 2027 : Marine Tondelier annonce un « accord de coalition » avec LFI qui sera soumis au vote des adhérents",
+   "date": "2026-11-30"
+  },
+  {
+   "n": 16,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/11/30/presidentielle-2027-raphael-glucksmann-qui-soutiendrait-la-candidature-de-francois-hollande-la-bourde-dun-depute-ps-en-trois-actes-13678569.php",
+   "titre": "Présidentielle 2027 : Raphaël Glucksmann qui soutiendrait la candidature de François Hollande ? La bourde d'un député PS en trois actes",
+   "date": "2026-11-30"
+  },
+  {
+   "n": 17,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/11/30/presidentielle-2027-des-propos-misogynes-et-orduriers-le-rn-deterre-de-vieux-tweets-de-david-lisnard-visant-marine-le-pen-13679381.php",
+   "titre": "Présidentielle 2027 : \"Des propos misogynes et orduriers\"... Le RN déterre de vieux tweets de David Lisnard visant Marine Le Pen",
+   "date": "2026-11-30"
+  },
+  {
+   "n": 18,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/politique/presidentielle-2027-marine-tondelier-cheffe-des-ecologistes-annonce-un-accord-de-coalition-autour-de-jean-luc-melenchon-1248106?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "Présidentielle 2027 : Marine Tondelier, cheffe des Écologistes, annonce un accord de coalition autour de Jean-Luc Mélenchon",
+   "date": "2026-11-30"
+  },
+  {
+   "n": 19,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/economie/social/quand-on-est-categorie-c-on-est-oblige-de-se-priver-le-gros-ras-le-bol-des-petites-mains-de-la-fonction-publique-20261130_PVZWUJ46VZALVNPY6GEZARZ4LA/",
+   "titre": "«Quand on est catégorie C, on est obligé de se priver» : le gros ras-le-bol des «petites mains» de la fonction publique",
+   "date": "2026-11-30"
+  },
+  {
+   "n": 20,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/la-france-insoumise/video-appel-de-lfi-a-interdire-le-canon-francais-une-societe-democratique-doit-se-demander-a-quel-moment-on-doit-pouvoir-interdire-les-choses-note-julien-aubert-vice-president-de-lr_VN-202611300786.html",
+   "titre": "Appel de LFI à interdire le Canon français: \"Une société démocratique doit se demander à quel moment on doit pouvoir interdire les choses\", note Julien Aubert, vice-président de LR",
+   "date": "2026-11-30"
+  },
+  {
+   "n": 21,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/replay-emissions/100-mabrouk/video-banquet-du-canon-francais-laissons-les-gens-libres-et-libres-de-faire-la-fete-demande-laurent-jacobelli-depute-rn_VN-202611300783.html",
+   "titre": "Banquet du Canon français: \"Laissons les gens libres et libres de faire la fête\", demande Laurent Jacobelli, député RN",
+   "date": "2026-11-30"
+  },
+  {
+   "n": 22,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/replay-emissions/100-mabrouk/video-banquet-du-canon-francais-je-n-accepterai-jamais-la-violence-physique-mais-je-n-accepte-pas-plus-les-saluts-nazis-dans-le-canon-francais-declare-pierre-jouvet-depute-europeen-ps_VN-202611300780.html",
+   "titre": "Banquet du Canon français: \"Je n'accepterai jamais la violence physique (...) mais je n'accepte pas plus les saluts nazis dans le Canon français\", déclare Pierre Jouvet, député européen PS",
+   "date": "2026-11-30"
+  },
+  {
+   "n": 23,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/lyon/replay-emissions/bonsoir-lyon/video-manifestation-mardi-1er-decembre-a-lyon-le-parcours-autorise_VN-202611300762.html",
+   "titre": "Manifestation mardi 1er décembre à Lyon : le parcours autorisé",
+   "date": "2026-11-30"
+  },
+  {
+   "n": 24,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/economie/social/marylise-leon-secretaire-generale-de-la-cfdt-la-situation-des-fonctionnaires-est-une-honte-absolue-20261130_6ZG64DY3AVBPZODOOJHZQVMTSQ/",
+   "titre": "Marylise Léon, secrétaire générale de la CFDT : «La situation des fonctionnaires est une honte absolue»",
+   "date": "2026-11-30"
+  },
+  {
+   "n": 25,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/monde/espagne/la-droite-est-dans-une-position-d-otage-comment-l-extreme-droite-entend-peser-sur-le-futur-gouvernement-apres-les-elections-en-espagne_8306712.html#xtor=RSS-3-[lestitres]",
+   "titre": "La droite est \"dans une position d'otage\" : comment l'extrême droite entend peser sur le futur gouvernement après les élections en Espagne",
+   "date": "2026-11-30"
+  },
+  {
+   "n": 26,
+   "nom": "ici.fr",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQLW1mQ3lDVFNSUUllSXBoV3BWRm9kRTBPd0ZVUDJrWEFaQmd4OTJqd0tJSC1jSmduallTU2ZwNVEwcEMyenJIWEFqTVhRVGVsRUZUa1FKZm55TlNZUVdjUTNGYlZqMFlQMUFZaWV2SkRRU1BwcFJvVkVnM1o5OWdTVGdzTGpjU1FTZEU1Q0Zpc3ZoTnBiSVRxQlRTbC1tVFF0S2lHMFNVR0stcVdPbVlNVE95akZ5Wm9vU0prRzhldGFRaXJEX1RhdzJFVEhlTjdJaHYzWjFRa3ZtM3VYWERRN3FXY3BrVFNRZ2R2amZ0b1k0NTRRLV9uQ3hIQ3AtTzhUMDZwblVKSQ?oc=5",
+   "titre": "Mobilisation du 1er décembre : une manifestation contre la vie chère et la fermeture du collège Fernand-Puech à Laval",
+   "date": "2026-11-30"
+  },
+  {
+   "n": 27,
+   "nom": "France 24",
+   "url": "https://www.france24.com/fr/europe/20261130-espagne-vox-impose-ligne-id%C3%A9ologique-extr%C3%AAme-droite-portes-pouvoir",
+   "titre": "\"Vox impose sa ligne idéologique\" : l'extrême droite aux portes du pouvoir en Espagne",
+   "date": "2026-11-30"
+  },
+  {
+   "n": 28,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/11/30/presidentielle-2027-robert-menard-accordera-son-parrainage-a-teddy-riner-a-condition-quil-se-rende-en-ukraine-avec-lui-13679204.php",
+   "titre": "Présidentielle 2027 : Robert Ménard accordera son parrainage à Teddy Riner... à condition qu'il se rende en Ukraine avec lui",
+   "date": "2026-11-30"
+  },
+  {
+   "n": 29,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/11/30/mobilisation-sociale-du-1-decembre-revendications-ampleur-a-prevoir-et-consequence-sur-les-transports-ce-qu-il-faut-savoir-de-cette-nouvelle-journee-de-manifestations_6816671_823448.html",
+   "titre": "Mobilisation sociale du 1ᵉʳ décembre : revendications, ampleur à prévoir et conséquence dans les transports… Ce qu’il faut savoir de cette nouvelle journée de manifestations",
+   "date": "2026-11-30"
+  },
+  {
+   "n": 30,
+   "nom": "Le Figaro",
+   "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-gerard-larcher-inamovible-figure-de-la-conciliation-pour-une-primaire-de-la-droite-et-du-centre-20261130",
+   "titre": "Présidentielle 2027 : Gérard Larcher, inamovible figure de la conciliation pour une primaire de la droite et du centre",
+   "date": "2026-11-30"
+  },
+  {
+   "n": 31,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/politique/elections/presidentielle-2027-le-responsable-des-parrainages-dans-lequipe-de-teddy-riner-claque-la-porte-20261130_JVML7I6ED5A73NFFX2YAG5ELHQ/",
+   "titre": "Présidentielle 2027 : le responsable des parrainages dans l’équipe de Teddy Riner claque la porte",
+   "date": "2026-11-30"
+  },
+  {
+   "n": 32,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/societe/mobilisation-sociale-de-nombreuses-manifestations-dans-la-region-ce-mardi-1er-decembre-voici-a-quoi-il-faut-s-attendre-31733570.php",
+   "titre": "Mobilisation sociale : de nombreuses manifestations dans la région ce mardi 1er décembre, voici à quoi il faut s’attendre",
+   "date": "2026-11-30"
+  },
+  {
+   "n": 33,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/11/30/la-parole-de-letat-doit-etre-respectee-les-agriculteurs-producteurs-denergie-solaire-menaces-par-un-amendement-un-depute-du-gers-demande-le-retrait-du-13679150.php",
+   "titre": "\"La parole de l’État doit être respectée\" : les agriculteurs producteurs d'énergie solaire menacés par un amendement, un député du Gers demande le retrait du texte",
+   "date": "2026-11-30"
+  },
+  {
+   "n": 34,
+   "nom": "AEF info",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVU1NblpvZi01cS1XUUM3RDdzcUd6SXN5X3h5TlpIdkx0V2gtbFhsdTRRaGNScFk2R0swaklsVUlWRjdqNmJmSS1UcWc5LU9mVXI5bzZvM1JUSXBObWZvSGgzbnZ3UmhOTHlha0Z6WVBETUpvMWpoUkxTbnZJaXNhX3hvLVhraDR3YTh1Rm5rekhOUG5zTGZ5QTVDTVZRMHRnZnV0SnltVnpFS0E2RlVWbW5PaUZxWlcwTjkxZVZfN25NMXlZYW1yaUdORGdUX1VHREZEZ25JOTJYazVNM052TXJR?oc=5",
+   "titre": "Mobilisation étudiante : le maire de Toulouse menace de \"réexaminer les coopérations\" avec l'université Jean-Jaurès",
+   "date": "2026-11-30"
+  },
+  {
+   "n": 35,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/l-actu-pour-les-jeunes/des-adolescentes-decouvrent-des-photos-d-elles-denudees-sur-un-groupe-de-la-plateforme-de-conversation-discord_8307315.html#xtor=RSS-3-%5Bsociete%5D",
+   "titre": "Des adolescentes découvrent des photos d'elles dénudées sur un groupe de la plateforme de conversation Discord",
+   "date": "2026-11-30"
+  },
+  {
+   "n": 36,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/11/30/presidentielle-2027-le-groupe-libertes-independants-outre-mer-et-territoires-rattrape-par-ses-divisions-a-cinq-mois-du-scrutin_6816659_823448.html",
+   "titre": "Présidentielle 2027 : le groupe des députés Libertés, indépendants, outre-mer et territoires rattrapé par ses divisions à cinq mois du scrutin",
+   "date": "2026-11-30"
+  },
+  {
+   "n": 37,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/elections/presidentielle/presidentielle-2027-la-france-a-besoin-de-toi-ta-candidature-est-necessaire-une-trentaine-de-soutiens-de-francois-hollande-l-appellent-a-se-declarer-candidat-31733648.php",
+   "titre": "Présidentielle 2027 : « La France a besoin de toi », « ta candidature est nécessaire », une trentaine de soutiens de François Hollande l’appellent à se déclarer candidat",
+   "date": "2026-11-30"
+  },
+  {
+   "n": 38,
+   "nom": "Mediapart",
+   "url": "https://www.mediapart.fr/journal/france/301126/cela-ne-devrait-pas-arriver-en-allant-l-ecole-des-lyceens-denoncent-des-fouilles-et-palpations-au-facies",
+   "titre": "«Cela ne devrait pas arriver en allant à l’école»: des lycéens dénoncent des fouilles et palpations au faciès",
+   "date": "2026-11-30"
+  },
+  {
+   "n": 39,
+   "nom": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPSzFQUENxU1dpYjMxdUNUdDRXVkhBaVBiV29IRE1NVGRReVJLS1pQcVVsTDc3Skk2Uzh0ZnR2Q1YzaVJUZWFwOHFkU3N2WnJJeXA3M3YyNnc5ZGp1bzFhOUV2bnZsVFpFRlBUQzh2TUNZR29UMXBsa2czckNMSW5UZzcwNW5iTmVuZi1VUE5Xd0Ixc2RRQ1hwRTRacFc2WWRfVndzMzhIcUhlNEtCZkpWbHBQcmxVMzJETHBCcHdwTFphUGhlZlNkdEhQS1k2eHlHN0tVelF1ZzhHZzFTSlQ3X0R5RGtyY1NYbUhvOWtoazBRUGc3Wl9ORmtJdEpORVdoaWNhRC1ZRkpnQVNJdmdHQVkyWnBubDRfNllNTkpRN3YtREg3LXNqc1JrTlVoZkFRbEJvZ2JfZ2NacVdzdmc?oc=5",
+   "titre": "Manifestations du 1er décembre : des rassemblements prévus à Nantes, Saint-Nazaire, Châteaubriant… À quoi s’attendre en Loire-Atlantique ?",
+   "date": "2026-11-30"
+  },
+  {
+   "n": 40,
+   "nom": "Paris Normandie",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTmRIMlRBTTNTc3NBeS1LWHI3c0ZnU3FJa3U3WG12eWNTYVZMS1lSUUUyOHpYUnRNdVBxdnpIbWRfbF9pRHh5cF9VQTFxaklHNXNqbGtsOEdnZjZRZXpkRFdsUDRaRlZzQWZyRmwwcTRCQ09uSERrWUZMQkVuQlFkYmQ1M2w0MTV2MkdKejlaMnFaRGdfMklDOGFIeW94S0FEU2F3WnNtbGZjQnNQNW11YWhmcFlneEFySTd1MUVjMEQ3WkFyQi1MZWFuSzBERDQ?oc=5",
+   "titre": "À Rouen, la manifestation du mardi 1er décembre contre la vie chère passera en plein centre-ville",
+   "date": "2026-11-30"
+  },
+  {
+   "n": 41,
+   "nom": "Mediacités",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNzlXQzBxWkh1ZlRuYjBCMFBLLTBLcm1ac3pZMExObjk5MFRqbkJtQTd2MjVTbEY5S0lWSUhaU09ubERJQW81Q3lyNXlTVFlEZWh1cHVZT3Z0ZVZkUlVkZC1mVjNQcFc4MWhZZGlMZVpUdC1NQktMQ3BLOUNnZGJjOUdKMWxjZDYxS05LMVlEOGlfdVVVYXFmODN0d0hxT3k2SEV1eERxSUNvX2NwMXdNQ2VULUF3OWtfeEVXeW93?oc=5",
+   "titre": "Baptiste, Elsa*, Safia, trois figures du mouvement lycéen à Toulouse",
+   "date": "2026-11-30"
+  },
+  {
+   "n": 42,
+   "nom": "Quid.ma",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcWlQaTVuckVEQVB4NmdSV3c0NG52aGh1a2FsY1AyRlpYb0hnaEdUbmt4Z2xENU84Y3lINk1zSXhab1F6alZZbHk5NFN2RGUxRGJ2UkJHYnhQVHlNTVNMTzl1dHhjeU16c0NnT1lKZlpJaHNWRGc0aGNwd2dnQkhWQTVsdndWVFVReTBLdUVJWEsyMGFfNjJyR3ZSZ3NJTFJpUUJNUQ?oc=5",
+   "titre": "Topshot 2026 : colère des lycéens et mobilisation contre la vie chère en France",
+   "date": "2026-11-30"
+  },
+  {
+   "n": 43,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/international/espagne-qui-est-alberto-nunez-feijoo-le-probable-futur-premier-ministre-apres-les-legislatives-1247812?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "Espagne : qui est Alberto Nuñez Feijoo, le probable futur Premier ministre après les législatives ?",
+   "date": "2026-11-30"
+  },
+  {
+   "n": 44,
+   "nom": "France 3 Régions",
+   "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNUkl4N21tU2hwWXJ1aFJNRmlQZEZlYl8yNzdRdElYWGo3ZUt0OE1QZUt6cU5pdVVncE43MFE4RFJsbVBsMWV1YUpfVVNzZlZ1UV9zdG5MbVUxM2JScnU4UlpJWUVPNVpabVNTaUJIVVZqQ2YyMVdvN3lfNFZOc3hDSkZlcFNSaktLNkNTRDVzOVZqYnV0ZmViQ2Z4bjJneXBRY0pDaE1wSGhxLVMxVkNYX25fTkxPcXZkd1FzaVg3QkhqWXV2TDRIYjNGazBENW5ucHFPOHM2bVFPakNzekRFbDdnZW1fUElCOU9ieW1JSDNEQnVjNkpuOTJtbHdnN2VBdXhxR0hrZmdEV2J5ZHZZZzRpdTdIeGJlRTR3ZU9LeDRVOVFUZ2trRWdFMVk?oc=5",
+   "titre": "Mortiers d'artifice en pleine mobilisation lycéenne : un trafic entre la Pologne et Toulouse, écoulé sur Snapchat, démantelé",
+   "date": "2026-11-30"
+  },
+  {
+   "n": 45,
+   "nom": "- INITIATIVE COMMUNISTE",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYzlIN0Z2d295S0tzSlVsZTNwQ0RIbnhjd2FSa1Fycmo3X0Y2c0ltMmpwMU9jWnpQcFliSXRHNTNCSGRwWDlodmloTDBYaVpFYTJfaXRvS0c1LXdIN1ZUTHNSdnFTN19JNXNQSzJxdEd6ZDcyVHEzYXNYQXpRTlpRdFFUNnVNSmJ5LWtOVmZpZ3E1cFQ4SGJKbm5fU19IRHk2LTZNQnRGVmQxeGZnUkZIMXZLSkpLZW13?oc=5",
+   "titre": "Pour l’amnistie des lycéens ! face à la répression, unité et solidarité !",
+   "date": "2026-11-30"
+  },
+  {
+   "n": 46,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/planete/article/2026/11/30/presidentielle-2027-les-candidats-interpelles-sur-12-mesures-pour-une-alimentation-saine-durable-et-choisie_6816583_3244.html",
+   "titre": "Présidentielle 2027 : les candidats interpellés sur 12 mesures pour une « alimentation saine, durable et choisie »",
+   "date": "2026-11-30"
+  }
+ ],
+ "genere": "2026-12-01T12:06:11.877177+00:00"
+}
