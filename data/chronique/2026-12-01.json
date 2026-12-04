@@ -27,7 +27,7 @@
    "libelle": "manifestants en France",
    "detail": "selon les syndicats (non recoupé à ce stade)",
    "sources": [
-    23
+    29
    ]
   },
   {
@@ -42,17 +42,16 @@
  "points": [],
  "recit": [
   {
-   "texte": "Selon La Dépêche, Présidentielle 2027 : droit de vote à 16 ans, la réponse du berger Lecornu à la bergère Panot. Selon KOHA.net, Hita : 218 policiers blessés lors des manifestations en Albanie, certains grièvement. Selon La Dépêche, Après un mois à sillonner le pays pour faire entendre \"la voix des Français\", l'Ariégeoise Kyria Gay interpellée devant l'Assemblée nationale. Selon Nice-Matin, Mobilisation lycéenne : deux mineurs interpellés au lycée Curie de Menton après avoir pris pour cible leur chef d’établissement.",
+   "texte": "Selon BFM, “Où est l'inaction de l'État?”: interpellé par le RN sur les affrontements en marge d'un banquet du Canon français, Laurent Nuñez réfute tout laxisme du gouvernement. Selon La Dépêche, Présidentielle 2027 : droit de vote à 16 ans, la réponse du berger Lecornu à la bergère Panot. Selon KOHA.net, Hita : 218 policiers blessés lors des manifestations en Albanie, certains grièvement.",
    "sources": [
-    26,
-    32,
-    38,
-    43
+    5,
+    33,
+    41
    ],
    "theme": "Répression"
   },
   {
-   "texte": "Selon franceinfo, Mobilisation du 1er décembre : 48 000 personnes ont manifesté en France, selon le ministère de l'Intérieur, la CGT en revendique 100 000 (repris par 3 médias). Selon Le Monde, Manifestations du 1ᵉʳ décembre : entre épuisement et espoir de rebond, des cortèges gagnés par l’essoufflement. Selon Le Monde, « Le gouvernement disposait depuis un an d’un diagnostic et de propositions concrètes sur les difficultés des lycéens ». Selon ladepeche.fr, \"Il y a de la colère, il y a la vie chère...\" La manifestation contre la vie chère mobilise moins à Tarbes mais la colère est toujours là.",
+   "texte": "Selon franceinfo, Mobilisation du 1er décembre : 48 000 personnes ont manifesté en France, selon le ministère de l'Intérieur, la CGT en revendique 100 000 (repris par 3 médias). Selon Le Monde, Manifestations du 1ᵉʳ décembre : entre épuisement et espoir de rebond, des cortèges gagnés par l’essoufflement. Selon Le Monde, « Le gouvernement disposait depuis un an d’un diagnostic et de propositions concrètes sur les difficultés des lycéens ». Selon Ouest-France, « Un comportement irréprochable est le ciment de la confiance » : une mauvaise expérience avec la police favorise la mobilisation des jeunes.",
    "sources": [
     1,
     2,
@@ -62,19 +61,26 @@
    "theme": "Le mouvement"
   },
   {
+   "texte": "Selon El Moudjahid, France : la colère sociale toujours vive.",
+   "sources": [
+    11
+   ],
+   "theme": "Colère sociale"
+  },
+  {
    "texte": "Selon franceinfo, Sébastien Lecornu souhaite une adoption du budget 2027 \"avant Noël\" et affirme ne pas exclure le recours au 49.3.",
    "sources": [
-    7
+    12
    ],
    "theme": "Argent et crise"
   },
   {
    "texte": "Selon 20 Minutes, Présidentielle 2027 : Un maire annule la visite de Teddy Riner à cause de sa position sur l’Ukraine. Selon Le Monde, Présidentielle 2027 : Emmanuel Macron appelle Donald Trump à ne pas « s’ingérer » dans l’élection. Selon Europe 1, Présidentielle 2027 : Prisca Thévenot reconnaît que le camp du centre est «inaudible». Selon Libération, Présidentielle 2027 : LFI plaide pour un droit de vote dès 16 ans, Sébastien Lecornu remet le débat à plus tard.",
    "sources": [
-    5,
-    6,
-    9,
-    10
+    8,
+    10,
+    14,
+    15
    ],
    "theme": "Politique"
   }
@@ -88,7 +94,7 @@
  "jour_long": "mardi 1 décembre",
  "acte": "",
  "auteur": "automatique",
- "essais_ia": 2,
+ "essais_ia": 3,
  "sources": [
   {
    "n": 1,
@@ -113,296 +119,296 @@
   },
   {
    "n": 4,
-   "nom": "ladepeche.fr",
-   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQY1RIZVlCNk0zT3MzYWpNQ1g2Ti1WaWFaUXdGRlg5R29icS1kaDlCXzVUMmJTUXp0Z3NTQjZxRm9jLU5uSzREcU1EVUNTSy1HeGw1V0VNSDVmcnAwaUg3V3JXNFYwRFRQdXh0THJnbGRBSDQ0dmlxZ19YTmZ6MkpNcUdJM2RFT2xQUWZQVVl2QUZBLXRWQmRYWFlWVUZEeGhyWi1SX1g0SE1sMHVFOTJhVll4Yjgwb3lTdm42QTk4R2VPTlZaWFBlVVdmTG5Hc2RWc1ZQeXphR00yNGR6V0tJcjFLcTlPQzVsVFBzOW9DaXBCYko5Yl9iVzB2aDJxVl92TUpMOGozNnpUWi02?oc=5",
-   "titre": "\"Il y a de la colère, il y a la vie chère...\" La manifestation contre la vie chère mobilise moins à Tarbes mais la colère est toujours là",
-   "date": "2026-12-01"
-  },
-  {
-   "n": 5,
-   "nom": "20 Minutes",
-   "url": "https://www.20minutes.fr/politique/4267048-20261201-presidentielle-2027-maire-annule-visite-teddy-riner-cause-position-ukraine?at_medium=display&at_campaign=149",
-   "titre": "Présidentielle 2027 : Un maire annule la visite de Teddy Riner à cause de sa position sur l’Ukraine",
-   "date": "2026-12-01"
-  },
-  {
-   "n": 6,
-   "nom": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2026/12/01/presidentielle-2027-emmanuel-macron-appelle-donald-trump-de-ne-pas-s-ingerer-dans-l-election_6816748_3210.html",
-   "titre": "Présidentielle 2027 : Emmanuel Macron appelle Donald Trump à ne pas « s’ingérer » dans l’élection",
-   "date": "2026-12-01"
-  },
-  {
-   "n": 7,
-   "nom": "franceinfo",
-   "url": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/sebastien-lecornu-souhaite-une-adoption-du-budget-2027-avant-noel-et-affirme-ne-pas-exclure-le-recours-au-49-3_8310135.html#xtor=RSS-3-[lestitres]",
-   "titre": "Sébastien Lecornu souhaite une adoption du budget 2027 \"avant Noël\" et affirme ne pas exclure le recours au 49.3",
-   "date": "2026-12-01"
-  },
-  {
-   "n": 8,
-   "nom": "En attendant Nadeau",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZ3hwWjVKZDhfSkVUX3QybjEtOUc4OTZkY1BoVXRYWW56R3pmM2JqWWhSS0pMZVJXVWpPY19RUFczYTg1QmdLcHlaUWdXV1VPdlM4RlRRSjVHLUR1cVVQWjdLZTVlcVpRZnJKZWVRb3hHTTFQUGQxY2lyODBfR1RmUkJ3?oc=5",
-   "titre": "Mouvement lycéen : La prise de parole aujourd’hui",
-   "date": "2026-12-01"
-  },
-  {
-   "n": 9,
-   "nom": "Europe 1",
-   "url": "https://www.europe1.fr/politique/presidentielle-2027-prisca-thevenot-reconnait-que-le-camp-du-centre-est-inaudible-1248911?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
-   "titre": "Présidentielle 2027 : Prisca Thévenot reconnaît que le camp du centre est «inaudible»",
-   "date": "2026-12-01"
-  },
-  {
-   "n": 10,
-   "nom": "Libération",
-   "url": "https://www.liberation.fr/politique/elections/presidentielle-2027-lfi-plaide-pour-un-droit-de-vote-des-16-ans-sebastien-lecornu-remet-le-debat-a-plus-tard-20261201_7TIWE7YKZRGD5B6WOBMNLWBR44/",
-   "titre": "Présidentielle 2027 : LFI plaide pour un droit de vote dès 16 ans, Sébastien Lecornu remet le débat à plus tard",
-   "date": "2026-12-01"
-  },
-  {
-   "n": 11,
-   "nom": "www.lamarseillaise.fr",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPclZ2TlNxUTB3NlJrM0llVVBMenJDeThJcEFHWkJ6aEo4WV9TR0hnanN2QzctWTB0OFRYdHlDalZxUFBzR3RubUxvTmZlRmZrNUcyN0x3OTFPWWNpWlk5S1R0cWRodlU5MzZkMU1mMXJXamwxUE1XQXNTTXpnNlBQN0puTGpqMGlhYVEtWE55UWhlTnhNYTNYZG9odnY3ZEJFaTVpdElDQnFDQURSTGNaNTJhc1pZNXM5Q21V?oc=5",
-   "titre": "À Marseille, entre blocus et manifestations, les lycéens ne désarment pas",
-   "date": "2026-12-01"
-  },
-  {
-   "n": 12,
-   "nom": "Anadolu Ajansı",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQTY4a1FmdVdYdnpSZENmaHpzSGsta3NCRWVZOWVPZEhFc1g0c05EeVRyZ20zVkpvOWI1T2k2bjRja3AzRXRqbER4SDEzeWhFbF9FUjFjUmdqclQta3lGcUh3MmtkNXA1UHlKTHhQc29FNUd3d3hlMzV3WHBmZ09DQ3ZfdnNwMEtTOGFDMVQ3OGlBejdGQmVGUVc4aU5UVXJWRkwyZHR0bU5hdVkzc0xGTzZGNmRUM3M0eGJOWnRYOA?oc=5",
-   "titre": "France : entre 48 000 et 100 000 manifestants pour réclamer des hausses de salaires",
-   "date": "2026-12-01"
-  },
-  {
-   "n": 13,
-   "nom": "Libération",
-   "url": "https://www.liberation.fr/idees-et-debats/editorial/presidentielle-2027-entre-les-generations-la-discorde-melenchon-20261201_OSINQ7OVRVBGZINB7E45V6QYNU/",
-   "titre": "Présidentielle 2027 : entre les générations, la discorde Mélenchon",
-   "date": "2026-12-01"
-  },
-  {
-   "n": 14,
-   "nom": "Midi Libre",
-   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPbEVlY3pscEtDZnhXLXlTS0N2MmMyd1FSb3NOS0tyWU9xbG5vVW9HTktVeTNsSkNtSTJCenQ0Q3VhQnE1Q1JBbWxxUjB3YjZrQ2c1NFJjVFNld1BlV24xck8xMy1DeWlybnF6dlcyMkhRR2N6ckZqNlNRWHU3UXlJdGN2Y21BTzVhaUdHSklRX2xKRUFkQzdTTE55NzRHeDZDakhmR1h4a1RGdk14MmpxUzhyVWxVVThSWExmZWlMLWpsWlhyZlR5T0V3QWs3c21FM0MyTnlCSUg3ZkgtcFNuTmQ1eGhzcTlQTlVhTnJSNTB5NmJOYllZc0lHRU1wZFBjak9yR3JpblFkTVlYa0FTcUp1U2RzYTBZU3dN?oc=5",
-   "titre": "Manifestations du 1er décembre : faible nombre de grévistes, \"fatigue\" qui s'installe… Ce qu’il faut retenir de cette nouvelle journée de mobilisation",
-   "date": "2026-12-01"
-  },
-  {
-   "n": 15,
-   "nom": "Mediapart",
-   "url": "https://www.mediapart.fr/journal/france/011226/les-candidats-de-gauche-beneficient-de-la-mobilisation-en-faveur-des-services-publics",
-   "titre": "«Les candidats de gauche bénéficient de la mobilisation en faveur des services publics»",
-   "date": "2026-12-01"
-  },
-  {
-   "n": 16,
-   "nom": "Ouest-France",
-   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPYkk0ejc0MHNaekVST3p4WTUyZC0xM3pFNmJHWUJ0VzVMOWlXZnB4UVdJQndGWUJBNFJPbEtHRURrZEFrU0F0dlRfTnNWRlJvR1liLXZrZHRtVk9iaHVPeTgya3RRNktuNm94Vkh6NzdzQlBhc2F2VHJkdVdxX2hQeHNhMVZCUXhZdjl2MmJLWVlxRUhDUGNqZGtzYjE4bkduYVFFUzBybS01NmFXQ0F2VGl3V0ZSSEp5Q1d5MjgtYWNhUENONWxMRjJNR3NXS2IteUVWaDR3WkJJTGZKamxlNEt0Tm9Ebkpkc1NBTXNpT2R4SnB2a1Q0ZFZkTEpCT3l3Vm9DNmtoNURPNTV0amh4anppZjVTai1QMUQtMnJndVVDU3dDRUVv?oc=5",
-   "titre": "Grève du 1er décembre : à Châteaubriant, une quarantaine de manifestants mobilisés pour de « vraies augmentations de salaires »",
-   "date": "2026-12-01"
-  },
-  {
-   "n": 17,
-   "nom": "Libération",
-   "url": "https://www.liberation.fr/politique/presidentielle-2027-une-campagne-marquee-par-une-fracture-generationnelle-renforcee-20261201_QF5TKWR2KBD77IIWHQHHTSUJEY/",
-   "titre": "Présidentielle 2027 : une campagne marquée par une fracture générationnelle renforcée",
-   "date": "2026-12-01"
-  },
-  {
-   "n": 18,
-   "nom": "Stéphane Larue News",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUzFpbTBtcDE0M0hGM2pGb21ueEpiekRTb0dyZ0I0MzNuX2QxWlBhUTJOMi13NVFYeFAwYld3SkJ0Y05uVmwyLTc5aTNyUmQ5d1BXb0hJWjljajVFRXkxNFE2Y2lKclFMTU5URUNPOFRZSlpCSEhMSG10RzBqNUI4UTRxRC1SbmJuamZfbFktNVJPQXNTQ3pDd3hGVzNYLTRyTFVwQ3puaw?oc=5",
-   "titre": "Grève des fonctionnaires : l’Intérieur compte 48 000 manifestants, la CGT 100 000",
-   "date": "2026-12-01"
-  },
-  {
-   "n": 19,
-   "nom": "stephanelarue.com",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNblVIMlJBakZGb2Y2akcxQ0l6U2RKTDFySW1uMGV3V2FVZGpyc0J6Sk9yZm1Cb01GX3JmQzdTWkg0MF9xc0RFSDFxQm9nd3N2cV9HR1V3bDRCRGY4WXlrT09wR3RJVXVwYnJUVzJjX0hTR2VxdTdJZHVwczlFVjNBWm5zVjMtYVN3MTEzMjhJM0d2N2NGTUp3MVZLSTlOYlYxZV93ekc3cDIwWXFPVXc?oc=5",
-   "titre": "Fonction publique : moins de 2 % de grévistes dans l’État, 48 000 manifestants en France",
-   "date": "2026-12-01"
-  },
-  {
-   "n": 20,
-   "nom": "La Montagne",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaENDLWhjZ1I1VUo2cFhNcTZnaU41VVBiM1NBMmRuMGszRENBZ2pDZlBLZjduSnJKTG4weXlNN2JvOEoyVVhVVjR5ODhMRUdkM0l2bEJ0LVJ2TUoxVUYyX1ptQV9aMVQ5ZVBRdkRiQk5lV0dGVHB0VVFaSUxxalhyMXQwV0FjemRYYnY2OF9qQXM1a1Z6OGU3ak8teUhCaTJuMFZqRVN4X1dyVF9SLTFzeFFZaDlEczVZUzhRRU9IMmVJNmNpTFE?oc=5",
-   "titre": "Montluçon : seulement 57 personnes manifestent contre la vie chère",
-   "date": "2026-12-01"
-  },
-  {
-   "n": 21,
-   "nom": "La Croix",
-   "url": "https://www.la-croix.com/societe/presidentielle-2027-faut-il-abaisser-l-age-du-vote-a-16-ans-20261201",
-   "titre": "Présidentielle 2027 : faut-il abaisser l’âge du vote à 16 ans ?",
-   "date": "2026-12-01"
-  },
-  {
-   "n": 22,
-   "nom": "Ouest-France",
-   "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQbkY0ekNhSFJWd3Iyb1VxQk83dC1TWUdYeGM5aktQdmR4dHBaMHAwWmRtYVZVbEZFeFV3N0FRaXEzRklkcTVBRmFfbzBlaEZiRTJzTk1CVGR2eFg1b1V4eWJHWmo4Y1pvTjRkZmhPWnpJdWlYZDN1dy1FYTE5TGtjdEhsS3E3Y3d2RHZwUWhVblBObHM4QzRseC12NWZyVmhHWDFhRW0zOHd6RW9pV1VDckdwYnVGVEl4bGdfM2NsY2NrVTdMaWtXdjd5bDAxdGhZTEZHTFRhRm1tMzlVdXhvaTNMaG4zRW1ocDlEalFoaW5aeDFaMFdvVkJ1WEZXOWg1THlud0MxazZwOUlOTlFfM3NJSmlvbGpDdFZFX3dGRUdvbzNCd2pTbm81V0ItT1BuVXY3a3dlWWhzUVU?oc=5",
-   "titre": "EN IMAGES. Grève du 1er décembre : nouvelle journée de mobilisation organisée par les syndicats en France, avec une participation en baisse",
-   "date": "2026-12-01"
-  },
-  {
-   "n": 23,
-   "nom": "Stéphane Larue News",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNX1hYX1YwSjJEYmc2X2Z0NG9NQTlNN0hDZ2dieWlKRWQ2bWt2Q09nQkFNQjIwODBqUjJaY1VLZTRKVDRvTTRCYzRQY05nSlRPdEdNckNueVBMVmJnZUlvektPa2k1Q3FTNUItand4WEVtd0FZeEluQWFhRXliMkdvQXROUTVKUTR5WDlncUVCYXJvUXd6aWJWWVRxWWdYYkU?oc=5",
-   "titre": "Marseille : 1 800 manifestants selon la police, 15 000 selon les syndicats",
-   "date": "2026-12-01"
-  },
-  {
-   "n": 24,
-   "nom": "- INITIATIVE COMMUNISTE",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUzJtaEgzOEpsaG5CUC1FY1RNcEN5X2FIZEtNOU5GYUt4RDVDLWdwMHNsSENWZFJaYWUzMjdiYXk5Sm1HaFdHVF81QmEtaGljLTZCc21mWGdNcnlXZHhoZE40aFd3UmNtblE3bGRuVkhUUVYtLU1PSDd2dmZPYktUUUFucXFTaXM3QWZfSGVGR1ZfNGp2RDI1cFZTSGM1N3hmWklVaFlLU1R5eFpYRE9RMGEyVUxDZw?oc=5",
-   "titre": "1er décembre en grève et manifestation, tous ensemble le 19 décembre #1912",
-   "date": "2026-12-01"
-  },
-  {
-   "n": 25,
-   "nom": "AEF info",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQdnA4QmM2SkZBQ2VOYkRuMWVXRVI0SXMzWkZFNDZBMHBpOTZLQ3RJLVp3MVRDTFhwdnRpX29RT0pma0tpZy1uSVNfYmx0LUFXdGV6dkI5YTJ3U2hLM3VsQkFMVHdEdG03UkhhSFA4N2lnNTJlWi1Ja2M5Z0xpWlhycUVVZDNjR2RWQXdieTBGOWFtSjJUOGZ2cDdtbFZRR3NfUi0zamVDXzkzbUVyNFhIbWl6MTdmbVppdmM4WFJxeFVfZ3FnY0hxZGsxM01ndnNicXp2VU9wZ0o?oc=5",
-   "titre": "Mobilisation étudiante : une vingtaine d'universités perturbées le mardi 1er décembre 2026 (décompte AEF info)",
-   "date": "2026-12-01"
-  },
-  {
-   "n": 26,
-   "nom": "La Dépêche",
-   "url": "https://www.ladepeche.fr/2026/12/01/presidentielle-2027-droit-de-vote-a-16-ans-la-reponse-du-berger-lecornu-a-la-bergere-panot-13681244.php",
-   "titre": "Présidentielle 2027 : droit de vote à 16 ans, la réponse du berger Lecornu à la bergère Panot",
-   "date": "2026-12-01"
-  },
-  {
-   "n": 27,
-   "nom": "Ouest-France",
-   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNTERPMHhpa3Jrd1Q2U3pwSEtnaXBCSzNRMHVWdEs0SnQ0UlBmSDctM240bklXRVA1bnVDLTByVWc0TnIzaGRuSUVkcVdtWmMzbzFoSnY3NGNubWhSaDQ1elJYVVJrNDRoTzh4TW1vckhzZ2xXUzhXUGRaeGF4QVE5VDlLNFdLSW5wblFmWEdycHY0M1hXM3ZiMnZzZ3U3M2hSVXdKbFpYRnVYYWRQb0plY3IxMFBacjYwYkJXSlZFNml3NVFBMXVaUUFxV21aOEl0azBidUZqS0JmbEhLcm1JWVJGcW81QlBUSHItM01TeU1EMjJNbWQ2MXdVdFdnTnpFTVRkZC1BbE1pRl90NHJfS0xkWTZSZW5sVG5adG9R?oc=5",
-   "titre": "Grève du 1er décembre : près de trente manifestants présents à Vire pour dénoncer « le manque d’écoute du gouvernement »",
-   "date": "2026-12-01"
-  },
-  {
-   "n": 28,
-   "nom": "Le Figaro",
-   "url": "https://www.lefigaro.fr/elections/presidentielles/sondages/presidentielle-2027-lisnard-seul-candidat-de-la-droite-et-du-centre-donne-au-second-tour-face-a-le-pen-decouvrez-le-sondage-du-figaro-20261201",
-   "titre": "Présidentielle 2027 : Lisnard seul candidat de la droite et du centre donné au second tour face à Le Pen… Découvrez le sondage du Figaro",
-   "date": "2026-12-01"
-  },
-  {
-   "n": 29,
-   "nom": "La Dépêche",
-   "url": "https://www.ladepeche.fr/2026/12/01/presidentielle-2027-apres-le-diner-au-senat-entre-gerard-larcher-et-les-candidats-de-la-droite-et-du-centre-sebastien-chenu-demande-qui-a-paye-et-13681230.php",
-   "titre": "Présidentielle 2027 : après le dîner au Sénat entre Gérard Larcher et les candidats de la droite et du centre, Sébastien Chenu demande \"qui a payé\" et saisit la justice",
-   "date": "2026-12-01"
-  },
-  {
-   "n": 30,
-   "nom": "Courrier picard",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeWw1TW92Qmw1cWR1bV9uMG5SQkphazQ0eklQY2U4aFhUdmtRVUNCOVJUdFpULWFmWnBVTUd4WUpKaTd2eXo1RnlZVTlsTjhKajF3c1gycVlXOExNSTRleURsQndOMGZ2TF9iSjlaVUxZQ0dpNDFRaG1md1MweTFLLVlpOWhqa3JkUnpDcU9uWnVRZmxBOGtPQ19lRGUzSFloMm9rYkNzUUN5akM5VGlvWWNSWlk2YkJZMGtEUjJidEgzVkFMeHNCTzc2bzBnTnZj?oc=5",
-   "titre": "Beauvais : la manifestation contre la vie chère se transforme en rassemblement statique",
-   "date": "2026-12-01"
-  },
-  {
-   "n": 31,
-   "nom": "20 Minutes",
-   "url": "https://www.20minutes.fr/politique/4267055-20261201-presidentielle-2027-toujours-rassemblement-bloc-central-faute?at_medium=display&at_campaign=149",
-   "titre": "Présidentielle 2027 : Toujours pas de rassemblement dans le bloc central, à qui la faute ?",
-   "date": "2026-12-01"
-  },
-  {
-   "n": 32,
-   "nom": "KOHA.net",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPenN6OWtpM2pTSmZCTDJIRnNoYmphVGtvc05pZEw1Z2doeFpnd1lpMmNUajhDWGNiZzZvWW9WaGI2UFh0VGU3a2thOFFEVHFsS3J5RUk1WTNoMTgxUFhGd1JLeTl4bUgyRmFNUVF1dTNkMUJjaDA1dWRGWk5VLU5zWk1WNXY2MVhrRnB3bjhPdkNteTJ4T0lITGNnSmM5a2l0X0ZCc2xXNkEtVXdZdFhV?oc=5",
-   "titre": "Hita : 218 policiers blessés lors des manifestations en Albanie, certains grièvement.",
-   "date": "2026-12-01"
-  },
-  {
-   "n": 33,
-   "nom": "La Dépêche",
-   "url": "https://www.ladepeche.fr/2026/12/01/presidentielle-2027-david-lisnard-teddy-riner-jean-luc-melenchon-decouvrez-qui-sont-les-compagnes-et-compagnons-des-candidats-13680671.php",
-   "titre": "Présidentielle 2027 : David Lisnard, Teddy Riner, Jean-Luc Mélenchon... découvrez qui sont les compagnes et compagnons des candidats",
-   "date": "2026-12-01"
-  },
-  {
-   "n": 34,
-   "nom": "L'Humanité",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOV0RpajlaY05faUV2SEZjQm91S3pkVUprbEY1Mi1Ed1QyaXdfc1dJY2wwOEJwZEJwY2NPWWpzWFFvNVZWdHJpZjdRQWFHZkEzU0Zsc2M0WklBSWFmbWxUUjFwMThLdGViTGRzX0xndmRacnRqUUptQ1hTQkRCcXlSU0V1UFktSHNzMlhZRzlNTEI2RUlPdHZKU1piY2FOZmxHS0NjTGpoZUlMRVRSbFBKNWk4MXlJM0FjVGlCdEpRUkFiVGtBeW1LaFUwT1V5bEwwWWNRc2EzeFo5Qm8?oc=5",
-   "titre": "Manifestation du 1er décembre : à Paris, des lycéens et étudiants décidés à poursuivre le mouvement",
-   "date": "2026-12-01"
-  },
-  {
-   "n": 35,
-   "nom": "Actu.fr",
-   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQRzQzendVNW1qZGJlNVNKak9KS1dQOFozRFpXcGFoMXpzdF9QSHZVeFRzN1B6WFl2d0d3R2h1bXBRS3JEeGdWMElETGRzSm9jdzc3bE5IV2dFZHBWZFJBTU9JaWpwWWMyUGVNWU9fWnFRempjLXVwaTV1cGVvWVgwVEFrYXpsTS1hZzFWMkFSTjQ2MTYxOFRtTXpwT09wWXk0aEJUd3FxZ1RjU1VhdmUzT3dTSVBWdU5CeGVkeWNJR0d2RmV5NjI5bDI1ck54RVA1eFl6SXhNVXBUZDlFQm0tTl8wLW9KVmdsRUFGby1ZWU5jS1V2RUlaVmJ2Q2pFR0NQc3pPUGdMWHltdmdabHNmUmZpMGg?oc=5",
-   "titre": "« Nos enfants servent d’exemples pour éteindre les blocus » : à Marseille, des parents dénoncent des exclusions abusives",
-   "date": "2026-12-01"
-  },
-  {
-   "n": 36,
-   "nom": "La Croix",
-   "url": "https://www.la-croix.com/politique/presidentielle-2027-que-contient-l-accord-de-coalition-entre-les-ecologistes-et-les-insoumis-20261201",
-   "titre": "Présidentielle 2027 : que contient l’accord de coalition entre les écologistes et les insoumis ?",
-   "date": "2026-12-01"
-  },
-  {
-   "n": 37,
-   "nom": "La Dépêche",
-   "url": "https://www.ladepeche.fr/2026/12/01/ce-combat-il-est-aussi-pour-le-confort-de-nos-patients-les-agents-dentretien-de-lhopital-de-montauban-toujours-en-greve-apres-66-jours-de-lutte-13680653.php",
-   "titre": "\"Ce combat, il est aussi pour le confort de nos patients\" : les agents d'entretien de l'hôpital de Montauban toujours en grève, après 66 jours de lutte",
-   "date": "2026-12-01"
-  },
-  {
-   "n": 38,
-   "nom": "La Dépêche",
-   "url": "https://www.ladepeche.fr/2026/12/01/apres-un-mois-a-sillonner-le-pays-pour-faire-entendre-la-voix-des-francais-lariegeoise-kyria-gay-interpellee-devant-lassemblee-nationale-13681060.php",
-   "titre": "Après un mois à sillonner le pays pour faire entendre \"la voix des Français\", l'Ariégeoise Kyria Gay interpellée devant l'Assemblée nationale",
-   "date": "2026-12-01"
-  },
-  {
-   "n": 39,
-   "nom": "ladepeche.fr",
-   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPQkJjOGpwRTBYTnpCLUxjYzVjNUpjdFYwNkNSR2lNUXJuUzNBYk1rWmhfN3lvbmlORmFIYXhKTWlkSlVsc19wOHItM01zUlB4YzczUklLNE9wcFNoMGIyM2ljMlJ6aVFlMTg2TTBQdUhfODRVVmZOTmhPck9ETncybS16d3NRNjkxS3RCQUg2UFcwN2pueTFQaGV1YkswSDM5T3o3VFo4a3VwT0M0ZExSX2NyckZ4RmRYM1F6Q0NWMi1lYjN6a1NEVWItUlIyOTFZeXlkbkYySUtNNTZJdVR2c05EVWsxaHM4UDAtRGtsYTl3dHRfck9HWWJHUlh3OTZVYkpUM3NBNDJaZWtmWW1TQTJWLTVrbVhWUzh5R3U2aUlwYmc?oc=5",
-   "titre": "\"On est l’un des pays les plus riches du monde, on ne peut donc pas dire qu’il n’y a pas d’argent\" : une nouvelle manifestation contre la vie chère en Ariège",
-   "date": "2026-12-01"
-  },
-  {
-   "n": 40,
-   "nom": "Le Monde",
-   "url": "https://www.lemonde.fr/societe/live/2026/12/01/en-direct-manifestations-du-1-decembre-ca-sent-la-fin-du-mouvement-c-est-presque-morose_6816914_3224.html",
-   "titre": "Manifestations du 1ᵉʳ décembre : revivez la journée de mobilisation",
-   "date": "2026-12-01"
-  },
-  {
-   "n": 41,
    "nom": "Ouest-France",
    "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQN2kyVGNVMTExMmlYMjZGblpUTHpXczlzMktNTERKSGlYZTVPSk53eko5WHNDWGVRMWR4SlgxVW5WT0JuV0drSHM0R2dtelhpR2N0LU5XdElpTmhRTWd3MnN6U2g4QVJJOTZMMlJuZlJERFNIdFRweUFVMVB1QzdSMUNlS2tVQnVoVFQtSmZHb3VDWjY2emJPdWhjcENPMFBDT0NyYWFtQVMzajctSVRtYkpRSl9nX2ZFSUlNamdpaS1NTnZvc3VWci1lMDdYOWRXdVR2ZjVTUjdQMVZZY2ZrTXVVOHgwTmwtdmYxU3JGelBQUmprMmozUTJ2dGc2dE10dXZwUVBIdjh4TU9FUkIzNzJlbnRTMGNpYU53QmRIejdHeHJ6V1Q1OEdhWm1hb3g0bnJ3?oc=5",
    "titre": "« Un comportement irréprochable est le ciment de la confiance » : une mauvaise expérience avec la police favorise la mobilisation des jeunes",
    "date": "2026-12-01"
   },
   {
+   "n": 5,
+   "nom": "BFM",
+   "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxOX1A5cGI0VEQteGNpcG1tZy1aZm13SWlzRFNhVmRBV1h2THk2TWpfanRFX3N4bTNBUTRJaER1d0lCZm9CSXczc25QaGJBeWV4bTNZMXE1SWxYNzU3dTliUzBnX1NXU2xLbnJGMWExT2Qtc2VsTjhqczVkRVotdDZBVHBfWlB5N2k5RzZEMUNMUWw1Y2ZJSnRWb25lRWFRclZPQ3JOYS1lb2JlOGI0cFdMeTJoaW4zMUdfeHB3Q3NVTl9obHVfT0htUjZUcV9POTVhUG4wYnNYbFV4Q3EySEFXendoaGw2NUJHeUtpU0lTRWltZlJnZkplb0N2eUljdEZQUjZEb0pLa0QwWW5sNFJBa2padkEtUXNIdlBCLWY4RzJmRkRzRkROeHVoQ1lSYzhNNDRnU0Y3THFGN1I4bEZSQ3o5MGNDOGhpdVE?oc=5",
+   "titre": "“Où est l'inaction de l'État?”: interpellé par le RN sur les affrontements en marge d'un banquet du Canon français, Laurent Nuñez réfute tout laxisme du gouvernement",
+   "date": "2026-12-01"
+  },
+  {
+   "n": 6,
+   "nom": "ladepeche.fr",
+   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQY1RIZVlCNk0zT3MzYWpNQ1g2Ti1WaWFaUXdGRlg5R29icS1kaDlCXzVUMmJTUXp0Z3NTQjZxRm9jLU5uSzREcU1EVUNTSy1HeGw1V0VNSDVmcnAwaUg3V3JXNFYwRFRQdXh0THJnbGRBSDQ0dmlxZ19YTmZ6MkpNcUdJM2RFT2xQUWZQVVl2QUZBLXRWQmRYWFlWVUZEeGhyWi1SX1g0SE1sMHVFOTJhVll4Yjgwb3lTdm42QTk4R2VPTlZaWFBlVVdmTG5Hc2RWc1ZQeXphR00yNGR6V0tJcjFLcTlPQzVsVFBzOW9DaXBCYko5Yl9iVzB2aDJxVl92TUpMOGozNnpUWi02?oc=5",
+   "titre": "\"Il y a de la colère, il y a la vie chère...\" La manifestation contre la vie chère mobilise moins à Tarbes mais la colère est toujours là",
+   "date": "2026-12-01"
+  },
+  {
+   "n": 7,
+   "nom": "Le HuffPost",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNaU9XSzAwZVhhdWFHVXB1a2xrNDZFMGtYYXpXVUk5OS1uU0J4ZmoyWEM1aVhOWWx0U0RMcV9sYXlpejFMcXRzeVA0bmdxUnZXTG1DY0Eyb3JycDNXcE5wTGc5Sm5sWnFzMEpDdEZSVVl3eGtkRUtaOE9WMGkwcWdaRnJCZjlnTFRQQktTXzhZOGJhajE1ekctcmFYSkZvdnlKSXRhOU5LcE9JNk5sMFJLb3poVXRMbDU1MG5tRUxaSDRVLXZ1OXRTNm03UERxMXNNRWpHbmhfV0lXNDFjZFpXQk5CUV9nMWdvcUhhc0Q4VUJCdw?oc=5",
+   "titre": "Marguerite chante « caca sur Bardella » et soutient la mobilisation de la jeunesse en concert à Lille",
+   "date": "2026-12-01"
+  },
+  {
+   "n": 8,
+   "nom": "20 Minutes",
+   "url": "https://www.20minutes.fr/politique/4267048-20261201-presidentielle-2027-maire-annule-visite-teddy-riner-cause-position-ukraine?at_medium=display&at_campaign=149",
+   "titre": "Présidentielle 2027 : Un maire annule la visite de Teddy Riner à cause de sa position sur l’Ukraine",
+   "date": "2026-12-01"
+  },
+  {
+   "n": 9,
+   "nom": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQRmdteGhQZ3J1ZGpjQTRvUzkyYmwwMG8wME5wWDZTdGZpNVdQdXMtSGdyZ0pJVkhlMzkwcnFnUUJrRDZoTHgtdzAwWWd4LWFxSzFRcjh5YjZ5dlJxdW1sajlqUXd0bWdCU0lhaWtVOHNkY2hHWm9wcWpEV2V0MFhRdTVHN0c4ZWhDT2dnUVdCeEZaamc3TnBfNFdXZDB4TEJNZ3hPbTRfdzdCMmtvc3FETVdrWEc1SVp0UExfaE1iTEdUSGhrejk5VmhSZlhvanhqbmVlbGVWa3QzczhfN0tBcWo0ZUdjcDRnenhoR1ZtNWFaT0xDZl9GX2NMWmU5anhybGtLQk5ScTF1MDR2MndYQmRXUndpOHoyemYw?oc=5",
+   "titre": "À Rezé, des parents de lycéens tentent de renouer le dialogue entre des familles « pro » et « anti » blocus",
+   "date": "2026-12-01"
+  },
+  {
+   "n": 10,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/01/presidentielle-2027-emmanuel-macron-appelle-donald-trump-de-ne-pas-s-ingerer-dans-l-election_6816748_3210.html",
+   "titre": "Présidentielle 2027 : Emmanuel Macron appelle Donald Trump à ne pas « s’ingérer » dans l’élection",
+   "date": "2026-12-01"
+  },
+  {
+   "n": 11,
+   "nom": "El Moudjahid",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT2lkdWpKcnptZnNQeWVtUTBQcUZnWEhYZXppQkZsSXZQenVZOWlOOW1UV1cwS3ZGVnZkZ1R0dEhtTHBXNnJXZTc0Q1FuYlQxWV8taHg1NFFodXhEZFdyRXpBU3NET205LUM2elBnNXBfNXFkSmZBWFpFNU9GSlhUT1BKYndkY1di?oc=5",
+   "titre": "France : la colère sociale toujours vive",
+   "date": "2026-12-01"
+  },
+  {
+   "n": 12,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/sebastien-lecornu-souhaite-une-adoption-du-budget-2027-avant-noel-et-affirme-ne-pas-exclure-le-recours-au-49-3_8310135.html#xtor=RSS-3-[lestitres]",
+   "titre": "Sébastien Lecornu souhaite une adoption du budget 2027 \"avant Noël\" et affirme ne pas exclure le recours au 49.3",
+   "date": "2026-12-01"
+  },
+  {
+   "n": 13,
+   "nom": "En attendant Nadeau",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZ3hwWjVKZDhfSkVUX3QybjEtOUc4OTZkY1BoVXRYWW56R3pmM2JqWWhSS0pMZVJXVWpPY19RUFczYTg1QmdLcHlaUWdXV1VPdlM4RlRRSjVHLUR1cVVQWjdLZTVlcVpRZnJKZWVRb3hHTTFQUGQxY2lyODBfR1RmUkJ3?oc=5",
+   "titre": "Mouvement lycéen : La prise de parole aujourd’hui",
+   "date": "2026-12-01"
+  },
+  {
+   "n": 14,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/politique/presidentielle-2027-prisca-thevenot-reconnait-que-le-camp-du-centre-est-inaudible-1248911?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "Présidentielle 2027 : Prisca Thévenot reconnaît que le camp du centre est «inaudible»",
+   "date": "2026-12-01"
+  },
+  {
+   "n": 15,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/politique/elections/presidentielle-2027-lfi-plaide-pour-un-droit-de-vote-des-16-ans-sebastien-lecornu-remet-le-debat-a-plus-tard-20261201_7TIWE7YKZRGD5B6WOBMNLWBR44/",
+   "titre": "Présidentielle 2027 : LFI plaide pour un droit de vote dès 16 ans, Sébastien Lecornu remet le débat à plus tard",
+   "date": "2026-12-01"
+  },
+  {
+   "n": 16,
+   "nom": "www.lamarseillaise.fr",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPclZ2TlNxUTB3NlJrM0llVVBMenJDeThJcEFHWkJ6aEo4WV9TR0hnanN2QzctWTB0OFRYdHlDalZxUFBzR3RubUxvTmZlRmZrNUcyN0x3OTFPWWNpWlk5S1R0cWRodlU5MzZkMU1mMXJXamwxUE1XQXNTTXpnNlBQN0puTGpqMGlhYVEtWE55UWhlTnhNYTNYZG9odnY3ZEJFaTVpdElDQnFDQURSTGNaNTJhc1pZNXM5Q21V?oc=5",
+   "titre": "À Marseille, entre blocus et manifestations, les lycéens ne désarment pas",
+   "date": "2026-12-01"
+  },
+  {
+   "n": 17,
+   "nom": "Anadolu Ajansı",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQTY4a1FmdVdYdnpSZENmaHpzSGsta3NCRWVZOWVPZEhFc1g0c05EeVRyZ20zVkpvOWI1T2k2bjRja3AzRXRqbER4SDEzeWhFbF9FUjFjUmdqclQta3lGcUh3MmtkNXA1UHlKTHhQc29FNUd3d3hlMzV3WHBmZ09DQ3ZfdnNwMEtTOGFDMVQ3OGlBejdGQmVGUVc4aU5UVXJWRkwyZHR0bU5hdVkzc0xGTzZGNmRUM3M0eGJOWnRYOA?oc=5",
+   "titre": "France : entre 48 000 et 100 000 manifestants pour réclamer des hausses de salaires",
+   "date": "2026-12-01"
+  },
+  {
+   "n": 18,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/idees-et-debats/editorial/presidentielle-2027-entre-les-generations-la-discorde-melenchon-20261201_OSINQ7OVRVBGZINB7E45V6QYNU/",
+   "titre": "Présidentielle 2027 : entre les générations, la discorde Mélenchon",
+   "date": "2026-12-01"
+  },
+  {
+   "n": 19,
+   "nom": "Midi Libre",
+   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPbEVlY3pscEtDZnhXLXlTS0N2MmMyd1FSb3NOS0tyWU9xbG5vVW9HTktVeTNsSkNtSTJCenQ0Q3VhQnE1Q1JBbWxxUjB3YjZrQ2c1NFJjVFNld1BlV24xck8xMy1DeWlybnF6dlcyMkhRR2N6ckZqNlNRWHU3UXlJdGN2Y21BTzVhaUdHSklRX2xKRUFkQzdTTE55NzRHeDZDakhmR1h4a1RGdk14MmpxUzhyVWxVVThSWExmZWlMLWpsWlhyZlR5T0V3QWs3c21FM0MyTnlCSUg3ZkgtcFNuTmQ1eGhzcTlQTlVhTnJSNTB5NmJOYllZc0lHRU1wZFBjak9yR3JpblFkTVlYa0FTcUp1U2RzYTBZU3dN?oc=5",
+   "titre": "Manifestations du 1er décembre : faible nombre de grévistes, \"fatigue\" qui s'installe… Ce qu’il faut retenir de cette nouvelle journée de mobilisation",
+   "date": "2026-12-01"
+  },
+  {
+   "n": 20,
+   "nom": "Mediapart",
+   "url": "https://www.mediapart.fr/journal/france/011226/les-candidats-de-gauche-beneficient-de-la-mobilisation-en-faveur-des-services-publics",
+   "titre": "«Les candidats de gauche bénéficient de la mobilisation en faveur des services publics»",
+   "date": "2026-12-01"
+  },
+  {
+   "n": 21,
+   "nom": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPYkk0ejc0MHNaekVST3p4WTUyZC0xM3pFNmJHWUJ0VzVMOWlXZnB4UVdJQndGWUJBNFJPbEtHRURrZEFrU0F0dlRfTnNWRlJvR1liLXZrZHRtVk9iaHVPeTgya3RRNktuNm94Vkh6NzdzQlBhc2F2VHJkdVdxX2hQeHNhMVZCUXhZdjl2MmJLWVlxRUhDUGNqZGtzYjE4bkduYVFFUzBybS01NmFXQ0F2VGl3V0ZSSEp5Q1d5MjgtYWNhUENONWxMRjJNR3NXS2IteUVWaDR3WkJJTGZKamxlNEt0Tm9Ebkpkc1NBTXNpT2R4SnB2a1Q0ZFZkTEpCT3l3Vm9DNmtoNURPNTV0amh4anppZjVTai1QMUQtMnJndVVDU3dDRUVv?oc=5",
+   "titre": "Grève du 1er décembre : à Châteaubriant, une quarantaine de manifestants mobilisés pour de « vraies augmentations de salaires »",
+   "date": "2026-12-01"
+  },
+  {
+   "n": 22,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/politique/presidentielle-2027-une-campagne-marquee-par-une-fracture-generationnelle-renforcee-20261201_QF5TKWR2KBD77IIWHQHHTSUJEY/",
+   "titre": "Présidentielle 2027 : une campagne marquée par une fracture générationnelle renforcée",
+   "date": "2026-12-01"
+  },
+  {
+   "n": 23,
+   "nom": "Stéphane Larue News",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUzFpbTBtcDE0M0hGM2pGb21ueEpiekRTb0dyZ0I0MzNuX2QxWlBhUTJOMi13NVFYeFAwYld3SkJ0Y05uVmwyLTc5aTNyUmQ5d1BXb0hJWjljajVFRXkxNFE2Y2lKclFMTU5URUNPOFRZSlpCSEhMSG10RzBqNUI4UTRxRC1SbmJuamZfbFktNVJPQXNTQ3pDd3hGVzNYLTRyTFVwQ3puaw?oc=5",
+   "titre": "Grève des fonctionnaires : l’Intérieur compte 48 000 manifestants, la CGT 100 000",
+   "date": "2026-12-01"
+  },
+  {
+   "n": 24,
+   "nom": "stephanelarue.com",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNblVIMlJBakZGb2Y2akcxQ0l6U2RKTDFySW1uMGV3V2FVZGpyc0J6Sk9yZm1Cb01GX3JmQzdTWkg0MF9xc0RFSDFxQm9nd3N2cV9HR1V3bDRCRGY4WXlrT09wR3RJVXVwYnJUVzJjX0hTR2VxdTdJZHVwczlFVjNBWm5zVjMtYVN3MTEzMjhJM0d2N2NGTUp3MVZLSTlOYlYxZV93ekc3cDIwWXFPVXc?oc=5",
+   "titre": "Fonction publique : moins de 2 % de grévistes dans l’État, 48 000 manifestants en France",
+   "date": "2026-12-01"
+  },
+  {
+   "n": 25,
+   "nom": "stephanelarue.com",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNkJjVXA2Tjk2WjROTWFaNE9SN2xwQkVwVkZJakVEUUNvYzJKTGQzdnEzVW1CSTJ2SWNIV2hZazJWZWRoemk3bXZ1YXJHQWdzRVd6R1FDYWVOTU1CV2U0a1JFUHVpdl9Nd2JIby1LZjZhTWdPdlF5R192c2FZdHRlaDM5WlFaR3hBeVpyYkVtd25KWF8tMFpfSEpMUzhCSVZ0cC1HTQ?oc=5",
+   "titre": "Seuls 1,96 % des agents de l’État ont fait grève, 48 000 personnes ont manifesté",
+   "date": "2026-12-01"
+  },
+  {
+   "n": 26,
+   "nom": "La Montagne",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaENDLWhjZ1I1VUo2cFhNcTZnaU41VVBiM1NBMmRuMGszRENBZ2pDZlBLZjduSnJKTG4weXlNN2JvOEoyVVhVVjR5ODhMRUdkM0l2bEJ0LVJ2TUoxVUYyX1ptQV9aMVQ5ZVBRdkRiQk5lV0dGVHB0VVFaSUxxalhyMXQwV0FjemRYYnY2OF9qQXM1a1Z6OGU3ak8teUhCaTJuMFZqRVN4X1dyVF9SLTFzeFFZaDlEczVZUzhRRU9IMmVJNmNpTFE?oc=5",
+   "titre": "Montluçon : seulement 57 personnes manifestent contre la vie chère",
+   "date": "2026-12-01"
+  },
+  {
+   "n": 27,
+   "nom": "La Croix",
+   "url": "https://www.la-croix.com/societe/presidentielle-2027-faut-il-abaisser-l-age-du-vote-a-16-ans-20261201",
+   "titre": "Présidentielle 2027 : faut-il abaisser l’âge du vote à 16 ans ?",
+   "date": "2026-12-01"
+  },
+  {
+   "n": 28,
+   "nom": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQbkY0ekNhSFJWd3Iyb1VxQk83dC1TWUdYeGM5aktQdmR4dHBaMHAwWmRtYVZVbEZFeFV3N0FRaXEzRklkcTVBRmFfbzBlaEZiRTJzTk1CVGR2eFg1b1V4eWJHWmo4Y1pvTjRkZmhPWnpJdWlYZDN1dy1FYTE5TGtjdEhsS3E3Y3d2RHZwUWhVblBObHM4QzRseC12NWZyVmhHWDFhRW0zOHd6RW9pV1VDckdwYnVGVEl4bGdfM2NsY2NrVTdMaWtXdjd5bDAxdGhZTEZHTFRhRm1tMzlVdXhvaTNMaG4zRW1ocDlEalFoaW5aeDFaMFdvVkJ1WEZXOWg1THlud0MxazZwOUlOTlFfM3NJSmlvbGpDdFZFX3dGRUdvbzNCd2pTbm81V0ItT1BuVXY3a3dlWWhzUVU?oc=5",
+   "titre": "EN IMAGES. Grève du 1er décembre : nouvelle journée de mobilisation organisée par les syndicats en France, avec une participation en baisse",
+   "date": "2026-12-01"
+  },
+  {
+   "n": 29,
+   "nom": "Stéphane Larue News",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNX1hYX1YwSjJEYmc2X2Z0NG9NQTlNN0hDZ2dieWlKRWQ2bWt2Q09nQkFNQjIwODBqUjJaY1VLZTRKVDRvTTRCYzRQY05nSlRPdEdNckNueVBMVmJnZUlvektPa2k1Q3FTNUItand4WEVtd0FZeEluQWFhRXliMkdvQXROUTVKUTR5WDlncUVCYXJvUXd6aWJWWVRxWWdYYkU?oc=5",
+   "titre": "Marseille : 1 800 manifestants selon la police, 15 000 selon les syndicats",
+   "date": "2026-12-01"
+  },
+  {
+   "n": 30,
+   "nom": "TG+",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQVd2RXVmX3ZRb1RWdE9uXzQxMUhRd3laVl90M015ellTQ21IeVdqYnM3RkF3YktLdnJiXzNFWDZoM3BCTmY5a21BWmp1ZlpEdVU3NlJkMzFXdTNUT2Z4UnBiQTVhRGs5UVF3UGx0QVV1UUNVOXRxUTJhV2tYZkdmY2pjNA?oc=5",
+   "titre": "Mouvement lycéen : le bilan de la journée à Grenoble",
+   "date": "2026-12-01"
+  },
+  {
+   "n": 31,
+   "nom": "- INITIATIVE COMMUNISTE",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUzJtaEgzOEpsaG5CUC1FY1RNcEN5X2FIZEtNOU5GYUt4RDVDLWdwMHNsSENWZFJaYWUzMjdiYXk5Sm1HaFdHVF81QmEtaGljLTZCc21mWGdNcnlXZHhoZE40aFd3UmNtblE3bGRuVkhUUVYtLU1PSDd2dmZPYktUUUFucXFTaXM3QWZfSGVGR1ZfNGp2RDI1cFZTSGM1N3hmWklVaFlLU1R5eFpYRE9RMGEyVUxDZw?oc=5",
+   "titre": "1er décembre en grève et manifestation, tous ensemble le 19 décembre #1912",
+   "date": "2026-12-01"
+  },
+  {
+   "n": 32,
+   "nom": "AEF info",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQdnA4QmM2SkZBQ2VOYkRuMWVXRVI0SXMzWkZFNDZBMHBpOTZLQ3RJLVp3MVRDTFhwdnRpX29RT0pma0tpZy1uSVNfYmx0LUFXdGV6dkI5YTJ3U2hLM3VsQkFMVHdEdG03UkhhSFA4N2lnNTJlWi1Ja2M5Z0xpWlhycUVVZDNjR2RWQXdieTBGOWFtSjJUOGZ2cDdtbFZRR3NfUi0zamVDXzkzbUVyNFhIbWl6MTdmbVppdmM4WFJxeFVfZ3FnY0hxZGsxM01ndnNicXp2VU9wZ0o?oc=5",
+   "titre": "Mobilisation étudiante : une vingtaine d'universités perturbées le mardi 1er décembre 2026 (décompte AEF info)",
+   "date": "2026-12-01"
+  },
+  {
+   "n": 33,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/01/presidentielle-2027-droit-de-vote-a-16-ans-la-reponse-du-berger-lecornu-a-la-bergere-panot-13681244.php",
+   "titre": "Présidentielle 2027 : droit de vote à 16 ans, la réponse du berger Lecornu à la bergère Panot",
+   "date": "2026-12-01"
+  },
+  {
+   "n": 34,
+   "nom": "Les Echos",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUzhPeVQwUlRGdUo2cW50NGlneWhiSnhSQ2UzaVBUWGVvamw1RENETjVNa2NMLXdXd2lpRmpLbGpDRl8zSGpnMndEOVc3MDVjbXdScDd2ZklHNmdzQUtWNFUxMEViNGxEZDd2b3JjVllVT1dPTm9GX2ZaRm5waW54SExOZ3lIbmZHNm1PTnNTcElKRlRfZTVIcEgzdzRnMXBvMnNJeWxUaE9mZnUwY1VObUNHa2I2STEtVDU2MEp3?oc=5",
+   "titre": "Pouvoir d'achat : la mobilisation dans la rue marque nettement le pas, les syndicats échouent à faire pression sur le patronat",
+   "date": "2026-12-01"
+  },
+  {
+   "n": 35,
+   "nom": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNTERPMHhpa3Jrd1Q2U3pwSEtnaXBCSzNRMHVWdEs0SnQ0UlBmSDctM240bklXRVA1bnVDLTByVWc0TnIzaGRuSUVkcVdtWmMzbzFoSnY3NGNubWhSaDQ1elJYVVJrNDRoTzh4TW1vckhzZ2xXUzhXUGRaeGF4QVE5VDlLNFdLSW5wblFmWEdycHY0M1hXM3ZiMnZzZ3U3M2hSVXdKbFpYRnVYYWRQb0plY3IxMFBacjYwYkJXSlZFNml3NVFBMXVaUUFxV21aOEl0azBidUZqS0JmbEhLcm1JWVJGcW81QlBUSHItM01TeU1EMjJNbWQ2MXdVdFdnTnpFTVRkZC1BbE1pRl90NHJfS0xkWTZSZW5sVG5adG9R?oc=5",
+   "titre": "Grève du 1er décembre : près de trente manifestants présents à Vire pour dénoncer « le manque d’écoute du gouvernement »",
+   "date": "2026-12-01"
+  },
+  {
+   "n": 36,
+   "nom": "Le Figaro",
+   "url": "https://www.lefigaro.fr/elections/presidentielles/sondages/presidentielle-2027-lisnard-seul-candidat-de-la-droite-et-du-centre-donne-au-second-tour-face-a-le-pen-decouvrez-le-sondage-du-figaro-20261201",
+   "titre": "Présidentielle 2027 : Lisnard seul candidat de la droite et du centre donné au second tour face à Le Pen… Découvrez le sondage du Figaro",
+   "date": "2026-12-01"
+  },
+  {
+   "n": 37,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/01/presidentielle-2027-apres-le-diner-au-senat-entre-gerard-larcher-et-les-candidats-de-la-droite-et-du-centre-sebastien-chenu-demande-qui-a-paye-et-13681230.php",
+   "titre": "Présidentielle 2027 : après le dîner au Sénat entre Gérard Larcher et les candidats de la droite et du centre, Sébastien Chenu demande \"qui a payé\" et saisit la justice",
+   "date": "2026-12-01"
+  },
+  {
+   "n": 38,
+   "nom": "AEF info",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUk1YOVRtOU9kSHVGVHBPTW16MXo3NWNxM01NTlJKMVFIa09XOGlEWmFtQ0VPemNpalNCcjl4TUY4X2h4Q09EeFZob1I3cUU2cThiN1ZNVXZSQTE0dDFJdWZvdm9TR1F5RnlhSDcyUWFfbk9xN1F3WkdaV1NHbEE3ZkxDUGo1T0RqM1FlWTE3ZTdNSDJjTXNHX1dmeng0VU5XR25xV3NqXzBiQ044OTYxWXZjRThkUkxNSm9Ga2pSVHZtbGxJTlI4UU5nUzBDNDRJMm1WUEYxRFk?oc=5",
+   "titre": "Des mobilisations en repli, mais des syndicats toujours déterminés sur le pouvoir d'achat et les salaires",
+   "date": "2026-12-01"
+  },
+  {
+   "n": 39,
+   "nom": "Courrier picard",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeWw1TW92Qmw1cWR1bV9uMG5SQkphazQ0eklQY2U4aFhUdmtRVUNCOVJUdFpULWFmWnBVTUd4WUpKaTd2eXo1RnlZVTlsTjhKajF3c1gycVlXOExNSTRleURsQndOMGZ2TF9iSjlaVUxZQ0dpNDFRaG1md1MweTFLLVlpOWhqa3JkUnpDcU9uWnVRZmxBOGtPQ19lRGUzSFloMm9rYkNzUUN5akM5VGlvWWNSWlk2YkJZMGtEUjJidEgzVkFMeHNCTzc2bzBnTnZj?oc=5",
+   "titre": "Beauvais : la manifestation contre la vie chère se transforme en rassemblement statique",
+   "date": "2026-12-01"
+  },
+  {
+   "n": 40,
+   "nom": "20 Minutes",
+   "url": "https://www.20minutes.fr/politique/4267055-20261201-presidentielle-2027-toujours-rassemblement-bloc-central-faute?at_medium=display&at_campaign=149",
+   "titre": "Présidentielle 2027 : Toujours pas de rassemblement dans le bloc central, à qui la faute ?",
+   "date": "2026-12-01"
+  },
+  {
+   "n": 41,
+   "nom": "KOHA.net",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPenN6OWtpM2pTSmZCTDJIRnNoYmphVGtvc05pZEw1Z2doeFpnd1lpMmNUajhDWGNiZzZvWW9WaGI2UFh0VGU3a2thOFFEVHFsS3J5RUk1WTNoMTgxUFhGd1JLeTl4bUgyRmFNUVF1dTNkMUJjaDA1dWRGWk5VLU5zWk1WNXY2MVhrRnB3bjhPdkNteTJ4T0lITGNnSmM5a2l0X0ZCc2xXNkEtVXdZdFhV?oc=5",
+   "titre": "Hita : 218 policiers blessés lors des manifestations en Albanie, certains grièvement.",
+   "date": "2026-12-01"
+  },
+  {
    "n": 42,
-   "nom": "Actu.fr",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWVl4d2oyVF9MMGwtVXlHVDFueUl2RzBfdDVGUS0yOGZ1eWl5Q29jQXFHRUxOSF9fbEhZMjhkZS1xeTdSZHNtNXZyamJJeEtZaGg4Z2R5cFo3SFZrRW1fZDdkdWJFUDJyOXBpaTB2V2NRSTJsU2xLVHNPalZqMWhZVGx0YzMwRHQ2ZzlYWk16T1hib2JkWXdIVm5WSElOU3lUYk1kem54NzVVU0NyeUtyUzhxbzRSaS03QzlZRDl6LVRHamgzbWRiM2VjdUJtaUNMTWVLM1pkQXFRSDZXY3ZR?oc=5",
-   "titre": "Grève du 1er décembre à Rennes : une manifestation calme, environ 1 100 personnes dans le cortège",
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/01/presidentielle-2027-david-lisnard-teddy-riner-jean-luc-melenchon-decouvrez-qui-sont-les-compagnes-et-compagnons-des-candidats-13680671.php",
+   "titre": "Présidentielle 2027 : David Lisnard, Teddy Riner, Jean-Luc Mélenchon... découvrez qui sont les compagnes et compagnons des candidats",
    "date": "2026-12-01"
   },
   {
    "n": 43,
-   "nom": "Nice-Matin",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPSDg0Q3BUR1B2S1VQWFYxWUZYR05saDYtbU9DeS1FTnVfeVc5b2k4S1RILVBaUmxQN1AtZVltWFNxLUU2V0hWRU1iTGVJZUI4THNnWTFITVMzYS1sbGZlLUlJNHI2N3BJRXVNYmhJdnFmRWlWUDZISklQT2lBbUd3ckpIM1lSVlNnMVoteG43SjFkNWUza01YcTlzZ1JoUWFkX3VjTXhWWWk2LTFZSDEtN2MxaXp2bHhCTUdueW1XN09YV0s0UDB3VEwwOHZfLWxzdWkxNmZKbU9QN19jaGFNMUpvRlljbEhyM05oU1ZGSDRvQ19vUkZYWWpKRVh1ZEgw?oc=5",
-   "titre": "Mobilisation lycéenne : deux mineurs interpellés au lycée Curie de Menton après avoir pris pour cible leur chef d’établissement",
+   "nom": "L'Humanité",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOV0RpajlaY05faUV2SEZjQm91S3pkVUprbEY1Mi1Ed1QyaXdfc1dJY2wwOEJwZEJwY2NPWWpzWFFvNVZWdHJpZjdRQWFHZkEzU0Zsc2M0WklBSWFmbWxUUjFwMThLdGViTGRzX0xndmRacnRqUUptQ1hTQkRCcXlSU0V1UFktSHNzMlhZRzlNTEI2RUlPdHZKU1piY2FOZmxHS0NjTGpoZUlMRVRSbFBKNWk4MXlJM0FjVGlCdEpRUkFiVGtBeW1LaFUwT1V5bEwwWWNRc2EzeFo5Qm8?oc=5",
+   "titre": "Manifestation du 1er décembre : à Paris, des lycéens et étudiants décidés à poursuivre le mouvement",
    "date": "2026-12-01"
   },
   {
    "n": 44,
-   "nom": "Paris Normandie",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbS1TWVlaQXV2TGJtcFBocDNvS29uMXpuOV9kS3E3bHVhVG5aYk50dmVMV05VNUtZTnl5MHRkTFctc0tyX3p4MWg0YUN3cDNLdzM0TWhQX0EtU1FYRW5qVDZkb1A0LVJKY2Zpd2l6NXpqRlBPZ3llNzBsXzR5cnVlNXdTV3h3QzkzRnRwRDZWNUdrSDF3NGlnTjJ0TkZpdFkyWlRPcWI0Unhsc0doVlVzWWg5cTkzSng3NlY1SzU0MVJtNWNGLWgxWg?oc=5",
-   "titre": "Manifestation contre la vie chère : en Normandie, la mobilisation faiblit",
+   "nom": "Actu.fr",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQRzQzendVNW1qZGJlNVNKak9KS1dQOFozRFpXcGFoMXpzdF9QSHZVeFRzN1B6WFl2d0d3R2h1bXBRS3JEeGdWMElETGRzSm9jdzc3bE5IV2dFZHBWZFJBTU9JaWpwWWMyUGVNWU9fWnFRempjLXVwaTV1cGVvWVgwVEFrYXpsTS1hZzFWMkFSTjQ2MTYxOFRtTXpwT09wWXk0aEJUd3FxZ1RjU1VhdmUzT3dTSVBWdU5CeGVkeWNJR0d2RmV5NjI5bDI1ck54RVA1eFl6SXhNVXBUZDlFQm0tTl8wLW9KVmdsRUFGby1ZWU5jS1V2RUlaVmJ2Q2pFR0NQc3pPUGdMWHltdmdabHNmUmZpMGg?oc=5",
+   "titre": "« Nos enfants servent d’exemples pour éteindre les blocus » : à Marseille, des parents dénoncent des exclusions abusives",
    "date": "2026-12-01"
   },
   {
    "n": 45,
-   "nom": "Ouest-France",
-   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNZEpEMmpuSG1CQnZMV24yTlRDQUU1bk9JdDR1MlZmY0hQUGE4Y3k3dGxJcFh5QUFGZVdYN1BHS0o1LWR0MEhoTjR5ZlQyWlhqRGhOMmROLUJIRUxqb3BfQUhjTW8tQXZCVHpDR1VVSVJWZEhYYmY4WUY0MEk5MmZ5V3lKbURDSnZxN1B0N3VJZWR5MVRTWmZ6S2tMRXlKaEdRdGMwY1psR2xXOXp6RG9jWjhrMUQ1d3JkVTBsMlByeUswSG5KWGJ2R09NSVRlaC1yTVhwdmdpTVF5LVRISUU0Y2RWOWlobDRkengxdzVhZWdJdXdmM0ZqeFg1cFNPLTdTc1NlMV9ISQ?oc=5",
-   "titre": "Grève du 1er décembre : à Quimper, 220 manifestants ont défilé dans les rues du centre-ville",
+   "nom": "La Croix",
+   "url": "https://www.la-croix.com/politique/presidentielle-2027-que-contient-l-accord-de-coalition-entre-les-ecologistes-et-les-insoumis-20261201",
+   "titre": "Présidentielle 2027 : que contient l’accord de coalition entre les écologistes et les insoumis ?",
    "date": "2026-12-01"
   },
   {
@@ -425,7 +431,14 @@
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbDg1SXdZVWRsTHF5SFFONjNGS0ZVMkRaYm5Qc21zeXFZWHlkU3JuSG1oNTk0VDZIUkx6RmZXNlRYRlFXMHBxZ1NVTVg5S3JQYzlQU19MemZFd08wcmpQNU8wcWg1UGNwbXozMV84WkJwMTFaMWtyTzM1VjJucEpwUnpiR2RWOUgzUTloNzJXWTB5b1lIamVlQmgwWDhDeDRiazJyWWhTVGhDTHQwbW5sTndzYW5jYk1y?oc=5",
    "titre": "Mobilisation du 1er décembre : 48.000 personnes ont manifesté en France, dont 6.000 à Paris, selon l'Intérieur",
    "date": "2026-12-01"
+  },
+  {
+   "n": 49,
+   "nom": "InfoNormandie",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUGI4VEhpV1VuTHhwdjlncDc1Nkk1aU9ySXhZVFp1WXpTWEQxRFpUS0VoQkNiOXZac2NmREJmaU94YXh3YkRFZTFfeXpRRW9sQjhGMVRqZGo3WnR2blhlTzhXaW9MRDV4TzU5UnhNRzNENWswMGlwN0dLUDhudDJoTXRmZTBOaGN0WWFZUzJ0aGs0ZmJ2R3NEUko1R1BNdHFJOEtZenRra3E4NzhLWjhFdl9fc095R0hPUGp4VE13UmRjc2M?oc=5",
+   "titre": "Manifestations en Seine-Maritime : 1 350 participants et deux interpellations à Rouen",
+   "date": "2026-12-01"
   }
  ],
- "genere": "2026-12-03T13:47:11.394611+00:00"
+ "genere": "2026-12-04T08:31:45.785892+00:00"
 }

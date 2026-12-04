@@ -5,20 +5,20 @@
  "points": [],
  "recit": [
   {
-   "texte": "Selon Actu.fr, \"Un bras cassé, une épaule luxée\"… des parents d'élèves dénoncent des violences policières devant deux lycées à Paris. Selon Revolution Permanente, « Nous refusons que les écoles deviennent des prisons » : des enseignants dénoncent la répression des lycéens. Selon Le Monde.fr, Mobilisations lycéennes : parents d’élèves et professeurs dénoncent des violences policières devant les lycées Hélène-Boucher et Honoré-de-Balzac, à Paris. Selon BFMTV, Colère des lycéens: Amine Kessaci dénonce une \"répression organisée\" de la jeunesse qui \"se fait taper quand elle s'exprime\".",
+   "texte": "Selon Boursorama, Lois casseurs-payeurs et légitime défense : la France épinglée (repris par 3 médias). Selon Actu.fr, \"Un bras cassé, une épaule luxée\"… des parents d'élèves dénoncent des violences policières devant deux lycées à Paris. Selon Revolution Permanente, « Nous refusons que les écoles deviennent des prisons » : des enseignants dénoncent la répression des lycéens. Selon Le Monde.fr, Mobilisations lycéennes : parents d’élèves et professeurs dénoncent des violences policières devant les lycées Hélène-Boucher et Honoré-de-Balzac, à Paris.",
    "sources": [
-    8,
-    19,
+    1,
+    12,
     24,
-    36
+    29
    ],
    "theme": "Répression"
   },
   {
-   "texte": "Selon franceinfo, Les organisations patronales demandent \"une trêve des manifestations\" jusqu'à la fin des fêtes de fin d'année pour \"laisser travailler\" les artisans, commerçants et restaurateurs. Selon Ouest-France, Des lycéens Nantais prennent la parole et organisent une agora pour échanger autour de leur mobilisation, samedi 5 décembre. Selon Libération, Droit de vote à 16 ans : révision de la Constitution, majorité pénale… Les questions que pose cette proposition. Selon Le Parisien, « J’ai senti tout de suite que c’était cassé » : tensions avec la police et élèves blessés lors du blocus du lycée Hélène-Boucher à Paris.",
+   "texte": "Selon Ouest-France, Des lycéens Nantais prennent la parole et organisent une agora pour échanger autour de leur mobilisation, samedi 5 décembre. Selon Revolution Permanente, Le Mans : un gilet jaune relaxé 7 ans après pour une manifestation devant la maison de Marlène Schiappa. Selon franceinfo, Les organisations patronales demandent \"une trêve des manifestations\" jusqu'à la fin des fêtes de fin d'année pour \"laisser travailler\" les artisans, commerçants et restaurateurs. Selon Libération, Droit de vote à 16 ans : révision de la Constitution, majorité pénale… Les questions que pose cette proposition.",
    "sources": [
     2,
-    6,
+    3,
     7,
     11
    ],
@@ -27,38 +27,39 @@
   {
    "texte": "Selon 20 Minutes, Bordeaux : « Il a bafoué l’intimité de ma fille »… Désarroi et colère des familles au procès du prof d’une école privée. Selon BFMTV, LES ÉCLAIREURS - Noël: les arbitrages des Français dans leur budget pour offrir des cadeaux aux enfants. Selon franceinfo, \"Le gouvernement prendra des mesures concrètes\" : le rapport du député Michel Castellani sur la vie chère en Corse étudié par le ministre de l'Economie.",
    "sources": [
-    9,
-    35,
-    37
+    13,
+    41,
+    43
    ],
    "theme": "Colère sociale"
   },
   {
    "texte": "Selon franceinfo, Budget 2027 : Sébastien Lecornu n'exclut pas le recours au 49.3 ou aux ordonnances. Selon Europe 1, Sébastien Lecornu envisage un remaniement du gouvernement début janvier. Selon La Dépêche, Sébastien Lecornu souhaite remanier son gouvernement s'il échappe à la censure des oppositions après l'examen du budget. Selon franceinfo, Le Conseil des ministres ouvre la porte à une possible utilisation de l'article 49.3 de la Constitution pour faire adopter le budget 2027.",
    "sources": [
-    1,
     4,
-    21,
-    26
+    9,
+    26,
+    32
    ],
    "theme": "Argent et crise"
   },
   {
-   "texte": "Selon Le Monde, Présidentielle 2027 : Gabriel Attal tente de maintenir tant bien que mal sa campagne à flot. Selon 20 Minutes, Lecornu envisage de remanier le gouvernement début janvier, afin de libérer certains ministres. Selon Europe 1, Présidentielle 2027 : Emmanuel Macron affiche une confiance intacte dans un entretien au «Time». Selon La Dépêche, Présidentielle 2027 : \"Je ne viendrai plus jamais te voir\", Mathilde Panot (LFI) conseille aux jeunes de menacer leur famille si elle vote mal.",
+   "texte": "Selon Europe 1, Présidentielle 2027 : Édouard Philippe mise-t-il sur l'hypothèse d'une non-participation du RN ?. Selon Le Monde, Présidentielle 2027 : Gabriel Attal tente de maintenir tant bien que mal sa campagne à flot. Selon 20 Minutes, Lecornu envisage de remanier le gouvernement début janvier, afin de libérer certains ministres. Selon Europe 1, Présidentielle 2027 : Emmanuel Macron affiche une confiance intacte dans un entretien au «Time».",
    "sources": [
-    3,
-    5,
-    13,
-    17
+    6,
+    8,
+    10,
+    18
    ],
    "theme": "Politique"
   },
   {
-   "texte": "Selon 20 Minutes, Le taux d’emprunt de la France recule nettement, c’est dû à Lisnard. Selon TF1 Info, Le taux d'emprunt de la France au plus bas depuis septembre... en lien avec la présidentielle 2027. Selon Le Figaro, Dette : le taux d’emprunt français au plus bas depuis septembre avec la montée de David Lisnard dans les sondages.",
+   "texte": "Selon franceinfo, Sur le marché immobilier, les taux d'emprunt atteignent 4% et le nombre de ventes chute. Selon 20 Minutes, Le taux d’emprunt de la France recule nettement, c’est dû à Lisnard. Selon TF1 Info, Le taux d'emprunt de la France au plus bas depuis septembre... en lien avec la présidentielle 2027. Selon Le Figaro, Dette : le taux d’emprunt français au plus bas depuis septembre avec la montée de David Lisnard dans les sondages.",
    "sources": [
-    10,
-    14,
-    16
+    5,
+    15,
+    19,
+    21
    ],
    "theme": "Marchés"
   }
@@ -72,323 +73,323 @@
  "jour_long": "mercredi 2 décembre",
  "acte": "",
  "auteur": "automatique",
- "essais_ia": 1,
+ "essais_ia": 2,
  "sources": [
   {
    "n": 1,
-   "nom": "franceinfo",
-   "url": "https://www.franceinfo.fr/economie/budget/budget-2027-sebastien-lecornu-n-exclut-pas-le-recours-au-49-3-ou-aux-ordonnances_8310834.html#xtor=RSS-3-%5Bpolitique%5D",
-   "titre": "Budget 2027 : Sébastien Lecornu n'exclut pas le recours au 49.3 ou aux ordonnances",
+   "nom": "Boursorama",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQa1RWd05ZSTAyTC1PQ1EzVExKd3hIcDM2bXF4NGFpTC1WLXJqa2RzTEZyWGNCX05hMzFYdzdfUG9xc0JOd2U3UnVDaW85dDFJejA3M2NkazEtWjM1M292czFRMGZ3eldKTHVYUXRaUUNwajIyeHR6bFNiTFpJejRGSllEYm14QlFSN2E5Rlpjb0QtLVlmZXE3OFZBUGpoRVh5OF9KUlZkU055WnNrSGQ5WFQ0andrNFZyaTlPbzVRai1KQTFHYU5uV1BQY3lxU3UxdU5aQjZIRUtaemFIeFhpQlZQT2FpVWNHR0xEcdIB7AFBVV95cUxQa1RWd05ZSTAyTC1PQ1EzVExKd3hIcDM2bXF4NGFpTC1WLXJqa2RzTEZyWGNCX05hMzFYdzdfUG9xc0JOd2U3UnVDaW85dDFJejA3M2NkazEtWjM1M292czFRMGZ3eldKTHVYUXRaUUNwajIyeHR6bFNiTFpJejRGSllEYm14QlFSN2E5Rlpjb0QtLVlmZXE3OFZBUGpoRVh5OF9KUlZkU055WnNrSGQ5WFQ0andrNFZyaTlPbzVRai1KQTFHYU5uV1BQY3lxU3UxdU5aQjZIRUtaemFIeFhpQlZQT2FpVWNHR0xEcQ?oc=5",
+   "titre": "Lois casseurs-payeurs et légitime défense : la France épinglée",
    "date": "2026-12-02"
   },
   {
    "n": 2,
-   "nom": "franceinfo",
-   "url": "https://www.franceinfo.fr/economie/greve/greve/les-organisations-patronales-demandent-une-treve-des-manifestations-jusqu-a-la-fin-des-fetes-de-fin-d-annee-pour-laisser-travailler-les-artisans-commercants-et-restaurateurs_8311767.html#xtor=RSS-3-%5Bsociete%5D",
-   "titre": "Les organisations patronales demandent \"une trêve des manifestations\" jusqu'à la fin des fêtes de fin d'année pour \"laisser travailler\" les artisans, commerçants et restaurateurs",
-   "date": "2026-12-02"
-  },
-  {
-   "n": 3,
-   "nom": "Le Monde",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/02/presidentielle-2027-gabriel-attal-tente-de-maintenir-tant-bien-que-mal-sa-campagne-a-flot_6817611_823448.html",
-   "titre": "Présidentielle 2027 : Gabriel Attal tente de maintenir tant bien que mal sa campagne à flot",
-   "date": "2026-12-02"
-  },
-  {
-   "n": 4,
-   "nom": "Europe 1",
-   "url": "https://www.europe1.fr/politique/sebastien-lecornu-envisage-un-remaniement-du-gouvernement-debut-janvier-1249826?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
-   "titre": "Sébastien Lecornu envisage un remaniement du gouvernement début janvier",
-   "date": "2026-12-02"
-  },
-  {
-   "n": 5,
-   "nom": "20 Minutes",
-   "url": "https://www.20minutes.fr/politique/4267463-20261202-lecornu-envisage-remanier-gouvernement-debut-janvier-afin-liberer-certains-ministres?at_medium=display&at_campaign=149",
-   "titre": "Lecornu envisage de remanier le gouvernement début janvier, afin de libérer certains ministres",
-   "date": "2026-12-02"
-  },
-  {
-   "n": 6,
    "nom": "Ouest-France",
    "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPVzdiYVotclI5VG5fQnRUZUVMbUNOMUhJaTllcC1EelRybGRRUG54SmJhR2lRYjc1UDdyUkZJbDBXaXlTVF9IeVh2UlhMTWZUYkd5S3owVG9TelplRE80RWVzcExwSXZUOHFmWkZTV0hZUkNkX0gyemNzbEV5a0t5OHhKMWRFZldRMVJONHpwTE1jSWFpdnh1Z19xbHluMmJHdUVNNnNlY3phM1NCYzBqYUxkMFBWY0xrUWt0Q25JcDRmalNueTBFT3Qwel9xaGlSRU13aFp3aFlJdEFTcXJyam9QWUQtdjFtV0V1bnVYNjhFUElWRmtMV2pUbHpsd0tvRTR0QU13YXhSY3pXcVppaW4zVjBCckVCOVdkV09zZG81QmxXU0t0THBZWUpwWTJxR284Um5RT0pLQk9HNkE?oc=5",
    "titre": "Des lycéens Nantais prennent la parole et organisent une agora pour échanger autour de leur mobilisation, samedi 5 décembre",
    "date": "2026-12-02"
   },
   {
-   "n": 7,
-   "nom": "Libération",
-   "url": "https://www.liberation.fr/politique/droit-de-vote-a-16-ans-revision-de-la-constitution-majorite-penale-les-questions-que-pose-cette-proposition-20261202_HAAGJIVBBJG23GKWDXUNQSF6QU/",
-   "titre": "Droit de vote à 16 ans : révision de la Constitution, majorité pénale… Les questions que pose cette proposition",
-   "date": "2026-12-02"
-  },
-  {
-   "n": 8,
-   "nom": "Actu.fr",
-   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQbkFWQnktamd2TXR4SXZRSWJwcVF2cTJoQ2kwazR6Nm9ZVW9uMEplcktlbmJCbVRVTXlOSS13aHZnZGFQM2pBSVM1eFpHZlhRdFBrcHJyYzJMZ2pBdi1MRzJ4Z254Q0hNQ0V5cmRMc3B3a0xFNmZZRGVRU0w4clZUaE1uWFl6UkpQLU40MGlqbE9UamJrMzRpaFZyQklpRTNVazZGS1ZCNG01TF9nUFdmYnRwcDZiSGZYVnRpaHU2VFNJNURKX3ExNGcxMDhfeHF0V1Frcy1fdlJxeVlOX1Jfcm56b2N6dmtVNWZybkNDZlladUxBSnBIbm5lS0tjdw?oc=5",
-   "titre": "\"Un bras cassé, une épaule luxée\"… des parents d'élèves dénoncent des violences policières devant deux lycées à Paris",
-   "date": "2026-12-02"
-  },
-  {
-   "n": 9,
-   "nom": "20 Minutes",
-   "url": "https://www.20minutes.fr/justice/4267270-20261202-bordeaux-bafoue-intimite-fille-desarroi-colere-familles-proces-prof-ecole-privee?at_medium=display&at_campaign=149",
-   "titre": "Bordeaux : « Il a bafoué l’intimité de ma fille »… Désarroi et colère des familles au procès du prof d’une école privée",
-   "date": "2026-12-02"
-  },
-  {
-   "n": 10,
-   "nom": "20 Minutes",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTEpWQUpZVTBZbklKY3JRUHNVZjRTZHdEU0thZ3d4amFtbEw0STRVV2w1THJoZEdtdEJKbUZJUW0zNXlFNnF6eEk3VmlXeG1sLUJHR0t4VktBaVZlM0tSQ1ZJalZ4ZmNwZ1d4QXRuZ1FDdUxESk51RVkzVE01R2t0OWtmSFVlaFpJcGg4dzltX1lhV1NoM0JiRTI5RzlVX25qTlE?oc=5",
-   "titre": "Le taux d’emprunt de la France recule nettement, c’est dû à Lisnard",
-   "date": "2026-12-02"
-  },
-  {
-   "n": 11,
-   "nom": "Le Parisien",
-   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPMFQ4NmNkdk9pOURoYWVmLVkyR0VfbG5pZGhrNmVZel91OUFmR3dobkE4eFlQelJkenhocFZuNGIxQnNsUG5USzhzWjhLVnRKX2ZpSGtFQUw0aklWZmxIQW56YWdfTDRTY1BzenFjeWxUM0Z0V1dUNUdQTHBNdE9BTHlDdTlzaF8wLVA3U1hvYmVTTkR1RVBlYmkwYXd3dUZOQ29Mc3l4LTJ0N0tLWkhieHpuNlZVb1huQ3llSTVoNktMZXpMbEtRMHJHRzVBTGpGLV9FNm1uZkdYZUFUMG5sTUxNWU9nQUtjbnlMZ1ZKeERrUTM4U0dXMWVZQUdkTUVmVnkwNWg3bWFYc3B4RkViVlFiQTRzalY1czdB?oc=5",
-   "titre": "« J’ai senti tout de suite que c’était cassé » : tensions avec la police et élèves blessés lors du blocus du lycée Hélène-Boucher à Paris",
-   "date": "2026-12-02"
-  },
-  {
-   "n": 12,
-   "nom": "Mediapart",
-   "url": "https://www.mediapart.fr/journal/france/021226/des-deputes-d-extreme-droite-et-le-jdd-ciblent-tort-le-batonnier-de-bayonne-puis-retropedalent",
-   "titre": "Des députés d’extrême droite et «Le JDD» ciblent à tort le bâtonnier de Bayonne… puis rétropédalent",
-   "date": "2026-12-02"
-  },
-  {
-   "n": 13,
-   "nom": "Europe 1",
-   "url": "https://www.europe1.fr/politique/presidentielle-2027-emmanuel-macron-affiche-une-confiance-intacte-dans-un-entretien-au-time-1249703?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
-   "titre": "Présidentielle 2027 : Emmanuel Macron affiche une confiance intacte dans un entretien au «Time»",
-   "date": "2026-12-02"
-  },
-  {
-   "n": 14,
-   "nom": "TF1 Info",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQSnBTai1mNXJKWFEyWWxtb0ZsRDhvNVRxMmF5d0lkRDJpeVkzVE9VV2U4c3M2THVDMHNrWXh1NER6eVJSb2s3NmI2NWhtdlJJdFd3ZWlfSEpXYTZwT0Y4R1ZONXhDckJXUXUtNTlfMVVJTGFUWnduTTZueUg5eUpXeVhGcUtTVjNQQTBBaThmVnVqaXZYaS1Ia01VOW9fUENaZ1hiTGF0QnBPZFkzV00yZlRLRDBURVA2Y29qS1NsdEUwbGNRU0hBd1pzU0ZjeWtxZThRNnMyTW5ISWNuOGp2YVY3akVRNXo4MkdKb0txRzhzbmtkdXlfSktB?oc=5",
-   "titre": "Le taux d'emprunt de la France au plus bas depuis septembre... en lien avec la présidentielle 2027",
-   "date": "2026-12-02"
-  },
-  {
-   "n": 15,
-   "nom": "Europe 1",
-   "url": "https://www.europe1.fr/societe/cest-de-la-mechancete-un-auditeur-atterre-par-la-sortie-de-mathilde-panot-sur-noel-1249688?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
-   "titre": "«C'est de la méchanceté» : un auditeur «atterré» par la sortie de Mathilde Panot sur Noël",
-   "date": "2026-12-02"
-  },
-  {
-   "n": 16,
-   "nom": "Le Figaro",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOckMwOTBKZmtPSXBCc05ONVU5SVQ1ZXVMRy05dURWbkVfS2pQc0thSXhjbGJsd09vZy1Xc0hfU3hVdnVjTEt2U1VLd1BoWEUycmllUDlJRmFhQUlqY3UwM1VRUWZvZHU3YVBTSXVJX3BFSklZRmNrV1BkVDlvVDloMUtjT3BocWVUeUl1VkxfZk93MGx1Ni1vemdPTjFLUVg1REV4UkZ1MGVaVE8yWERydkRIVjNoOTZaWkZ0cVZ0eHp3YUZfc3NXMzFaU0RaZ2x3WklHcjlBdGdYaWdnRXZxNEVYZ05jc2h6RU5LNQ?oc=5",
-   "titre": "Dette : le taux d’emprunt français au plus bas depuis septembre avec la montée de David Lisnard dans les sondages",
-   "date": "2026-12-02"
-  },
-  {
-   "n": 17,
-   "nom": "La Dépêche",
-   "url": "https://www.ladepeche.fr/2026/12/02/presidentielle-2027-je-ne-viendrai-plus-jamais-te-voir-mathilde-panot-lfi-conseille-aux-jeunes-de-menacer-leur-famille-si-elle-vote-mal-13682940.php",
-   "titre": "Présidentielle 2027 : \"Je ne viendrai plus jamais te voir\", Mathilde Panot (LFI) conseille aux jeunes de menacer leur famille si elle vote mal",
-   "date": "2026-12-02"
-  },
-  {
-   "n": 18,
-   "nom": "La Croix",
-   "url": "https://www.la-croix.com/politique/presidentielle-2027-gabriel-attal-entend-mener-sa-campagne-jusqu-a-son-terme-20261202",
-   "titre": "Présidentielle 2027 : Gabriel Attal entend mener sa campagne « jusqu’à son terme »",
-   "date": "2026-12-02"
-  },
-  {
-   "n": 19,
-   "nom": "Revolution Permanente",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSzVEZHFqTy15andLQV9GSVZVci0xRXYzVy1wd2prUHRzVnV5U0lCaGFYUGpNbFB0Y2FNdTI5bVE5d0FZcUcxV2Q2Z29PTVVHdFI3WWNZSlpqZVBnRExTbXRzdFNSZzJQamZuOEU2ODRNRnZ1OVh0VUZPc21WakZreUhVUHlfUVExSmd2dzVMenMtaUxHdHZwTGJnb2V5LS1LZEJSc1NHakN0T3VrRWl0V3p5dV9aazREODRZQWREalNZaEgtenRiVGQ5YUJDZnNiVTZR0gHTAUFVX3lxTE1LNURkcWpPLXlqd0tBX0ZJVlVyLTFFdjNXLXB3amtQdHNWdXlTSUJoYVhQak1sUHRjYU11MjltUTl3QVlxRzFXZDZnb09NVUd0UjdZY1lKWmplUGdETFNtdHN0U1JnMlBqZm44RTY4NE1GdnU5WHRVRk9zbVZqRmt5SFVQeV9RUTFKZ3Z3NUx6cy1pTEd0dnBMYmdvZXktLUtkQlJzU0dqQ3RPdWtFaXRXenl1X1prNEQ4NFlBZERqU1loSC16dGJUZDlhQkNmc2JVNlE?oc=5",
-   "titre": "« Nous refusons que les écoles deviennent des prisons » : des enseignants dénoncent la répression des lycéens",
-   "date": "2026-12-02"
-  },
-  {
-   "n": 20,
-   "nom": "ici.fr",
-   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQU1JLamY3bThyZFFvOVY5Q2xEeFZ2NV9RVFhuaWZMTHcxcUlSWmtGVmRoOWJmcDRmN0tDaE1UTEJBQTZOQm1udFpTdFk3Z2NBdURlZVdWX1JISmJKMEVfVW5qZGxyXzVMc1FXXzZiNk4tTjctS0lucDgxM1FqUkJhRjRKZTkyQzVweUtxeFdsWEgwXzdtZnIyZno2VXFzQUFNMkRDRWItbW95emVDb0V4STE0cG54VEs1amd6QklVdFNscFo5NEJNcjY0OFNQdVFVZEx0eDNiRl84UWtXVVk0UTVjbGd1TFRtMUdSb2tiNGtWd2VGZ3hYT0tLWk03VkhUdy1ETUJmNHhaQjloV2dvS0pkVUY?oc=5",
-   "titre": "Canon français à Biarritz : non, le bâtonnier de Bayonne n'a pas participé à la manifestation contre le banquet",
-   "date": "2026-12-02"
-  },
-  {
-   "n": 21,
-   "nom": "La Dépêche",
-   "url": "https://www.ladepeche.fr/2026/12/02/sebastien-lecornu-souhaite-remanier-son-gouvernement-sil-echappe-a-la-censure-des-oppositions-apres-lexamen-du-budget-13683069.php",
-   "titre": "Sébastien Lecornu souhaite remanier son gouvernement s'il échappe à la censure des oppositions après l'examen du budget",
-   "date": "2026-12-02"
-  },
-  {
-   "n": 22,
-   "nom": "La Dépêche",
-   "url": "https://www.ladepeche.fr/2026/12/02/presidentielle-2027-oui-assurement-emmanuel-macron-pense-quil-pourrait-battre-marine-le-pen-au-second-tour-sil-etait-candidat-13682976.php",
-   "titre": "Présidentielle 2027 : \"Oui, assurément\"... Emmanuel Macron pense qu'il pourrait battre Marine Le Pen au second tour s'il était candidat",
-   "date": "2026-12-02"
-  },
-  {
-   "n": 23,
-   "nom": "La Dépêche",
-   "url": "https://www.ladepeche.fr/2026/12/02/presidentielle-2027-gerard-larcher-assure-avoir-paye-sur-ses-fonds-propres-le-diner-avec-les-candidats-de-droite-au-senat-recevoir-des-lecons-de-13682703.php",
-   "titre": "Présidentielle 2027 : Gérard Larcher assure avoir payé sur ses fonds propres le dîner avec les candidats de droite au Sénat, \"recevoir des leçons de probité du RN, c'est original\"",
-   "date": "2026-12-02"
-  },
-  {
-   "n": 24,
-   "nom": "Le Monde.fr",
-   "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQR0FsMW55dWN6U0tWY2dwTWlJZmFwQkxOOW80NWlhY2RCQ3dsMmJySktGUk9iSnhwOUNsQXRUdmpENlJQWGZRQk1JekpBbncyb05jQTUxUzlZOUdrcVFudzBBRENOUkUxSkNObU1Oekl3Tzk4bkI1c0xpN2dsZEJtVXBGZTVfVUVkanJMSE1VY2xoMWZFSFlMSnVsZVJ4RmRQVU9pMlg0YnM3TFpadUdsY0szcW5SMXZ0YUxENElIQkJ6UGxMbmM5ZTBIbkZBOFlrTk9rc0t3Y21wQnh2NzdCLWpFdUZHcjNURVplU3U2MWl4NHJKWDY2YjRJcmp2MVVrN2t0MDRUd0w3Y2o3dWY1cno2SGdaVU5kNmFwRVJOa3puRXNMb1JrWGJ0OU1tWjNabU56V213eEkzVXRMQUNzUFYzMTNiMFBK?oc=5",
-   "titre": "Mobilisations lycéennes : parents d’élèves et professeurs dénoncent des violences policières devant les lycées Hélène-Boucher et Honoré-de-Balzac, à Paris",
-   "date": "2026-12-02"
-  },
-  {
-   "n": 25,
+   "n": 3,
    "nom": "Revolution Permanente",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMHdkd0pnd1VGY09XTnRXUDFMZ3l3ZTR0Z2FrOGxOV093a1ZMZlNPaFU5QXJ5YnMtR1pmeXlwOFVza0dNbjJXUmx1ejRmYU41QzIydENRcW5nUzhGZ0k2YUJqS2N1dFBWeElQVkRLSGJNZFpSRXhKY3pjSnI2ZjJhdHdVTGRlWm9UZ2Z6cS1pRmQ0bm1FWGk4T202ajU1Mk9zQmJvVDJnVDIwc0pLYWw2UnVUZmxxWUhPczUwVmNYNXhrRFhyREtsZGxUNUt1U0XSAc8BQVVfeXFMUDB3ZHdKZ3dVRmNPV050V1AxTGd5d2U0dGdhazhsTldPd2tWTGZTT2hVOUFyeWJzLUdaZnl5cDhVc2tHTW4yV1JsdXo0ZmFONUMyMnRDUXFuZ1M4RmdJNmFCaktjdXRQVnhJUFZES0hiTWRaUkV4SmN6Y0pyNmYyYXR3VUxkZVpvVGdmenEtaUZkNG5tRVhpOE9tNmo1NTJPc0Jib1QyZ1QyMHNKS2FsNlJ1VGZscVlIT3M1MFZjWDV4a0RYckRLbGRsVDVLdVNF?oc=5",
    "titre": "Le Mans : un gilet jaune relaxé 7 ans après pour une manifestation devant la maison de Marlène Schiappa",
    "date": "2026-12-02"
   },
   {
+   "n": 4,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/economie/budget/budget-2027-sebastien-lecornu-n-exclut-pas-le-recours-au-49-3-ou-aux-ordonnances_8310834.html#xtor=RSS-3-%5Bpolitique%5D",
+   "titre": "Budget 2027 : Sébastien Lecornu n'exclut pas le recours au 49.3 ou aux ordonnances",
+   "date": "2026-12-02"
+  },
+  {
+   "n": 5,
+   "nom": "franceinfo",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQaWxTRnQ3TUVCa3BvY3RGNnNXbi1jeDJvemNSZHRucV9yUlZFM3VQcXd1QUxpSXVxbEFWMUZxV09XZkhSYmphalAzMWRkNXVDbzRqRU5JZlNuNWJ0a052WkI4SmRidmtqWlRtTkxZRHE2VzJwT1lNYkk4OFhpUlVuanh3bGdTX2pNNzZnM2IzSkpZNlEteUdFdTNMcHlMWmZTbWU0NFNZRDg4NG5TdW80cmxocGZJemd5ajI3eXh1bHB4Y0NBYnA0dEd1QVB3Q1hIVVQ0MUMyRldUVWc5TGFUajdNekhsZUVKOVZv?oc=5",
+   "titre": "Sur le marché immobilier, les taux d'emprunt atteignent 4% et le nombre de ventes chute",
+   "date": "2026-12-02"
+  },
+  {
+   "n": 6,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/politique/presidentielle-2027-edouard-philippe-mise-t-il-sur-lhypothese-dune-non-participation-du-rn-1248854?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "Présidentielle 2027 : Édouard Philippe mise-t-il sur l'hypothèse d'une non-participation du RN ?",
+   "date": "2026-12-02"
+  },
+  {
+   "n": 7,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/economie/greve/greve/les-organisations-patronales-demandent-une-treve-des-manifestations-jusqu-a-la-fin-des-fetes-de-fin-d-annee-pour-laisser-travailler-les-artisans-commercants-et-restaurateurs_8311767.html#xtor=RSS-3-%5Bsociete%5D",
+   "titre": "Les organisations patronales demandent \"une trêve des manifestations\" jusqu'à la fin des fêtes de fin d'année pour \"laisser travailler\" les artisans, commerçants et restaurateurs",
+   "date": "2026-12-02"
+  },
+  {
+   "n": 8,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/02/presidentielle-2027-gabriel-attal-tente-de-maintenir-tant-bien-que-mal-sa-campagne-a-flot_6817611_823448.html",
+   "titre": "Présidentielle 2027 : Gabriel Attal tente de maintenir tant bien que mal sa campagne à flot",
+   "date": "2026-12-02"
+  },
+  {
+   "n": 9,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/politique/sebastien-lecornu-envisage-un-remaniement-du-gouvernement-debut-janvier-1249826?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "Sébastien Lecornu envisage un remaniement du gouvernement début janvier",
+   "date": "2026-12-02"
+  },
+  {
+   "n": 10,
+   "nom": "20 Minutes",
+   "url": "https://www.20minutes.fr/politique/4267463-20261202-lecornu-envisage-remanier-gouvernement-debut-janvier-afin-liberer-certains-ministres?at_medium=display&at_campaign=149",
+   "titre": "Lecornu envisage de remanier le gouvernement début janvier, afin de libérer certains ministres",
+   "date": "2026-12-02"
+  },
+  {
+   "n": 11,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/politique/droit-de-vote-a-16-ans-revision-de-la-constitution-majorite-penale-les-questions-que-pose-cette-proposition-20261202_HAAGJIVBBJG23GKWDXUNQSF6QU/",
+   "titre": "Droit de vote à 16 ans : révision de la Constitution, majorité pénale… Les questions que pose cette proposition",
+   "date": "2026-12-02"
+  },
+  {
+   "n": 12,
+   "nom": "Actu.fr",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQbkFWQnktamd2TXR4SXZRSWJwcVF2cTJoQ2kwazR6Nm9ZVW9uMEplcktlbmJCbVRVTXlOSS13aHZnZGFQM2pBSVM1eFpHZlhRdFBrcHJyYzJMZ2pBdi1MRzJ4Z254Q0hNQ0V5cmRMc3B3a0xFNmZZRGVRU0w4clZUaE1uWFl6UkpQLU40MGlqbE9UamJrMzRpaFZyQklpRTNVazZGS1ZCNG01TF9nUFdmYnRwcDZiSGZYVnRpaHU2VFNJNURKX3ExNGcxMDhfeHF0V1Frcy1fdlJxeVlOX1Jfcm56b2N6dmtVNWZybkNDZlladUxBSnBIbm5lS0tjdw?oc=5",
+   "titre": "\"Un bras cassé, une épaule luxée\"… des parents d'élèves dénoncent des violences policières devant deux lycées à Paris",
+   "date": "2026-12-02"
+  },
+  {
+   "n": 13,
+   "nom": "20 Minutes",
+   "url": "https://www.20minutes.fr/justice/4267270-20261202-bordeaux-bafoue-intimite-fille-desarroi-colere-familles-proces-prof-ecole-privee?at_medium=display&at_campaign=149",
+   "titre": "Bordeaux : « Il a bafoué l’intimité de ma fille »… Désarroi et colère des familles au procès du prof d’une école privée",
+   "date": "2026-12-02"
+  },
+  {
+   "n": 14,
+   "nom": "L'Humanité",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWVV0Sl93cUZWSmUxNDdJR0NpMDRQTHY1a185aUZ4TEpUSllVUS1vNVlpOS1reGZ2eDFrVWNJdjB6QmZZbDhfQUdYMFEyQ1ZYaHV1X2VMMHFCSWN0QmVLWTRPejNpNVZtZDM4LTUzVFMzSWR3Q2twZi1JR1VCRFprX1Rsa3EwMndCVWpMbUplY0dlZTZUNnczdlVSMnVSeDY0b2trSHp5S1dFakJQRzVhNWVRZlIwYmpTX3JsWGlvXy1uTmxGal9fcWo5Q0E4ZmdKdmg0Z0loVk9ZalRQ?oc=5",
+   "titre": "Mouvement lycéen : « Comment faire confiance à la police après ça ? », témoignages d’une génération gardée à vue",
+   "date": "2026-12-02"
+  },
+  {
+   "n": 15,
+   "nom": "20 Minutes",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTEpWQUpZVTBZbklKY3JRUHNVZjRTZHdEU0thZ3d4amFtbEw0STRVV2w1THJoZEdtdEJKbUZJUW0zNXlFNnF6eEk3VmlXeG1sLUJHR0t4VktBaVZlM0tSQ1ZJalZ4ZmNwZ1d4QXRuZ1FDdUxESk51RVkzVE01R2t0OWtmSFVlaFpJcGg4dzltX1lhV1NoM0JiRTI5RzlVX25qTlE?oc=5",
+   "titre": "Le taux d’emprunt de la France recule nettement, c’est dû à Lisnard",
+   "date": "2026-12-02"
+  },
+  {
+   "n": 16,
+   "nom": "Le Parisien",
+   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPMFQ4NmNkdk9pOURoYWVmLVkyR0VfbG5pZGhrNmVZel91OUFmR3dobkE4eFlQelJkenhocFZuNGIxQnNsUG5USzhzWjhLVnRKX2ZpSGtFQUw0aklWZmxIQW56YWdfTDRTY1BzenFjeWxUM0Z0V1dUNUdQTHBNdE9BTHlDdTlzaF8wLVA3U1hvYmVTTkR1RVBlYmkwYXd3dUZOQ29Mc3l4LTJ0N0tLWkhieHpuNlZVb1huQ3llSTVoNktMZXpMbEtRMHJHRzVBTGpGLV9FNm1uZkdYZUFUMG5sTUxNWU9nQUtjbnlMZ1ZKeERrUTM4U0dXMWVZQUdkTUVmVnkwNWg3bWFYc3B4RkViVlFiQTRzalY1czdB?oc=5",
+   "titre": "« J’ai senti tout de suite que c’était cassé » : tensions avec la police et élèves blessés lors du blocus du lycée Hélène-Boucher à Paris",
+   "date": "2026-12-02"
+  },
+  {
+   "n": 17,
+   "nom": "Mediapart",
+   "url": "https://www.mediapart.fr/journal/france/021226/des-deputes-d-extreme-droite-et-le-jdd-ciblent-tort-le-batonnier-de-bayonne-puis-retropedalent",
+   "titre": "Des députés d’extrême droite et «Le JDD» ciblent à tort le bâtonnier de Bayonne… puis rétropédalent",
+   "date": "2026-12-02"
+  },
+  {
+   "n": 18,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/politique/presidentielle-2027-emmanuel-macron-affiche-une-confiance-intacte-dans-un-entretien-au-time-1249703?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "Présidentielle 2027 : Emmanuel Macron affiche une confiance intacte dans un entretien au «Time»",
+   "date": "2026-12-02"
+  },
+  {
+   "n": 19,
+   "nom": "TF1 Info",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQSnBTai1mNXJKWFEyWWxtb0ZsRDhvNVRxMmF5d0lkRDJpeVkzVE9VV2U4c3M2THVDMHNrWXh1NER6eVJSb2s3NmI2NWhtdlJJdFd3ZWlfSEpXYTZwT0Y4R1ZONXhDckJXUXUtNTlfMVVJTGFUWnduTTZueUg5eUpXeVhGcUtTVjNQQTBBaThmVnVqaXZYaS1Ia01VOW9fUENaZ1hiTGF0QnBPZFkzV00yZlRLRDBURVA2Y29qS1NsdEUwbGNRU0hBd1pzU0ZjeWtxZThRNnMyTW5ISWNuOGp2YVY3akVRNXo4MkdKb0txRzhzbmtkdXlfSktB?oc=5",
+   "titre": "Le taux d'emprunt de la France au plus bas depuis septembre... en lien avec la présidentielle 2027",
+   "date": "2026-12-02"
+  },
+  {
+   "n": 20,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/societe/cest-de-la-mechancete-un-auditeur-atterre-par-la-sortie-de-mathilde-panot-sur-noel-1249688?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "«C'est de la méchanceté» : un auditeur «atterré» par la sortie de Mathilde Panot sur Noël",
+   "date": "2026-12-02"
+  },
+  {
+   "n": 21,
+   "nom": "Le Figaro",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOckMwOTBKZmtPSXBCc05ONVU5SVQ1ZXVMRy05dURWbkVfS2pQc0thSXhjbGJsd09vZy1Xc0hfU3hVdnVjTEt2U1VLd1BoWEUycmllUDlJRmFhQUlqY3UwM1VRUWZvZHU3YVBTSXVJX3BFSklZRmNrV1BkVDlvVDloMUtjT3BocWVUeUl1VkxfZk93MGx1Ni1vemdPTjFLUVg1REV4UkZ1MGVaVE8yWERydkRIVjNoOTZaWkZ0cVZ0eHp3YUZfc3NXMzFaU0RaZ2x3WklHcjlBdGdYaWdnRXZxNEVYZ05jc2h6RU5LNQ?oc=5",
+   "titre": "Dette : le taux d’emprunt français au plus bas depuis septembre avec la montée de David Lisnard dans les sondages",
+   "date": "2026-12-02"
+  },
+  {
+   "n": 22,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/02/presidentielle-2027-je-ne-viendrai-plus-jamais-te-voir-mathilde-panot-lfi-conseille-aux-jeunes-de-menacer-leur-famille-si-elle-vote-mal-13682940.php",
+   "titre": "Présidentielle 2027 : \"Je ne viendrai plus jamais te voir\", Mathilde Panot (LFI) conseille aux jeunes de menacer leur famille si elle vote mal",
+   "date": "2026-12-02"
+  },
+  {
+   "n": 23,
+   "nom": "La Croix",
+   "url": "https://www.la-croix.com/politique/presidentielle-2027-gabriel-attal-entend-mener-sa-campagne-jusqu-a-son-terme-20261202",
+   "titre": "Présidentielle 2027 : Gabriel Attal entend mener sa campagne « jusqu’à son terme »",
+   "date": "2026-12-02"
+  },
+  {
+   "n": 24,
+   "nom": "Revolution Permanente",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSzVEZHFqTy15andLQV9GSVZVci0xRXYzVy1wd2prUHRzVnV5U0lCaGFYUGpNbFB0Y2FNdTI5bVE5d0FZcUcxV2Q2Z29PTVVHdFI3WWNZSlpqZVBnRExTbXRzdFNSZzJQamZuOEU2ODRNRnZ1OVh0VUZPc21WakZreUhVUHlfUVExSmd2dzVMenMtaUxHdHZwTGJnb2V5LS1LZEJSc1NHakN0T3VrRWl0V3p5dV9aazREODRZQWREalNZaEgtenRiVGQ5YUJDZnNiVTZR0gHTAUFVX3lxTE1LNURkcWpPLXlqd0tBX0ZJVlVyLTFFdjNXLXB3amtQdHNWdXlTSUJoYVhQak1sUHRjYU11MjltUTl3QVlxRzFXZDZnb09NVUd0UjdZY1lKWmplUGdETFNtdHN0U1JnMlBqZm44RTY4NE1GdnU5WHRVRk9zbVZqRmt5SFVQeV9RUTFKZ3Z3NUx6cy1pTEd0dnBMYmdvZXktLUtkQlJzU0dqQ3RPdWtFaXRXenl1X1prNEQ4NFlBZERqU1loSC16dGJUZDlhQkNmc2JVNlE?oc=5",
+   "titre": "« Nous refusons que les écoles deviennent des prisons » : des enseignants dénoncent la répression des lycéens",
+   "date": "2026-12-02"
+  },
+  {
+   "n": 25,
+   "nom": "ici.fr",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQU1JLamY3bThyZFFvOVY5Q2xEeFZ2NV9RVFhuaWZMTHcxcUlSWmtGVmRoOWJmcDRmN0tDaE1UTEJBQTZOQm1udFpTdFk3Z2NBdURlZVdWX1JISmJKMEVfVW5qZGxyXzVMc1FXXzZiNk4tTjctS0lucDgxM1FqUkJhRjRKZTkyQzVweUtxeFdsWEgwXzdtZnIyZno2VXFzQUFNMkRDRWItbW95emVDb0V4STE0cG54VEs1amd6QklVdFNscFo5NEJNcjY0OFNQdVFVZEx0eDNiRl84UWtXVVk0UTVjbGd1TFRtMUdSb2tiNGtWd2VGZ3hYT0tLWk03VkhUdy1ETUJmNHhaQjloV2dvS0pkVUY?oc=5",
+   "titre": "Canon français à Biarritz : non, le bâtonnier de Bayonne n'a pas participé à la manifestation contre le banquet",
+   "date": "2026-12-02"
+  },
+  {
    "n": 26,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/02/sebastien-lecornu-souhaite-remanier-son-gouvernement-sil-echappe-a-la-censure-des-oppositions-apres-lexamen-du-budget-13683069.php",
+   "titre": "Sébastien Lecornu souhaite remanier son gouvernement s'il échappe à la censure des oppositions après l'examen du budget",
+   "date": "2026-12-02"
+  },
+  {
+   "n": 27,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/02/presidentielle-2027-oui-assurement-emmanuel-macron-pense-quil-pourrait-battre-marine-le-pen-au-second-tour-sil-etait-candidat-13682976.php",
+   "titre": "Présidentielle 2027 : \"Oui, assurément\"... Emmanuel Macron pense qu'il pourrait battre Marine Le Pen au second tour s'il était candidat",
+   "date": "2026-12-02"
+  },
+  {
+   "n": 28,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/02/presidentielle-2027-gerard-larcher-assure-avoir-paye-sur-ses-fonds-propres-le-diner-avec-les-candidats-de-droite-au-senat-recevoir-des-lecons-de-13682703.php",
+   "titre": "Présidentielle 2027 : Gérard Larcher assure avoir payé sur ses fonds propres le dîner avec les candidats de droite au Sénat, \"recevoir des leçons de probité du RN, c'est original\"",
+   "date": "2026-12-02"
+  },
+  {
+   "n": 29,
+   "nom": "Le Monde.fr",
+   "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQR0FsMW55dWN6U0tWY2dwTWlJZmFwQkxOOW80NWlhY2RCQ3dsMmJySktGUk9iSnhwOUNsQXRUdmpENlJQWGZRQk1JekpBbncyb05jQTUxUzlZOUdrcVFudzBBRENOUkUxSkNObU1Oekl3Tzk4bkI1c0xpN2dsZEJtVXBGZTVfVUVkanJMSE1VY2xoMWZFSFlMSnVsZVJ4RmRQVU9pMlg0YnM3TFpadUdsY0szcW5SMXZ0YUxENElIQkJ6UGxMbmM5ZTBIbkZBOFlrTk9rc0t3Y21wQnh2NzdCLWpFdUZHcjNURVplU3U2MWl4NHJKWDY2YjRJcmp2MVVrN2t0MDRUd0w3Y2o3dWY1cno2SGdaVU5kNmFwRVJOa3puRXNMb1JrWGJ0OU1tWjNabU56V213eEkzVXRMQUNzUFYzMTNiMFBK?oc=5",
+   "titre": "Mobilisations lycéennes : parents d’élèves et professeurs dénoncent des violences policières devant les lycées Hélène-Boucher et Honoré-de-Balzac, à Paris",
+   "date": "2026-12-02"
+  },
+  {
+   "n": 30,
+   "nom": "L'Humanité",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZHRSV212Y0w0WHpWLUNOVWRPRUY1Yks2eFNHRmk5ZGNVU0g2cFNRMU54VWtvLXhVbHJOaU9VODYtWFRWZ3NGVDRuQ3lncHI3U0J4anl6QVlzXzA3NmxfZ1d0YjdkNmlUdE9YaHhmb0JCMTYwaWpfdDVEUkN3WEVWWjA1NA?oc=5",
+   "titre": "Les « dingueries » de Lecornu - Le billet de Maurice Ulrich - 2 décembre 2026 | L'Humanité : lire, agir",
+   "date": "2026-12-02"
+  },
+  {
+   "n": 31,
+   "nom": "AEF info",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPX0hrOFk0Y2VvSWxERWtYcFpsc0Y0Y2JPRTk4bzZVYXlUeGV4MXRCZ1BaWXBTZUFqNThpR25JSnB3N2E0Z3BWS243UmktaHNyMVpuOV9YUmZJLThBbi1LWTJXUERUaVk2eEx3Z1V5Y1VHcnpkOVhwcnNXdE9GQUhlTDJXVUszUEVNQzVsS3hXblZ6V2ZaYTNqeXk5Z1lRaGlFb01Fc1VVVGlUa1ZhN0p3RkYxT0d3YXR0UGpwalFLNXhxLVRTQ0UwcVhOOGw5TWYzUzNZX2JjOWVhd0poLU13eUVn?oc=5",
+   "titre": "Mouvement lycéen : en Île-de-France, un sentiment d'inquiétude face aux quelques lycées encore fortement perturbés",
+   "date": "2026-12-02"
+  },
+  {
+   "n": 32,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/economie/budget/le-conseil-des-ministres-ouvre-la-porte-a-une-possible-utilisation-de-l-article-49-3-de-la-constitution-pour-faire-adopter-le-budget-2027_8310888.html#xtor=RSS-3-[lestitres]",
    "titre": "Le Conseil des ministres ouvre la porte à une possible utilisation de l'article 49.3 de la Constitution pour faire adopter le budget 2027",
    "date": "2026-12-02"
   },
   {
-   "n": 27,
+   "n": 33,
    "nom": "Sud Ouest",
    "url": "https://www.sudouest.fr/culture/theatre/theatre-l-art-d-avoir-toujours-raison-la-piece-a-ne-pas-manquer-pour-remporter-l-election-presidentielle-2027-31750920.php",
    "titre": "Théâtre : « L’Art d’avoir toujours raison », la pièce à ne pas manquer pour remporter l’élection présidentielle 2027",
    "date": "2026-12-02"
   },
   {
-   "n": 28,
+   "n": 34,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-mercredi-02-decembre-2026_8291222.html#xtor=RSS-3-%5Bpolitique%5D",
    "titre": "Budget : \"La censure n'est ni acquise, mais pas non plus exclue\", affirme le député RN Thomas Ménagé",
    "date": "2026-12-02"
   },
   {
-   "n": 29,
+   "n": 35,
    "nom": "La Dépêche",
    "url": "https://www.ladepeche.fr/2026/12/02/direct-presidentielle-2027-lultime-dinguerie-sebastien-lecornu-met-en-garde-contre-une-absence-de-budget-de-letat-en-2027-13680717.php",
    "titre": "DIRECT. Présidentielle 2027 : \"Les électeurs de droite ont été trahis\", dit David Lisnard, \"j'essaie de les cristalliser autour d'une belle ambition pour la France\"",
    "date": "2026-12-02"
   },
   {
-   "n": 30,
+   "n": 36,
    "nom": "Mediapart",
    "url": "https://www.mediapart.fr/journal/france/021226/de-cayenne-mayotte-la-mobilisation-de-salaries-de-la-croix-rouge-prend-de-l-ampleur",
    "titre": "De Cayenne à Mayotte, la mobilisation de salariés de la Croix-Rouge prend de l’ampleur",
    "date": "2026-12-02"
   },
   {
-   "n": 31,
+   "n": 37,
    "nom": "La Dépêche",
    "url": "https://www.ladepeche.fr/2026/12/02/presidentielle-2027-les-catholiques-glissent-a-lextreme-droite-la-parole-des-eveques-peine-a-peser-sur-les-choix-des-fideles-13682056.php",
    "titre": "Présidentielle 2027 : les catholiques glissent à l'extrême droite, la parole des évêques peine à peser sur les choix des fidèles",
    "date": "2026-12-02"
   },
   {
-   "n": 32,
+   "n": 38,
    "nom": "Le Figaro",
    "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-david-lisnard-sondage-second-tour-edouard-philippe-teddy-riner-20261202",
    "titre": "EN DIRECT - Présidentielle 2027 : «Je ne veux pas gouverner avec Édouard Philippe, mais l’affronter», affirme David Lisnard",
    "date": "2026-12-02"
   },
   {
-   "n": 33,
+   "n": 39,
    "nom": "20 Minutes",
    "url": "https://www.20minutes.fr/societe/4267254-20261202-banquets-canon-francais-chanson-bella-ciao-forcement-antifa?at_medium=display&at_campaign=149",
    "titre": "Banquets du Canon français : La chanson « Bella Ciao » pas forcément antifa ?",
    "date": "2026-12-02"
   },
   {
-   "n": 34,
+   "n": 40,
    "nom": "Europe 1",
    "url": "https://www.europe1.fr/politique/presidentielle-david-lisnard-ne-veut-pas-faire-carriere-mais-faire-le-menage-au-sommet-de-letat-1249415?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
    "titre": "Présidentielle : David Lisnard ne veut pas «faire carrière» mais «faire le ménage au sommet de l'État»",
    "date": "2026-12-02"
   },
   {
-   "n": 35,
+   "n": 41,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/economie/video-les-eclaireurs-noel-les-arbitrages-des-francais-dans-leur-budget-pour-offrir-des-cadeaux-aux-enfants_VN-202612020410.html",
    "titre": "LES ÉCLAIREURS - Noël: les arbitrages des Français dans leur budget pour offrir des cadeaux aux enfants",
    "date": "2026-12-02"
   },
   {
-   "n": 36,
+   "n": 42,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/societe/manifestations/colere-des-lyceens-amine-kessaci-denonce-une-repression-organisee-de-la-jeunesse-qui-se-fait-taper-quand-elle-s-exprime_AN-202612020407.html",
    "titre": "Colère des lycéens: Amine Kessaci dénonce une \"répression organisée\" de la jeunesse qui \"se fait taper quand elle s'exprime\"",
    "date": "2026-12-02"
   },
   {
-   "n": 37,
+   "n": 43,
    "nom": "franceinfo",
    "url": "https://france3-regions.franceinfo.fr/corse/le-gouvernement-prendra-des-mesures-concretes-le-rapport-de-michel-castellani-sur-la-vie-chere-en-corse-etudie-par-le-ministre-de-l-economie-3459404.html#xtor=RSS-3-[lestitres]",
    "titre": "\"Le gouvernement prendra des mesures concrètes\" : le rapport du député Michel Castellani sur la vie chère en Corse étudié par le ministre de l'Economie",
    "date": "2026-12-02"
   },
   {
-   "n": 38,
+   "n": 44,
    "nom": "20 Minutes",
    "url": "https://www.20minutes.fr/politique/4267047-20261202-presidentielle-2027-quoi-simulateurs-predictifs-veulent-ringardiser-sondages?at_medium=display&at_campaign=149",
    "titre": "Présidentielle 2027 : C’est quoi ces simulateurs prédictifs qui veulent ringardiser les sondages ?",
    "date": "2026-12-02"
   },
   {
-   "n": 39,
-   "nom": "Le Monde",
-   "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/02/presidentielle-2027-debut-janvier-c-est-a-celui-qui-sera-le-mieux-place-d-y-aller-et-a-lui-seul-affirme-christelle-morancais-la-vice-presidente-d-horizons_6817520_6205049.html",
-   "titre": "Présidentielle 2027 : « Début janvier, c’est à celui qui sera le mieux placé d’y aller, et à lui seul », affirme Christelle Morançais, la vice-présidente d’Horizons",
-   "date": "2026-12-02"
-  },
-  {
-   "n": 40,
-   "nom": "Europe 1",
-   "url": "https://www.europe1.fr/politique/primaire-de-la-droite-et-du-centre-il-faut-une-competition-qui-evitera-la-division-et-la-compromission-reclame-david-lisnard-1249409?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
-   "titre": "Primaire de la droite et du centre : « Il faut une compétition qui évitera la division et la compromission » réclame David Lisnard",
-   "date": "2026-12-02"
-  },
-  {
-   "n": 41,
-   "nom": "La Croix",
-   "url": "https://www.la-croix.com/politique/presidentielle-2027-la-participation-de-la-jeunesse-pourrait-constituer-un-point-aveugle-des-sondages-20261202",
-   "titre": "Présidentielle 2027 : « La participation de la jeunesse pourrait constituer un point aveugle des sondages »",
-   "date": "2026-12-02"
-  },
-  {
-   "n": 42,
-   "nom": "franceinfo",
-   "url": "https://france3-regions.franceinfo.fr/occitanie/lot/cahors/blocage-de-l-autoroute-a20-des-petites-surprises-au-programme-les-agriculteurs-de-la-cr-menacent-d-etendre-le-mouvement-aux-routes-secondaires-3459383.html#xtor=RSS-3-[lestitres]",
-   "titre": "\"Il y a un besoin très urgent d'aides dans l'élevage\" : la Coordination rurale du Lot bloque l'A20 et menace d'étendre le mouvement aux routes secondaires",
-   "date": "2026-12-02"
-  },
-  {
-   "n": 43,
-   "nom": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261202-isra%C3%ABl-eisenkot-se-dit-en-passe-de-pr%C3%A9senter-un-gouvernement-apr%C3%A8s-avoir-ralli%C3%A9-son-bloc",
-   "titre": "Israël : Gadi Eisenkot affirme pouvoir former un gouvernement, la droite manifeste",
-   "date": "2026-12-02"
-  },
-  {
-   "n": 44,
-   "nom": "Le Monde",
-   "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/02/presidentielle-2027-la-primaire-j-ai-compris-que-ce-n-etait-pas-la-volonte-reconnait-gerard-larcher-qui-evoque-l-organisation-de-debats-pour-designer-le-candidat-de-la-droite-et-du-centre_6817516_6205049.html",
-   "titre": "Présidentielle 2027 : « La primaire, j’ai compris que ce n’était pas la volonté », reconnaît Gérard Larcher, qui évoque l’organisation de débats pour désigner le candidat de la droite et du centre",
-   "date": "2026-12-02"
-  },
-  {
    "n": 45,
-   "nom": "Le Figaro",
-   "url": "https://www.lefigaro.fr/international/l-ennemi-a-frappe-la-gare-routiere-six-morts-apres-une-attaque-russe-a-kharkiv-en-ukraine-indique-le-maire-20261202",
-   "titre": "«L’ennemi a frappé la gare routière» : six morts après une attaque russe à Kharkiv, en Ukraine, indique le maire",
+   "nom": "EVASION",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPakxXN3ZocmZraHBEaHVfQm9zcG9HRlBHQjRSRVZGbTZCZlNUY2VOSGFJVkU1ZDNqTFBEanMwZmJGVHBIM3Q1emh1SzB2MFFEekNnd0FaRU93a3lUdGZzODk0YzNWR3BQNkFIUGV1YXN5UzRVVzltdUtkRFNKbGpHWHlJQXRTTHlPM09aWQ?oc=5",
+   "titre": "Des dizaines de milliers de manifestants dans la rue mardi",
    "date": "2026-12-02"
   }
  ],
- "genere": "2026-12-03T13:47:11.162739+00:00"
+ "genere": "2026-12-04T08:31:45.891826+00:00"
 }

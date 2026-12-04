@@ -1,0 +1,390 @@
+{
+ "titre": "Jeudi 3 décembre : ce que dit la presse",
+ "chapeau": "45 articles ont parlé du mouvement ce jour-là ; aucun chiffre n’a pu être recoupé par des médias de bords différents.",
+ "chiffres": [],
+ "points": [],
+ "recit": [
+  {
+   "texte": "Selon Ouest-France, « On utilise ce qu’on fait de mieux à Joach » : une pièce de théâtre de lycéens de Du Bellay à Angers pour dénoncer les violences policières. Selon Travailleur alpin, \"Relaxe pour Lokman et Ryad\" : mobilisation à Grenoble contre la répression des lycéens.",
+   "sources": [
+    30,
+    34
+   ],
+   "theme": "Répression"
+  },
+  {
+   "texte": "Selon Libération, Appel à manifester contre le banquet du Canon français à Vannes (repris par 3 médias). Selon Le Monde, Pour les collectifs citoyens, des lendemains qui déchantent : « On sait s’organiser pour les manifestations, mais on manque de fond politique ». Selon franceinfo, Les appels à manifester violemment le 19 décembre se multiplient sur les réseaux sociaux. Selon RFI, Face à la menace russe, l’Irlande veut renforcer son armée et revenir sur sa neutralité garantie par l’ONU.",
+   "sources": [
+    2,
+    5,
+    6,
+    10
+   ],
+   "theme": "Le mouvement"
+  },
+  {
+   "texte": "Selon Sud Ouest, Présidentielle 2027 : les sociétés de Teddy Riner condamnées pour près de 100 000 euros d’impayés. Selon Le Monde, Les Ecologistes obtiennent quatre succès à l’Assemblée nationale sur le cancer du sein, les réparations liées à l’esclavage, le pouvoir d’achat et l’indemnisation des dégâts de la sécheresse. Selon La Dépêche, \"Autant tu m'aurais dit Thomas Ramos...\" : Antoine Dupont n'a jamais chambré les Springboks mais l'arrière du XV de France aurait pu le faire, s'amuse Gaël Fickou.",
+   "sources": [
+    4,
+    18,
+    35
+   ],
+   "theme": "Colère sociale"
+  },
+  {
+   "texte": "Selon Le Figaro, Présidentielle 2027 : ce que proposent les entrepreneurs de CroissancePlus pour « libérer » l’économie. Selon Libération, Présidentielle 2027 : à droite, la retraite par capitalisation n’épargne personne. Selon La Dépêche, DÉCRYPTAGE. Remaniement : économies, gestion des affaires courantes... pourquoi Sébastien Lecornu souhaite réorganiser le gouvernement en début d'année 2027 ?.",
+   "sources": [
+    25,
+    26,
+    38
+   ],
+   "theme": "Argent et crise"
+  },
+  {
+   "texte": "Selon Sud Ouest, Présidentielle 2027 : Marine Le Pen dénoncera la reconnaissance de l’État de Palestine si elle est élue (repris par 5 médias). Selon Europe 1, Présidentielle 2027 : le maire de Saint-Ouen Karim Bouamrane retire sa candidature pour soutenir Raphaël Glucksmann (repris par 3 médias). Selon Le Monde, Projet de loi « relance logement » : députés et sénateurs échouent à trouver un compromis. Selon franceinfo, Présidentielle 2027 : \"Un candidat unique à gauche ne permet pas de gagner”, affirme Fabien Roussel, qui promet d'être \"sur la ligne de départ\" en avril.",
+   "sources": [
+    1,
+    3,
+    8,
+    9
+   ],
+   "theme": "Politique"
+  },
+  {
+   "texte": "Selon melty.fr, Le taux d’emprunt de la France baisse : quel est le lien avec David Lisnard et Jean-Luc Mélenchon ?. Selon Econostrum.info, Dette française : comment les taux d’emprunt ont baissé grâce à David Lisnard.",
+   "sources": [
+    33,
+    41
+   ],
+   "theme": "Marchés"
+  }
+ ],
+ "a_suivre": {
+  "texte": "Le prochain rendez-vous du mouvement est le samedi suivant ; les chiffres de chaque journée sont mis à jour au Baromètre.",
+  "sources": []
+ },
+ "date": "2026-12-03",
+ "numero": 63,
+ "jour_long": "jeudi 3 décembre",
+ "acte": "",
+ "auteur": "automatique",
+ "essais_ia": 1,
+ "sources": [
+  {
+   "n": 1,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/politique/marine-le-pen/presidentielle-2027-marine-le-pen-denoncera-la-reconnaissance-de-l-etat-de-palestine-si-elle-est-elue-31766415.php",
+   "titre": "Présidentielle 2027 : Marine Le Pen dénoncera la reconnaissance de l’État de Palestine si elle est élue",
+   "date": "2026-12-03"
+  },
+  {
+   "n": 2,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/politique/appel-a-manifester-contre-le-banquet-du-canon-francais-a-vannes-20261203_NJQDXUT4GNBNRLKVA3OM5MIZMM/",
+   "titre": "Appel à manifester contre le banquet du Canon français à Vannes",
+   "date": "2026-12-03"
+  },
+  {
+   "n": 3,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/politique/presidentielle-2027-le-maire-de-saint-ouen-karim-bouamrane-retire-sa-candidature-pour-soutenir-raphael-glucksmann-1250060?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "Présidentielle 2027 : le maire de Saint-Ouen Karim Bouamrane retire sa candidature pour soutenir Raphaël Glucksmann",
+   "date": "2026-12-03"
+  },
+  {
+   "n": 4,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/sport/judo/teddy-riner/presidentielle-2027-les-societes-de-teddy-riner-condamnees-pour-pres-de-100-000-euros-d-impayes-31765484.php",
+   "titre": "Présidentielle 2027 : les sociétés de Teddy Riner condamnées pour près de 100 000 euros d’impayés",
+   "date": "2026-12-03"
+  },
+  {
+   "n": 5,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/03/pour-les-collectifs-citoyens-des-lendemains-qui-dechantent-on-sait-s-organiser-pour-les-manifestations-mais-on-manque-de-fond-politique_6817848_4500055.html",
+   "titre": "Pour les collectifs citoyens, des lendemains qui déchantent : « On sait s’organiser pour les manifestations, mais on manque de fond politique »",
+   "date": "2026-12-03"
+  },
+  {
+   "n": 6,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/les-appels-a-manifester-violemment-le-19-decembre-se-multiplient-sur-les-reseaux-sociaux_8311125.html#xtor=RSS-3-%5Bsociete%5D",
+   "titre": "Les appels à manifester violemment le 19 décembre se multiplient sur les réseaux sociaux",
+   "date": "2026-12-03"
+  },
+  {
+   "n": 7,
+   "nom": "20 Minutes",
+   "url": "https://www.20minutes.fr/politique/4267491-20261203-presidentielle-2027-mandat-plus-rate-ve-republique-philippe-etrille-macron?at_medium=display&at_campaign=149",
+   "titre": "Présidentielle 2027 : Le mandat « le plus raté de la Ve République », Philippe étrille Macron",
+   "date": "2026-12-03"
+  },
+  {
+   "n": 8,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/03/deputes-et-senateurs-echouent-a-s-accorder-sur-le-projet-de-loi-logement_6817811_3224.html",
+   "titre": "Projet de loi « relance logement » : députés et sénateurs échouent à trouver un compromis",
+   "date": "2026-12-03"
+  },
+  {
+   "n": 9,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/elections/presidentielle-2027-un-candidat-unique-a-gauche-ne-permet-pas-de-gagner-affirme-fabien-roussel-qui-promet-d-etre-sur-la-ligne-de-depart-en-avril_8313291.html#xtor=RSS-3-%5Bpolitique%5D",
+   "titre": "Présidentielle 2027 : \"Un candidat unique à gauche ne permet pas de gagner”, affirme Fabien Roussel, qui promet d'être \"sur la ligne de départ\" en avril",
+   "date": "2026-12-03"
+  },
+  {
+   "n": 10,
+   "nom": "RFI",
+   "url": "https://www.rfi.fr/fr/europe/20261203-face-%C3%A0-la-menace-russe-l-irlande-veut-renforcer-son-arm%C3%A9e-et-revenir-sur-sa-neutralit%C3%A9-garantie-par-l-onu",
+   "titre": "Face à la menace russe, l’Irlande veut renforcer son armée et revenir sur sa neutralité garantie par l’ONU",
+   "date": "2026-12-03"
+  },
+  {
+   "n": 11,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/politique/fabien-roussel/un-candidat-unique-de-la-gauche-ca-ne-permet-pas-de-gagner-assure-fabien-roussel-pour-la-presidentielle-2027_8313348.html#xtor=RSS-3-%5Bpolitique%5D",
+   "titre": "Fabien Roussel affirme que le PCF est \"la seule force de gauche avec un plan climat qui trace une trajectoire jusqu'en 2050\"",
+   "date": "2026-12-03"
+  },
+  {
+   "n": 12,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/economie/agriculture/colere-des-agriculteurs/colere-des-agriculteurs-la-cr-leve-le-blocage-de-l-autoroute-a20-dans-le-lot-31776257.php",
+   "titre": "Colère des agriculteurs : la CR lève le blocage de l’autoroute A20 dans le Lot",
+   "date": "2026-12-03"
+  },
+  {
+   "n": 13,
+   "nom": "RFI",
+   "url": "https://www.rfi.fr/fr/moyen-orient/20261203-pr%C3%A9sidentielle-2027-marine-le-pen-veut-revenir-sur-la-reconnaissance-de-l-%C3%A9tat-de-palestine-par-la-france",
+   "titre": "Présidentielle 2027: Marine Le Pen veut revenir sur la reconnaissance de l'État de Palestine par la France",
+   "date": "2026-12-03"
+  },
+  {
+   "n": 14,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/03/presidentielle-2027-le-phenomene-lisnard-siphonne-la-droite-du-sud-est_6817948_823448.html",
+   "titre": "Présidentielle 2027 : le phénomène Lisnard siphonne la droite du Sud-Est",
+   "date": "2026-12-03"
+  },
+  {
+   "n": 15,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/societe/le-canon-francais/il-peut-y-avoir-des-bagarres-apres-le-prochain-banquet-du-canon-francais-cree-des-tensions-a-vannes-des-manifestations-annoncees_8313303.html#xtor=RSS-3-%5Bsociete%5D",
+   "titre": "\"Il peut y avoir des bagarres après\" : le prochain banquet du Canon français créé des tensions à Vannes, des manifestations annoncées",
+   "date": "2026-12-03"
+  },
+  {
+   "n": 16,
+   "nom": "BFM",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTVoycVBNcEl2WlQ3LUtzME82UDY2dVNXRk9OeVJuNkVncnVxeU5aMXcyVlFGRy1zWW1ZV004dWtDY2txNFNVUi1VaXZNeXhIcS03VXYwSUxmQ0xqNlJibXpVMmhDaDlFRTM2VnR1MENGeFNjTGpBcDFMWmRHckR5TWNTZndtcTV6enJBTk1KdDhkdW9ja2xiRV9vWVhCVWpEZ0cxWGdPQW9qNEdTNkJJU2RqUS1UZWZQOHBKRVU5alV4UFgwRFhoRVNjRE93a1NfV3lna2tZeXlsSkI1V2RzRFEyV0oxelRBRG1GOWcwdUlFeGhBM2QtLVdDTmtQbk0?oc=5",
+   "titre": "LE FORUM BFMTV - Jacline, ancienne figure des Gilets Jaunes dénonce \"des attaques organisées\" contre le Canon français",
+   "date": "2026-12-03"
+  },
+  {
+   "n": 17,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/03/presidentielle-2027-des-deputes-saisissent-la-justice-apres-l-appel-de-mathilde-panot-aux-jeunes-a-convaincre-leurs-grands-parents-de-voter-pour-jean-luc-melenchon_6817946_6205049.html",
+   "titre": "Présidentielle 2027 : des députés saisissent la justice après l’appel de Mathilde Panot aux jeunes à convaincre leurs grands-parents de voter pour Jean-Luc Mélenchon",
+   "date": "2026-12-03"
+  },
+  {
+   "n": 18,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/03/les-ecologistes-obtiennent-quatre-succes-a-l-assemblee-nationale-sur-le-cancer-du-sein-les-reparations-liees-a-l-esclavage-le-pouvoir-d-achat-et-l-indemnisation-des-degats-de-la-secheresse_6817895_823449.html",
+   "titre": "Les Ecologistes obtiennent quatre succès à l’Assemblée nationale sur le cancer du sein, les réparations liées à l’esclavage, le pouvoir d’achat et l’indemnisation des dégâts de la sécheresse",
+   "date": "2026-12-03"
+  },
+  {
+   "n": 19,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/elections/presidentielle-2027-si-le-rn-gagne-je-ne-suis-pas-certain-qu-il-restera-grand-chose-de-la-droite-traditionnelle-admet-julien-aubert-vice-president-de-lr_8313237.html#xtor=RSS-3-%5Bpolitique%5D",
+   "titre": "Présidentielle 2027 : \"Si le RN gagne, je ne suis pas certain qu'il restera grand-chose de la droite traditionnelle\", admet Julien Aubert, vice-président de LR",
+   "date": "2026-12-03"
+  },
+  {
+   "n": 20,
+   "nom": "Algerie Patriotique",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSlh0TDdBeUhtdWpxSC13dEF1aFFyOFRXcHdRRzk0enpCTVptb21ESWR2NkpTQ1YyMDFXYTE4SlkwbFM0bkZnQmNUSjZOMHpYaGxhMDVUUkF2TWJEeXRIMGN0bTI3N29CQUY2NktmM1NIWTEyVENzamRGeXpQRlJQS3ZFOHdwN3UxVzdOUkFQaFZEb1Y4ZnNmVEZlRDI2dy10SkJzbzFaWVNaWldw?oc=5",
+   "titre": "Manifestations en France : le rappel à l’ordre du Conseil de l’Europe à Macron",
+   "date": "2026-12-03"
+  },
+  {
+   "n": 21,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/03/presidentielle-2027-le-ralliement-de-bouamrane-a-glucksmann-une-portee-plus-symbolique-qu-electorale_6817942_823448.html",
+   "titre": "Présidentielle 2027 : le ralliement de Karim Bouamrane à Raphaël Glucksmann, une portée plus symbolique qu’électorale",
+   "date": "2026-12-03"
+  },
+  {
+   "n": 22,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/03/presidentielle-2027-sondage-le-rejet-du-rn-gagne-du-terrain-tandis-quil-diminue-pour-david-lisnard-et-jean-luc-melenchon-13685018.php",
+   "titre": "Présidentielle 2027 - Sondage : le rejet du RN gagne du terrain, tandis qu'il diminue pour David Lisnard et Jean-Luc Mélenchon",
+   "date": "2026-12-03"
+  },
+  {
+   "n": 23,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/03/on-a-ete-vus-partout-dans-les-medias-nationaux-apres-la-levee-du-blocage-de-lautoroute-a20-dans-le-lot-les-agriculteurs-partages-entre-satisfaction-et-13684971.php",
+   "titre": "\"On a été vus partout dans les médias nationaux\" : après la levée du blocage de l'autoroute A20 dans le Lot, les agriculteurs partagés entre satisfaction et déception",
+   "date": "2026-12-03"
+  },
+  {
+   "n": 24,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/03/presidentielle-2027-marine-le-pen-precise-sa-politique-etrangere-entre-alignement-avec-israel-timides-critiques-de-moscou-et-minorite-de-blocage-a-bruxelles_6817937_3210.html",
+   "titre": "Présidentielle 2027 : Marine Le Pen précise sa politique étrangère entre alignement avec Israël, timides critiques de Moscou et « minorité de blocage » à Bruxelles",
+   "date": "2026-12-03"
+  },
+  {
+   "n": 25,
+   "nom": "Le Figaro",
+   "url": "https://www.lefigaro.fr/conjoncture/presidentielle-2027-ce-que-proposent-les-entrepreneurs-de-croissanceplus-pour-liberer-l-economie-20261203",
+   "titre": "Présidentielle 2027 : ce que proposent les entrepreneurs de CroissancePlus pour « libérer » l’économie",
+   "date": "2026-12-03"
+  },
+  {
+   "n": 26,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/politique/elections/presidentielle-2027-a-droite-la-retraite-par-capitalisation-nepargne-personne-20261203_7OI3T7SJI5DBFG2KPKPUVQAIPM/",
+   "titre": "Présidentielle 2027 : à droite, la retraite par capitalisation n’épargne personne",
+   "date": "2026-12-03"
+  },
+  {
+   "n": 27,
+   "nom": "Le Figaro",
+   "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-avec-des-amis-comme-ca-morancais-bellamy-portelli-ces-soutiens-fideles-mais-sceptiques-20261203",
+   "titre": "Présidentielle 2027 : «Avec des amis comme ça…», Morançais, Bellamy, Portelli, ces soutiens fidèles mais sceptiques",
+   "date": "2026-12-03"
+  },
+  {
+   "n": 28,
+   "nom": "France 24",
+   "url": "https://www.france24.com/fr/%C3%A9missions/le-d%C3%A9bat/20261203-pr%C3%A9sidentielle-2027-lisnard-monte-dans-les-sondages-visite-%C3%A0-rome-de-marine-le-pen",
+   "titre": "Présidentielle 2027 : Lisnard monte dans les sondages, visite à Rome de Marine le Pen",
+   "date": "2026-12-03"
+  },
+  {
+   "n": 29,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/campus/article/2026/12/03/mobilisation-dans-les-universites-les-etudiants-menent-la-bataille-du-10-20-ameliorable_6817930_4401467.html",
+   "titre": "Mobilisation dans les universités : les étudiants mènent la bataille du « 10/20 améliorable »",
+   "date": "2026-12-03"
+  },
+  {
+   "n": 30,
+   "nom": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPRjdHUnpHM1g3Yy1waGJPM0lWSUM0UlAxZU5LcGlZVDdtb19jcDhBWGRqZVdJcXc4ejB6ZHBXUTNob1pISVF1VHZmOGNmc3Q5LV83aGlqbUhQQ3pUU3FnWUdweno3VGhSbFdKdWdJeGJ6YW5ndlBQZ0ZydDE4eURVdTUycTU1SF9EOTN0R01vbFNrdEJyYnJ6aWVmcy0tRzNmNlR1MDJsUEpySkVHYjcyZ20wRTlXZHJfQTJqNl9sdnpqTjM3UjlIb0JXUGZHS2UwUGVHMGFIdnp1dWMzbWJjUUVPRzRXYXk4TjNjcmo5WWRpd2RadmRmZVlpbDNJOGRUSGdFM3pvcDhYajU1Nk50akk2N0R1Q19LLS1IRkZJZXdPdVVwUGRwT3JfUW5aTjY2dUUtT0xCWFNybzhpdGQzS1Y2dlBsMjFRLVM5bA?oc=5",
+   "titre": "« On utilise ce qu’on fait de mieux à Joach » : une pièce de théâtre de lycéens de Du Bellay à Angers pour dénoncer les violences policières",
+   "date": "2026-12-03"
+  },
+  {
+   "n": 31,
+   "nom": "Le Figaro",
+   "url": "https://www.lefigaro.fr/actualite-france/attentat-de-trappes-l-hommage-national-prevu-vendredi-aux-invalides-divise-les-familles-des-victimes-20261203",
+   "titre": "Attentat de Trappes : l’hommage national prévu vendredi aux Invalides divise les familles des victimes",
+   "date": "2026-12-03"
+  },
+  {
+   "n": 32,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/03/presidentielle-2027-qui-est-habib-cisse-lavocat-et-proche-de-teddy-riner-lie-a-plusieurs-affaires-judiciaires-notamment-un-litige-financier-impliquant-13684773.php",
+   "titre": "Présidentielle 2027 : qui est Habib Cissé, l’avocat et proche de Teddy Riner lié à plusieurs affaires judiciaires, notamment un litige financier impliquant une société du judoka ?",
+   "date": "2026-12-03"
+  },
+  {
+   "n": 33,
+   "nom": "melty.fr",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeHFReWhpcHZLRU9QU1FtSmhXbkwyTDAwMmZkdjFNU3JGSE1Jb0EtT2NNVEJMV0RyMjhBWmRmTFpXMncyTURVTUR5cThjbHIyZHMwOW1QS3VteFBBWnhJZVd2Tll1cTZJVGlTcG5WSmtTakh2TEFvRDEzR2xlZEZ5RDRiZURUd2w3UkNLbnVnNHctQ3ZOWWMwQXBVamh5dVR2TUFxME9Bc1F4Nkg5VkNKOHJDLTdRTEhBX24xb3l0a1YwNGFkbXgtcnFaWnpGNFVkMWc?oc=5",
+   "titre": "Le taux d’emprunt de la France baisse : quel est le lien avec David Lisnard et Jean-Luc Mélenchon ?",
+   "date": "2026-12-03"
+  },
+  {
+   "n": 34,
+   "nom": "Travailleur alpin",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZWNicDhQN0czQ3FVV3MtNkE4UUdibG1JcTZKRGNTTThNTXhwXzBpTnN6YVNrN2RHb0ZjOXd3SDU0VHR4ZC1wYWl5RVpyMGhLQkJ6NkUwRVhDbGloSUlUZTFmQmdNWlVyVHpvLWU2R1hMbmdhbFFfVkpQQXZmMDRZUmtPRzhBLXNrZGpXTF81QnlMakE2eGhhOHdyVXRyMmRUNERFTUtReFhtU05Oc0drV29palpFeWZJVzZEbU1kNW4?oc=5",
+   "titre": "\"Relaxe pour Lokman et Ryad\" : mobilisation à Grenoble contre la répression des lycéens",
+   "date": "2026-12-03"
+  },
+  {
+   "n": 35,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/03/autant-tu-maurais-dit-thomas-ramos-antoine-dupont-na-jamais-chambre-les-springboks-mais-larriere-du-xv-de-france-aurait-pu-le-faire-samuse-gael-fickou-13684764.php",
+   "titre": "\"Autant tu m'aurais dit Thomas Ramos...\" : Antoine Dupont n'a jamais chambré les Springboks mais l'arrière du XV de France aurait pu le faire, s'amuse Gaël Fickou",
+   "date": "2026-12-03"
+  },
+  {
+   "n": 36,
+   "nom": "20 Minutes",
+   "url": "https://www.20minutes.fr/politique/4267593-20261203-presidentielle-2027-revirement-blagues-douteuses-faut-faire-menage-tweets-quand-candidat?at_medium=display&at_campaign=149",
+   "titre": "Présidentielle 2027 : Revirement, blagues douteuses… Faut-il faire le ménage dans ses tweets quand on est candidat ?",
+   "date": "2026-12-03"
+  },
+  {
+   "n": 37,
+   "nom": "La Croix",
+   "url": "https://www.la-croix.com/societe/exclusif-presidentielle-2027-ce-que-les-francais-attendent-de-l-ecole-20261203",
+   "titre": "EXCLUSIF. Présidentielle 2027 : ce que les Français attendent de l’école",
+   "date": "2026-12-03"
+  },
+  {
+   "n": 38,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/03/decryptage-remaniement-economies-gestion-des-affaires-courantes-pourquoi-sebastien-lecornu-souhaite-reorganiser-le-gouvernement-en-debut-dannee-2027-13684526.php",
+   "titre": "DÉCRYPTAGE. Remaniement : économies, gestion des affaires courantes... pourquoi Sébastien Lecornu souhaite réorganiser le gouvernement en début d'année 2027 ?",
+   "date": "2026-12-03"
+  },
+  {
+   "n": 39,
+   "nom": "20 Minutes",
+   "url": "https://www.20minutes.fr/politique/4267656-20261203-presidentielle-2027-grotesque-depasse-regions-tres-remontees-contre-nouveaux-projets-redecoupage?at_medium=display&at_campaign=149",
+   "titre": "Présidentielle 2027 : « Grotesque »… Les régions très remontées contre les nouveaux projets de redécoupage",
+   "date": "2026-12-03"
+  },
+  {
+   "n": 40,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/politique/presidentielle-2027-david-lisnard-en-dynamique-dans-les-sondages-ouvre-une-nouvelle-etape-de-sa-campagne-1250480?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "Présidentielle 2027 : David Lisnard, en dynamique dans les sondages, ouvre «une nouvelle étape» de sa campagne",
+   "date": "2026-12-03"
+  },
+  {
+   "n": 41,
+   "nom": "Econostrum.info",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB2ZU5JRFlzRDlvVWRwTDRPQXhhYUNEMmFrUTJyUmJXQlNsbmVYVEhDTmRwcDh4c0lGOEhIYUdtakZoNG5CM3l5S25ncHVkcHJTbWhxbVJYUFRlTEFjeGJrUVlTdS1iNGY2X215WGFZVUpKM0dldFpHWF81TQ?oc=5",
+   "titre": "Dette française : comment les taux d’emprunt ont baissé grâce à David Lisnard",
+   "date": "2026-12-03"
+  },
+  {
+   "n": 42,
+   "nom": "Le Parisien",
+   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOaVRwcE0zV19sQm1vaTVMNmZ3Y1JfcWdEeElXbnVQSmcwVzc0ZDlNS3EyNjFOLTB1SC1jbWNNVEJwRnZnVnp5Z2VDemhYRU1MWFcxOGpRSHRjcDhFaVE0TUY0eWNYYTVVZEVxS0gteU9JOXc4SzdfSEpaTmZzTFFYV2NWSlpGcjBoUjhRUVZaTVZsakxiTndsMUhPQm1ldWNBT3o2NWdxc1FIT1dqYm1Jd2ROcHg4SlVyNTZPRUFYcWxjRnItTHZfSW5mNHVBQVNTTTJlZUh6c0RzUVpTR0NkYjhRSnhiS00wZURscmxDdzFzam1Nai1xcndLUFdKbzIxQ3QxdmxJNGhsaHowWEp0cTdGaUZzdw?oc=5",
+   "titre": "Sondage présidentielle 2027 : 84 % des Français jugent le climat de la campagne électorale « violent",
+   "date": "2026-12-03"
+  },
+  {
+   "n": 43,
+   "nom": "Midi Libre",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPckxITzJhT0hWRkJHY1dZVmg2UHBUVTdZbjJlMjNZUkJxMktZM0dCa01OLTRjSEUwdzFkRFdXcTZRekdBY1RiU0tramdVQmlsVk9Ia0xXWjVGUzR5THdzNkNkUldET0pkNGJCUXhaY0Mzc0c2eEJEM1BRMkV2TVRxN1dmZVB2Q3lENDhXaTJOVEM1THNOejVlNUVtM3pXc2Q1RlI3RGwyQkJ3X1NfeHVjTDBnZEUwNHBJQ1Z5SFd4OWRuRkxFVU5TMXZrNGM5TUJQR1lTTVJVSXpYT1AzX1JJR0hkY2FLbWYxREpDd0hLOFQxbjB2TnVzOEZ4Vy1GTWd2X3kwRTJ3WFg4VFU?oc=5",
+   "titre": "\"19.12 les ténèbres avant Noël\" : les appels à manifester le 19 décembre prochain se multiplient, doit-on craindre un \"nouveau 17 octobre\"",
+   "date": "2026-12-03"
+  },
+  {
+   "n": 44,
+   "nom": "Le Figaro",
+   "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-teddy-riner-s-accroche-edouard-philippe-acte-sa-rupture-avec-emmanuel-macron-20261203",
+   "titre": "EN DIRECT - Présidentielle 2027 : «Des visions vraiment différentes», Marine Le Pen estime que le couple franco-allemand «n’existe pas»",
+   "date": "2026-12-03"
+  },
+  {
+   "n": 45,
+   "nom": "Yahoo Actualités",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNM0k2S2hrWENwRkpVNzNORS1welgyUUFBeDBCMVJRZkh5SXBSU0RROWU0RGZVQVNQZnFrSkJkNVZnTFpLc2puU053ZF9IenNaS24zMjdyZjVIU1BUNlltb0x3N3ZtRGprZmhFOGF6T2R1RDZfcDF2VGRxQkNpVjVPMmM2QTBJaTA?oc=5",
+   "titre": "RDC: le ministre de l’Intérieur rencontre le cardinal Ambongo suite à une messe empêchée et une manifestation dispersée",
+   "date": "2026-12-03"
+  }
+ ],
+ "genere": "2026-12-04T08:31:45.684788+00:00"
+}
