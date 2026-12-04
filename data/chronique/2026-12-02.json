@@ -15,11 +15,11 @@
    "theme": "Répression"
   },
   {
-   "texte": "Selon Ouest-France, Des lycéens Nantais prennent la parole et organisent une agora pour échanger autour de leur mobilisation, samedi 5 décembre. Selon Revolution Permanente, Le Mans : un gilet jaune relaxé 7 ans après pour une manifestation devant la maison de Marlène Schiappa. Selon franceinfo, Les organisations patronales demandent \"une trêve des manifestations\" jusqu'à la fin des fêtes de fin d'année pour \"laisser travailler\" les artisans, commerçants et restaurateurs. Selon Libération, Droit de vote à 16 ans : révision de la Constitution, majorité pénale… Les questions que pose cette proposition.",
+   "texte": "Selon franceinfo, Les organisations patronales demandent \"une trêve des manifestations\" jusqu'à la fin des fêtes de fin d'année pour \"laisser travailler\" les artisans, commerçants et restaurateurs. Selon Ouest-France, Des lycéens Nantais prennent la parole et organisent une agora pour échanger autour de leur mobilisation, samedi 5 décembre. Selon Revolution Permanente, Le Mans : un gilet jaune relaxé 7 ans après pour une manifestation devant la maison de Marlène Schiappa. Selon Libération, Droit de vote à 16 ans : révision de la Constitution, majorité pénale… Les questions que pose cette proposition.",
    "sources": [
     2,
     3,
-    7,
+    4,
     11
    ],
    "theme": "Le mouvement"
@@ -36,7 +36,7 @@
   {
    "texte": "Selon franceinfo, Budget 2027 : Sébastien Lecornu n'exclut pas le recours au 49.3 ou aux ordonnances. Selon Europe 1, Sébastien Lecornu envisage un remaniement du gouvernement début janvier. Selon La Dépêche, Sébastien Lecornu souhaite remanier son gouvernement s'il échappe à la censure des oppositions après l'examen du budget. Selon franceinfo, Le Conseil des ministres ouvre la porte à une possible utilisation de l'article 49.3 de la Constitution pour faire adopter le budget 2027.",
    "sources": [
-    4,
+    5,
     9,
     26,
     32
@@ -46,7 +46,7 @@
   {
    "texte": "Selon Europe 1, Présidentielle 2027 : Édouard Philippe mise-t-il sur l'hypothèse d'une non-participation du RN ?. Selon Le Monde, Présidentielle 2027 : Gabriel Attal tente de maintenir tant bien que mal sa campagne à flot. Selon 20 Minutes, Lecornu envisage de remanier le gouvernement début janvier, afin de libérer certains ministres. Selon Europe 1, Présidentielle 2027 : Emmanuel Macron affiche une confiance intacte dans un entretien au «Time».",
    "sources": [
-    6,
+    7,
     8,
     10,
     18
@@ -56,7 +56,7 @@
   {
    "texte": "Selon franceinfo, Sur le marché immobilier, les taux d'emprunt atteignent 4% et le nombre de ventes chute. Selon 20 Minutes, Le taux d’emprunt de la France recule nettement, c’est dû à Lisnard. Selon TF1 Info, Le taux d'emprunt de la France au plus bas depuis septembre... en lien avec la présidentielle 2027. Selon Le Figaro, Dette : le taux d’emprunt français au plus bas depuis septembre avec la montée de David Lisnard dans les sondages.",
    "sources": [
-    5,
+    6,
     15,
     19,
     21
@@ -73,7 +73,7 @@
  "jour_long": "mercredi 2 décembre",
  "acte": "",
  "auteur": "automatique",
- "essais_ia": 2,
+ "essais_ia": 3,
  "sources": [
   {
    "n": 1,
@@ -84,44 +84,44 @@
   },
   {
    "n": 2,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/economie/greve/greve/les-organisations-patronales-demandent-une-treve-des-manifestations-jusqu-a-la-fin-des-fetes-de-fin-d-annee-pour-laisser-travailler-les-artisans-commercants-et-restaurateurs_8311767.html#xtor=RSS-3-%5Bsociete%5D",
+   "titre": "Les organisations patronales demandent \"une trêve des manifestations\" jusqu'à la fin des fêtes de fin d'année pour \"laisser travailler\" les artisans, commerçants et restaurateurs",
+   "date": "2026-12-02"
+  },
+  {
+   "n": 3,
    "nom": "Ouest-France",
    "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPVzdiYVotclI5VG5fQnRUZUVMbUNOMUhJaTllcC1EelRybGRRUG54SmJhR2lRYjc1UDdyUkZJbDBXaXlTVF9IeVh2UlhMTWZUYkd5S3owVG9TelplRE80RWVzcExwSXZUOHFmWkZTV0hZUkNkX0gyemNzbEV5a0t5OHhKMWRFZldRMVJONHpwTE1jSWFpdnh1Z19xbHluMmJHdUVNNnNlY3phM1NCYzBqYUxkMFBWY0xrUWt0Q25JcDRmalNueTBFT3Qwel9xaGlSRU13aFp3aFlJdEFTcXJyam9QWUQtdjFtV0V1bnVYNjhFUElWRmtMV2pUbHpsd0tvRTR0QU13YXhSY3pXcVppaW4zVjBCckVCOVdkV09zZG81QmxXU0t0THBZWUpwWTJxR284Um5RT0pLQk9HNkE?oc=5",
    "titre": "Des lycéens Nantais prennent la parole et organisent une agora pour échanger autour de leur mobilisation, samedi 5 décembre",
    "date": "2026-12-02"
   },
   {
-   "n": 3,
+   "n": 4,
    "nom": "Revolution Permanente",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMHdkd0pnd1VGY09XTnRXUDFMZ3l3ZTR0Z2FrOGxOV093a1ZMZlNPaFU5QXJ5YnMtR1pmeXlwOFVza0dNbjJXUmx1ejRmYU41QzIydENRcW5nUzhGZ0k2YUJqS2N1dFBWeElQVkRLSGJNZFpSRXhKY3pjSnI2ZjJhdHdVTGRlWm9UZ2Z6cS1pRmQ0bm1FWGk4T202ajU1Mk9zQmJvVDJnVDIwc0pLYWw2UnVUZmxxWUhPczUwVmNYNXhrRFhyREtsZGxUNUt1U0XSAc8BQVVfeXFMUDB3ZHdKZ3dVRmNPV050V1AxTGd5d2U0dGdhazhsTldPd2tWTGZTT2hVOUFyeWJzLUdaZnl5cDhVc2tHTW4yV1JsdXo0ZmFONUMyMnRDUXFuZ1M4RmdJNmFCaktjdXRQVnhJUFZES0hiTWRaUkV4SmN6Y0pyNmYyYXR3VUxkZVpvVGdmenEtaUZkNG5tRVhpOE9tNmo1NTJPc0Jib1QyZ1QyMHNKS2FsNlJ1VGZscVlIT3M1MFZjWDV4a0RYckRLbGRsVDVLdVNF?oc=5",
    "titre": "Le Mans : un gilet jaune relaxé 7 ans après pour une manifestation devant la maison de Marlène Schiappa",
    "date": "2026-12-02"
   },
   {
-   "n": 4,
+   "n": 5,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/economie/budget/budget-2027-sebastien-lecornu-n-exclut-pas-le-recours-au-49-3-ou-aux-ordonnances_8310834.html#xtor=RSS-3-%5Bpolitique%5D",
    "titre": "Budget 2027 : Sébastien Lecornu n'exclut pas le recours au 49.3 ou aux ordonnances",
    "date": "2026-12-02"
   },
   {
-   "n": 5,
+   "n": 6,
    "nom": "franceinfo",
    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQaWxTRnQ3TUVCa3BvY3RGNnNXbi1jeDJvemNSZHRucV9yUlZFM3VQcXd1QUxpSXVxbEFWMUZxV09XZkhSYmphalAzMWRkNXVDbzRqRU5JZlNuNWJ0a052WkI4SmRidmtqWlRtTkxZRHE2VzJwT1lNYkk4OFhpUlVuanh3bGdTX2pNNzZnM2IzSkpZNlEteUdFdTNMcHlMWmZTbWU0NFNZRDg4NG5TdW80cmxocGZJemd5ajI3eXh1bHB4Y0NBYnA0dEd1QVB3Q1hIVVQ0MUMyRldUVWc5TGFUajdNekhsZUVKOVZv?oc=5",
    "titre": "Sur le marché immobilier, les taux d'emprunt atteignent 4% et le nombre de ventes chute",
    "date": "2026-12-02"
   },
   {
-   "n": 6,
+   "n": 7,
    "nom": "Europe 1",
    "url": "https://www.europe1.fr/politique/presidentielle-2027-edouard-philippe-mise-t-il-sur-lhypothese-dune-non-participation-du-rn-1248854?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
    "titre": "Présidentielle 2027 : Édouard Philippe mise-t-il sur l'hypothèse d'une non-participation du RN ?",
-   "date": "2026-12-02"
-  },
-  {
-   "n": 7,
-   "nom": "franceinfo",
-   "url": "https://www.franceinfo.fr/economie/greve/greve/les-organisations-patronales-demandent-une-treve-des-manifestations-jusqu-a-la-fin-des-fetes-de-fin-d-annee-pour-laisser-travailler-les-artisans-commercants-et-restaurateurs_8311767.html#xtor=RSS-3-%5Bsociete%5D",
-   "titre": "Les organisations patronales demandent \"une trêve des manifestations\" jusqu'à la fin des fêtes de fin d'année pour \"laisser travailler\" les artisans, commerçants et restaurateurs",
    "date": "2026-12-02"
   },
   {
@@ -389,7 +389,14 @@
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPakxXN3ZocmZraHBEaHVfQm9zcG9HRlBHQjRSRVZGbTZCZlNUY2VOSGFJVkU1ZDNqTFBEanMwZmJGVHBIM3Q1emh1SzB2MFFEekNnd0FaRU93a3lUdGZzODk0YzNWR3BQNkFIUGV1YXN5UzRVVzltdUtkRFNKbGpHWHlJQXRTTHlPM09aWQ?oc=5",
    "titre": "Des dizaines de milliers de manifestants dans la rue mardi",
    "date": "2026-12-02"
+  },
+  {
+   "n": 46,
+   "nom": "Frontières",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcng4c0NtYzQyRE0xaThJSktQbERwZWx2SVFaV1NER1JGTjB3OGVMX3RScGMxc0FjYkpfb2h3ZWgtX09IVlJtWHM0TTVDaEtUcEpfWXo3Z1ZDYUV5MG5sOTFQV2dIY3VpcEUzMVBkX1NxRk1ZcmhDbm9Pc0FFNnJrV2cwMko2MHp6emk5dTIzblg0LVg5MDhLWTEyblV0amVURTJUeFRELVkzc3Z4SFJNZ2hfcXlxWnprMGlxS1hiWldxRmhW?oc=5",
+   "titre": "91 % des Français exigent plus de fermeté contre les casseurs d’après un sondage",
+   "date": "2026-12-02"
   }
  ],
- "genere": "2026-12-04T08:31:45.891826+00:00"
+ "genere": "2026-12-04T17:52:06.956729+00:00"
 }
