@@ -7,34 +7,34 @@
   {
    "texte": "Selon Le Monde, Andreas Malm, universitaire suédois et militant propalestinien, expulsé de France vers Stockholm pour ses propos sur le 7-Octobre. Selon France 24, Le Hezbollah manifeste à Beyrouth pour protester contre la pression des autorités libanaises.",
    "sources": [
-    17,
-    34
+    18,
+    35
    ],
    "theme": "Répression"
   },
   {
-   "texte": "Selon La Dépêche, DIRECT. Présidentielle 2027 : Sébastien Lecornu promet \"des annonces importantes\" lundi pour les lycéens et étudiants (repris par 5 médias). Selon Le Monde, En « colère », les pompiers professionnels manifestent devant les préfectures (repris par 4 médias). Selon ladepeche.fr, Mobilisations lycéennes : Sébastien Lecornu dévoilera de nouvelles mesures \"importantes\" lundi, à quoi s'attendre. Selon La Provence, Entre banquet du Canon français et manifestation, Vannes sous haute sécurité samedi.",
+   "texte": "Selon La Provence, Entre banquet du Canon français et manifestation, Vannes sous haute sécurité samedi (repris par 5 médias). Selon La Dépêche, DIRECT. Présidentielle 2027 : Sébastien Lecornu promet \"des annonces importantes\" lundi pour les lycéens et étudiants (repris par 5 médias). Selon Le Monde, En « colère », les pompiers professionnels manifestent devant les préfectures (repris par 4 médias). Selon ladepeche.fr, Mobilisations lycéennes : Sébastien Lecornu dévoilera de nouvelles mesures \"importantes\" lundi, à quoi s'attendre.",
    "sources": [
     1,
     2,
     3,
-    4
+    5
    ],
    "theme": "Le mouvement"
   },
   {
    "texte": "Selon RFI, Grève générale en Italie: à Rome, les salariés se mobilisent en masse contre la perte de pouvoir d'achat.",
    "sources": [
-    22
+    23
    ],
    "theme": "Colère sociale"
   },
   {
-   "texte": "Selon La Dépêche, Hommage national aux victimes de l'attentat de Trappes : \"Aimer la France oblige à regarder en face le racisme qui tue\", Sébastien Lecornu appelle à la \"fraternité républicaine\". Selon BFMTV, Présidentielle 2027: \"Rien n'est écrit\", estime Thierry Breton. Selon Le Monde, Présidentielle 2027 : les candidats s’accordent sur le besoin d’une IA « souveraine », malgré quelques divergences. Selon Le Figaro, Présidentielle 2027 : Mélenchon-Glucksmann, le match des meetings pour s’imposer à gauche.",
+   "texte": "Selon La Dépêche, DIRECT. Présidentielle 2027 : Gérald Darmanin appelle son \"ami\" Édouard Philippe à \"sortir ses tripes\". Selon La Dépêche, Hommage national aux victimes de l'attentat de Trappes : \"Aimer la France oblige à regarder en face le racisme qui tue\", Sébastien Lecornu appelle à la \"fraternité républicaine\". Selon BFMTV, Présidentielle 2027: \"Rien n'est écrit\", estime Thierry Breton. Selon Le Monde, Présidentielle 2027 : les candidats s’accordent sur le besoin d’une IA « souveraine », malgré quelques divergences.",
    "sources": [
-    5,
-    12,
-    15,
+    4,
+    6,
+    13,
     16
    ],
    "theme": "Politique"
@@ -49,323 +49,323 @@
  "jour_long": "vendredi 4 décembre",
  "acte": "",
  "auteur": "automatique",
- "essais_ia": 1,
+ "essais_ia": 2,
  "sources": [
   {
    "n": 1,
-   "nom": "La Dépêche",
-   "url": "https://www.ladepeche.fr/2026/12/04/direct-presidentielle-2027-le-depute-lfi-louis-boyard-va-deposer-une-proposition-de-loi-pour-instaurer-le-droit-de-vote-a-16-ans-13684553.php",
-   "titre": "DIRECT. Présidentielle 2027 : Sébastien Lecornu promet \"des annonces importantes\" lundi pour les lycéens et étudiants",
-   "date": "2026-12-04"
-  },
-  {
-   "n": 2,
-   "nom": "Le Monde",
-   "url": "https://www.lemonde.fr/societe/article/2026/12/04/en-colere-les-pompiers-professionnels-manifestent-devant-les-prefectures_6818261_3224.html",
-   "titre": "En « colère », les pompiers professionnels manifestent devant les préfectures",
-   "date": "2026-12-04"
-  },
-  {
-   "n": 3,
-   "nom": "ladepeche.fr",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNSVVFZGJ4Z3dodHVkQnlZQ3BqZ3VMam90d1BoTXR6NEo3cWVDTjNwVlVmZFFnYkhxRTNoZzJWZDVjM1dRZEtiVzBQTldEN2hoVWRERXdzN3Z4ZGk3UkptV3NEZ2lwMUJiRGhCWV83SWRESXZUeVBEaTFwMlZKNG01QkplM19LMThhOHJkWC10ZVhELWo5eEpFSWZzY1hvQmNWOGdtV29mazdNU3otQjBkOEJjeG9ILTJJdkh2X2xGWDl1dVdiT29oeEowRVh1QmVPYWtaV3h5LTY2SDRkVUFaVVM5RUkyMXNSYlMyUg?oc=5",
-   "titre": "Mobilisations lycéennes : Sébastien Lecornu dévoilera de nouvelles mesures \"importantes\" lundi, à quoi s'attendre",
-   "date": "2026-12-04"
-  },
-  {
-   "n": 4,
    "nom": "La Provence",
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUWRsaUJuVC1hNS1BYWRlR2tObXhxMjNjV3ltTkFMeHRBY2ZJcVdIUDZ3V2wteERhOVJnUXd1WXpiUHlNam9QallZWFpITXQtWnZibW9fTlVtb1JYYzVWX0NkcTJESEZaUW5QVG9paFlOLThTcURaMkhKYVZLRTU5bDU5OEE0SHhPYjBCMDA1UTNpUE5Gc0RBU2VSSXE2ZXh1N0pVWE1Ca3M4VDRfeU5WTm5IaDQ5cFRjRVR6QmtST2E3RWRiTHI3Y1NxOEVjU25CdzB2bjlTOGxzS05qQ3c?oc=5",
    "titre": "Entre banquet du Canon français et manifestation, Vannes sous haute sécurité samedi",
    "date": "2026-12-04"
   },
   {
+   "n": 2,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/04/direct-presidentielle-2027-le-depute-lfi-louis-boyard-va-deposer-une-proposition-de-loi-pour-instaurer-le-droit-de-vote-a-16-ans-13684553.php",
+   "titre": "DIRECT. Présidentielle 2027 : Sébastien Lecornu promet \"des annonces importantes\" lundi pour les lycéens et étudiants",
+   "date": "2026-12-04"
+  },
+  {
+   "n": 3,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/04/en-colere-les-pompiers-professionnels-manifestent-devant-les-prefectures_6818261_3224.html",
+   "titre": "En « colère », les pompiers professionnels manifestent devant les préfectures",
+   "date": "2026-12-04"
+  },
+  {
+   "n": 4,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/05/direct-presidentielle-2027-gerald-darmanin-appelle-son-ami-edouard-philippe-a-sortir-ses-tripes-13687786.php",
+   "titre": "DIRECT. Présidentielle 2027 : Gérald Darmanin appelle son \"ami\" Édouard Philippe à \"sortir ses tripes\"",
+   "date": "2026-12-04"
+  },
+  {
    "n": 5,
+   "nom": "ladepeche.fr",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNSVVFZGJ4Z3dodHVkQnlZQ3BqZ3VMam90d1BoTXR6NEo3cWVDTjNwVlVmZFFnYkhxRTNoZzJWZDVjM1dRZEtiVzBQTldEN2hoVWRERXdzN3Z4ZGk3UkptV3NEZ2lwMUJiRGhCWV83SWRESXZUeVBEaTFwMlZKNG01QkplM19LMThhOHJkWC10ZVhELWo5eEpFSWZzY1hvQmNWOGdtV29mazdNU3otQjBkOEJjeG9ILTJJdkh2X2xGWDl1dVdiT29oeEowRVh1QmVPYWtaV3h5LTY2SDRkVUFaVVM5RUkyMXNSYlMyUg?oc=5",
+   "titre": "Mobilisations lycéennes : Sébastien Lecornu dévoilera de nouvelles mesures \"importantes\" lundi, à quoi s'attendre",
+   "date": "2026-12-04"
+  },
+  {
+   "n": 6,
    "nom": "La Dépêche",
    "url": "https://www.ladepeche.fr/2026/12/04/hommage-national-aux-victimes-de-lattentat-de-trappes-aimer-la-france-oblige-a-regarder-en-face-le-racisme-qui-tue-sebastien-lecornu-appelle-a-la-13686229.php",
    "titre": "Hommage national aux victimes de l'attentat de Trappes : \"Aimer la France oblige à regarder en face le racisme qui tue\", Sébastien Lecornu appelle à la \"fraternité républicaine\"",
    "date": "2026-12-04"
   },
   {
-   "n": 6,
+   "n": 7,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/le-premier-ministre-fera-des-annonces-importantes-concernant-les-lyceens-et-les-etudiants-lors-d-une-conference-de-presse-lundi-7-decembre_8313876.html#xtor=RSS-3-%5Bpolitique%5D",
    "titre": "Le Premier ministre fera \"des annonces importantes concernant les lycéens et les étudiants\" lors d'une conférence de presse lundi 7 décembre",
    "date": "2026-12-04"
   },
   {
-   "n": 7,
+   "n": 8,
    "nom": "Ouest-France",
    "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPcmo2MVFZR0ItSFp2allyWVJPUF8zd0loVWtEaEtoaGJVTEhVUG03SVVEMmI3YjEzdTBJODZLT0o2R0t4NEVqV2t1eWNrSmhOdlFUOVVDbWxQUWEwWDRib2VKdmxLdjlyVks5cXFnTWJhVWhJaHU2RkRueW8xZ3oxbTd6ZVFXdjhSZHhObFJvNFZBYUMtU2tnZk5aYUVEcmtsT3RrZHZsVV8tSGFlWjNvNHd1Qy1DTU1qSXFDYXQwQVY3T0tDTHJ4ejlsbV9IZk84YjdZX1VtdEU5a2dTcnQwdElKUll2R3IzUXlBZTc4NTdvZWhCbWRJdjN6S0lwR2xBd1luYjVFNEVaSHdQSHVIV056dGtNT1dISWc?oc=5",
    "titre": "Colère des lycéens et des étudiants : le Premier ministre Sébastien Lecornu fera des « annonces importantes » lundi",
    "date": "2026-12-04"
   },
   {
-   "n": 8,
+   "n": 9,
    "nom": "Le Parisien",
    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOY1NSc2ttSWRweHBiLXZWdmdsaXpmUWRWQjk1NGl5eTRLUVZWSDVyZ3hKS0NuV2xXVWhOWjJvS19ZbDgxMERtUTZ3YWY1T0ZUZGFNRjlFdVc5Z2NrWktkUnl3SXZCWTk1VlF4eVl2cVRpMlgxSEZwdTAydFktd1FJTWN1NUJCODFMenl4YWxHTnZjMF82dUMyYVVqVW9GUXBXbFZidzVyVjRTNnNud3ZKVTMwSUl6ZDBPQWZQVUo0dlZ5OF85TWg1bmdYcDhERmFINHNhV3hFNUlremVURlB0TXRIYUdIRFl6TUlaLUhCMmlORGhzQ0JybWlGZ1FabkdQWDlVZg?oc=5",
    "titre": "Crise lycéenne et étudiante : Sébastien Lecornu s’exprimera lundi « pour faire des annonces importantes",
    "date": "2026-12-04"
   },
   {
-   "n": 9,
+   "n": 10,
    "nom": "Le Monde",
    "url": "https://www.lemonde.fr/outre-mer/article/2026/12/04/guadeloupe-des-manifestants-tentent-d-empecher-jordan-bardella-de-se-rendre-sur-un-plateau-de-television_6818178_1840826.html",
    "titre": "Jordan Bardella pris à partie par des manifestants en Guadeloupe",
    "date": "2026-12-04"
   },
   {
-   "n": 10,
+   "n": 11,
    "nom": "RFI",
    "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261204-cuba-un-avion-survole-la-havane-et-largue-des-tracts-appelant-%C3%A0-des-%C3%A9lection-transparentes",
    "titre": "Cuba: un avion survole La Havane et largue des tracts appelant à des élection transparentes",
    "date": "2026-12-04"
   },
   {
-   "n": 11,
+   "n": 12,
    "nom": "Le Bien Public",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQM2wxMUNsa0ppOHVBSk5nQ1k3cUR1YWVXME5QZWJaS0xnSXc0ckZCRDAwUjNFVGNKYnUxUlBwVk1ZdXN4RnVhSnp6Sktfb3pLV0FyNlBueXE4dmhhOTkyMTd2elpfVWlIR3dFb1VCM281d1VhbXplSnRRVTBtQ05mdVJUUjBGTHhaWVFubldjeUFveGF1VDlOaWtkNWZqYmp3Q21jdzZFaUcyS05wdTVHTnNJTUNNU3pKcm1Mczl6aw?oc=5",
    "titre": "Dijon. Manifestation « contre la vie chère » : toujours le même périmètre d’interdiction",
    "date": "2026-12-04"
   },
   {
-   "n": 12,
+   "n": 13,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/politique/video-presidentielle-2027-rien-n-est-ecrit-estime-thierry-breton_VN-202612040813.html",
    "titre": "Présidentielle 2027: \"Rien n'est écrit\", estime Thierry Breton",
    "date": "2026-12-04"
   },
   {
-   "n": 13,
+   "n": 14,
    "nom": "Ici-Grenoble.org",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeVFRMFhnOHhqU0Jya2wzV2djejJYX0UwX0lpeXowU1FCX1JfcXJ5VDg3TXVINHdfd3Q3UVZjbHl0TlVGd2w0dnpncVJxVG4xNUxCZ1NsaGQzTmN5d0wwTXpRRm1KZ1JiOXBtNEFQWFkwX0FxanNSaXpOTXBrSXRxNkt6eVNKcUoybUtSN2NMblc1YURlbDNmRUxEWTBsbi1jMmRUY0JUbXFFS2RPUUE?oc=5",
    "titre": "Manifestation interluttes à l'appel des Gilets Jaunes de Crolles (acte 8)",
    "date": "2026-12-04"
   },
   {
-   "n": 14,
+   "n": 15,
    "nom": "Travailleur alpin",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSlY2anExRjhIQkhVVG1Jdi1FRTdULTRqNURJMFRoVXFkbDBIdHJ5NElLaHc3ellJd3NleW5WOFdicG1ubVh6Y1F2WUh3bm4yZS11Q19peDVsbVkxNkxSTG95R1prS1JkM2k5WVlHakh1OGIxd0o5VmNmS2xya0FZQ1dzSFF5dHNpZjNQelF1Z1pTbUg3djRB?oc=5",
    "titre": "Face aux mobilisations, la fuite en avant répressive",
    "date": "2026-12-04"
   },
   {
-   "n": 15,
+   "n": 16,
    "nom": "Le Monde",
    "url": "https://www.lemonde.fr/politique/article/2026/12/04/presidentielle-2027-les-candidats-s-accordent-sur-le-besoin-d-une-ia-souveraine-malgre-quelques-divergences_6818293_823448.html",
    "titre": "Présidentielle 2027 : les candidats s’accordent sur le besoin d’une IA « souveraine », malgré quelques divergences",
    "date": "2026-12-04"
   },
   {
-   "n": 16,
+   "n": 17,
    "nom": "Le Figaro",
    "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-melenchon-glucksmann-le-match-des-meetings-pour-s-imposer-a-gauche-20261204",
    "titre": "Présidentielle 2027 : Mélenchon-Glucksmann, le match des meetings pour s’imposer à gauche",
    "date": "2026-12-04"
   },
   {
-   "n": 17,
+   "n": 18,
    "nom": "Le Monde",
    "url": "https://www.lemonde.fr/politique/article/2026/12/04/andreas-malm-militant-anticapitaliste-et-pro-palestinien-expulse-de-france-vers-la-suede_6818289_823448.html",
    "titre": "Andreas Malm, universitaire suédois et militant propalestinien, expulsé de France vers Stockholm pour ses propos sur le 7-Octobre",
    "date": "2026-12-04"
   },
   {
-   "n": 18,
+   "n": 19,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/faits-divers/un-dispositif-de-securite-extremement-important-deploye-a-vannes-pour-garantir-la-tenue-d-un-banquet-du-canon-francais-et-la-liberte-de-manifester-annonce-le-prefet_8313981.html#xtor=RSS-3-[lestitres]",
    "titre": "Un dispositif de sécurité \"extrêmement important\" déployé à Vannes pour garantir la tenue d'un banquet du Canon français et la liberté de manifester, annonce le préfet",
    "date": "2026-12-04"
   },
   {
-   "n": 19,
+   "n": 20,
    "nom": "Mag'Centre",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORk1GRTdlUnZvanM5c2RsVi05dGtoWUltdzZPRDVIZk5FV0ppaEdCQXUwcDl1RmRKLVgxdWZwSzFkRDdyTDZRNFJVc2pTdkQzQ1BYOVJwOVl0c29DTllMVEg5M0xYcjJTSG1FUUJDYTFKXzNSXzJIVlgtbEpEMW43QW4yQ05rb2hGcEFzMFJzLURtLXJ0MlJjazd0WHJoVXVUWHc?oc=5",
    "titre": "Comment justifier la violence face aux corps mutilés de la jeunesse ?",
    "date": "2026-12-04"
   },
   {
-   "n": 20,
+   "n": 21,
    "nom": "ladepeche.fr",
    "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPSGQ2Ymx0TElZNWVXckxqUWRLOFdQYnNBcE15V1BHSjVYMWwtOVlpSEJBNmtBVEhZOC1ockpQYndjUlV3dG9DUm5iMDV2alhVNjJnZTBJbE5Lc3ZsM3EwNWlDd3R3X1ljejlpd1FYOXVSQmp3dmRuU1pqaEw2dEJqeHJMNTFYbXZpYlpDamI2ZlFieGNrMzdqbURvSURaNTJHenAzcnN1NExXZkFiT2JtQ1hyR2JlZFFFQUVHTHk0YVZhbTBZcUpkTUpEalJ6UGczbWE5aEJRMlRpRWo3QTkwRDl2emEwWjh0bS1keTM1ZXoxZnJzT2dvdmJsMVNuT29kSFd2UjdFUkxOZlBmT0wzZFV4RHdNUlAycUpXY2ZIZWI?oc=5",
    "titre": "\"Il est vrai que l'on a hésité\" : un temps remis en question par les manifestations, le sapin géant de 20 mètres, symbole de Noël, est en train de prendre forme sur les ramblas de Toulouse",
    "date": "2026-12-04"
   },
   {
-   "n": 21,
+   "n": 22,
    "nom": "Sud Ouest",
    "url": "https://www.sudouest.fr/politique/presidentielle-2027-ce-qu-il-faut-retenir-du-debat-sur-l-intelligence-artificielle-entre-cinq-des-candidats-31788175.php",
    "titre": "Présidentielle 2027 : ce qu’il faut retenir du débat sur l’intelligence artificielle entre cinq des candidats",
    "date": "2026-12-04"
   },
   {
-   "n": 22,
+   "n": 23,
    "nom": "RFI",
    "url": "https://www.rfi.fr/fr/europe/20261204-gr%C3%A8ve-g%C3%A9n%C3%A9rale-en-italie-%C3%A0-rome-les-salari%C3%A9s-se-mobilisent-en-masse-contre-la-perte-de-pouvoir-d-achat",
    "titre": "Grève générale en Italie: à Rome, les salariés se mobilisent en masse contre la perte de pouvoir d'achat",
    "date": "2026-12-04"
   },
   {
-   "n": 23,
+   "n": 24,
    "nom": "20 Minutes",
    "url": "https://www.20minutes.fr/arts-stars/culture/musique/4267940-20261204-trans-musicales-souvenir-unique-depuis-quinze-ans-prof-emmene-eleves-festival?at_medium=display&at_campaign=149",
    "titre": "Trans Musicales : « C’est un souvenir unique »… Depuis quinze ans, cette prof emmène ses élèves en festival",
    "date": "2026-12-04"
   },
   {
-   "n": 24,
+   "n": 25,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/politique/video-banquet-du-canon-francais-a-vannes-ce-qui-se-joue-demain-c-est-le-vivre-ensemble-juge-laurent-nunez_VN-202612040708.html",
    "titre": "Banquet du Canon français à Vannes: \"Ce qui se joue demain, c'est le vivre ensemble\", juge Laurent Nuñez",
    "date": "2026-12-04"
   },
   {
-   "n": 25,
+   "n": 26,
    "nom": "RFI",
    "url": "https://www.rfi.fr/fr/moyen-orient/20261204-liban-le-hezbollah-mobilise-la-rue-pour-faire-pression-contre-son-d%C3%A9sarmement",
    "titre": "Liban: le Hezbollah mobilise la rue pour faire pression contre son désarmement",
    "date": "2026-12-04"
   },
   {
-   "n": 26,
+   "n": 27,
    "nom": "Blast",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbHZIQ1pHUzR4cU00b1dBcEhyVDVsc0ZrWjBMZVdyUklmSm9EWktKejQ4TXNxSDVOREdMd0stWE9KMWpjT1BWNzFxSFZYZTZORUV5a29hNDBKRk5wMTlaUTFOU0ZyTERYTXlWWGZONC0tc08zMU1saVdHSVBXWHJSWmlLZjNGWFhwQzdMQXp4aEhxX29aZUIwNHNMQm9udnN3MGlfcHNfckZKRzBtSjhybTVlSFZjWVBpZHd6eHFaR19JY0szY1hrRXk0eVYtYWtQ?oc=5",
    "titre": "Blocus lycéen : Quand l’académie de Normandie se fait auxiliaire de justice",
    "date": "2026-12-04"
   },
   {
-   "n": 27,
+   "n": 28,
    "nom": "La Croix",
    "url": "https://www.la-croix.com/societe/pas-une-bonne-solution-a-nantes-les-cours-a-distance-epuisent-les-enseignants-et-penalisent-les-etudiants-20261204",
    "titre": "« Pas une bonne solution » : à Nantes, les cours à distance épuisent les enseignants et pénalisent les étudiants",
    "date": "2026-12-04"
   },
   {
-   "n": 28,
+   "n": 29,
    "nom": "Ouest-France",
    "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQQ0pSa28yMTV5SkVoUWFZWWFYU19hdEI1UVBfdFM4WHh5RU82SU0tbEd3SGtiRi1XZmZGUWlHRFJUX1hQc243X2lvUlp2RHNtazVweUM2UHpHMDBzbjdVOHppdDlwZmxkaGx3b3ZoTEdhcEN5d0pwN05PVFhYU3N0NWI2RFNMZjVzZ1laMmlTSTNrQlZUdmxhS0VTb0pLQ1J4eG5PSWRUaEF0RUtMVk5sZmZ6dlIzaGhiaDRCci1kMUJoV3RxYzhJc3Y3cmtxNS1EWmdKRXhYYnc0dEl2RUs5VW1NUElWb2d0VjZlcTEzZjFuV3haMjdzeUp1N0tQd0FCRWViaDFPeTJzQmlfeDJjRWg2VzNCRzdUMVRUODVqQWtYaURH?oc=5",
    "titre": "Une manifestation « contre la vie chère, le capitalisme et le racisme » annoncée ce samedi 5 décembre, à Saint-Brieuc",
    "date": "2026-12-04"
   },
   {
-   "n": 29,
+   "n": 30,
    "nom": "Libération",
    "url": "https://www.liberation.fr/societe/police-justice/etre-francais-ce-nest-pas-etre-blanc-aux-invalides-le-vibrant-discours-de-la-mere-de-pengo-bossio-wangi-20261204_FP3IGGTG35BT5DSRLCTBMNFIWQ/",
    "titre": "«Etre français, ce n’est pas être blanc» : aux Invalides, le vibrant discours de la mère de Pengo Bossio Wangi",
    "date": "2026-12-04"
   },
   {
-   "n": 30,
+   "n": 31,
    "nom": "Le Figaro",
    "url": "https://www.lefigaro.fr/actualite-france/attentat-de-trappes-apres-les-divisions-un-hommage-national-aux-invalides-pour-regarder-en-face-le-racisme-qui-tue-20261204",
    "titre": "Attentat de Trappes : après les divisions, un hommage national aux Invalides pour «regarder en face le racisme qui tue»",
    "date": "2026-12-04"
   },
   {
-   "n": 31,
+   "n": 32,
    "nom": "Sud Ouest",
    "url": "https://www.sudouest.fr/politique/raphael-glucksmann/presidentielle-2027-raphael-glucksmann-refuse-que-la-gauche-soit-le-parti-de-l-interdiction-face-aux-banquets-du-canon-francais-31786944.php",
    "titre": "Présidentielle 2027 : Raphaël Glucksmann refuse que la gauche soit « le parti de l’interdiction » face aux banquets du Canon français",
    "date": "2026-12-04"
   },
   {
-   "n": 32,
+   "n": 33,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-reconnaissance-faciale-edouard-philippe-favorable-a-une-autorisation-particuliere-au-cas-par-cas_VN-202612040662.html",
    "titre": "Reconnaissance faciale: Édouard Philippe favorable à une \"autorisation particulière\" au cas par cas",
    "date": "2026-12-04"
   },
   {
-   "n": 33,
+   "n": 34,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/l-emotion-de-la-mere-de-pengo-bossio-wangi-le-discours-de-sebastien-lecornu-quatre-moments-marquants-de-l-hommage-aux-victimes-de-trappes-et-la-verriere_8314200.html#xtor=RSS-3-[lestitres]",
    "titre": "L'émotion de la mère de Pengo Bossio Wangi, le discours de Sébastien Lecornu... Quatre moments marquants de l'hommage aux victimes de l'attentat raciste de Trappes et La Verrière",
    "date": "2026-12-04"
   },
   {
-   "n": 34,
+   "n": 35,
    "nom": "France 24",
    "url": "https://www.france24.com/fr/moyen-orient/20261204-le-hezbollah-manifeste-%C3%A0-beyrouth-pour-protester-contre-la-pression-des-autorit%C3%A9s-libanaises",
    "titre": "Le Hezbollah manifeste à Beyrouth pour protester contre la pression des autorités libanaises",
    "date": "2026-12-04"
   },
   {
-   "n": 35,
+   "n": 36,
    "nom": "Midi Libre",
    "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNc3VZRW9ObjBYVnRuVGVyRjFlTGIyZ09yYVZwclIwM2Nla3VmNm5QSVdCOU4zQ2ZzSnhIeWZWeXYxWWUyUWNEakdudk5yS3ZIMnl2RW5zRW54cGV1eVdwV3duWWNvZWd1a2V4djRxeGR1YnIxd051VzdNNTZEWklQTTZSS3RJM3ZjX2cxS1hkYlpRSlNaSXZYbjB6bXJGYnFFVUotUVNmTDZ4bFVjaUhnc1JzTGs0bWdqdE5RUGVDS3lOTzJYcHJkbno2cTRRR0dMZjNhNFJjaVhLeG9FWjJYaDVnMUZ5MFQxMFdMcU5NVUg0RG03SF9QWWZzZFVfZEVsZ3pja1ZxMms0S3c?oc=5",
    "titre": "Manifestation à Montpellier : centre-ville interdit aux rassemblements ce samedi 5 décembre, un important dispositif policier déployé",
    "date": "2026-12-04"
   },
   {
-   "n": 36,
+   "n": 37,
    "nom": "La Dépêche",
    "url": "https://www.ladepeche.fr/2026/12/04/presidentielle-2027-les-tensions-internes-chez-les-ecologistes-pourraient-elles-faire-capoter-laccord-entre-le-parti-de-marine-tondelier-et-lfi-13686257.php",
    "titre": "Présidentielle 2027 : les tensions internes chez les Écologistes pourraient-elles faire capoter l’accord entre le parti de Marine Tondelier et LFI ?",
    "date": "2026-12-04"
   },
   {
-   "n": 37,
+   "n": 38,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-ia-le-debat-presidentiel-le-pen-retailleau-attal-philippe-glucksmann-en-integralite_VN-202612040674.html",
    "titre": "IA: le débat présidentiel (Le Pen, Retailleau, Attal, Philippe, Glucksmann) en intégralité",
    "date": "2026-12-04"
   },
   {
-   "n": 38,
+   "n": 39,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-taxation-de-l-ia-vif-echange-entre-gabriel-attal-et-raphael-glucksmann_VN-202612040651.html",
    "titre": "Taxation de l'IA: vif échange entre Gabriel Attal et Raphaël Glucksmann",
    "date": "2026-12-04"
   },
   {
-   "n": 39,
+   "n": 40,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/politique/video-banquet-du-canon-francais-a-vannes-sa-protection-sera-assuree-affirme-laurent-nunez_VN-202612040650.html",
    "titre": "Banquet du Canon français à Vannes: \"Sa protection sera assurée\", affirme Laurent Nuñez",
    "date": "2026-12-04"
   },
   {
-   "n": 40,
+   "n": 41,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-reconnaissance-faciale-je-n-ai-pas-envie-de-vivre-dans-un-pays-ou-tout-le-monde-serait-filme-en-permanence-declare-edouard-philippe-mais-le-candidat-horizons-n-est-pas-contre-un-usage-ponctuel_VN-202612040645.html",
    "titre": "Reconnaissance faciale: \"Je n'ai pas envie de vivre dans un pays où tout le monde serait filmé en permanence\", déclare Édouard Philippe mais le candidat Horizons n'est pas contre un usage ponctuel",
    "date": "2026-12-04"
   },
   {
-   "n": 41,
+   "n": 42,
    "nom": "Nice-Matin",
    "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQRDBHZ3FsclhXYnExY1BxZ3pXamJfWm1OVC1JRk02SC16SzR0bS1BRWJmcEtIMlVScUt4XzBvRmhxZkxVd0JBTDAyNGpQeEh3bEoxRVNFbGtxR29LOFZ3UUlpb2ZxX1VTa192VnRaUm5RTlYxRng5RXdvRUU4N3JFNVVRRlFJSlp1Y1A1N3lVSlFYWmswYWVscjhSTEo5OGlUOERIc1YyU3hkYWhCOEhOOV9uUm5DcGtkREdGNWpYcEh1d242UEpCVXJPOVVHenZLVWNDSFhFcVM2bTliUWoySnVLTGhPX2dQeDh0VTVVZEstMkNkb3RYMGM3NXBDRFAzVEVOakZDUDN3SWpmYzVfalFmZGFJYWtYU3NVWGZHT3Z2R0ZhYTBoUHVLNA?oc=5",
    "titre": "Mobilisation lycéenne : postes supplémentaires, indexation des bourses, remplacement de Parcoursup... Le Sénat valide les mesures budgétaires du gouvernement",
    "date": "2026-12-04"
   },
   {
-   "n": 42,
+   "n": 43,
    "nom": "Sud Ouest",
    "url": "https://www.sudouest.fr/societe/attentat-raciste-dans-les-yvelines-je-refuse-que-la-haine-raciale-devienne-une-realite-hommage-national-aux-victimes-marque-par-la-douleur-des-proches-et-sur-fond-de-polemique-avec-le-rn-31786450.php",
    "titre": "Attentat raciste dans les Yvelines : « Je refuse que la haine raciale devienne une réalité », hommage national aux victimes marqué par la douleur des proches et sur fond de polémique avec le RN",
    "date": "2026-12-04"
   },
   {
-   "n": 43,
+   "n": 44,
    "nom": "Ouest-France",
    "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQR2FtTmFFcU5sNFNnLU5UWFVXUUZVUUJBbFlxcHNyd0J2VERralRXc1l5MnhiSDVaZ1AwSDl1NzFaeFJ5LW9VM3VUbURHNHRYbXJBNHFqT28xMllfT3lLNDNxSFVFTWpxbkMzM0VWdmhXbk1wUFZIUWFJWTJLYk51SVoyRGdQMVhsbklfOGVjRE9ENGVvNGljR3E4S011ZVJXcUZDS2ZyYTlfcy1GV2VpMEZlQW1HVjM4OFZuSk9ZdGZQaC02YWpyMkhHYzVUN3R5ZEd4cTdKNklVNTl0TWszeE5XRDk3VVFUcENRZzd4c3UzVXZlZW1IZV9NV0I5RzU0WmNLOW1pUlVYZm51WmthTE95UklrQXN3Q1hmdjZ3emxLOENBNDRPa0o4aThrV3FlNXJORU15SUVnQQ?oc=5",
    "titre": "Après les manifs, le Syndicat des lycéens nantais organise sa toute première agora festive ce week-end : « pour mieux expliquer qui on est »",
    "date": "2026-12-04"
   },
   {
-   "n": 44,
+   "n": 45,
    "nom": "Europe 1",
    "url": "https://www.europe1.fr/politique/sondage-plus-de-8-francais-sur-10-jugent-anormal-de-faire-pression-sur-ses-proches-pour-la-presidentielle-2027-1251242?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
    "titre": "SONDAGE - Plus de 8 Français sur 10 jugent anormal de faire pression sur ses proches pour la présidentielle 2027",
    "date": "2026-12-04"
-  },
-  {
-   "n": 45,
-   "nom": "Europe 1",
-   "url": "https://www.europe1.fr/societe/canon-francais-une-amie-enceinte-a-ete-poussee-par-un-militant-temoigne-une-auditrice-1251230?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
-   "titre": "Canon Français : «Une amie enceinte a été poussée par un militant», témoigne une auditrice",
-   "date": "2026-12-04"
   }
  ],
- "genere": "2026-12-05T08:56:02.814766+00:00"
+ "genere": "2026-12-05T17:54:11.725665+00:00"
 }
