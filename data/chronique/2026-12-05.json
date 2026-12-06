@@ -7,37 +7,37 @@
   {
    "texte": "Selon stephanelarue.com, Angers (Maine-et-Loire) : CRS et manifestants s’affrontent en plein marché de Noël. Selon Mediapart, À Vannes, le contre-Canon français goûte aux gaz lacrymogènes. Selon Ouest-France, « On a le droit d’être écoutés » : le tout nouveau syndicat des lycéens nantais interpelle des élus de Nantes et de la Région. Selon angers-infos.fr, Angers : manifestation contre la vie chère, les CRS chassent les manifestants du centre-ville à coups de gaz lacrymogènes.",
    "sources": [
-    6,
-    11,
-    14,
-    21
+    7,
+    12,
+    15,
+    22
    ],
    "theme": "Répression"
   },
   {
-   "texte": "Selon franceinfo, Bruno Retailleau saisit le Conseil constitutionnel sur les dates de la présidentielle (repris par 3 médias). Selon Ouest-France, Manifestation contre la vie chère du samedi 5 décembre à Caen : avec moins de 400 personnes dans la rue, la mobilisation s’effrite. Selon 20 Minutes, Canon français : À Vannes, le banquet s’achève, ses opposants se dispersent dans le calme. Selon Ouest-France, VIDÉOS. Manifestation contre la vie chère à Angers : des violences éclatent au marché de Noël, les clients coincés dans les magasins.",
+   "texte": "Selon 20 Minutes, Canon français : À Vannes, le banquet s’achève, ses opposants se dispersent dans le calme (repris par 3 médias). Selon franceinfo, Bruno Retailleau saisit le Conseil constitutionnel sur les dates de la présidentielle (repris par 3 médias). Selon Ouest-France, Manifestation contre la vie chère du samedi 5 décembre à Caen : avec moins de 400 personnes dans la rue, la mobilisation s’effrite. Selon Ouest-France, VIDÉOS. Manifestation contre la vie chère à Angers : des violences éclatent au marché de Noël, les clients coincés dans les magasins.",
    "sources": [
     2,
     3,
     4,
-    7
+    8
    ],
    "theme": "Le mouvement"
   },
   {
    "texte": "Selon Saint Nazaire Infos, Manif’ Féérique à Saint-Nazaire samedi 5 décembre pour l’acte VIII contre la vie chère. Selon Ouest-France, Mobilisées contre la vie chère, une vingtaine de personnes veulent relancer les actions menées le samedi à Saint-Brieuc.",
    "sources": [
-    33,
+    34,
     44
    ],
    "theme": "Colère sociale"
   },
   {
-   "texte": "Selon Sud Ouest, Présidentielle 2027 : 187 parlementaires appellent à un débat entre les candidats de la droite et du centre (repris par 3 médias). Selon BFMTV, Présidentielle 2027: Jean-Luc Mélenchon appelle à \"élargir la base électorale\" de LFI. Selon Europe 1, Présidentielle 2027 : Jean-Luc Mélenchon défie Édouard Philippe sur ses terres au Havre. Selon Le Monde, Présidentielle 2027 : Au Havre, Jean-Luc Mélenchon s’attaque à l’ultralibéralisme du duo David Lisnard-Marine Le Pen.",
+   "texte": "Selon Sud Ouest, Présidentielle 2027 : 187 parlementaires appellent à un débat entre les candidats de la droite et du centre (repris par 5 médias). Selon BFMTV, Présidentielle 2027: Jean-Luc Mélenchon appelle à \"élargir la base électorale\" de LFI. Selon Sud Ouest, Présidentielle 2027 : en meeting, Jean-Luc Mélenchon étrille Édouard Philippe et David Lisnard et appelle LFI à « impérativement élargir » sa base électorale. Selon Europe 1, Présidentielle 2027 : Jean-Luc Mélenchon défie Édouard Philippe sur ses terres au Havre.",
    "sources": [
     1,
     5,
-    8,
+    6,
     9
    ],
    "theme": "Politique"
@@ -52,7 +52,7 @@
  "jour_long": "samedi 5 décembre",
  "acte": "Acte VIII",
  "auteur": "automatique",
- "essais_ia": 1,
+ "essais_ia": 2,
  "sources": [
   {
    "n": 1,
@@ -63,23 +63,23 @@
   },
   {
    "n": 2,
+   "nom": "20 Minutes",
+   "url": "https://www.20minutes.fr/societe/4268072-20261205-canon-francais-vannes-banquet-acheve-opposants-dispersent-calme?at_medium=display&at_campaign=149",
+   "titre": "Canon français : À Vannes, le banquet s’achève, ses opposants se dispersent dans le calme",
+   "date": "2026-12-05"
+  },
+  {
+   "n": 3,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/elections/bruno-retailleau-saisit-le-conseil-constitutionnel-sur-les-dates-de-la-presidentielle_8315901.html#xtor=RSS-3-[lestitres]",
    "titre": "Bruno Retailleau saisit le Conseil constitutionnel sur les dates de la présidentielle",
    "date": "2026-12-05"
   },
   {
-   "n": 3,
+   "n": 4,
    "nom": "Ouest-France",
    "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNdmdwVTNJQTBPMHRLU2FGM1hKSDhBdUV0SFZ6T3liU1lZMTBOc1Vrb3M4NjZONkVzSkhfYlpyWncxUmx1TDRFTFBuT3pPdWJJZ3REZXZVSXZUSXNtWlM1TTlONE9SYXBySFh3YzdndzZndVg5dnNwSzlPam9IRWs5UGpXZDZxTXZCRmY0SExpMVA5X3ZkVWVQR2hPdHd1VjNwN1FwSko3MkJsSU1oT0F0a1RuTnNtTlZjVVlZLWt6bkM3N0UxT1BzRGp3dUVDZzdjY0t0bjA0Q1JidnhILXlEekd1dUNOQkc5WGNXR1hJa3d0VmFyZUZLT25uYzlkY2hkQ0JfcG1uMUZybWFmZGdpSFVrTE9uOHBfYjVsaEtlTTA0RW1xbDVrNVZpMFdlOUZBemFYUmo4dWk?oc=5",
    "titre": "Manifestation contre la vie chère du samedi 5 décembre à Caen : avec moins de 400 personnes dans la rue, la mobilisation s’effrite",
-   "date": "2026-12-05"
-  },
-  {
-   "n": 4,
-   "nom": "20 Minutes",
-   "url": "https://www.20minutes.fr/societe/4268072-20261205-canon-francais-vannes-banquet-acheve-opposants-dispersent-calme?at_medium=display&at_campaign=149",
-   "titre": "Canon français : À Vannes, le banquet s’achève, ses opposants se dispersent dans le calme",
    "date": "2026-12-05"
   },
   {
@@ -91,261 +91,261 @@
   },
   {
    "n": 6,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/politique/presidentielle-2027-en-meeting-melenchon-estime-que-lfi-doit-imperativement-elargir-sa-base-electorale-31798262.php",
+   "titre": "Présidentielle 2027 : en meeting, Jean-Luc Mélenchon étrille Édouard Philippe et David Lisnard et appelle LFI à « impérativement élargir » sa base électorale",
+   "date": "2026-12-05"
+  },
+  {
+   "n": 7,
    "nom": "stephanelarue.com",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbGdRU0E2OXNjaTgtMmxjMjA4NEdzTUFoYXd0ZXdtRkVjVXRWeFFDNVdPM051RUt2d0NVNmJsSmx4UDdNY2RTUUViejZ0NS1WUEtvX1hZYjVvS2lNTlZlRlNDMktYZjltTDdVOWNCODdqT3BySm9OeER5U25XSGhtaXY3X3lPTnpHellyX3B0bkY2cm9PYUFzQTJnQTUzcnZmeW96QVN0MA?oc=5",
    "titre": "Angers (Maine-et-Loire) : CRS et manifestants s’affrontent en plein marché de Noël",
    "date": "2026-12-05"
   },
   {
-   "n": 7,
+   "n": 8,
    "nom": "Ouest-France",
    "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNVjlEa0F4VjhTMFFXMk9iZlB5bm5HUzI2MktBM0JuM1NfSkNZbkxLQVFfUG5LTDhKdUZ4WHRPT3RWSldwaXZWQ0c0d01FSnhyM0pmemtEaWxaSS1kQ1VIUi1Bd3dGVnhqQ0hGX1ZIbTZlenJEUkRWXy0yV04tWVlfV3M4NGZGWm5BN2loOHVUeklaRHZyYWhvVDFjbk9CbEpGbWRTWUVTYWlvRFByME9iR1F6MGNNY0kyTGpDaDNfdnctZzk5Y1BmUk5WNzJoVlVtRzAxVnB3N1NXdjFlN3BSN3VQakczSU1oS09BODN0SFNCWW1pb0swb3FzX1I0d2ZrUkVZVGgxaFUzNW4xa0xCZHJxdDAzNThjaUs5RjJXQlZTdmJER0tZNXZtMDQ?oc=5",
    "titre": "VIDÉOS. Manifestation contre la vie chère à Angers : des violences éclatent au marché de Noël, les clients coincés dans les magasins",
    "date": "2026-12-05"
   },
   {
-   "n": 8,
+   "n": 9,
    "nom": "Europe 1",
    "url": "https://www.europe1.fr/politique/presidentielle-2027-jean-luc-melenchon-defie-edouard-philippe-sur-ses-terres-au-havre-1251641?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
    "titre": "Présidentielle 2027 : Jean-Luc Mélenchon défie Édouard Philippe sur ses terres au Havre",
    "date": "2026-12-05"
   },
   {
-   "n": 9,
+   "n": 10,
    "nom": "Le Monde",
    "url": "https://www.lemonde.fr/politique/article/2026/12/05/presidentielle-2027-au-havre-jean-luc-melenchon-s-attaque-a-l-ultraliberalisme-du-duo-david-lisnard-marine-le-pen_6818596_823448.html",
    "titre": "Présidentielle 2027 : Au Havre, Jean-Luc Mélenchon s’attaque à l’ultralibéralisme du duo David Lisnard-Marine Le Pen",
    "date": "2026-12-05"
   },
   {
-   "n": 10,
+   "n": 11,
    "nom": "Place Gre'net",
    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNT19rUmFBdnJJNDg3eEk2cHpqTU4zY0gyTzRtYUFjc0hYdldfNzlqVHMyMnc3Qzk5UzkxM2tyN3V2aFdBOUI1ckUwRHRHd19ZMTVyZzhNbXF0Sm1RT1BXZEU4UDhUSFFVbEwzeXR0MGRlejBYUFlSWmhfZ3g5WjNSQlN5aW5WaVlfUU1ZYmo0R2VaZThPd2l1VlBlUWJndTdTT2RfTnVKYWVfT3ZvU3VMUllOemVpSmpEY3V3QnF5UFlRZlZJbnNyUG5YY1RWaVV1N20tVVhPVTNrbnVtajdFUkZOVGJGR2FmZnYwaGdxQlVkaVY3dUtzS3BYUDF4dw?oc=5",
    "titre": "Acte VIII contre la vie chère à Grenoble : un millier de manifestants",
    "date": "2026-12-05"
   },
   {
-   "n": 11,
+   "n": 12,
    "nom": "Mediapart",
    "url": "https://www.mediapart.fr/journal/france/051226/vannes-le-contre-canon-francais-goute-aux-gaz-lacrymogenes",
    "titre": "À Vannes, le contre-Canon français goûte aux gaz lacrymogènes",
    "date": "2026-12-05"
   },
   {
-   "n": 12,
+   "n": 13,
    "nom": "Travailleur alpin",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVko1MERuT1p1d3lyR2hjUTBuNVU2SHBrNm43bjhfZGJmRWN1a19NbFJnR19nM0U3TnFjOWduT1Q0SXFHTm91dS1BbXR0bEJMMmpPbHBKWFF0NGpVLUUwb21XQWROOUNLOXZpSVY0OC0wNURveEZVZXZSZXJzTXk2cjVXdzlIb19jNHoxdkJmTUExUjAzZlpyUzJ6Ty1oNDhBRFAwU2ozQ0ctcS1TMU5oM1Z5OW50QQ?oc=5",
    "titre": "Acte VIII à Grenoble : les jeunes et les Gilets jaunes font de la résistance",
    "date": "2026-12-05"
   },
   {
-   "n": 13,
+   "n": 14,
    "nom": "France 24",
    "url": "https://www.france24.com/fr/france/20261205-royaume-uni-trois-migrants-sont-morts-en-deux-jours-lors-de-tentatives-de-travers%C3%A9es-de-la-manche",
    "titre": "Royaume-Uni : trois migrants sont morts en deux jours, lors de tentatives de traversées de la Manche",
    "date": "2026-12-05"
   },
   {
-   "n": 14,
+   "n": 15,
    "nom": "Ouest-France",
    "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQMXJQa0V4a01DSHZuc01uX0xUbG9ZRFlNalZicGlraWVla0FFMlVEaGhCOEJmYjdDeUZUYkhQZkM1czRSaG1hNFVzRzJfdUhxS3MtOGZhU01HTm05Wm9pQWJ6N2N3OFMtTG5mR0hIWmxyb2t1X0VEc1dDRkktT3h0cnBkTHBvWV81bEI1MS0xN0VLY3pNUThEdjNOVzBvWkctWFNFLUY5NkdFRnB6a0V1TktwMkEwM09ld3BxMUdFR0tjMW83eXRrTWZEOTJ6WUhWNlEyY3lUNkRkQmQ5dlhrN1FJZmp0U0thaHNmcnlBMlJJUmhaWVJ3eU1ZUHBmRWhsbjJESzFudXpNZ3hDemlubnA3S1FCNHdpNk92djY2c1ItSDl0OTVWb2ZqWFRRUlBKZHI3YlFEWmk?oc=5",
    "titre": "« On a le droit d’être écoutés » : le tout nouveau syndicat des lycéens nantais interpelle des élus de Nantes et de la Région",
    "date": "2026-12-05"
   },
   {
-   "n": 15,
+   "n": 16,
    "nom": "Tribuna.com",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVGRIYjJ5VWNKM0ZlUm9SZUNQRmY4a2RiVEhRVjNUcGlwVGxROW9Zb3M1OUd0MUxnRkdRdkRwNlRoeXd2QUlYRzhaNHh5RnhRQjI5Znh1aHBSQlc4eVVrY3ZzWk5Na3ktY1p3a2g1Z0dRMlZsUXI4dUJCa29ESWR0OXU2TTZNbXpYUVkwV08zVzRVMVY2RFN1Rlp5SnlzckpkUGJ3UUVJZW9JRDVvUmNKSmZyekd4VDQ1cjhsUHpkc29zN2RpMnVsRdIBzgFBVV95cUxOeTg2VWJfel9HelpRSUJQanVFaHdfWEF4eGk5STN0TWMwOHp2M3J5ZDdFYlhzWXdJUzJOaUNCNGR1Qk9fTkRFeVRGVURNS3d4RzBZZ09fTGlwTmlYMEJlZXZrcUV3LWtmWlY0aGlwMmxZS3VaNXBTM3g5Q2FuR3VWa2hmV1U3SnRGUDVBanFkVXFnZndrSzNaSllZRzVMWGtqcDMtWnBUUDc1U3pKLU1hU0xrUDNla0lsT0JFQ0JVeXNnc0ZPTzY4WVo0cDJwQQ?oc=5",
    "titre": "La police confirme l’arrestation d’un homme après la manifestation des supporters à Carrington",
    "date": "2026-12-05"
   },
   {
-   "n": 16,
+   "n": 17,
    "nom": "Stéphane Larue News",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMWk3ZklCUUFOWF9aN1o0SU9GWVdjUUFjc2UzSWktQlpxOGlBUmpsYVRpMjYzdE94UjUwZU5BQXFYZWdSc2RQLWZlV1IxOEpjcktOLVc2V08wWktSdFNFR1ZoN29wRjFJSkNOeHVERktWU0dfNEZwX2pRdFNMaXBaaEtjZWFJaGxMWkQ4LWN0OHBwU3ZCOTM2b1dYR2h0UDBTa3Vnb2dVdFl1bEx3b1BJMw?oc=5",
    "titre": "Caen (Calvados) : la marche contre la vie chère passe sous 400 manifestants au 8e samedi",
    "date": "2026-12-05"
   },
   {
-   "n": 17,
+   "n": 18,
    "nom": "Le Poing",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOGYtUEV5MFRDbWJWSmViR25HazVTbHRBNXh1Q0tjS1l2YXVyeERYNVdjdHU3QTNyT3VYeDFTb2YzNTN5MVc4ZW0zLWUwQVlmSktGUVJqN1FMdnlYSkJoVWpSRmVwX1pkX1o2cFpPbXBUNXBxM3NzN3pTd1p4ZlFhRlpCMGNIamNhdUFxT1JidWJibnU3N2dPRy1nejREc3F6bkM4UXhVNEVUSGtKQUU3NkVJYXVXQXNSd0JvUGJmNA?oc=5",
    "titre": "« L’important, c’est de continuer » : 1 500 manifestant·es à Montpellier ce 5 décembre, en attendant le 19",
    "date": "2026-12-05"
   },
   {
-   "n": 18,
+   "n": 19,
    "nom": "Le Monde",
    "url": "https://www.lemonde.fr/campus/article/2026/12/05/nous-payons-des-decennies-de-recession-de-l-enseignement-des-maths-crise-de-recrutement-dans-les-ecoles-d-ingenieurs_6818588_4401467.html",
    "titre": "« Nous payons des décennies de récession de l’enseignement des maths » : crise de recrutement dans les écoles d’ingénieurs",
    "date": "2026-12-05"
   },
   {
-   "n": 19,
+   "n": 20,
    "nom": "Europe 1",
    "url": "https://www.europe1.fr/politique/macron-et-lecornu-ils-sont-moches-en-meeting-au-havre-melenchon-assume-les-outrances-de-son-parti-1251845?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
    "titre": "«Macron et Lecornu, ils sont moches !» : en meeting au Havre, Mélenchon assume les outrances de son parti",
    "date": "2026-12-05"
   },
   {
-   "n": 20,
+   "n": 21,
    "nom": "La Dépêche",
    "url": "https://www.ladepeche.fr/2026/12/05/presidentielle-2027-cible-par-des-jets-doeufs-de-projectiles-et-des-slogans-hostiles-eric-zemmour-se-refugie-dans-une-cathedrale-13688396.php",
    "titre": "Présidentielle 2027 : ciblé par des jets d'œufs, de projectiles et des slogans hostiles, Éric Zemmour se réfugie dans une cathédrale",
    "date": "2026-12-05"
   },
   {
-   "n": 21,
+   "n": 22,
    "nom": "angers-infos.fr",
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNc3lwQVNjV05BZW96TUs0TGllbG1EcDB3TlQ1NE5OcWRUbWFMNVVpYW44UWdyeTlSMWJXcTNoNnA4ZWpqbUJ4UjZWUWNLLVYzb2tLYWhHYk0tTjdRMWI3bkRqaGo0UGsyTzEySzM5MjZpRmI5UkZfVjVMQzNkclhoYzFMWEVrbEdKQnN4dUZpTWgtSWhBdlg2YTBnQzFLMTIxMk9mblFTTEE0UExndUxMXzU4bkJSeURGeWdfckF4VEdwRU10ZE5Kd2pxQTVHRFk0ZWkxU2gzajNQdzg?oc=5",
    "titre": "Angers : manifestation contre la vie chère, les CRS chassent les manifestants du centre-ville à coups de gaz lacrymogènes",
    "date": "2026-12-05"
   },
   {
-   "n": 22,
+   "n": 23,
    "nom": "La Dépêche",
    "url": "https://www.ladepeche.fr/2026/12/05/presidentielle-2027-pourquoi-jean-luc-melenchon-a-choisi-dattaquer-david-lisnard-lors-de-son-meeting-au-havre-13688372.php",
    "titre": "Présidentielle 2027 : pourquoi Jean-Luc Mélenchon a choisi d'attaquer David Lisnard lors de son meeting au Havre",
    "date": "2026-12-05"
   },
   {
-   "n": 23,
+   "n": 24,
    "nom": "Préfecture de l'Isère",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWHVBTHJScjdJLWVkb3lZWmpVaDg2ZER6YURlV2lKdXFaN0JtWDdzYkdUYlp1Rk1aX29EaG1ROFIzYVJKc0FNSW5DalphYm02ZXJYUVFfR24yUDNKdVlBOUhvTWhkYVpHNE9DYzFYWGE3MThWd25xamZ6WGNCWk1wbm1zX3daMzlkLUxsNHYzaWtpSS1YRVZLM3JTdEVzUG5WMERUNjVmWGl4aTV4eWs4eFd4MXVLT0dmRTNCQ3o1VDI?oc=5",
    "titre": "Manifestation du samedi 5 décembre 2026 à Grenoble",
    "date": "2026-12-05"
   },
   {
-   "n": 24,
+   "n": 25,
    "nom": "lanouvellerepublique.fr",
    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQMVdSRldfVWJFMDFidGhWRFpFbThPYXV1d0VRT01RVW43QV9rSXNxOFpzNVhmcWdDaEVqbEJBUlBGUXZqSUR2aUtrSlo3ejBZbGZDR3Q3dGFtQnB3VDI5OHdDQ0d3M0tWNXF4SVZsZTl6aVE1QXJIWVJRbWw5M2hFVDhlTUlyQ0pna1g3YWVjdkg1SEt5ZlRVQnZGbmszOXJlMVFOcUVmZmJMcnBnYmdyZnNDNk5XVHp6RkVDaFhJV2ZrYXY0U2xJbmZCS2NrUXpsNkpyYWNzS2FiMmE1VGkySThIdmpXRHpnMDZJUlVhWWJYekI1OWtrbVgzWF81ZDMwdEl6R1hYcW85VmFyQkhPTXdB?oc=5",
    "titre": "Peu de manifestants et des clients nombreux dans les boutiques : pour l’acte VIII contre la vie chère, le schéma s’est inversé à Tours",
    "date": "2026-12-05"
   },
   {
-   "n": 25,
+   "n": 26,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/societe/le-canon-francais/reportage-on-a-montre-qu-on-savait-faire-la-fete-en-bretagne-les-opposants-au-canon-francais-ont-manifeste-dans-le-calme-a-vannes_8316375.html#xtor=RSS-3-[lestitres]",
    "titre": "\"On a montré qu'on savait faire la fête en Bretagne\" : les opposants au Canon français ont manifesté dans le calme à Vannes",
    "date": "2026-12-05"
   },
   {
-   "n": 26,
+   "n": 27,
    "nom": "Le Monde",
    "url": "https://www.lemonde.fr/politique/article/2026/12/05/banquet-du-canon-francais-a-vannes-les-convives-ont-pu-participer-sans-encombre-a-l-evenement-la-manifestation-d-opposants-s-est-dispersee-dans-le-calme_6818585_823448.html",
    "titre": "Banquet du Canon français à Vannes : les convives ont pu participer sans encombre à l’événement, la manifestation d’opposants s’est dispersée « dans le calme »",
    "date": "2026-12-05"
   },
   {
-   "n": 27,
+   "n": 28,
    "nom": "Le Monde",
    "url": "https://www.lemonde.fr/intimites/article/2026/12/05/quand-j-ai-vu-ma-fille-boire-un-pastis-ca-m-a-fait-drole-ce-que-vivent-les-parents-aux-premiers-verres-d-alcool-de-leurs-ados_6818582_6190330.html",
    "titre": "« Quand j’ai vu ma fille boire un pastis, ça m’a fait drôle » : ce que vivent les parents aux premiers verres d’alcool de leurs ados",
    "date": "2026-12-05"
   },
   {
-   "n": 28,
+   "n": 29,
    "nom": "France 3 Régions",
    "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOTW1LX2ZHUGtRam9JY2VNaXYtZ2pWMVpsUE9FaV9FbmlKZXVTUC1mZVBfNU1tSjlRSktrTDVlcnZ5Rng1RUpYdWljazdGbzdFcVliTGg4YlhfZFMzU0lkc2huVy1LVWtINGx1S01GUGhpWTFaOTFzekRvZUZRTDNfbFRtWElUX1Iwb0p3X1JuT1BGYmJra0lEenE1Zi13R3c3dloteEw2RjNTeE1ZMjZGLVUxX0FGM1VDbHZYek81dm53dFVfaGpCN2Zib1JtSnNqci1mem1NRjNnczFFdV8zU0Z6X3dzMFJkNTZPTWlFX0MzanN2dmhBeWxuMi1McUVXa0s2RU5lQUhVRG5RTkowN2dGSHdocmgxcGQxeXBfcEFUZF9VdmZxWTlYVTBocUVT?oc=5",
    "titre": "Manifestations contre la vie chère : deux rassemblements en Bourgogne et Franche-Comté, le mouvement a peiné à mobiliser",
    "date": "2026-12-05"
   },
   {
-   "n": 29,
+   "n": 30,
    "nom": "Le Figaro",
    "url": "https://www.lefigaro.fr/elections/presidentielles/jets-d-oeufs-projectiles-slogans-hostiles-eric-zemmour-contraint-d-ecourter-sa-visite-a-amiens-20261205",
    "titre": "Jets d’œufs, projectiles, slogans hostiles… Éric Zemmour contraint d’écourter sa visite à Amiens",
    "date": "2026-12-05"
   },
   {
-   "n": 30,
+   "n": 31,
    "nom": "ici.fr",
    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPVFBwY1Vuci01bDJ2cl9aNEtqdGo2Z0JwOEpjU1otN2s3ZmhvUGZlaDNndG14VTRlMXZqQ3FyU0Y1cjAtbHhfZGZ0VWJBMThUU2VuVmxOOWZ4M0RKc0o4dmk3clUtcXU4OVZnd1I2RGh6N0xkQWthM185RDlNcXl0N2xDQ0cydFh0QnR6clhZS2Rwa0F0ZnRJT3VZbGVfaF9PaFFjZmxDTHFaYk9mNEpRb1lCa2ljLU05TzRjTFBZcWJ4cUVYYk9MdU1fc1RndjBRdlRGNE5ibFlGNWJQZjZCd1RjdEx4RUQtdnpiNWh2RzJVRnREZnJB?oc=5",
    "titre": "\"On n'est pas nombreux mais suffisamment\" : à Montpellier, les manifestants veulent que le mouvement continue",
    "date": "2026-12-05"
   },
   {
-   "n": 31,
+   "n": 32,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-[lestitres]",
    "titre": "Présidentielle 2027 : Jean-Luc Mélenchon, en meeting au Havre, dénonce un \"négationnisme écologique\"",
    "date": "2026-12-05"
   },
   {
-   "n": 32,
+   "n": 33,
    "nom": "Ouest-France",
    "url": "https://www.ouest-france.fr/elections/presidentielle/exclusif-les-candidats-a-la-presidentielle-se-trompent-delection-yael-braun-pivet-fait-25-propositions-pour-un-big-bang-democratique-08bc73ea-efc2-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
    "titre": "EXCLUSIF. «Les candidats à la présidentielle se trompent d’élection» : Yaël Braun-Pivet fait 25 propositions pour «un Big Bang démocratique»",
    "date": "2026-12-05"
   },
   {
-   "n": 33,
+   "n": 34,
    "nom": "Saint Nazaire Infos",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZ1RIUkpsTzhXemJPOURFdFQ5enRwTXBVcVhkWHZhSzl6RHRyT1p6OHcySXV3V04xWTFtT3Exd3JzdXcta09qOEFlcWpwcVA5Q0d4amhUM29MODR4YTBOeF84YjNPVWtjX2hGMkNkNjJtV3NORHZKUGZSY2VfUl9ieTI3Q2dWWndFOFBvRGtRa2JfYTZoOHZpUTFoMlliTWdyYW1EYUtiOXYzaE03RVpRcFNPUHY0Zw?oc=5",
    "titre": "Manif’ Féérique à Saint-Nazaire samedi 5 décembre pour l’acte VIII contre la vie chère",
    "date": "2026-12-05"
   },
   {
-   "n": 34,
+   "n": 35,
    "nom": "Libération",
    "url": "https://www.liberation.fr/politique/elections/eric-zemmour-chahute-a-amiens-trouve-refuge-dans-la-cathedrale-20261205_BGOYFSQ63RDKFMDP5JFXNP53MY/",
    "titre": "Eric Zemmour, chahuté à Amiens, trouve refuge dans la cathédrale",
    "date": "2026-12-05"
   },
   {
-   "n": 35,
+   "n": 36,
    "nom": "Sud Ouest",
    "url": "https://www.sudouest.fr/politique/eric-zemmour/amiens-cible-par-des-projectiles-eric-zemmour-ecourte-sa-visite-au-marche-de-noel-31799549.php",
    "titre": "Amiens : ciblé par des projectiles, Éric Zemmour écourte sa visite au marché de Noël",
    "date": "2026-12-05"
   },
   {
-   "n": 36,
+   "n": 37,
    "nom": "lanouvellerepublique.fr",
    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQcV96ejRIREtvODg4aGJzWkZwRUVWLXU4bGVpaXYtUDY2T1RsZ19ua2tZbVh3VF9RQW42TVd0NXJxQXoyYlhuZlVib3oteEU5am9BLUJ4XzJWNFlkY3BJaWtrXzNJanYtMG95SXZpdmR4emxQVEVnQ0tyWXBqNTMyTUlvejZsSTdUQzY2RGJLSzMxUUhoUmRVQWdOeXJFbnYtTHRYMWdMZXVQOWlPWmt5ZVZ6RWZUYkIxREhpVzZZYzZEWllZaWJhOEd1clBkUjFtenNhSUxKZ09UeWNFMkNaMlczTFYtaFVfU2t5SEdwTWw0M0pt?oc=5",
    "titre": "Pour l’acte 8 de la manifestation contre la vie chère, un petit cortège éphémère et une interpellation à Tours",
    "date": "2026-12-05"
   },
   {
-   "n": 37,
+   "n": 38,
    "nom": "Le Figaro",
    "url": "https://www.lefigaro.fr/actualite-france/en-direct-banquet-du-canon-francais-a-vannes-ce-samedi-un-important-dispositif-de-securite-deploye-deja-plusieurs-interpellations-20261205",
    "titre": "EN DIRECT - À Vannes, le banquet du Canon français se termine «dans le calme», jusqu’à 1000 manifestants recensés, dont 250 radicalisés",
    "date": "2026-12-05"
   },
   {
-   "n": 38,
+   "n": 39,
    "nom": "La Dépêche",
    "url": "https://www.ladepeche.fr/2026/12/05/accident-de-quad-pres-de-toulouse-un-ado-de-15-ans-entre-la-vie-et-la-mort-apres-un-choc-contre-une-chaine-qui-barrait-un-chemin-13688280.php",
    "titre": "Accident de quad près de Toulouse, un ado de 15 ans entre la vie et la mort après un choc contre une chaîne qui barrait un chemin",
    "date": "2026-12-05"
   },
   {
-   "n": 39,
+   "n": 40,
    "nom": "Sud Ouest",
    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQZDBNRm5tWHRQRVlCU0dmaXRZNkp3dTFpTi1GZEtkdEJfT0ZTTGdoNkg5RVFEUGtXQy1MYXB2WEdWSFZ1cEV0T1Utbkc5TkY1TEM3SFZYaS1oZHh2VXpRSy1wTnVNdkJQZ2xBTFkwa1gxN1oyS2R4aHRuWnZaN3BGMkQ3SG5ub1MwYndGeTEtWDJtUWVwUEw5NHZpVWJuZE95VjAxbkJscGhWSWRiWkNycE5UTjhFYi1NTFFtMUlzeDJtZHBGbHpkMGJoYkZ5djFDOW1VeFdsNm9CS1hfTEtPejVCU0w1QjVPbzlpQXBFdFZXaWVUOUs2TW1HczRVbnRIV2tB?oc=5",
    "titre": "Mouvement social à Bordeaux : gros déploiement des forces de l’ordre en ville et peu de manifestants ce samedi 5 décembre",
    "date": "2026-12-05"
   },
   {
-   "n": 40,
+   "n": 41,
    "nom": "Sud Ouest",
    "url": "https://www.sudouest.fr/societe/greves-et-manifestations/il-n-y-a-plus-rien-qui-rentre-plus-rien-qui-sort-la-greve-des-remorqueurs-reconduite-dans-les-ports-francais-des-navires-commerciaux-toujours-bloques-31798921.php",
    "titre": "« Il n’y a plus rien qui rentre, plus rien qui sort » : la grève des remorqueurs reconduite dans les ports français, des navires commerciaux toujours bloqués",
    "date": "2026-12-05"
   },
   {
-   "n": 41,
+   "n": 42,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/societe/education/colere-lyceenne-22-collectifs-de-parents-d-eleves-se-reunissent-pour-reclamer-la-fin-des-blocages_AN-202612050321.html",
    "titre": "Colère lycéenne: 22 collectifs de parents d'élèves se réunissent pour réclamer la fin des blocages",
-   "date": "2026-12-05"
-  },
-  {
-   "n": 42,
-   "nom": "Sud Ouest",
-   "url": "https://www.sudouest.fr/politique/presidentielle-2027-en-meeting-melenchon-estime-que-lfi-doit-imperativement-elargir-sa-base-electorale-31798262.php",
-   "titre": "Présidentielle 2027 : en meeting, Jean-Luc Mélenchon étrille Édouard Philippe et David Lisnard et appelle LFI à « impérativement élargir » sa base électorale",
    "date": "2026-12-05"
   },
   {
@@ -377,5 +377,5 @@
    "date": "2026-12-05"
   }
  ],
- "genere": "2026-12-06T07:15:20.318196+00:00"
+ "genere": "2026-12-06T16:32:52.338910+00:00"
 }
