@@ -52,7 +52,7 @@
  "jour_long": "samedi 5 décembre",
  "acte": "Acte VIII",
  "auteur": "automatique",
- "essais_ia": 2,
+ "essais_ia": 3,
  "sources": [
   {
    "n": 1,
@@ -377,5 +377,5 @@
    "date": "2026-12-05"
   }
  ],
- "genere": "2026-12-06T16:32:52.338910+00:00"
+ "genere": "2026-12-06T23:11:47.462969+00:00"
 }
