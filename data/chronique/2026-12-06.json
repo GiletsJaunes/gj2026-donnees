@@ -1,0 +1,375 @@
+{
+ "titre": "Dimanche 6 décembre : ce que dit la presse",
+ "chapeau": "45 articles ont parlé du mouvement ce jour-là ; aucun chiffre n’a pu être recoupé par des médias de bords différents.",
+ "chiffres": [],
+ "points": [],
+ "recit": [
+  {
+   "texte": "Selon 20 Minutes, Angers : Manifestation, clients bloqués, CRS et violences… Que s’est-il pas…. Selon Ouest-France, Échauffourées avec les CRS au marché de Noël à Angers : quinze interpellations lors de la manifestation contre la vie chère du 5 décembre. Selon BFMTV, Un jeune homme de 22 ans tué par arme blanche à Nîmes, un couple interpellé. Selon RFI, «Le souvenir de son lynchage nous hante»: Paris rend hommage à Malik Oussekine, victime de la violence policière il y a 40 ans.",
+   "sources": [
+    2,
+    4,
+    10,
+    25
+   ],
+   "theme": "Répression"
+  },
+  {
+   "texte": "Selon BFMTV, Le Canon français: après Vannes, le banquet affiche complet mais divise déjà à Grasse. Selon Le Dauphiné Libéré, Isère. Cabane des Gilets jaunes d’Éric Piolle : pour le tribunal, c’est “niet” !. Selon Ouest-France, Après un long boycott, les supporters de la Lazio célèbrent le but de l’arrière-petit-fils de Mussolini avec de glaçants saluts fascistes. Selon 20 Minutes, Liban : Des partisans du Hezbollah manifestent en bloquant la route de l’aéroport de Beyrouth.",
+   "sources": [
+    5,
+    8,
+    9,
+    13
+   ],
+   "theme": "Le mouvement"
+  },
+  {
+   "texte": "Selon franceinfo, Guerre en Ukraine : le soutien de la France à Kiev fait débat à l'approche de la présidentielle. Selon Le Monde, Sondage présidentielle 2027 : David Lisnard confirme sa percée, le socle de Marine Le Pen s’effrite. Selon Sud Ouest, Noël et pouvoir d’achat : pourquoi les vide-greniers et le marché de la seconde main permettent de ne pas trop dégarnir les sapins.",
+   "sources": [
+    12,
+    37,
+    44
+   ],
+   "theme": "Colère sociale"
+  },
+  {
+   "texte": "Selon franceinfo, Présidentielle 2027 : s'il est élu, Raphaël Glucksmann fera voter l'instauration de la proportionnelle avant de dissoudre l'Assemblée. Selon Libération, Présidentielle 2027 : David Lisnard reçoit le soutien de l’ex-ministre Guillaume Kasbarian et du député néo-calédonien Nicolas Metzdorf. Selon BFMTV, Présidentielle 2027: Marine Le Pen assure qu'elle ne se représentera plus si elle est de nouveau battue. Selon Ouest-France, Présidentielle 2027 : Marine Le Pen ne se représentera pas en cas de défaite.",
+   "sources": [
+    1,
+    3,
+    6,
+    7
+   ],
+   "theme": "Politique"
+  }
+ ],
+ "a_suivre": {
+  "texte": "Le prochain rendez-vous du mouvement est le samedi suivant ; les chiffres de chaque journée sont mis à jour au Baromètre.",
+  "sources": []
+ },
+ "date": "2026-12-06",
+ "numero": 66,
+ "jour_long": "dimanche 6 décembre",
+ "acte": "",
+ "auteur": "automatique",
+ "essais_ia": 1,
+ "sources": [
+  {
+   "n": 1,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-[lestitres]",
+   "titre": "Présidentielle 2027 : s'il est élu, Raphaël Glucksmann fera voter l'instauration de la proportionnelle avant de dissoudre l'Assemblée",
+   "date": "2026-12-06"
+  },
+  {
+   "n": 2,
+   "nom": "20 Minutes",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUndjVXdiY2FQaG9hcVRlRGhQaXEzTjQ3cEdOU2NUT0oxSzhzd3BfcGowLVlhVWgxMWN4OEtmTE1LRWtPU2tjZGF6azFvYUl5dlVxUVRPQXA4YkczMG1xTjFqYlEzUU8zSllVb01neF9zaVF6UWZjVWNTYk9iZUdFT0J0ZEppb0czTUlpbTFUZ3BtTlRyQ3ZyWXQ3RVgyZmYxcUZYamdXTFhVcjJXQWNtQmotQjQ1R1dZM2lVNFJiZzQ?oc=5",
+   "titre": "Angers : Manifestation, clients bloqués, CRS et violences… Que s’est-il pas…",
+   "date": "2026-12-06"
+  },
+  {
+   "n": 3,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/politique/elections/presidentielle-2027-david-lisnard-recoit-le-soutien-de-lex-ministre-kasbarian-et-du-depute-neo-caledonien-nicolas-metzdorf-20261206_H72Y2LK23JHMPAUB33NEF74KWY/",
+   "titre": "Présidentielle 2027 : David Lisnard reçoit le soutien de l’ex-ministre Guillaume Kasbarian et du député néo-calédonien Nicolas Metzdorf",
+   "date": "2026-12-06"
+  },
+  {
+   "n": 4,
+   "nom": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPRnhYRndFc0ROandMNWdlNF8wYWZCc3dLVFI0Wjl4NEpocDRKUnJHX1NwcTd0V09TSDBEVWpZTzh6Z0VqTDEyVUVCOXdvdEFFM0l4QXVXLTdkNTJsUnpJejJiQ3MtYUtYeFpRd3JDM2VtVm1ocnZ2Q3M3dm1vMzFVRmx0UEE2YWtDS0YwV0tCd2pMa3N1YTk2TDUxa3o1RmFEakxnT2kwTnIxUzV1MTZoZFc0TjlPbndBRVRWMWt3dFo5Z2xyMVRTbUlmREtmQ18yNUU5VERZMm9COFBYU1Z3dTZDTTQ0bVB5aXlJX0wzZF83WDdJU3ZkSmg1M0VNeG9qYWVZVUNTcU12cFJwMmtuRFhWaDFzZzNJWmJtZDVYcmtCd3oySUlLMHZEWTJBOUpBNUw5bDczSFN3QnNPWjBhU2xrMDM?oc=5",
+   "titre": "Échauffourées avec les CRS au marché de Noël à Angers : quinze interpellations lors de la manifestation contre la vie chère du 5 décembre",
+   "date": "2026-12-06"
+  },
+  {
+   "n": 5,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/societe/video-le-canon-francais-apres-vannes-le-banquet-affiche-complet-mais-divise-deja-a-grasse_VN-202612060078.html",
+   "titre": "Le Canon français: après Vannes, le banquet affiche complet mais divise déjà à Grasse",
+   "date": "2026-12-06"
+  },
+  {
+   "n": 6,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-marine-le-pen-assure-qu-elle-ne-se-representera-plus-si-elle-est-de-nouveau-battue_AD-202612060066.html",
+   "titre": "Présidentielle 2027: Marine Le Pen assure qu'elle ne se représentera plus si elle est de nouveau battue",
+   "date": "2026-12-06"
+  },
+  {
+   "n": 7,
+   "nom": "Ouest-France",
+   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-ne-se-representera-pas-en-cas-de-defaite-6cb7e0a2-f0f6-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+   "titre": "Présidentielle 2027 : Marine Le Pen ne se représentera pas en cas de défaite",
+   "date": "2026-12-06"
+  },
+  {
+   "n": 8,
+   "nom": "Le Dauphiné Libéré",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUVlFVXpLNG9vaWpta1ktbWVOQVIwOHBSci1GS2YyUkM1SGpVVDVuTHdkdF9HRUNZeHRic2d1eUZkSS02YjVTNVgzT3hyejlrQVVTWkZyUldfN0VDdFBMRWw4ZnhsYkxJMTZYbTNJU1NEaE9qcGxaT1BmZC0zZ3dZRHBsOWhodEFMUG1aV1V5LTJxdExvREhiYi13WU9INnh2c0F2OVM5Y0JhOWdrZlFrXzBDQ1VRb2RWWEZSZkNuOXo0dFdraXozMUViUQ?oc=5",
+   "titre": "Isère. Cabane des Gilets jaunes d’Éric Piolle : pour le tribunal, c’est “niet” !",
+   "date": "2026-12-06"
+  },
+  {
+   "n": 9,
+   "nom": "Ouest-France",
+   "url": "https://www.ouest-france.fr/sport/football/italie/de-retour-apres-un-long-boycott-les-supporters-de-la-lazio-celebrent-le-but-de-larriere-petit-fils-de-mussolini-avec-des-saluts-fascistes-99cf3806-f1be-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+   "titre": "Après un long boycott, les supporters de la Lazio célèbrent le but de l’arrière-petit-fils de Mussolini avec de glaçants saluts fascistes",
+   "date": "2026-12-06"
+  },
+  {
+   "n": 10,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/police-justice/un-jeune-homme-de-22-ans-tue-par-arme-blanche-a-nimes-un-couple-interpelle_AN-202612060442.html",
+   "titre": "Un jeune homme de 22 ans tué par arme blanche à Nîmes, un couple interpellé",
+   "date": "2026-12-06"
+  },
+  {
+   "n": 11,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/politique/presidentielle-2027-natacha-polony-exclut-tout-ralliement-a-un-gouvernement-du-rassemblement-national-31817815.php",
+   "titre": "Présidentielle 2027 : Natacha Polony exclut tout ralliement à un gouvernement du Rassemblement national",
+   "date": "2026-12-06"
+  },
+  {
+   "n": 12,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-le-soutien-de-la-france-a-kiev-fait-debat-a-l-approche-de-la-presidentielle_8317512.html#xtor=RSS-3-%5Bpolitique%5D",
+   "titre": "Guerre en Ukraine : le soutien de la France à Kiev fait débat à l'approche de la présidentielle",
+   "date": "2026-12-06"
+  },
+  {
+   "n": 13,
+   "nom": "20 Minutes",
+   "url": "https://www.20minutes.fr/monde/4268179-20261206-liban-partisans-hezbollah-manifestent-bloquant-route-aeroport-beyrouth?at_medium=display&at_campaign=149",
+   "titre": "Liban : Des partisans du Hezbollah manifestent en bloquant la route de l’aéroport de Beyrouth",
+   "date": "2026-12-06"
+  },
+  {
+   "n": 14,
+   "nom": "RFI",
+   "url": "https://www.rfi.fr/fr/france/20261206-pr%C3%A9sidentielle-2027-dans-son-premier-grand-meeting-rapha%C3%ABl-glucksmann-appelle-%C3%A0-%C3%A9viter-un-second-tour-suicidaire-rn-lfi",
+   "titre": "Présidentielle 2027: dans son premier grand meeting, Raphaël Glucksmann appelle à éviter «un second tour suicidaire» RN-LFI",
+   "date": "2026-12-06"
+  },
+  {
+   "n": 15,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-suivez-la-campagne-du-decryptage-de-notre-enquete-electorale-au-premier-meeting-de-raphael-glucksmann_6818550_823448.html",
+   "titre": "EN DIRECT, présidentielle 2027 | Suivez la campagne, du décryptage de notre enquête électorale au premier meeting de Raphaël Glucksmann",
+   "date": "2026-12-06"
+  },
+  {
+   "n": 16,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/06/presidentielle-2027-sondage-david-lisnard-depasse-edouard-philippe-et-gabriel-attal-et-talonne-jean-luc-melenchon-dans-cette-vaste-enquete-dintentions-13689663.php",
+   "titre": "Présidentielle 2027 - sondage : David Lisnard dépasse Édouard Philippe et Gabriel Attal et talonne Jean-Luc Mélenchon dans cette vaste enquête d'intentions de vote",
+   "date": "2026-12-06"
+  },
+  {
+   "n": 17,
+   "nom": "RFI",
+   "url": "https://www.rfi.fr/fr/france/20261206-pr%C3%A9sidentielle-2027-en-meeting-dans-le-nord-le-communiste-fabien-roussel-veut-se-d%C3%A9marquer-et-aller-jusqu-au-bout",
+   "titre": "Présidentielle 2027: en meeting dans le Nord, le communiste Fabien Roussel veut se démarquer et aller «jusqu'au bout»",
+   "date": "2026-12-06"
+  },
+  {
+   "n": 18,
+   "nom": "Nice-Matin",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxObWF4NXY1OHJNZ0lxby01NHM2RTV5akhSQlkzRFQ5YkhDOGNmaUUyS0lLaFI4TzkxRWc1STBpRVVJb2FHam1nanA2WkV2a195dkNFLUhzblVCMk5fVjN0cm5IYzRBUkF4OXVTVTFMSlJKdjdmamlDSVJUTGlHMWR4cklFWTVJT3VfaUxTcGdqRnJBWEFQekF4RWFreVJOejhEVmlHYThsRDJfdU4xUXNsQzN5aHdtXzRaQ3ByOGNNc2VETk5EeDRoRDRjWFR2SDJ1YU1mWHhkQ1ZULW4zaElsTTUta1NBSUN1N2dhV2x0SHFycTcxaUE?oc=5",
+   "titre": "« L'essoufflement n'existe pas » : les gilets jaunes se remobilisent et appellent à une grande journée d'action le 19 décembre",
+   "date": "2026-12-06"
+  },
+  {
+   "n": 19,
+   "nom": "La Croix",
+   "url": "https://www.la-croix.com/politique/presidentielle-2027-a-paris-raphael-glucksmann-impose-sa-gauche-20261206",
+   "titre": "Présidentielle 2027 : à Paris, Raphaël Glucksmann impose sa gauche",
+   "date": "2026-12-06"
+  },
+  {
+   "n": 20,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/06/entre-marine-le-pen-et-giorgia-meloni-un-rapprochement-sans-effusions_6818859_3210.html",
+   "titre": "Entre Marine Le Pen et Giorgia Meloni, un rapprochement sans effusions",
+   "date": "2026-12-06"
+  },
+  {
+   "n": 21,
+   "nom": "20 Minutes",
+   "url": "https://www.20minutes.fr/politique/4268169-20261206-presidentielle-2027-glucksmann-roussel-meeting-lancer-campagnes-tandis-bayrou-tacle-lisnard?at_medium=display&at_campaign=149",
+   "titre": "Présidentielle 2027 : Glucksmann et Roussel en meeting pour lancer leurs campagnes, tandis que Bayrou tacle Lisnard",
+   "date": "2026-12-06"
+  },
+  {
+   "n": 22,
+   "nom": "Le Figaro",
+   "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-plutot-que-le-chantage-affectif-prone-par-lfi-roussel-mise-sur-le-dialogue-autour-d-une-bonne-bouteille-20261206",
+   "titre": "Présidentielle 2027 : plutôt que le chantage affectif prôné par LFI, Roussel mise sur le dialogue autour d’une «bonne bouteille»",
+   "date": "2026-12-06"
+  },
+  {
+   "n": 23,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/checknews/mobilisation-contre-le-canon-francais-a-vannes-au-moins-un-manifestant-a-ete-blesse-contrairement-aux-annonces-du-prefet-20261206_SLAJAVTL2RA63AX37WRKIFJXU4/",
+   "titre": "Mobilisation contre le Canon français à Vannes : au moins un manifestant a été blessé, contrairement aux annonces du préfet",
+   "date": "2026-12-06"
+  },
+  {
+   "n": 24,
+   "nom": "20 Minutes",
+   "url": "https://www.20minutes.fr/politique/4268152-20261206-presidentielle-2027-lacherai-rien-raphael-glucksmann-tente-relancer-dissiper-doutes-ps?at_medium=display&at_campaign=149",
+   "titre": "Présidentielle 2027 : « Je ne lâcherai rien…» Raphaël Glucksmann tente de se relancer (et de dissiper les doutes au PS)",
+   "date": "2026-12-06"
+  },
+  {
+   "n": 25,
+   "nom": "RFI",
+   "url": "https://www.rfi.fr/fr/france/20261206-le-souvenir-de-son-lynchage-nous-hante-paris-rend-hommage-%C3%A0-malik-oussekine-victime-de-la-violence-polici%C3%A8re-il-y-a-40-ans",
+   "titre": "«Le souvenir de son lynchage nous hante»: Paris rend hommage à Malik Oussekine, victime de la violence policière il y a 40 ans",
+   "date": "2026-12-06"
+  },
+  {
+   "n": 26,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/politique/presidentielle-2027-marine-le-pen-prone-une-alliance-avec-l-italie-et-l-espagne-pour-une-grande-reforme-de-l-union-europeenne-31815334.php",
+   "titre": "Présidentielle 2027 : Marine Le Pen prône une alliance avec l’Italie et l’Espagne pour « une grande réforme » de l’Union européenne",
+   "date": "2026-12-06"
+  },
+  {
+   "n": 27,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/06/presidentielle-2027-marine-le-pen-renoncera-t-elle-a-la-cassation-je-ne-prendrai-aucun-risque-qui-pourrait-mettre-en-cause-ma-candidature-13689445.php",
+   "titre": "Présidentielle 2027 : Marine Le Pen renoncera-t-elle à la cassation ? \"Je ne prendrai aucun risque qui pourrait mettre en cause ma candidature\"",
+   "date": "2026-12-06"
+  },
+  {
+   "n": 28,
+   "nom": "Le Parisien",
+   "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQZVVYRVZ5RGtwZlBSbmR2M3JLMmoxTW5oWHNXemE4ZW1JXzRrMVJXQkwwTlRTSmd6TXA4OVRGNDVMVkgyaDY4SDQxU010dTZwR1lsVG5JNm5USFlMZXFxYUJLb0g3VjN1MnBOWGZOZFd6X04zeDkxbzcwTm1UREk2MGFSakQxR0t6c2l5TEZQcjgxVDhGQ0xtNTNoX2FBamVHc3ZuTUc3TEFsOGtxY01YV3VDakwza0p6OGFwVU5qTTFkMG1yNngyLU82NjV3bV9lWEQ0Wk9NdEQxZnc3Z1R6UUVibVdyUnJDODh2d0M5OUpNYjhqMV9STjFZU29DQVFnd1ZJUldpaEVKQkxlaW1fOXJTY3lDeWZFY2p2LVFCeWdMbTdyQndvYW5EeVotYVFabjVj?oc=5",
+   "titre": "« Si nous sommes encore en distanciel à Noël, l’année est finie » : face au blocus des lycées, Lecornu pressé de trouver une sortie de crise",
+   "date": "2026-12-06"
+  },
+  {
+   "n": 29,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/06/presidentielle-2027-marine-le-pen-arrive-en-tete-des-intentions-de-vote-meme-chez-les-francais-heureux_6818851_823448.html",
+   "titre": "Présidentielle 2027 : Marine Le Pen arrive en tête des intentions de vote, même chez les Français heureux",
+   "date": "2026-12-06"
+  },
+  {
+   "n": 30,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/politique/le-senat-vote-pour-la-suppression-complete-des-avantages-des-anciens-premiers-ministres-20261206_VWYFNYE5WVELDPLTQXE4GFT45Q/",
+   "titre": "Le Sénat vote pour la suppression complète des avantages des anciens Premiers ministres",
+   "date": "2026-12-06"
+  },
+  {
+   "n": 31,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/06/presidentielle-2027-a-paris-raphael-glucksmann-denonce-un-second-tour-suicidaire-entre-marine-le-pen-et-jean-luc-melenchon-13689488.php",
+   "titre": "Présidentielle 2027 : à Paris, Raphaël Glucksmann dénonce un \"second tour suicidaire\" entre Marine Le Pen et Jean-Luc Mélenchon",
+   "date": "2026-12-06"
+  },
+  {
+   "n": 32,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/06/reportage-presidentielle-2027-raphael-glucksmann-fait-salle-comble-a-paris-et-rassure-ses-soutiens-aujourdhui-cest-un-nouveau-depart-13689494.php",
+   "titre": "REPORTAGE. Présidentielle 2027 : Raphaël Glucksmann fait salle comble à Paris et rassure ses soutiens, \"Aujourd’hui, c’est un nouveau départ\"",
+   "date": "2026-12-06"
+  },
+  {
+   "n": 33,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/06/presidentielle-2027-73-des-francais-sont-opposes-a-la-preference-nationale_6818848_823448.html",
+   "titre": "Présidentielle 2027 : 73 % des Français, dont la moitié des électeurs de Marine Le Pen, sont opposés à la préférence nationale selon notre enquête électorale",
+   "date": "2026-12-06"
+  },
+  {
+   "n": 34,
+   "nom": "Daily Beirut",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdkJ5RUlOU3RfZ0M0b0NEWE01WS1tWTJNNUNJSExSMllGbUwycGt4eC1WOUwxRmNLNzZKbVA0X2xlUk1XVXR0ZHVCRk9nVlZ4T0d6X3RuX3RPbHhaLWV0RjJFeXhvNXFta0VNSi1BNUVwUnlrS01MaXYyMG5wZUFVZV9xNWhybzROYVUtb0tYOUFEaEdTa3JQTE1fRi1QZw?oc=5",
+   "titre": "Le Premier ministre Nawaf Salam réaffirme la fermeté de l'État face à la violence des manifestants",
+   "date": "2026-12-06"
+  },
+  {
+   "n": 35,
+   "nom": "www.prudencia.media",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeFdzLTZ3a0dVVnI4QklUempEazFjeEwtVnNRUVpEdmVFQm5nWGkwY0t0d2pfSDZyYU96SjhvNm56TF9VY0xCTEY0NWFqTHFmcHppWlJkc3p3X3p5NEFMUk00MjJXdno1SVZiMjAyMEl6MnVtdXJBcWVBLUliWTNKNHgxMmswWFVfWVRGcXdnYTUwUDBWT0Nncl8ySTUxTTA5Q3BxRmk0MWVBRUxieHhfQWtXT2JpUUV4cy1Ib3lmZU1CalU?oc=5",
+   "titre": "Joseph Aoun appelle à éviter une escalade après les manifestations du Hezbollah",
+   "date": "2026-12-06"
+  },
+  {
+   "n": 36,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/politique/presidentielle-2027-un-nouveau-sondage-bouscule-la-droite-david-lisnard-s-impose-en-troisieme-homme-devant-edouard-philippe-31814269.php",
+   "titre": "Présidentielle 2027 : un nouveau sondage bouscule la droite, David Lisnard s’impose en troisième homme devant Édouard Philippe",
+   "date": "2026-12-06"
+  },
+  {
+   "n": 37,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/06/enquete-electorale-presidentielle-2027-david-lisnard-confirme-sa-percee-le-socle-de-marine-le-pen-s-effrite_6818842_823448.html",
+   "titre": "Sondage présidentielle 2027 : David Lisnard confirme sa percée, le socle de Marine Le Pen s’effrite",
+   "date": "2026-12-06"
+  },
+  {
+   "n": 38,
+   "nom": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQek5feGZQcHpqSFVpeWFVMFZ5SU82V1Y1aHNjMldnTXRkYTZ1cWJfLWhNSTJyOGUyaFJmMUk4OGY4SFZTT3NqRDl6aWVvZDdFaEs4V19KaGtrTnZKSnZLS01QWi1IZXd5dUlEMEM1ajYweEtnYl94YjJBU0lHaHl3ZFlucDF2ZG9pMldURHZTUmNsMDByakdpa3dlbWxzWUJ5MVgwMTNMRWM4WEFEWko0aUd2UXg2aTlZc2JxeU42aUNUbExsTEtPQkVEaTZkWkxrWDVRbVBNaW9Nc2lsNUtpTU5tZWxhUG41WEdteHI5NWJNVFBlU1VmZm5XZ2hqQ0hPNzRwVURxLVRYV0FNbzJ2S0ZxaUpYT0U2aVZ3M2UxQmxadEJTanhfZ2VLY244SjBnZFNlQVFldzBydw?oc=5",
+   "titre": "« Avec un bon contrôle continu et pas trop d’absences, ça va » : au salon Studyrama à Angers, les lycéens pas si stressés par Parcoursup",
+   "date": "2026-12-06"
+  },
+  {
+   "n": 39,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-raphael-glucksmann-veut-un-cap-clair-pour-la-france_VN-202612060329.html",
+   "titre": "Présidentielle 2027: Raphaël Glucksmann veut \"un cap clair\" pour la France",
+   "date": "2026-12-06"
+  },
+  {
+   "n": 40,
+   "nom": "Ouest-France",
+   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-ne-vous-disputez-pas-a-noel-lance-fabien-roussel-en-reaction-aux-propos-polemiques-de-mathilde-panot-73e199aa-f186-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+   "titre": "Présidentielle 2027 : « Ne vous disputez pas » à Noël, lance Fabien Roussel, en réaction aux propos polémiques de Mathilde Panot",
+   "date": "2026-12-06"
+  },
+  {
+   "n": 41,
+   "nom": "Le Figaro",
+   "url": "https://www.lefigaro.fr/conjoncture/retraites-entreprises-familles-ce-que-pourrait-contenir-le-budget-de-l-etat-en-cas-de-recours-au-49-3-20261206",
+   "titre": "Retraités, entreprises, familles : ce que pourrait contenir le budget de l’État en cas de recours au 49.3",
+   "date": "2026-12-06"
+  },
+  {
+   "n": 42,
+   "nom": "Le Club de Mediapart",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUXNpNVFzTHJaUzdKMU90TzJqYXRVWUEtbDJqSlQ2YVhlckpSVXdqSUdLUUFuOVlkMEo2dnhWUlhsQ3FKaG5lc0ZvSVlyb0JWLWRwTnVtYTdEd1BhRXdRX1hGV2ZWaDFCbmNXakpTMWJta3VpQ1l0RDh2bXFxb21nRWVMOHRfUlktLThjazhTT09LN0hBVTd1Z1p0MEludG1ONWNpVjhvbw?oc=5",
+   "titre": "La vie sur les barricades - Journal de bord d'un blocus lycéen",
+   "date": "2026-12-06"
+  },
+  {
+   "n": 43,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/politique/raphael-glucksmann/presidentielle-2027-pour-raphael-glucksmann-a-son-premier-meeting-si-la-france-tombe-en-2027-du-cote-de-l-extreme-droite-toute-l-europe-tombera-31812377.php",
+   "titre": "Présidentielle 2027 : pour Raphaël Glucksmann à son premier meeting, « si la France tombe en 2027 » du côté de l’extrême droite, « toute l’Europe tombera »",
+   "date": "2026-12-06"
+  },
+  {
+   "n": 44,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/economie/achat/noel-et-pouvoir-d-achat-pourquoi-les-vide-greniers-et-le-marche-de-la-seconde-main-permettent-de-ne-pas-trop-degarnir-les-sapins-31738825.php",
+   "titre": "Noël et pouvoir d’achat : pourquoi les vide-greniers et le marché de la seconde main permettent de ne pas trop dégarnir les sapins",
+   "date": "2026-12-06"
+  },
+  {
+   "n": 45,
+   "nom": "La Croix",
+   "url": "https://www.la-croix.com/societe/malik-oussekine-la-ville-de-paris-veut-rebaptiser-l-avenue-lamoriciere-en-son-nom-20261206",
+   "titre": "Malik Oussekine : la Ville de Paris veut rebaptiser l’avenue Lamoricière en son nom",
+   "date": "2026-12-06"
+  }
+ ],
+ "genere": "2026-12-07T16:50:18.190111+00:00"
+}
