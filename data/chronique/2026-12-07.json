@@ -1,0 +1,373 @@
+{
+ "titre": "Lundi 7 décembre : ce que dit la presse",
+ "chapeau": "45 articles ont parlé du mouvement ce jour-là ; aucun chiffre n’a pu être recoupé par des médias de bords différents.",
+ "chiffres": [],
+ "points": [],
+ "recit": [
+  {
+   "texte": "Selon franceinfo, Les syndicats lycéens réagissent après les annonces du gouvernement (repris par 3 médias). Selon Le Figaro, Colère des étudiants : la Fage appelle à mettre fin à la mobilisation, l'Unef et l'Union étudiante veulent poursuivre le mouvement (repris par 3 médias). Selon Le Monde, Mouvement lycéen : avec une nouvelle salve d’annonces, Sébastien Lecornu joue son va-tout pour répondre à la jeunesse. Selon Ouest-France, « On a été très échaudés » : A Fontenay-le-Comte, des Gilets jaunes de la première heure expliquent leur absence des récentes mobilisations.",
+   "sources": [
+    1,
+    3,
+    5,
+    6
+   ],
+   "theme": "Le mouvement"
+  },
+  {
+   "texte": "Selon BFMTV, Présidentielle: Sarah Knafo concède que \"la campagne est difficile\".",
+   "sources": [
+    23
+   ],
+   "theme": "Colère sociale"
+  },
+  {
+   "texte": "Selon Le Monde, Le RN ne censurera probablement pas le budget 2027 ; les discussions entre le PS et le gouvernement dans l’impasse : revivez la journée politique du lundi 7 décembre. Selon Le Figaro, Budget de la Sécu : Lecornu promet de ne pas toucher au remboursement des cures thermales avant juin 2027. Selon Le Figaro, «Le compte n'y est pas» : les socialistes inflexibles après leur rencontre à Matignon sur le budget. Selon Libération, Budget 2027 : malgré un réveil du gouvernement, les socialistes toujours sceptiques.",
+   "sources": [
+    14,
+    16,
+    17,
+    18
+   ],
+   "theme": "Argent et crise"
+  },
+  {
+   "texte": "Selon Le Figaro, Présidentielle 2027 : Volodymyr Zelensky «inquiet» d’une possible victoire de Marine Le Pen (repris par 3 médias). Selon lanouvellerepublique.fr, Sébastien Lecornu annonce 100.000 boursiers supplémentaires et 60.000 places en plus dans l’enseignement supérieur (repris par 3 médias). Selon BFMTV, \"Au plus tard le 1er juin\": le gouvernement retarde une éventuelle baisse des remboursements des cures thermales jusqu'à l'avis des autorités sanitaires. Selon Sud Ouest, Cures thermales : Lecornu retarde une éventuelle baisse des remboursements.",
+   "sources": [
+    2,
+    4,
+    13,
+    15
+   ],
+   "theme": "Politique"
+  }
+ ],
+ "a_suivre": {
+  "texte": "Le prochain rendez-vous du mouvement est le samedi suivant ; les chiffres de chaque journée sont mis à jour au Baromètre.",
+  "sources": []
+ },
+ "date": "2026-12-07",
+ "numero": 67,
+ "jour_long": "lundi 7 décembre",
+ "acte": "",
+ "auteur": "automatique",
+ "essais_ia": 1,
+ "sources": [
+  {
+   "n": 1,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/l-actu-pour-les-jeunes/les-syndicats-lyceens-reagissent-apres-les-annonces-du-gouvernement_8318808.html#xtor=RSS-3-%5Bsociete%5D",
+   "titre": "Les syndicats lycéens réagissent après les annonces du gouvernement",
+   "date": "2026-12-07"
+  },
+  {
+   "n": 2,
+   "nom": "Le Figaro",
+   "url": "https://www.lefigaro.fr/international/presidentielle-2027-volodymyr-zelensky-inquiet-d-une-possible-victoire-de-marine-le-pen-20261207",
+   "titre": "Présidentielle 2027 : Volodymyr Zelensky «inquiet» d’une possible victoire de Marine Le Pen",
+   "date": "2026-12-07"
+  },
+  {
+   "n": 3,
+   "nom": "Le Figaro",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOV2xBekU2SFFzelQ1b2RPbXpnVXdISGdlbXItQkFkOHczOGFreXZUeHFDNXI5T1B0c2xTTFFBMkt1LVZmeE1VTWt2ZEtuS011Sk13X3VqUVpGaFEzcHhLUnNYQUJ1T01jZElNaFdIV1U3QmNhTUZQTTZTQy1ZbWlEZkdNVUJsc2ZIR2NaeUxOQ2ktb1d4MDBneWF0MTFXdzNCdjktRF9rdGVjQXNSc2lwZTRCeEE4Q2RCOFhWTEtXMjhCT2dtelg2UHJUS0JkaHZIY1dOUFU2aEl6dUxqV25WRHp2QTR6TmY3dVBzbl9CY3pDLWpnanZuMmZQSExUclhfbVlnQmw3Zng?oc=5",
+   "titre": "Colère des étudiants : la Fage appelle à mettre fin à la mobilisation, l'Unef et l'Union étudiante veulent poursuivre le mouvement",
+   "date": "2026-12-07"
+  },
+  {
+   "n": 4,
+   "nom": "lanouvellerepublique.fr",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNRlpGdXhpYjlIUi1FNzRxblhYMXVZN29mRlQ1UzFjWlhFN0ZnSEN3WmllZ0wzRGtsY0xsYUJHZVhyLThYSmE0SHRfTTRucEJ5WnVtVDZCQmRkbG5YRk5md0ppcGFJRms3VGpzSExlLWV5eVVJa3NJMjZuNHI0SVk0Y3VUR0ZxSGs0TndJQ2FkVGFzV2xBZDA2VWI2UmhjbWVxaVRCV3k5ZWhQdGd6ekZMRU5xQ1BWcHZmQV9tZGd5OFJPaHo4NndIdzVKbVM5V2NfV0RLQmhIOE51MUF0bUtCdXhvRVgwTVhTdXFnWm00S0hTdzFqNXlSaWpMc3BTa1MteVZNVzNoQWJ3UQ?oc=5",
+   "titre": "Sébastien Lecornu annonce 100.000 boursiers supplémentaires et 60.000 places en plus dans l’enseignement supérieur",
+   "date": "2026-12-07"
+  },
+  {
+   "n": 5,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/07/mouvement-lyceen-avec-une-nouvelle-salve-d-annonces-sebastien-lecornu-joue-son-va-tout-pour-repondre-a-la-jeunesse_6819174_3224.html",
+   "titre": "Mouvement lycéen : avec une nouvelle salve d’annonces, Sébastien Lecornu joue son va-tout pour répondre à la jeunesse",
+   "date": "2026-12-07"
+  },
+  {
+   "n": 6,
+   "nom": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQNDg4MkZ1MGtYSVRPY2NyT2pmTmZLVldNelBOeWlEa2Y4TGNueVIwYjBIbV93OWFBMVVmeGZXV2RyMEFMOC1SUXB3VFljVDJ4aGhpRjRMVzFtZmJzMmc2Wk03dUU0eF9aRkN3ZUd0UlJzVWtlTkhIQVhTTHRCWkwxbjF2SnkwTDZMblBYM1hoU3A4eHlrdmRzMnZvNGhQaHdrdTdndnMzWmhwdDFzU2RjSzEwdmVMcVZ6Z0ltZFZ5VjFCNjU3Q0dSWjVWeFpNSVNBemhSRUlPOXE0TXBwWmdZSTdPN21fX041bjExSGo2UGkwQlVOdjBzV2lLUmxwTFJ6dnotdDdrRVBuM0NGWVV5eG1YRkNLNFkyUDZZaEhWc1owTjVJZGtCRTRzSnZLZlR2X1E5cDc4dnA0LVNDYkpnSg?oc=5",
+   "titre": "« On a été très échaudés » : A Fontenay-le-Comte, des Gilets jaunes de la première heure expliquent leur absence des récentes mobilisations",
+   "date": "2026-12-07"
+  },
+  {
+   "n": 7,
+   "nom": "CNews",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ3NTT1BHR2xXYUFRb2drYzlQNmhwZ3dtNlJaX2lQU1o5aXFnLXl6bl83RENjSUFnWGFxTDk3Z0dxanF6bUZYRk9LeWt2RUd1UGh5X3oxZjdralpZLUwzZ2QyVjQ2R3JUaXoxaFR1X3hvZWFlTTNXRm5XdkIwSy1TU2JLSGFORTZ5dUZzSFdlWE9RZW81SVUxRDc1Yjg0VnJuTmVXaF8waVRkSUg2d3RCZUJUOTNWZ09CZ0E?oc=5",
+   "titre": "Colère lycéenne et étudiante : 60.000 places dans le supérieur, 100.000 boursiers de plus, Parcoursup... Ce qu'il faut retenir des annonces de Sébastien Lecornu",
+   "date": "2026-12-07"
+  },
+  {
+   "n": 8,
+   "nom": "ladepeche.fr",
+   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPN041Nmk3VEhMRzc0cmtzQXJrOFU2aDE5emtPeTlQcjhZb1hEYWlkSUkwSjlVdURXME1wZXBLSVZKaUgtUEZwREdrT1dKVzljOVlxbVJzVkNZMFFpQ012R0ZDcngwck5oTHpPSFI2eFFSQVZKQTVkVUtFUjFkaHVmWkcyWWx5MjhPOTRrUGVEMG0wRnNmcFJlc1FRQzM4cTBhaWpLcVRpN0JYcjZMQTI3eHdTYVRJb1JmZk9JRmJUWG9JUGlSR0NQLWJHZVVZLUIzMVBzVFFmSTJuRzg5Z2t2bURyNUtFYjVfMnVZeFdnQ0RXcnNsOWtsTGVmdlh4dnBNU3NOVmtvVHJqTGRoc293NHhkbERVSTF1?oc=5",
+   "titre": "Colère lycéenne et étudiante : 60 000 places d'étudiants supplémentaires, bourses indexées sur l'inflation... les annonces du gouvernement face à la mobilisation",
+   "date": "2026-12-07"
+  },
+  {
+   "n": 9,
+   "nom": "Le Figaro",
+   "url": "https://www.lefigaro.fr/actualite-france/enseignement-superieur-le-gouvernement-va-creer-60-000-places-supplementaires-pour-les-etudiants-annonce-sebastien-lecornu-20261207",
+   "titre": "Contrôle continu au lycée, 60 000 places en plus à l’université… Ce qu’il faut retenir des annonces du gouvernement pour les lycéens et étudiants",
+   "date": "2026-12-07"
+  },
+  {
+   "n": 10,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/societe/education/en-direct-mobilisation-de-la-jeunesse-suivez-les-annonces-de-sebastien-lecornu-pour-les-lyceens-et-les-etudiants-20261207_U4NJQGJP45D5TAK5FTJYBAW7WU/",
+   "titre": "EN DIRECT – Annonces du gouvernement : la Fage appelle à mettre fin à la mobilisation, l’UNEF et l’Union étudiante exhortent à «rester déterminés»",
+   "date": "2026-12-07"
+  },
+  {
+   "n": 11,
+   "nom": "www.prudencia.media",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUFRWY3JYSGFsZnpnYXVmRUhxQjRPaWZfaVVMNm5ZRldZb3JDQTdzMW5kQzJuZVczTVNQZk43VkNkTlpFSmJFbHBqaTJmSzNDNHRtYTNMcV9kTlA5SjBzYWk2ZHNWMFFkWW5qVGoteW1Xc0pJU1BycDUxa2JtX19pdjB1MWRZZ3JNWGZsT3FGV3ltQzV5VXBtUHVVSURkN3FZenM4dks0a05PY1F3aXZTT0VabzREeVJBVnc?oc=5",
+   "titre": "Sébastien Lecornu présente des mesures pour les lycéens et les étudiants",
+   "date": "2026-12-07"
+  },
+  {
+   "n": 12,
+   "nom": "Le Dauphiné Libéré",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTVBBT05VZTZNM0NWNXBsaTQxQ2VSaElKMFhUUXpyVGNtdXBWSjhKbnc1ZUpSREdNR3NOTGFBdGlWdXR6bVFwOHpjU2ZzakgzTGdfYW9XUTRpUjdmNG1nLVJqcVBxTGIxdDlkT0NlWVhncWR2eDlMQVhRM1JqYUpvWWZaTlVjS1Rwa3V1WlEwcmJmYk9fQWV0TnVOXzVKTWoyWmJSaGRMNTkydm9GMHRxR2NvcXlxREtWZWMxZkg3UGFqYlFKeEdXbXlBTXFjOU9Da2s2YkZONA?oc=5",
+   "titre": "Education. Sébastien Lecornu fait ce lundi « des annonces importantes concernant les lycéens et étudiants »",
+   "date": "2026-12-07"
+  },
+  {
+   "n": 13,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/economie/economie-social/finances-publiques/au-plus-tard-le-1er-juin-le-gouvernement-retarde-une-eventuelle-baisse-des-remboursements-des-cures-thermales-jusqu-a-l-avis-des-autorites-sanitaires_AD-202612070970.html",
+   "titre": "\"Au plus tard le 1er juin\": le gouvernement retarde une éventuelle baisse des remboursements des cures thermales jusqu'à l'avis des autorités sanitaires",
+   "date": "2026-12-07"
+  },
+  {
+   "n": 14,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/live/2026/12/07/en-direct-le-rn-ne-censurera-probablement-pas-le-budget-2027-les-discussions-entre-le-ps-et-le-gouvernement-dans-l-impasse_6819113_823448.html",
+   "titre": "Le RN ne censurera probablement pas le budget 2027 ; les discussions entre le PS et le gouvernement dans l’impasse : revivez la journée politique du lundi 7 décembre.",
+   "date": "2026-12-07"
+  },
+  {
+   "n": 15,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/sante/cures-thermales-lecornu-retarde-une-eventuelle-baisse-des-remboursements-31830658.php",
+   "titre": "Cures thermales : Lecornu retarde une éventuelle baisse des remboursements",
+   "date": "2026-12-07"
+  },
+  {
+   "n": 16,
+   "nom": "Le Figaro",
+   "url": "https://www.lefigaro.fr/conjoncture/budget-de-la-secu-lecornu-promet-de-ne-pas-toucher-au-remboursement-des-cures-thermales-avant-juin-2027-20261207",
+   "titre": "Budget de la Sécu : Lecornu promet de ne pas toucher au remboursement des cures thermales avant juin 2027",
+   "date": "2026-12-07"
+  },
+  {
+   "n": 17,
+   "nom": "Le Figaro",
+   "url": "https://www.lefigaro.fr/politique/le-compte-n-y-est-pas-les-socialistes-inflexibles-apres-leur-rencontre-a-matignon-sur-le-budget-20261207",
+   "titre": "«Le compte n'y est pas» : les socialistes inflexibles après leur rencontre à Matignon sur le budget",
+   "date": "2026-12-07"
+  },
+  {
+   "n": 18,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/politique/budget-2027-malgre-un-reveil-du-gouvernement-les-socialistes-toujours-sceptiques-20261207_VIAZS655BNBLLHLFUOWTWUCKBI/",
+   "titre": "Budget 2027 : malgré un réveil du gouvernement, les socialistes toujours sceptiques",
+   "date": "2026-12-07"
+  },
+  {
+   "n": 19,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/economie/budget/le-rn-votera-contre-le-budget-mais-ne-fera-pas-le-choix-du-desordre-en-cas-de-motion-de-censure-declare-jordan-bardella-au-20-heures-de-france-2_8318922.html#xtor=RSS-3-[lestitres]",
+   "titre": "Le RN votera contre le budget mais \"ne fera pas le choix du désordre\" en cas de motion de censure, déclare Jordan Bardella au \"20 Heures\" de France 2",
+   "date": "2026-12-07"
+  },
+  {
+   "n": 20,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/societe/education/apres-deux-mois-de-lutte-si-peu-de-resultats-cest-dur-a-marseille-les-annonces-de-sebastien-lecornu-font-flop-aupres-des-jeunes-20261207_IXELOEDXPBHWHEVLHDHXY3WGOA/",
+   "titre": "«Après deux mois de lutte, si peu de résultats, c’est dur» : à Marseille, les annonces de Sébastien Lecornu font flop auprès des jeunes",
+   "date": "2026-12-07"
+  },
+  {
+   "n": 21,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/sebastien-lecornu-annonce-une-serie-de-mesures-pour-repondre-a-la-mobilisation-dans-les-lycees-et-les-universites_8318916.html#xtor=RSS-3-%5Bpolitique%5D",
+   "titre": "Sébastien Lecornu annonce une série de mesures pour répondre à la mobilisation dans les lycées et les universités",
+   "date": "2026-12-07"
+  },
+  {
+   "n": 22,
+   "nom": "La Croix",
+   "url": "https://www.la-croix.com/international/bresil-le-gouvernement-lula-veut-creer-une-taxe-sur-les-big-techs-20261207",
+   "titre": "Brésil : le gouvernement Lula veut créer une taxe sur les « big techs »",
+   "date": "2026-12-07"
+  },
+  {
+   "n": 23,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/direct-colere-sociale-pouvoir-d-achat-presidentielle-sarah-knafo-est-l-invitee-de-face-a-bfm_LN-202612070841.html",
+   "titre": "Présidentielle: Sarah Knafo concède que \"la campagne est difficile\"",
+   "date": "2026-12-07"
+  },
+  {
+   "n": 24,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/idees-et-debats/editorial/mobilisation-de-la-jeunesse-budget-2027-sebastien-lecornu-au-rattrapage-20261207_UPTMELU7AJCCJG2LTJ2RX7O4EE/",
+   "titre": "Mobilisation de la jeunesse, budget 2027 : Sébastien Lecornu au rattrapage",
+   "date": "2026-12-07"
+  },
+  {
+   "n": 25,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/societe/education/mobilisation-de-la-jeunesse-lecornu-presente-une-copie-et-espere-un-peu-de-repit-20261207_ALOV75UKXVEO3ACX5ZQAYGQSVU/",
+   "titre": "Mobilisation de la jeunesse : Sébastien Lecornu présente une copie et espère un peu de répit",
+   "date": "2026-12-07"
+  },
+  {
+   "n": 26,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/politique/francois-hollande-voit-des-avancees-dans-le-plan-pour-la-jeunesse-du-gouvernement-et-dit-quil-ne-votera-pas-la-censure-du-budget-1253096?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "François Hollande voit des « avancées » dans le plan pour la jeunesse du gouvernement et dit qu'il ne votera pas la censure du budget",
+   "date": "2026-12-07"
+  },
+  {
+   "n": 27,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/politique/education/deux-milliards-d-euros-pour-les-lyceens-on-n-a-pas-fait-de-promesses-intenables-affirme-a-sud-ouest-edouard-geffray-le-ministre-de-l-education-31827727.php",
+   "titre": "Deux milliards d’euros pour les lycéens : « On n’a pas fait de promesses intenables », affirme à « Sud Ouest » Édouard Geffray, le ministre de l’Éducation",
+   "date": "2026-12-07"
+  },
+  {
+   "n": 28,
+   "nom": "Le Journal des Français",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSzNjNHg5WHpYelFwYXpXa0lyVTl2d0Fkd3hELVN1OV9jWmRVZDRyMm9nUm9ZdnRjd3p1MG1RUDNrTDZJRU1teFJwamRlSUpnZ040T2VqVVJZLXZZOVlnVnhfclpqQ25ENmVwS3NnS0UxdnhnZ2tEcWRwU1lNUFg4ZjVJZE85YnJsMTNFOWV0TmtGMzlvNWRrQ0dn?oc=5",
+   "titre": "Geffray annonce 1 000 exclusions définitives de lycéens",
+   "date": "2026-12-07"
+  },
+  {
+   "n": 29,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/replay-radio/les-informes-de-france-info/etudiants-et-budget-sebastien-lecornu-va-t-il-eteindre-les-crises-les-informes-du-lundi-7-decembre-2026_8295350.html#xtor=RSS-3-%5Bsociete%5D",
+   "titre": "Étudiants et budget, Sébastien Lecornu va-t-il éteindre les crises ? Les informes du lundi 7 décembre 2026",
+   "date": "2026-12-07"
+  },
+  {
+   "n": 30,
+   "nom": "Le Figaro",
+   "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-au-sein-du-bloc-central-qui-veut-la-peau-de-david-lisnard-20261207",
+   "titre": "Présidentielle 2027 : au sein du bloc central, qui veut la peau de David Lisnard ?",
+   "date": "2026-12-07"
+  },
+  {
+   "n": 31,
+   "nom": "Le Figaro",
+   "url": "https://www.lefigaro.fr/conjoncture/budget-le-gouvernement-aurait-tranche-en-faveur-d-une-reindexation-totale-des-pensions-de-retraite-20261207",
+   "titre": "Budget : le gouvernement aurait tranché en faveur d’une réindexation totale des pensions de retraite",
+   "date": "2026-12-07"
+  },
+  {
+   "n": 32,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/07/decryptage-presidentielle-2027-david-lisnard-ne-doit-pas-se-louper-pourquoi-cette-semaine-est-decisive-pour-la-campagne-du-candidat-liberal-13690914.php",
+   "titre": "DÉCRYPTAGE. Présidentielle 2027 : \"David Lisnard ne doit pas se louper\" Pourquoi cette semaine est décisive pour la campagne du candidat libéral",
+   "date": "2026-12-07"
+  },
+  {
+   "n": 33,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/france/budget-49-3-ou-ordonnances-lecornu-se-dit-pret-a-prendre-ses-responsabilites-si-le-parlement-ne-prend-pas-les-siennes-31828059.php",
+   "titre": "Budget : 49.3 ou ordonnances, Lecornu se dit prêt à « prendre » ses responsabilités dès ce mardi si le Parlement ne prend pas les siennes",
+   "date": "2026-12-07"
+  },
+  {
+   "n": 34,
+   "nom": "Le Figaro",
+   "url": "https://www.lefigaro.fr/actualite-france/presidentielle-2027-ce-flou-juridique-qui-plane-sur-l-eligibilite-de-marine-le-pen-20261207",
+   "titre": "Présidentielle 2027 : ce flou juridique qui plane sur l’éligibilité de Marine Le Pen",
+   "date": "2026-12-07"
+  },
+  {
+   "n": 35,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/07/presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-assument-la-conflictualite-avec-les-journalistes-lors-du-grand-oral-devant-la-presse_6819161_3234.html",
+   "titre": "Présidentielle 2027 : Jean-Luc Mélenchon et Marine Le Pen assument la conflictualité avec les journalistes lors d’un grand oral devant la presse",
+   "date": "2026-12-07"
+  },
+  {
+   "n": 36,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/societe/education/parcoursup-controle-continu-bourses-ce-quil-faut-retenir-des-annonces-du-gouvernement-sur-leducation-20261207_2QHKOW7DVZHJJG27GWEMGHGIEM/",
+   "titre": "Parcoursup, contrôle continu, bourses… Ce qu’il faut retenir des annonces du gouvernement sur l’éducation",
+   "date": "2026-12-07"
+  },
+  {
+   "n": 37,
+   "nom": "lanouvellerepublique.fr",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQZnVpR3BSS0dGZWNqLXNMZHFVdDRsSjZQdnZmdlBGWTUzeElhQjBEZFB2ZTdsbWY3dXFHaVpranRwWTU2a2gxNEdwanFLRzd0dU5hSGZMeVJQTmllSldTRDJ4UEJXcW5zamM3eEpuUW9ZVkJyQVhFUC1QdVJwQVQwaERsQk9fLXltOUhSZkVpLXJKUXJNUW16V0ZvaDliVXhfV1FUdjVncE03b1dKbVJDdVRmbFJOTzV1bGlnTDNDTHNSYVltWFdVdm1aRWQ5Rm5UV1Q0bUludVZlQ1htMUd1MDR6dFJxeE1USFRkQlRBRllNWXdNa19TQTA5ZXlYejk0ZmpaamFPNjZDZmc?oc=5",
+   "titre": "Bourses, places dans le supérieur, vie au lycée : Sébastien Lecornu espère sortir \"par le haut\" de la crise lycéenne et étudiante",
+   "date": "2026-12-07"
+  },
+  {
+   "n": 38,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/politique/crise-etudiante-et-lyceenne-sebastien-lecornu-multiplie-les-annonces-pour-seduire-le-ps-et-eviter-la-censure-1253039?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "Crise étudiante et lycéenne : Sébastien Lecornu multiplie les annonces pour séduire le PS et éviter la censure",
+   "date": "2026-12-07"
+  },
+  {
+   "n": 39,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/l-actu-pour-les-jeunes/lyceens-etudiants-les-nouvelles-annonces-du-gouvernement_8318781.html#xtor=RSS-3-%5Bsociete%5D",
+   "titre": "Lycéens, étudiants : les nouvelles annonces du gouvernement",
+   "date": "2026-12-07"
+  },
+  {
+   "n": 40,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/international/europe/annonces-pour-les-lyceens-et-etudiants-bollore-gifle-mort-de-francis-heaulme-lactu-de-ce-lundi-7-decembre-20261207_HZQOZSFJ4RGSPODLEILWXD5VVE/",
+   "titre": "Annonces pour les lycéens et étudiants, Bolloré giflé, mort de Francis Heaulme… L’actu de ce lundi 7 décembre",
+   "date": "2026-12-07"
+  },
+  {
+   "n": 41,
+   "nom": "France 24",
+   "url": "https://www.france24.com/fr/%C3%A9missions/questions-directes/20261207-face-au-hezbollah-l-%C3%A9tat-va-t-il-c%C3%A9der",
+   "titre": "Face au Hezbollah, l’État va-t-il céder ?",
+   "date": "2026-12-07"
+  },
+  {
+   "n": 42,
+   "nom": "Valeurs actuelles",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSHJieE9FNERtS3BWT0gyUTBDUi1lQ3M0UkEySmpvMWVBdHlUaXdlczExcldSUVluaXRTMVlvdjBIMmVGS21YYm9wRlo2RzNsR3g4U0pIeUtHZ3Zsa0FaenlOX3J2SUtWeGxUek51aUEySFZMM1NHSWVRRGFLM0IzWEFiZUZxSlZXT2E0azNrMHBuVWFieTRxVjBIeGlxNVN2VWc?oc=5",
+   "titre": "Lycéens, étudiants : le gouvernement casse (encore) sa tirelire",
+   "date": "2026-12-07"
+  },
+  {
+   "n": 43,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/07/ce-qu-il-faut-retenir-des-annonces-du-gouvernement-sur-les-lycees-et-l-enseignement-superieur_6819150_823448.html",
+   "titre": "Ce qu’il faut retenir des annonces du gouvernement sur les lycées et l’enseignement supérieur",
+   "date": "2026-12-07"
+  },
+  {
+   "n": 44,
+   "nom": "Mediapart",
+   "url": "https://www.mediapart.fr/journal/france/071226/emplois-du-temps-alleges-et-60-000-places-dans-le-superieur-le-gouvernement-presente-ses-reponses-la-jeune",
+   "titre": "Emplois du temps allégés et 60 000 places dans le supérieur: le gouvernement présente ses réponses à la jeunesse",
+   "date": "2026-12-07"
+  },
+  {
+   "n": 45,
+   "nom": "France 3 Régions",
+   "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNTXpzZmo1SENESTVOdnFFaVRLNG5yckZJR1NPRTR6UjhXaWpnVGVTaU1Ncno1ZnUxMVN5eTM4OXlpYTRBSHZvT3FUOWt6cFE0Nk1yZXNybEtzaDFrMkV3SnM4V2dNRzJSalUwdUp0Z3dxdjNXRDN5LU9VZmlDRjVHaU00RXdSWVVqM1AwQ3hRbWRnMDR0a01SS0JHUHZvYVpIYjFFd1Rhd3dMQ2xMTExOeTJrMC00SjFnOWE2RUlvSnljUkxfUmduQkkxNzhpSkxLSDlBZ2dRdFFFNE5tQkdXaHBIeTVtM1VxX25GaHEzeWR5ZnlMaGZ1X09DbWx2VEpQaEZ1Vy1kZzVHeGVZQ0ZuWEYtalhLSmlMaUxQZFZQZnNjMXlMNjBYNk4tSlBmN2RaSmdGT1NPV3NGVUxIZGx2c0RoYjF4aEphVmlyTm9KQVE?oc=5",
+   "titre": "\"Le prochain gouvernement peut ne pas tenir ces promesses\" : lycéens et étudiants divisés sur la suite de la mobilisation après les annonces de Lecornu",
+   "date": "2026-12-07"
+  }
+ ],
+ "genere": "2026-12-08T05:36:31.794570+00:00"
+}
