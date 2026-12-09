@@ -1,0 +1,373 @@
+{
+ "titre": "Mardi 8 décembre : ce que dit la presse",
+ "chapeau": "45 articles ont parlé du mouvement ce jour-là ; aucun chiffre n’a pu être recoupé par des médias de bords différents.",
+ "chiffres": [],
+ "points": [],
+ "recit": [
+  {
+   "texte": "Selon franceinfo, \"C'est dégueulasse d'en faire tomber un ou deux au hasard\" : rassemblement à Marseille contre des exclusions de lycéens décidées en conseil de discipline. Selon Ouest-France, Ils s’en étaient pris à la vitrine d’un institut de beauté en marge d’une manifestation à Rennes : deux sans domicile fixe condamnés. Selon BFM, \"Son année est foutue\": le désarroi des parents de lycéens dont les établissements sont toujours bloqués. Selon Le Monde, Mouvement lycéen : une sortie de crise au goût amer.",
+   "sources": [
+    1,
+    4,
+    7,
+    8
+   ],
+   "theme": "Le mouvement"
+  },
+  {
+   "texte": "Selon La Dépêche, Retraites : indexation des pensions sur l'inflation, abattement fiscal… ce qui devrait changer pour les retraités en 2027.",
+   "sources": [
+    25
+   ],
+   "theme": "Colère sociale"
+  },
+  {
+   "texte": "Selon Le Monde, En images, Sébastien Lecornu déclenche le 49.3 sur le budget de la Sécurité sociale. Selon RFI, Budget de la Sécu : Sébastien Lecornu dégaine le 49.3, la gauche dépose deux motions de censure. Selon La Dépêche, Budget 2027 : Sébastien Lecornu déclenche son tout premier 49.3 et engage la responsabilité de son gouvernement sur la première partie du projet de loi. Selon BFMTV, Budget 2027: \"Ça suffit de faire peur aux Français, ça ne va pas être le chaos si demain il y a une censure ou que le budget n'est pas voté\", explique Sabrina Sebaihi, députée Les Écologistes.",
+   "sources": [
+    3,
+    5,
+    6,
+    11
+   ],
+   "theme": "Argent et crise"
+  },
+  {
+   "texte": "Selon Libération, Agression de Julie Martinez à Clichy : des patrouilles et un bouton d’alerte pour protéger l’élue PS. Selon La Dépêche, DÉCRYPTAGE. Présidentielle 2027 : \"À droite, c'est un tel pataquès\" Pourquoi les programmes des candidats tardent-ils à sortir ?. Selon 20 Minutes, Présidentielle 2027 : Le Pen veut « interdire les frais abusifs » et rémunérer les comptes, les banques lui répondent. Selon La Croix, Enseignement supérieur : où et comment créer les 60 000 places supplémentaires annoncées par Sébastien Lecornu ?.",
+   "sources": [
+    2,
+    9,
+    28,
+    33
+   ],
+   "theme": "Politique"
+  }
+ ],
+ "a_suivre": {
+  "texte": "Le prochain rendez-vous du mouvement est le samedi suivant ; les chiffres de chaque journée sont mis à jour au Baromètre.",
+  "sources": []
+ },
+ "date": "2026-12-08",
+ "numero": 68,
+ "jour_long": "mardi 8 décembre",
+ "acte": "",
+ "auteur": "automatique",
+ "essais_ia": 1,
+ "sources": [
+  {
+   "n": 1,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/reportage-c-est-degueulasse-d-en-faire-tomber-un-ou-deux-au-hasard-rassemblement-a-marseille-contre-des-exclusions-de-lyceens-decidees-en-conseil-de-discipline_8320611.html#xtor=RSS-3-[lestitres]",
+   "titre": "\"C'est dégueulasse d'en faire tomber un ou deux au hasard\" : rassemblement à Marseille contre des exclusions de lycéens décidées en conseil de discipline",
+   "date": "2026-12-08"
+  },
+  {
+   "n": 2,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/societe/police-justice/agression-de-julie-martinez-a-clichy-des-patrouilles-et-un-bouton-dalerte-pour-proteger-lelue-ps-20261208_XJQKWSDGHBF47OHGTVJINDCMOQ/",
+   "titre": "Agression de Julie Martinez à Clichy : des patrouilles et un bouton d’alerte pour protéger l’élue PS",
+   "date": "2026-12-08"
+  },
+  {
+   "n": 3,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/video/2026/12/08/en-images-sebastien-lecornu-declenche-le-49-3-sur-le-budget-de-la-securite-sociale_6819527_823448.html",
+   "titre": "En images, Sébastien Lecornu déclenche le 49.3 sur le budget de la Sécurité sociale",
+   "date": "2026-12-08"
+  },
+  {
+   "n": 4,
+   "nom": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQcWVPTTNqaFo5TmtZU1FvTjRPRDduR3lsRk1jUGhlTElqVDh2UGtzcHlsaVlzZkJLY0xBM0wxUm5qV1haQWZPcURzVDhfTEdGY3Q4R3FNM3RySDZ6T01qdGNSZ2pFczBGT3pXajVXM21iUkRxUXROOXVXN19zZ09nZHlRczJSOU9UNHYyMTdOejY4M2ZiOXYtSjZ4M3lKMm55Y0k2MVpaQ2xUQzJIT3A5Nm9ROVB6Z0I5NFN6SjAxQnRHeHY2c0l4UktaMXVjc1UxTmhmQzJnWTlHaVBzdENFd0pQT29yVVBDMjFyOUtmdGotWlAzUjFxSmZPYWh6TDU1bjFJUEJQTkRTSHlMa0pOaU8waDJ6dWZraTFkNmVwMlBidVVyMWJTUTU4VTlfTWhKRUpCQTBfTTBuQQ?oc=5",
+   "titre": "Ils s’en étaient pris à la vitrine d’un institut de beauté en marge d’une manifestation à Rennes : deux sans domicile fixe condamnés",
+   "date": "2026-12-08"
+  },
+  {
+   "n": 5,
+   "nom": "RFI",
+   "url": "https://www.rfi.fr/fr/france/20261208-budget-de-la-s%C3%A9cu-s%C3%A9bastien-lecornu-d%C3%A9gaine-le-49-3-la-gauche-d%C3%A9pose-deux-motions-de-censure",
+   "titre": "Budget de la Sécu : Sébastien Lecornu dégaine le 49.3, la gauche dépose deux motions de censure",
+   "date": "2026-12-08"
+  },
+  {
+   "n": 6,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/08/budget-2027-sebastien-lecornu-declenche-son-tout-premier-493-et-engage-la-responsabilite-de-son-gouvernement-sur-la-premiere-partie-du-projet-de-loi-13692786.php",
+   "titre": "Budget 2027 : Sébastien Lecornu déclenche son tout premier 49.3 et engage la responsabilité de son gouvernement sur la première partie du projet de loi",
+   "date": "2026-12-08"
+  },
+  {
+   "n": 7,
+   "nom": "BFM",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQMWlieW9XU3RtN3c5bDlWcTlaX3g2VnAxalZycXEzSmNvM2Fzb0gzOHBNcEtHeDc0UFZveG1pLVVYZkJqX0k4NEpPMnpua0R1VVAxTjRfX1RXQXp1Y1l4Y1RpbDhDSVRYcGFjclRKMHdfOTc5ZDgtRzNJRVA3RnJBc1dqWVlwYXkxZ0VtTmZzdWhGYmZscnVrblBLUHpKSVFFaHRfNVdzSEYzcmlPZDUyZ3pYQTAtQkQ2cnRpakZGRjRqUXc4ZFd5bVlwWU5UanJvNk9JeGE3VG9WeXFrNVQxY2NnbzhTdXo3SWdSZG1DZnAxNWcy?oc=5",
+   "titre": "\"Son année est foutue\": le désarroi des parents de lycéens dont les établissements sont toujours bloqués",
+   "date": "2026-12-08"
+  },
+  {
+   "n": 8,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/08/mouvement-lyceen-une-sortie-de-crise-au-gout-amer_6819459_3232.html",
+   "titre": "Mouvement lycéen : une sortie de crise au goût amer",
+   "date": "2026-12-08"
+  },
+  {
+   "n": 9,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/08/decryptage-presidentielle-2027-a-droite-cest-un-tel-pataques-pourquoi-les-programmes-des-candidats-tardent-ils-a-sortir-13691114.php",
+   "titre": "DÉCRYPTAGE. Présidentielle 2027 : \"À droite, c'est un tel pataquès\" Pourquoi les programmes des candidats tardent-ils à sortir ?",
+   "date": "2026-12-08"
+  },
+  {
+   "n": 10,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/08/mouvement-lyceen-de-paris-a-grenoble-les-derniers-foyers-de-mobilisation-sous-haute-tension_6819396_3224.html",
+   "titre": "Mouvement lycéen : de Paris à Grenoble, les derniers foyers de mobilisation sous haute tension",
+   "date": "2026-12-08"
+  },
+  {
+   "n": 11,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/video-budget-2027-ca-suffit-de-faire-peur-aux-francais-ca-ne-va-pas-etre-le-chaos-si-demain-il-y-a-une-censure-ou-que-le-budget-n-est-pas-vote-explique-sabrina-sebaihi-deputee-les-ecologistes_VN-202612080935.html",
+   "titre": "Budget 2027: \"Ça suffit de faire peur aux Français, ça ne va pas être le chaos si demain il y a une censure ou que le budget n'est pas voté\", explique Sabrina Sebaihi, députée Les Écologistes",
+   "date": "2026-12-08"
+  },
+  {
+   "n": 12,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/societe/education/ils-font-tomber-deux-reformes-emblematiques-d-emmanuel-macron-sophie-binet-salue-de-grandes-victoires-des-lyceens-et-etudiants_AD-202612080929.html",
+   "titre": "\"Ils font tomber deux réformes emblématiques d'Emmanuel Macron\": Sophie Binet salue de \"grandes victoires\" des lycéens et étudiants",
+   "date": "2026-12-08"
+  },
+  {
+   "n": 13,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-racket-fiscal-le-pen-va-faire-tomber-lecornu-08-12_VN-202612080938.html",
+   "titre": "\"Racket fiscal\" : Le Pen va faire tomber Lecornu ? - 08/12",
+   "date": "2026-12-08"
+  },
+  {
+   "n": 14,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/video-budget-2027-49-3-tout-faire-porter-sur-la-fiscalite-c-est-mentir-estime-guillaume-lacroix-president-du-parti-radical-de-gauche_VN-202612080924.html",
+   "titre": "Budget 2027, 49.3: \"Tout faire porter sur la fiscalité c'est mentir\", estime Guillaume Lacroix, président du Parti radical de gauche",
+   "date": "2026-12-08"
+  },
+  {
+   "n": 15,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/video-des-scenes-de-guerilla-le-recit-du-maire-de-clermont-ferrand-sur-les-violences-du-17-octobre_VN-202612080920.html",
+   "titre": "\"Des scènes de guérilla\": le récit du maire de Clermont-Ferrand sur les violences du 17 octobre",
+   "date": "2026-12-08"
+  },
+  {
+   "n": 16,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/video-le-souvenir-ou-la-republique-a-ete-prise-pour-cible-pres-de-deux-mois-apres-le-17-octobre-l-adjoint-a-la-securite-de-caen-raconte_VN-202612080914.html",
+   "titre": "\"Le souvenir où la République a été prise pour cible\": près de deux mois après le 17 octobre, l’adjoint à la sécurité de Caen raconte",
+   "date": "2026-12-08"
+  },
+  {
+   "n": 17,
+   "nom": "Linfo.re",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdjlqQzN3Q21Eb3VXSFlFRTJ6QUJPWVgtNnpaSnFPdFB4UWFqemxmcXp6c3pWUlpiSEZTTW9aRWdIbEZyNWtZTUwxREFEMkNCLVNmZnZVdmRMREEtUHZZSndTWlhvUWRmOHJxZUUtZXBNYnQyaVk2NzUzcGxOaWJ5V2xlbngyek1PNWlLaFF0Z0ZWcmlWUjNjckxvT013YVNodXdOWUJpLUJyUQ?oc=5",
+   "titre": "Gilets jaunes : un retour dans la rue annoncé pour le 17 octobre",
+   "date": "2026-12-08"
+  },
+  {
+   "n": 18,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/video-budget-2027-49-3-c-est-un-budget-qui-est-reversible-rappelle-mathieu-lefevre-porte-parole-du-gouvernement_VN-202612080892.html",
+   "titre": "Budget 2027, 49.3: \"C'est un budget qui est réversible\", rappelle Mathieu Lefèvre, porte-parole du gouvernement",
+   "date": "2026-12-08"
+  },
+  {
+   "n": 19,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/video-budget-2027-49-3-le-premier-ministre-a-pris-ses-responsabilites-dans-un-moment-de-gravite-defend-mathieu-lefevre-porte-parole-du-gouvernement_VN-202612080893.html",
+   "titre": "Budget 2027, 49.3: \"Le Premier ministre a pris ses responsabilités dans un moment de gravité\", défend Mathieu Lefèvre, porte-parole du gouvernement",
+   "date": "2026-12-08"
+  },
+  {
+   "n": 20,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/societe/education/education-sophie-binet-salue-de-grandes-victoires-des-lyceens-et-etudiants-20261208_FKJZXET3LVBZRAR3OYFKQ2BSPM/",
+   "titre": "Education : Sophie Binet salue de «grandes victoires» des lycéens et étudiants",
+   "date": "2026-12-08"
+  },
+  {
+   "n": 21,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/video-budget-2027-49-3-on-en-est-la-sur-la-question-des-retraites-parce-qu-on-a-congele-la-reforme-des-retraites-declare-thierry-breton-ancien-ministre-de-l-economie_VN-202612080890.html",
+   "titre": "Budget 2027, 49.3: \"On en est là, sur la question des retraités , parce qu'on a congelé la réforme des retraites\", déclare Thierry Breton, ancien ministre de l'Économie",
+   "date": "2026-12-08"
+  },
+  {
+   "n": 22,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/international/moyen-orient/netanyahou-appelle-a-manifester-eisenkot-rencherit-sur-la-commission-denquete-un-depute-de-la-coalition-demissionne-le-point-sur-les-tractations-politiques-en-israel-20261208_2B743EZAMFC7LOR5OT2NV5D7KM/",
+   "titre": "Nétanyahou appelle à manifester, Eisenkot renchérit sur la commission d’enquête, un député de la coalition démissionne… Le point sur les tractations politiques en Israël",
+   "date": "2026-12-08"
+  },
+  {
+   "n": 23,
+   "nom": "France 24",
+   "url": "https://www.france24.com/fr/moyen-orient/20261208-au-liban-le-hezbollah-reconduit-son-appel-%C3%A0-la-gr%C3%A8ve-et-aux-manifestations-contre-le-gouvernement",
+   "titre": "Au Liban, le Hezbollah appelle à la grève générale, le gouvernement durcit le ton",
+   "date": "2026-12-08"
+  },
+  {
+   "n": 24,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/economie/budget/budget-de-la-securite-sociale-sebastien-lecornu-recourt-au-49-3-et-s-expose-a-deux-motions-de-censure_8320752.html#xtor=RSS-3-%5Bpolitique%5D",
+   "titre": "Budget de la Sécurité sociale : Sébastien Lecornu recourt au 49.3 et s'expose à deux motions de censure",
+   "date": "2026-12-08"
+  },
+  {
+   "n": 25,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/08/retraites-indexation-des-pensions-sur-linflation-abattement-fiscal-ce-qui-devrait-changer-pour-les-retraites-en-2027-13693038.php",
+   "titre": "Retraites : indexation des pensions sur l'inflation, abattement fiscal… ce qui devrait changer pour les retraités en 2027",
+   "date": "2026-12-08"
+  },
+  {
+   "n": 26,
+   "nom": "Mediapart",
+   "url": "https://www.mediapart.fr/journal/economie-et-social/081226/budget-de-la-secu-lecornu-degaine-le-49-3-en-misant-sur-la-non-censure-du-rn",
+   "titre": "Budget de la Sécu: Lecornu dégaine le 49-3 en misant sur la non-censure du RN",
+   "date": "2026-12-08"
+  },
+  {
+   "n": 27,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/politique/budget-de-la-secu-pour-sebastien-lecornu-le-premier-493-dune-longue-serie-20261208_7LO2OCHIKVF5TGGTHA2WL4Q23U/",
+   "titre": "Budget de la Sécu : pour Sébastien Lecornu, le premier 49.3 d’une longue série",
+   "date": "2026-12-08"
+  },
+  {
+   "n": 28,
+   "nom": "20 Minutes",
+   "url": "https://www.20minutes.fr/politique/4268754-20261208-presidentielle-2027-pen-veut-interdire-frais-abusifs-remunerer-comptes-banques-repondent?at_medium=display&at_campaign=149",
+   "titre": "Présidentielle 2027 : Le Pen veut « interdire les frais abusifs » et rémunérer les comptes, les banques lui répondent",
+   "date": "2026-12-08"
+  },
+  {
+   "n": 29,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/economie/budget/budget-de-la-securite-sociale-le-gouvernement-ne-doit-pas-croire-qu-il-a-un-cheque-en-blanc-previent-le-depute-rn-gaetan-dussausaye_8320662.html#xtor=RSS-3-%5Bpolitique%5D",
+   "titre": "Budget de la Sécurité sociale : \"Le gouvernement ne doit pas croire qu'il a un chèque en blanc\", prévient le député RN Gaëtan Dussausaye",
+   "date": "2026-12-08"
+  },
+  {
+   "n": 30,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/societe/manifestations-la-france-en-tete-dun-classement-de-rsf-sur-les-entraves-au-travail-des-journalistes-en-2026-20261208_JLM752AHXZHJDNT5PWE354WPOI/",
+   "titre": "Manifestations : la France en tête d’un classement de RSF sur les entraves au travail des journalistes en 2026",
+   "date": "2026-12-08"
+  },
+  {
+   "n": 31,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/sports/foot/ligue-1/bein-sports-remporte-l-appel-d-offres-pour-les-droits-tv-de-la-ligue-1-pour-la-periode-2027-2032_8315217.html#xtor=RSS-3-[lestitres]",
+   "titre": "BeIN Sports remporte l'appel d'offres pour les droits TV de la Ligue 1 pour la période 2027-2032",
+   "date": "2026-12-08"
+  },
+  {
+   "n": 32,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/politique/budget-de-la-securite-sociale-2027-sebastien-lecornu-engage-la-responsabilite-du-gouvernement-premier-493-dune-longue-serie-1253993?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "Budget de la Sécurité sociale 2027 : Sébastien Lecornu engage la responsabilité du gouvernement, premier 49.3 d'une longue série",
+   "date": "2026-12-08"
+  },
+  {
+   "n": 33,
+   "nom": "La Croix",
+   "url": "https://www.la-croix.com/societe/enseignement-superieur-ou-et-comment-creer-les-60-000-places-supplementaires-annoncees-par-sebastien-lecornu-20261208",
+   "titre": "Enseignement supérieur : où et comment créer les 60 000 places supplémentaires annoncées par Sébastien Lecornu ?",
+   "date": "2026-12-08"
+  },
+  {
+   "n": 34,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/economie/thermalisme/une-nouvelle-rassurante-pour-nos-curistes-aucun-changement-dans-le-remboursement-des-cures-thermales-31836610.php",
+   "titre": "« Une nouvelle rassurante pour nos curistes » : aucun changement dans le remboursement des cures thermales",
+   "date": "2026-12-08"
+  },
+  {
+   "n": 35,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/08/on-s-est-tous-refugies-dans-le-mensonge-face-a-l-inceste-la-mecanique-d-un-secret-de-famille-dans-le-doubs_6819539_3224.html",
+   "titre": "« On s’est tous réfugiés dans le mensonge » : face à l’inceste, la mécanique d’un secret de famille dans le Doubs",
+   "date": "2026-12-08"
+  },
+  {
+   "n": 36,
+   "nom": "Le Figaro",
+   "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-les-francais-font-d-abord-confiance-a-marine-le-pen-david-lisnard-et-edouard-philippe-pour-la-defense-du-pays-20261208",
+   "titre": "Présidentielle 2027 : les Français font d’abord confiance à Marine Le Pen, David Lisnard et Édouard Philippe pour la défense du pays",
+   "date": "2026-12-08"
+  },
+  {
+   "n": 37,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/08/le-gouvernement-lecornu-peut-il-resister-a-la-censure-apres-avoir-declenche-l-article-49-3-sur-le-budget-de-la-secu-explorez-les-differents-scenarios-avec-notre-simulateur_6819533_4355770.html",
+   "titre": "Le gouvernement Lecornu peut-il résister à la censure après avoir déclenché l’article 49.3 sur le budget de la « Sécu » ? Explorez les différents scénarios avec notre simulateur",
+   "date": "2026-12-08"
+  },
+  {
+   "n": 38,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/international/moyen-orient/medecins-sans-frontieres-accuse-israel-de-provoquer-deliberement-une-penurie-d-eau-a-gaza_AD-202612080740.html",
+   "titre": "Médecins sans frontières accuse Israël de provoquer \"délibérément\" une pénurie d'eau à Gaza",
+   "date": "2026-12-08"
+  },
+  {
+   "n": 39,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/monde/europe/allemagne/je-suis-sous-le-choc-la-victoire-d-ulrich-siegmund-candidat-afd-est-un-coup-de-massue-pour-certains-allemands_8320578.html#xtor=RSS-3-[lestitres]",
+   "titre": "\"Je suis sous le choc\" : la victoire d'Ulrich Siegmund, candidat Afd, est un coup de massue pour certains Allemands",
+   "date": "2026-12-08"
+  },
+  {
+   "n": 40,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/replay-emissions/bfm-story/video-marschall-truchot-budget-sebastien-lecornu-declenche-le-49-3-08-12_VN-202612080755.html",
+   "titre": "Marschall Truchot : Budget, Sébastien Lecornu déclenche le 49.3 - 08/12",
+   "date": "2026-12-08"
+  },
+  {
+   "n": 41,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/economie/economie-social/video-budget-de-la-securite-sociale-nous-avons-alerte-a-plusieurs-reprises-le-gouvernement-depuis-octobre-il-n-a-pas-ecoute-ce-que-nous-avons-dit-declare-estelle-mercier-deputee-ps-de-meurthe-et-moselle_VN-202612080723.html",
+   "titre": "Budget de la Sécurité sociale : \"Nous avons alerté à plusieurs reprises le gouvernement depuis octobre. Il n'a pas écouté ce que nous avons dit\", déclare Estelle Mercier, députée PS de Meurthe-et-Moselle",
+   "date": "2026-12-08"
+  },
+  {
+   "n": 42,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/replay-radio/la-question-des-informes/lfi-veut-construire-400-000-logements-par-an-dont-200-000-logements-publics_8296938.html#xtor=RSS-3-%5Bpolitique%5D",
+   "titre": "LFI veut construire 400 000 logements par an, dont 200 000 logements publics",
+   "date": "2026-12-08"
+  },
+  {
+   "n": 43,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/economie/economie-social/video-budget-de-la-securite-sociale-on-ne-peut-que-regretter-l-usage-d-un-49-3-declare-estelle-mercier-deputee-ps-de-meurthe-et-moselle_VN-202612080712.html",
+   "titre": "Budget de la Sécurité sociale : \"On ne peut que regretter l'usage d'un 49-3\", déclare Estelle Mercier, députée PS de Meurthe-et-Moselle",
+   "date": "2026-12-08"
+  },
+  {
+   "n": 44,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/l-actu-pour-les-jeunes/manifestations-lyceennes-et-etudiantes-stop-ou-encore_8320566.html#xtor=RSS-3-%5Bsociete%5D",
+   "titre": "Manifestations lycéennes et étudiantes : stop ou encore ?",
+   "date": "2026-12-08"
+  },
+  {
+   "n": 45,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/police-justice/agression-de-julie-martinez-a-clichy-la-garenne-laurent-nunez-annonce-que-l-elue-sera-dotee-d-un-bouton-d-alerte-compte-tenu-des-probables-menaces-qui-pesent-sur-elle_AV-202612080693.html",
+   "titre": "Agression de Julie Martinez à Clichy-la-Garenne: Laurent Nuñez annonce que l'élue sera \"dotée d'un bouton d'alerte\" compte tenu \"des probables menaces qui pèsent sur elle\"",
+   "date": "2026-12-08"
+  }
+ ],
+ "genere": "2026-12-09T17:47:53.393895+00:00"
+}
