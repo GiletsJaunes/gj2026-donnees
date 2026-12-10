@@ -37,7 +37,7 @@
     2,
     9,
     28,
-    33
+    34
    ],
    "theme": "Politique"
   }
@@ -51,7 +51,7 @@
  "jour_long": "mardi 8 décembre",
  "acte": "",
  "auteur": "automatique",
- "essais_ia": 1,
+ "essais_ia": 2,
  "sources": [
   {
    "n": 1,
@@ -251,123 +251,123 @@
   },
   {
    "n": 29,
+   "nom": "Le Journal des Français",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSGVGNEl4a3N4X2tkaWFkZ2R5V2pVVWtuckwxd09PeUpFZ1U2cUFfT3pLR0oxbTQ3anZZSjdIbGdtX1lBZThmUFZOaEJzZTJlZ0lWWlJuMGlDZ3YxVDIyTy1DcGVtLXdSQmkwb29UQTEwcjR6elp0VFdSQ1pNNXY3aW5UYlZLZ2dqUEk1QlAtd0t5V25HT2RGTHh1MHhVTTFGei04?oc=5",
+   "titre": "L’État a cédé devant les lycéens : 60 000 places, des notes écartées, Parcoursup enterré",
+   "date": "2026-12-08"
+  },
+  {
+   "n": 30,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/economie/budget/budget-de-la-securite-sociale-le-gouvernement-ne-doit-pas-croire-qu-il-a-un-cheque-en-blanc-previent-le-depute-rn-gaetan-dussausaye_8320662.html#xtor=RSS-3-%5Bpolitique%5D",
    "titre": "Budget de la Sécurité sociale : \"Le gouvernement ne doit pas croire qu'il a un chèque en blanc\", prévient le député RN Gaëtan Dussausaye",
    "date": "2026-12-08"
   },
   {
-   "n": 30,
+   "n": 31,
    "nom": "Libération",
    "url": "https://www.liberation.fr/societe/manifestations-la-france-en-tete-dun-classement-de-rsf-sur-les-entraves-au-travail-des-journalistes-en-2026-20261208_JLM752AHXZHJDNT5PWE354WPOI/",
    "titre": "Manifestations : la France en tête d’un classement de RSF sur les entraves au travail des journalistes en 2026",
    "date": "2026-12-08"
   },
   {
-   "n": 31,
+   "n": 32,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/sports/foot/ligue-1/bein-sports-remporte-l-appel-d-offres-pour-les-droits-tv-de-la-ligue-1-pour-la-periode-2027-2032_8315217.html#xtor=RSS-3-[lestitres]",
    "titre": "BeIN Sports remporte l'appel d'offres pour les droits TV de la Ligue 1 pour la période 2027-2032",
    "date": "2026-12-08"
   },
   {
-   "n": 32,
+   "n": 33,
    "nom": "Europe 1",
    "url": "https://www.europe1.fr/politique/budget-de-la-securite-sociale-2027-sebastien-lecornu-engage-la-responsabilite-du-gouvernement-premier-493-dune-longue-serie-1253993?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
    "titre": "Budget de la Sécurité sociale 2027 : Sébastien Lecornu engage la responsabilité du gouvernement, premier 49.3 d'une longue série",
    "date": "2026-12-08"
   },
   {
-   "n": 33,
+   "n": 34,
    "nom": "La Croix",
    "url": "https://www.la-croix.com/societe/enseignement-superieur-ou-et-comment-creer-les-60-000-places-supplementaires-annoncees-par-sebastien-lecornu-20261208",
    "titre": "Enseignement supérieur : où et comment créer les 60 000 places supplémentaires annoncées par Sébastien Lecornu ?",
    "date": "2026-12-08"
   },
   {
-   "n": 34,
+   "n": 35,
    "nom": "Sud Ouest",
    "url": "https://www.sudouest.fr/economie/thermalisme/une-nouvelle-rassurante-pour-nos-curistes-aucun-changement-dans-le-remboursement-des-cures-thermales-31836610.php",
    "titre": "« Une nouvelle rassurante pour nos curistes » : aucun changement dans le remboursement des cures thermales",
    "date": "2026-12-08"
   },
   {
-   "n": 35,
+   "n": 36,
    "nom": "Le Monde",
    "url": "https://www.lemonde.fr/societe/article/2026/12/08/on-s-est-tous-refugies-dans-le-mensonge-face-a-l-inceste-la-mecanique-d-un-secret-de-famille-dans-le-doubs_6819539_3224.html",
    "titre": "« On s’est tous réfugiés dans le mensonge » : face à l’inceste, la mécanique d’un secret de famille dans le Doubs",
    "date": "2026-12-08"
   },
   {
-   "n": 36,
+   "n": 37,
    "nom": "Le Figaro",
    "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-les-francais-font-d-abord-confiance-a-marine-le-pen-david-lisnard-et-edouard-philippe-pour-la-defense-du-pays-20261208",
    "titre": "Présidentielle 2027 : les Français font d’abord confiance à Marine Le Pen, David Lisnard et Édouard Philippe pour la défense du pays",
    "date": "2026-12-08"
   },
   {
-   "n": 37,
+   "n": 38,
    "nom": "Le Monde",
    "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/08/le-gouvernement-lecornu-peut-il-resister-a-la-censure-apres-avoir-declenche-l-article-49-3-sur-le-budget-de-la-secu-explorez-les-differents-scenarios-avec-notre-simulateur_6819533_4355770.html",
    "titre": "Le gouvernement Lecornu peut-il résister à la censure après avoir déclenché l’article 49.3 sur le budget de la « Sécu » ? Explorez les différents scénarios avec notre simulateur",
    "date": "2026-12-08"
   },
   {
-   "n": 38,
+   "n": 39,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/international/moyen-orient/medecins-sans-frontieres-accuse-israel-de-provoquer-deliberement-une-penurie-d-eau-a-gaza_AD-202612080740.html",
    "titre": "Médecins sans frontières accuse Israël de provoquer \"délibérément\" une pénurie d'eau à Gaza",
    "date": "2026-12-08"
   },
   {
-   "n": 39,
+   "n": 40,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/monde/europe/allemagne/je-suis-sous-le-choc-la-victoire-d-ulrich-siegmund-candidat-afd-est-un-coup-de-massue-pour-certains-allemands_8320578.html#xtor=RSS-3-[lestitres]",
    "titre": "\"Je suis sous le choc\" : la victoire d'Ulrich Siegmund, candidat Afd, est un coup de massue pour certains Allemands",
    "date": "2026-12-08"
   },
   {
-   "n": 40,
+   "n": 41,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/replay-emissions/bfm-story/video-marschall-truchot-budget-sebastien-lecornu-declenche-le-49-3-08-12_VN-202612080755.html",
    "titre": "Marschall Truchot : Budget, Sébastien Lecornu déclenche le 49.3 - 08/12",
    "date": "2026-12-08"
   },
   {
-   "n": 41,
+   "n": 42,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/economie/economie-social/video-budget-de-la-securite-sociale-nous-avons-alerte-a-plusieurs-reprises-le-gouvernement-depuis-octobre-il-n-a-pas-ecoute-ce-que-nous-avons-dit-declare-estelle-mercier-deputee-ps-de-meurthe-et-moselle_VN-202612080723.html",
    "titre": "Budget de la Sécurité sociale : \"Nous avons alerté à plusieurs reprises le gouvernement depuis octobre. Il n'a pas écouté ce que nous avons dit\", déclare Estelle Mercier, députée PS de Meurthe-et-Moselle",
    "date": "2026-12-08"
   },
   {
-   "n": 42,
+   "n": 43,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/replay-radio/la-question-des-informes/lfi-veut-construire-400-000-logements-par-an-dont-200-000-logements-publics_8296938.html#xtor=RSS-3-%5Bpolitique%5D",
    "titre": "LFI veut construire 400 000 logements par an, dont 200 000 logements publics",
    "date": "2026-12-08"
   },
   {
-   "n": 43,
+   "n": 44,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/economie/economie-social/video-budget-de-la-securite-sociale-on-ne-peut-que-regretter-l-usage-d-un-49-3-declare-estelle-mercier-deputee-ps-de-meurthe-et-moselle_VN-202612080712.html",
    "titre": "Budget de la Sécurité sociale : \"On ne peut que regretter l'usage d'un 49-3\", déclare Estelle Mercier, députée PS de Meurthe-et-Moselle",
    "date": "2026-12-08"
   },
   {
-   "n": 44,
+   "n": 45,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/l-actu-pour-les-jeunes/manifestations-lyceennes-et-etudiantes-stop-ou-encore_8320566.html#xtor=RSS-3-%5Bsociete%5D",
    "titre": "Manifestations lycéennes et étudiantes : stop ou encore ?",
    "date": "2026-12-08"
-  },
-  {
-   "n": 45,
-   "nom": "BFMTV",
-   "url": "https://www.bfmtv.com/police-justice/agression-de-julie-martinez-a-clichy-la-garenne-laurent-nunez-annonce-que-l-elue-sera-dotee-d-un-bouton-d-alerte-compte-tenu-des-probables-menaces-qui-pesent-sur-elle_AV-202612080693.html",
-   "titre": "Agression de Julie Martinez à Clichy-la-Garenne: Laurent Nuñez annonce que l'élue sera \"dotée d'un bouton d'alerte\" compte tenu \"des probables menaces qui pèsent sur elle\"",
-   "date": "2026-12-08"
   }
  ],
- "genere": "2026-12-09T17:47:53.393895+00:00"
+ "genere": "2026-12-10T07:31:24.283028+00:00"
 }
