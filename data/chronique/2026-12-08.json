@@ -5,11 +5,11 @@
  "points": [],
  "recit": [
   {
-   "texte": "Selon franceinfo, \"C'est dégueulasse d'en faire tomber un ou deux au hasard\" : rassemblement à Marseille contre des exclusions de lycéens décidées en conseil de discipline. Selon Ouest-France, Ils s’en étaient pris à la vitrine d’un institut de beauté en marge d’une manifestation à Rennes : deux sans domicile fixe condamnés. Selon BFM, \"Son année est foutue\": le désarroi des parents de lycéens dont les établissements sont toujours bloqués. Selon Le Monde, Mouvement lycéen : une sortie de crise au goût amer.",
+   "texte": "Selon BFMTV, \"Ils font tomber deux réformes emblématiques d'Emmanuel Macron\": Sophie Binet salue de \"grandes victoires\" des lycéens et étudiants. Selon franceinfo, \"C'est dégueulasse d'en faire tomber un ou deux au hasard\" : rassemblement à Marseille contre des exclusions de lycéens décidées en conseil de discipline. Selon Ouest-France, Ils s’en étaient pris à la vitrine d’un institut de beauté en marge d’une manifestation à Rennes : deux sans domicile fixe condamnés. Selon BFM, \"Son année est foutue\": le désarroi des parents de lycéens dont les établissements sont toujours bloqués.",
    "sources": [
     1,
-    4,
-    7,
+    2,
+    5,
     8
    ],
    "theme": "Le mouvement"
@@ -24,18 +24,18 @@
   {
    "texte": "Selon Le Monde, En images, Sébastien Lecornu déclenche le 49.3 sur le budget de la Sécurité sociale. Selon RFI, Budget de la Sécu : Sébastien Lecornu dégaine le 49.3, la gauche dépose deux motions de censure. Selon La Dépêche, Budget 2027 : Sébastien Lecornu déclenche son tout premier 49.3 et engage la responsabilité de son gouvernement sur la première partie du projet de loi. Selon BFMTV, Budget 2027: \"Ça suffit de faire peur aux Français, ça ne va pas être le chaos si demain il y a une censure ou que le budget n'est pas voté\", explique Sabrina Sebaihi, députée Les Écologistes.",
    "sources": [
-    3,
-    5,
+    4,
     6,
-    11
+    7,
+    12
    ],
    "theme": "Argent et crise"
   },
   {
    "texte": "Selon Libération, Agression de Julie Martinez à Clichy : des patrouilles et un bouton d’alerte pour protéger l’élue PS. Selon La Dépêche, DÉCRYPTAGE. Présidentielle 2027 : \"À droite, c'est un tel pataquès\" Pourquoi les programmes des candidats tardent-ils à sortir ?. Selon 20 Minutes, Présidentielle 2027 : Le Pen veut « interdire les frais abusifs » et rémunérer les comptes, les banques lui répondent. Selon La Croix, Enseignement supérieur : où et comment créer les 60 000 places supplémentaires annoncées par Sébastien Lecornu ?.",
    "sources": [
-    2,
-    9,
+    3,
+    10,
     28,
     34
    ],
@@ -51,90 +51,90 @@
  "jour_long": "mardi 8 décembre",
  "acte": "",
  "auteur": "automatique",
- "essais_ia": 2,
+ "essais_ia": 3,
  "sources": [
   {
    "n": 1,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/societe/education/ils-font-tomber-deux-reformes-emblematiques-d-emmanuel-macron-sophie-binet-salue-de-grandes-victoires-des-lyceens-et-etudiants_AD-202612080929.html",
+   "titre": "\"Ils font tomber deux réformes emblématiques d'Emmanuel Macron\": Sophie Binet salue de \"grandes victoires\" des lycéens et étudiants",
+   "date": "2026-12-08"
+  },
+  {
+   "n": 2,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/reportage-c-est-degueulasse-d-en-faire-tomber-un-ou-deux-au-hasard-rassemblement-a-marseille-contre-des-exclusions-de-lyceens-decidees-en-conseil-de-discipline_8320611.html#xtor=RSS-3-[lestitres]",
    "titre": "\"C'est dégueulasse d'en faire tomber un ou deux au hasard\" : rassemblement à Marseille contre des exclusions de lycéens décidées en conseil de discipline",
    "date": "2026-12-08"
   },
   {
-   "n": 2,
+   "n": 3,
    "nom": "Libération",
    "url": "https://www.liberation.fr/societe/police-justice/agression-de-julie-martinez-a-clichy-des-patrouilles-et-un-bouton-dalerte-pour-proteger-lelue-ps-20261208_XJQKWSDGHBF47OHGTVJINDCMOQ/",
    "titre": "Agression de Julie Martinez à Clichy : des patrouilles et un bouton d’alerte pour protéger l’élue PS",
    "date": "2026-12-08"
   },
   {
-   "n": 3,
+   "n": 4,
    "nom": "Le Monde",
    "url": "https://www.lemonde.fr/politique/video/2026/12/08/en-images-sebastien-lecornu-declenche-le-49-3-sur-le-budget-de-la-securite-sociale_6819527_823448.html",
    "titre": "En images, Sébastien Lecornu déclenche le 49.3 sur le budget de la Sécurité sociale",
    "date": "2026-12-08"
   },
   {
-   "n": 4,
+   "n": 5,
    "nom": "Ouest-France",
    "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQcWVPTTNqaFo5TmtZU1FvTjRPRDduR3lsRk1jUGhlTElqVDh2UGtzcHlsaVlzZkJLY0xBM0wxUm5qV1haQWZPcURzVDhfTEdGY3Q4R3FNM3RySDZ6T01qdGNSZ2pFczBGT3pXajVXM21iUkRxUXROOXVXN19zZ09nZHlRczJSOU9UNHYyMTdOejY4M2ZiOXYtSjZ4M3lKMm55Y0k2MVpaQ2xUQzJIT3A5Nm9ROVB6Z0I5NFN6SjAxQnRHeHY2c0l4UktaMXVjc1UxTmhmQzJnWTlHaVBzdENFd0pQT29yVVBDMjFyOUtmdGotWlAzUjFxSmZPYWh6TDU1bjFJUEJQTkRTSHlMa0pOaU8waDJ6dWZraTFkNmVwMlBidVVyMWJTUTU4VTlfTWhKRUpCQTBfTTBuQQ?oc=5",
    "titre": "Ils s’en étaient pris à la vitrine d’un institut de beauté en marge d’une manifestation à Rennes : deux sans domicile fixe condamnés",
    "date": "2026-12-08"
   },
   {
-   "n": 5,
+   "n": 6,
    "nom": "RFI",
    "url": "https://www.rfi.fr/fr/france/20261208-budget-de-la-s%C3%A9cu-s%C3%A9bastien-lecornu-d%C3%A9gaine-le-49-3-la-gauche-d%C3%A9pose-deux-motions-de-censure",
    "titre": "Budget de la Sécu : Sébastien Lecornu dégaine le 49.3, la gauche dépose deux motions de censure",
    "date": "2026-12-08"
   },
   {
-   "n": 6,
+   "n": 7,
    "nom": "La Dépêche",
    "url": "https://www.ladepeche.fr/2026/12/08/budget-2027-sebastien-lecornu-declenche-son-tout-premier-493-et-engage-la-responsabilite-de-son-gouvernement-sur-la-premiere-partie-du-projet-de-loi-13692786.php",
    "titre": "Budget 2027 : Sébastien Lecornu déclenche son tout premier 49.3 et engage la responsabilité de son gouvernement sur la première partie du projet de loi",
    "date": "2026-12-08"
   },
   {
-   "n": 7,
+   "n": 8,
    "nom": "BFM",
    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQMWlieW9XU3RtN3c5bDlWcTlaX3g2VnAxalZycXEzSmNvM2Fzb0gzOHBNcEtHeDc0UFZveG1pLVVYZkJqX0k4NEpPMnpua0R1VVAxTjRfX1RXQXp1Y1l4Y1RpbDhDSVRYcGFjclRKMHdfOTc5ZDgtRzNJRVA3RnJBc1dqWVlwYXkxZ0VtTmZzdWhGYmZscnVrblBLUHpKSVFFaHRfNVdzSEYzcmlPZDUyZ3pYQTAtQkQ2cnRpakZGRjRqUXc4ZFd5bVlwWU5UanJvNk9JeGE3VG9WeXFrNVQxY2NnbzhTdXo3SWdSZG1DZnAxNWcy?oc=5",
    "titre": "\"Son année est foutue\": le désarroi des parents de lycéens dont les établissements sont toujours bloqués",
    "date": "2026-12-08"
   },
   {
-   "n": 8,
+   "n": 9,
    "nom": "Le Monde",
    "url": "https://www.lemonde.fr/idees/article/2026/12/08/mouvement-lyceen-une-sortie-de-crise-au-gout-amer_6819459_3232.html",
    "titre": "Mouvement lycéen : une sortie de crise au goût amer",
    "date": "2026-12-08"
   },
   {
-   "n": 9,
+   "n": 10,
    "nom": "La Dépêche",
    "url": "https://www.ladepeche.fr/2026/12/08/decryptage-presidentielle-2027-a-droite-cest-un-tel-pataques-pourquoi-les-programmes-des-candidats-tardent-ils-a-sortir-13691114.php",
    "titre": "DÉCRYPTAGE. Présidentielle 2027 : \"À droite, c'est un tel pataquès\" Pourquoi les programmes des candidats tardent-ils à sortir ?",
    "date": "2026-12-08"
   },
   {
-   "n": 10,
+   "n": 11,
    "nom": "Le Monde",
    "url": "https://www.lemonde.fr/societe/article/2026/12/08/mouvement-lyceen-de-paris-a-grenoble-les-derniers-foyers-de-mobilisation-sous-haute-tension_6819396_3224.html",
    "titre": "Mouvement lycéen : de Paris à Grenoble, les derniers foyers de mobilisation sous haute tension",
    "date": "2026-12-08"
   },
   {
-   "n": 11,
+   "n": 12,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/politique/video-budget-2027-ca-suffit-de-faire-peur-aux-francais-ca-ne-va-pas-etre-le-chaos-si-demain-il-y-a-une-censure-ou-que-le-budget-n-est-pas-vote-explique-sabrina-sebaihi-deputee-les-ecologistes_VN-202612080935.html",
    "titre": "Budget 2027: \"Ça suffit de faire peur aux Français, ça ne va pas être le chaos si demain il y a une censure ou que le budget n'est pas voté\", explique Sabrina Sebaihi, députée Les Écologistes",
-   "date": "2026-12-08"
-  },
-  {
-   "n": 12,
-   "nom": "BFMTV",
-   "url": "https://www.bfmtv.com/societe/education/ils-font-tomber-deux-reformes-emblematiques-d-emmanuel-macron-sophie-binet-salue-de-grandes-victoires-des-lyceens-et-etudiants_AD-202612080929.html",
-   "titre": "\"Ils font tomber deux réformes emblématiques d'Emmanuel Macron\": Sophie Binet salue de \"grandes victoires\" des lycéens et étudiants",
    "date": "2026-12-08"
   },
   {
@@ -369,5 +369,5 @@
    "date": "2026-12-08"
   }
  ],
- "genere": "2026-12-10T07:31:24.283028+00:00"
+ "genere": "2026-12-11T01:24:20.362400+00:00"
 }

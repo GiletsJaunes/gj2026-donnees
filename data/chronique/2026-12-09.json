@@ -7,45 +7,45 @@
   {
    "texte": "Selon Revolution Permanente, 13h de garde à vue pour des palettes : une lycéenne de 15 ans poursuivie pour s'être mobilisée.",
    "sources": [
-    20
+    25
    ],
    "theme": "Répression"
   },
   {
-   "texte": "Selon La Libre.be, Mouvement lycéen en France : plus de 1.000 élèves exclus définitivement pour actes de violence (repris par 6 médias). Selon Le Figaro, Mouvement lycéen : plus de 1 000 élèves exclus définitivement de leur établissement, annonce Édouard Geffray (repris par 5 médias). Selon Europe 1, Colère lycéenne : plus de 1.000 élèves exclus définitivement de leur établissement pour des faits de violence. Selon franceinfo, Depuis le début du mouvement lycéen, plus de 1 000 élèves ont été exclus définitivement en raison d'actes de violences, selon Edouard Geffray.",
+   "texte": "Selon La Libre.be, Mouvement lycéen en France : plus de 1.000 élèves exclus définitivement pour actes de violence (repris par 7 médias). Selon Le Figaro, Mouvement lycéen : plus de 1 000 élèves exclus définitivement de leur établissement, annonce Édouard Geffray (repris par 5 médias). Selon franceinfo, Depuis le début du mouvement lycéen, plus de 1 000 élèves ont été exclus définitivement en raison d'actes de violences, selon Edouard Geffray (repris par 3 médias). Selon franceinfo, Mobilisation lycéenne : les principales organisations représentantes d'élèves seront reçues jeudi après-midi par le ministre de l'Education.",
    "sources": [
     1,
     2,
-    5,
-    6
+    3,
+    5
    ],
    "theme": "Le mouvement"
   },
   {
    "texte": "Selon Le Parisien, Hausse du salaire net, suppression du bac, fonds souverain… Natacha Polony dévoile ses mesures phares pour la présidentielle 2027. Selon Libération, Motion de censure : Marine Le Pen remet la pression sur Matignon.",
    "sources": [
-    4,
-    25
+    7,
+    29
    ],
    "theme": "Colère sociale"
   },
   {
    "texte": "Selon Europe 1, Budgets : Sébastien Lecornu réunira son gouvernement vendredi matin, avant le vote des motions de censure (repris par 3 médias). Selon RFI, France: le parti de Marine Le Pen accorde un sursis au gouvernement de Sébastien Lecornu. Selon franceinfo, Budget 2027 : pas de censure du Rassemblement national, pour l’instant. Selon La Croix, Budget de la Sécu : le RN ne votera pas les premières motions de censure de la gauche.",
    "sources": [
-    3,
-    11,
+    4,
     17,
-    19
+    22,
+    24
    ],
    "theme": "Argent et crise"
   },
   {
    "texte": "Selon La Dépêche, Présidentielle 2027 : les dates des 18 avril et 2 mai vont-elles changer ? Emmanuel Macron demande à Laurent Nuñez de \"nouvelles consultations\". Selon Europe 1, Présidentielle 2027 : Emmanuel Macron a demandé de «nouvelles consultations» sur les dates du scrutin. Selon Le Monde, Présidentielle 2027 : Edouard Philippe, en difficulté dans les sondages, déroule sa vision du pouvoir dans son nouveau livre. Selon Le Monde, Présidentielle 2027 : sous pression, Emmanuel Macron ouvre la porte à un changement des dates controversées du scrutin.",
    "sources": [
-    7,
-    8,
-    30,
-    35
+    13,
+    14,
+    34,
+    38
    ],
    "theme": "Politique"
   }
@@ -59,7 +59,7 @@
  "jour_long": "mercredi 9 décembre",
  "acte": "",
  "auteur": "automatique",
- "essais_ia": 1,
+ "essais_ia": 2,
  "sources": [
   {
    "n": 1,
@@ -77,305 +77,305 @@
   },
   {
    "n": 3,
-   "nom": "Europe 1",
-   "url": "https://www.europe1.fr/politique/budgets-sebastien-lecornu-reunira-son-gouvernement-vendredi-matin-avant-le-vote-des-motions-de-censure-1254692?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
-   "titre": "Budgets : Sébastien Lecornu réunira son gouvernement vendredi matin, avant le vote des motions de censure",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 4,
-   "nom": "Le Parisien",
-   "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPVEpxTEFzRVJtMDU1cDVmWi1nTEc4STBRWGdYcDZMOUVYNzE2dUlCcnFyRk1LaFZoTmVoREZUakprOHNyMlFjM2k5dW53Ri1RWmdBMkU1LWttbnFYeHZfZjkyQVQtUHkxWmw2QmZka0dNY3BQNGRJMWRqZ1F2RWk4aVZTSW12cjExNm1SV2pESEZLQ2h3S2RZUDM5SzFoamJncnZ3Q3ptR2hwUmFqZlRiNVBmM2puaE9oMFYtVDFrSm5OaEU2ZUhHS2tReldLR1FIdDE0bjE0TGJqYTVfcUxnbmlHOHdSTUN1S2dMbmUxU1c3MnB6dzMwcV9BT3lZUkFVWkg5VTNzOTNrZGFmX2gwSm56WGl1NEhXRlNKVjFqTkJSd0s1RDRrMFotdlhmM0FoN1NGYW9rcWtsSjM4b21YRg?oc=5",
-   "titre": "Hausse du salaire net, suppression du bac, fonds souverain… Natacha Polony dévoile ses mesures phares pour la présidentielle 2027",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 5,
-   "nom": "Europe 1",
-   "url": "https://www.europe1.fr/police-justice/colere-lyceenne-plus-de-1000-eleves-exclus-definitivement-de-leur-etablissement-pour-des-faits-de-violence-1254785?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
-   "titre": "Colère lycéenne : plus de 1.000 élèves exclus définitivement de leur établissement pour des faits de violence",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 6,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/plus-de-1-000-eleves-ont-ete-exclus-definitivement-de-leur-etablissement-en-raison-d-actes-de-violences-depuis-le-debut-du-mouvement-lyceen-selon-edouard-geffray_8322033.html#xtor=RSS-3-[lestitres]",
    "titre": "Depuis le début du mouvement lycéen, plus de 1 000 élèves ont été exclus définitivement en raison d'actes de violences, selon Edouard Geffray",
    "date": "2026-12-09"
   },
   {
-   "n": 7,
-   "nom": "La Dépêche",
-   "url": "https://www.ladepeche.fr/2026/12/09/presidentielle-2027-les-dates-des-18-avril-et-2-mai-vont-elles-changer-emmanuel-macron-demande-a-laurent-nunez-de-nouvelles-consultations-13693985.php",
-   "titre": "Présidentielle 2027 : les dates des 18 avril et 2 mai vont-elles changer ? Emmanuel Macron demande à Laurent Nuñez de \"nouvelles consultations\"",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 8,
+   "n": 4,
    "nom": "Europe 1",
-   "url": "https://www.europe1.fr/politique/presidentielle-2027-emmanuel-macron-a-demande-de-nouvelles-consultations-sur-les-dates-du-scrutin-1254488?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
-   "titre": "Présidentielle 2027 : Emmanuel Macron a demandé de «nouvelles consultations» sur les dates du scrutin",
+   "url": "https://www.europe1.fr/politique/budgets-sebastien-lecornu-reunira-son-gouvernement-vendredi-matin-avant-le-vote-des-motions-de-censure-1254692?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "Budgets : Sébastien Lecornu réunira son gouvernement vendredi matin, avant le vote des motions de censure",
    "date": "2026-12-09"
   },
   {
-   "n": 9,
-   "nom": "Franceinfo",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNZ3VSQmJEVzRKaDZOaVpJX2pjV181ZUZwOVF3TFhkcFI1N2RWcEEyOFlyQ1dMbTAwbEIzYlB2Y2UxalJlWFRWT05BVUpPeElrT3FUblpCZzhWNVlqanBmWWFJZHQ5dE16OW05UUJrU3g5V2JxMGRlelpNSzNYdk9wQ1NkckZnTEplUFlObGYwZkppY3JWZ0tyZG1pY0xUdno1dUhHYkRXT1Fqby1rRlZIc0E0RUNZSEZCYjd5blZFZDZZMWJRSXNocWpwWC1LZHU3MHo5RmdrcE83dXowanFySk1GdW0zOUVkaVlpT2VFNjJOeWZ0MHR6Ug?oc=5",
-   "titre": "Mobilisation lycéenne : comment rattraper les cours après trois mois sans notes pour certains élèves",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 10,
-   "nom": "Dijoncter (Dijon)",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85clBKcEdJSG11NG1pQ0VDb0swdlh6OVpSNFJ1Wmo3eURVdk5MQWo3LUFvVU1yaHBKVlJlUEJnWDZfcGJ3YUpaV0J4cHdWNEVIV2ZlWlpTNTNTVk5Cd1E?oc=5",
-   "titre": "Manifestation : Rendez-vous le 19 décembre",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 11,
-   "nom": "RFI",
-   "url": "https://www.rfi.fr/fr/france/20261209-france-le-parti-de-marine-le-pen-accorde-un-sursis-au-gouvernement-de-s%C3%A9bastien-lecornu",
-   "titre": "France: le parti de Marine Le Pen accorde un sursis au gouvernement de Sébastien Lecornu",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 12,
+   "n": 5,
    "nom": "franceinfo",
    "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOLTBFMTkzd216Y1d6Wk5JTHhjcjVZbUZQRzFZTENMeTVvQ2JVaDV2U1ZocjJLVjhXdGxvWm5LZmZ4WGpGT2d6X2huR1M1LVM2UXhVLXQyNFRUNXlyVFczX1hvSVpUQVg5WDQxTHFCQWpQNWQ2QTkxU3I2dVpoY19wUkhNbWdqR0VRY1hRNjlaTkEyM0xibWV2NWFQcXVyV0d1eWEyaE1NUHYwOEhITU83a0plbUs3LTJLXzV3QW9CNmc5U0hGV3AyOHU3YmdER0FnZkhMdk82YTFseXpKYXp0Vm9RZGhlUmRGUjhsYkZXNjlfQ1loLWhndG4tOTQxMjBJdDE0eEZhdHhyNWV6TFJtbHRsOGtJdFNp?oc=5",
    "titre": "Mobilisation lycéenne : les principales organisations représentantes d'élèves seront reçues jeudi après-midi par le ministre de l'Education",
    "date": "2026-12-09"
   },
   {
-   "n": 13,
-   "nom": "franceinfo",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNU3kyTWE1RGc3SXNJQ0FWZUdnUFBqVkdjWF85bEpyNTBHS0RtSEVYOUZHTnlhelpCVTN2eE5IeFhHQXE5ZUVNNkYzQ09mZVlOSEpqTkFUeXlTSHJmcEtsWTdSMG81dVZqaEpYaDVoQWxkOTNQMENjekprQzVhVFk0ckowZVNTOGZIcjl3TFQ1LW44ZnB2Y1dGTml2MUdRNEc5Ukxj?oc=5",
-   "titre": "Des sanctions pour les blocus de lycées ?",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 14,
-   "nom": "Libération",
-   "url": "https://www.liberation.fr/international/moyen-orient/en-direct-israel-laccord-de-coalition-deisenkot-devoile-le-vote-de-confiance-prevu-jeudi-a-la-knesset-20261209_YNHW6WSUKJDX7GTGL6QUEAWR2U/",
-   "titre": "Israël : Nétanyahou crie à la «fraude électorale» et affirme qu’il va «se battre» contre Eisenkot",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 15,
-   "nom": "Ouest-France",
-   "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNU2NHQklqamhRSjgzUjNUV3pJQ3hKR0dDUEpvN19PQ1FIa2pkM09TNVllXzJvSWhZUURneTgyU29jZk5STHNCQjdmTGhFUWQtU1VDcTlmcmVzOEg3V2VMTVprMzNHd29kd3hXN2I1bkttVGx6UHFDdGJRWnpHUHZxX2oxN3dQRXZ6U0ZDYUJnbXFGRXFOQm5iUE9HamNfYkE2WmN4VXhzdzZkMmwyRlBobHI4QURxY0JYbjNaSmwxcXVVOW90WnNDYmR3eXM4M0dfUTc0LXd1VHdmOXFPeEtGdkpKS3I1aDY0WWkyTXNaa2p3OWMxdU9IYjdNME5SU25oeDIyalRXVHBZb1Y2UUZIV3FpaG1LQVp4cmhCeUtKYjZIVzN5TVNuX1FhZ1MwSjJj?oc=5",
-   "titre": "À Nantes, quatre hommes condamnés pour s’être servis en bijoux dans le commerce Histoire d’Or, le 24 octobre, jour de manifestation",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 16,
-   "nom": "Europe 1",
-   "url": "https://www.europe1.fr/police-justice/affaire-libyenne-le-policier-ayant-enquete-sur-nicolas-sarkozy-vise-par-une-enquete-administrative-1254884?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
-   "titre": "Affaire libyenne : le policier ayant enquêté sur Nicolas Sarkozy visé par une enquête administrative",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 17,
-   "nom": "franceinfo",
-   "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/budget-2027-pas-de-censure-du-rassemblement-national-pour-l-instant_8322321.html#xtor=RSS-3-%5Bpolitique%5D",
-   "titre": "Budget 2027 : pas de censure du Rassemblement national, pour l’instant",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 18,
-   "nom": "Le Devoir",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaEZ6a0tLNmlxYlNkTUVXOXkxaVE5QnNWdlZWX2N6WDZocnhIMFR0MTVuZ1FiRTFaWGljUnFWMzBMOFpaUVVIZ2J2YkFwZ2pYeWZhUTRtR0k1aHVBcXUxcDROWVdSNzhaRnJ6UEtCanVhMkNjRlB5Zm9sWWUwOTIzZUI1VHoyRDVvUFJpcy1NWGRtQk4xVmp1cjF2Vk1pUDd5cnJQZTJpRXZPLTZD?oc=5",
-   "titre": "Plus de 1000 lycéens français exclus de leur établissement",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 19,
-   "nom": "La Croix",
-   "url": "https://www.la-croix.com/economie/budget-de-la-secu-le-rn-ne-votera-pas-les-premieres-motions-de-censure-de-la-gauche-20261209",
-   "titre": "Budget de la Sécu : le RN ne votera pas les premières motions de censure de la gauche",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 20,
-   "nom": "Revolution Permanente",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSVB3NnFzMW1ZZUduR3lIVV9WNmVURlZDU2IyQXJpdlFDRmpDMnJBbWFfNmpFSjI0cGdMdTlMNXFEOWdBWkFHZEN5UWFBc0Fqc1ZmMTlaaS1HT3NXMWlrbUc0SjB4X1liVHV2WTBFYlRrM2NIRVM4V1FjYXJSTWI1cW5ZM3FBei1rZEZTb3hYVkEwa204Wlg0SGxkT2N6LUFCTjc0ZFpZd1hxRGJZN1dZUmxNbTJzR2diYm5JaE5acWVwSGhCVEVr0gHPAUFVX3lxTFBtM1g4QTZrOE1VS0hQMlBhNmhWT0hPSjRjdnJTNm84SUlKVmlLcV9FNG9TTmprUmtxVjdYcXYtWFUwdENyaGREaHdtV29HYXRFLVVYUWcwRGRLd2lEa29FZG5FRlk2ektRQkhuanZRNlprSjIzdlJZRV9GcDk3cVQ5a2NnaS1PdzFrcFpwNVlqR1pnUmhyVEVOWlZEeUpOalM1SXZ4ZjNXS2dSaWR1U21ZNl84UDdqYUxWNXJfQ19IQVpvUEhXYlNtOFhoS3BWWQ?oc=5",
-   "titre": "13h de garde à vue pour des palettes : une lycéenne de 15 ans poursuivie pour s'être mobilisée",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 21,
-   "nom": "Midi Libre",
-   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQZFIwc1dTWWRxVnM1R1NoNUdxeFpIZ1VpUVV4MkJLTkhrcGVBMWplTmlsSC1ZZG5VYjBPRnhScmVYWk5Yc2kwc2Z5NFYyTHNVRGFPLXhLMVJydTRyNk41Q01UMG9GcFdJN1NUUVF0cjZVSzhlbWFFUWxVVkxZX0lYaU4tYmhWUm85YXBFdlhXOEtSQ1ZIdGVEYm5LM0NjeFRDS0VYUTNRZm5VVTJ3RkNfTGs3Q3htTWx5aWV6OWVFaWtkcmlGUk5mNTNwc0ZDRWR5SERDbWk2T1lqeXBfNF9NcTRwVE1hWUd2YzdFNTQ5bjR6RTN3YW5lckJYdnlxcU54c2c0dVU3eUZ1Sy1TWkxjY3BobVp2dnBHXzRz?oc=5",
-   "titre": "Mobilisation de la jeunesse : \"violence\", \"destruction\"… Plus de 1 000 élèves définitivement exclus de leur établissement depuis le début du mouvement",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 22,
+   "n": 6,
    "nom": "CNews",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZTJkajNDQU82ekMtS21jeDBOSkh2dW9YZzdOTTRqdzZ1a0RMUHdncGZpNDh1Qk1NR1phNW1QWEdBbC1OaVhmTHA0U1dwaC1XVWM5a1RCWHZCSzJIWjlkWkhrZHkwMENObTJkcVlUUlR6ckxTS0tmb05Sa0ZYSjRzM3Z3UEl3Z09mYU9RQWh1Q0szZGFqUHVtdkV0Z280LWZPRmFDTDE4eG80emZGRGVrMG5lOFNkODVHb1FzWA?oc=5",
    "titre": "Blocus des lycées : plus de 1.000 élèves exclus définitivement de leur établissement en raison d'actes de violence",
    "date": "2026-12-09"
   },
   {
-   "n": 23,
-   "nom": "La Croix",
-   "url": "https://www.la-croix.com/economie/budget-2027-le-senat-adopte-le-projet-de-loi-de-finances-apres-l-avoir-remanie-20261209",
-   "titre": "Budget 2027 : le Sénat adopte le projet de loi de finances, après l’avoir remanié",
+   "n": 7,
+   "nom": "Le Parisien",
+   "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPVEpxTEFzRVJtMDU1cDVmWi1nTEc4STBRWGdYcDZMOUVYNzE2dUlCcnFyRk1LaFZoTmVoREZUakprOHNyMlFjM2k5dW53Ri1RWmdBMkU1LWttbnFYeHZfZjkyQVQtUHkxWmw2QmZka0dNY3BQNGRJMWRqZ1F2RWk4aVZTSW12cjExNm1SV2pESEZLQ2h3S2RZUDM5SzFoamJncnZ3Q3ptR2hwUmFqZlRiNVBmM2puaE9oMFYtVDFrSm5OaEU2ZUhHS2tReldLR1FIdDE0bjE0TGJqYTVfcUxnbmlHOHdSTUN1S2dMbmUxU1c3MnB6dzMwcV9BT3lZUkFVWkg5VTNzOTNrZGFmX2gwSm56WGl1NEhXRlNKVjFqTkJSd0s1RDRrMFotdlhmM0FoN1NGYW9rcWtsSjM4b21YRg?oc=5",
+   "titre": "Hausse du salaire net, suppression du bac, fonds souverain… Natacha Polony dévoile ses mesures phares pour la présidentielle 2027",
    "date": "2026-12-09"
   },
   {
-   "n": 24,
-   "nom": "France 24",
-   "url": "https://www.france24.com/fr/moyen-orient/20261209-liban-quelle-issue-au-bras-de-fer-existentiel-entre-le-hezbollah-et-le-gouvernement",
-   "titre": "Liban : quelle issue au bras de fer \"existentiel\" entre le Hezbollah et le gouvernement ?",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 25,
-   "nom": "Libération",
-   "url": "https://www.liberation.fr/politique/motion-de-censure-marine-le-pen-remet-la-pression-sur-matignon-20261209_HOHW3TMRJZEU3FL543DU4HGS7A/",
-   "titre": "Motion de censure : Marine Le Pen remet la pression sur Matignon",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 26,
-   "nom": "La Croix",
-   "url": "https://www.la-croix.com/societe/blocus-des-lycees-une-accalmie-encore-fragile-apres-les-annonces-du-gouvernement-20261209",
-   "titre": "Blocus des lycées : une accalmie encore fragile après les annonces du gouvernement",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 27,
-   "nom": "franceinfo",
-   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOdmJrWlpuaGJZTXpGdVRkR2dYTmNzMWxIWURrUXpEck4zR1JQRjBGQVRuTkhjOF9NeDRGSURqTlhuOUlxcnBlLWJYVnFYbi10Zm9UTjFNaEJqWnZaaktObU1ZRlprZWR3VXd1STNtbkpKMW9MVG85MXRaS09CMC1hdTRvbkY5TFFtNUxCNDZlOERaQWdKN1JmRUdkemdBMVpTQnpOUDRCRV8tMUprX2kzeFVKQ1ZObm9pTUk4VEFyV21IdmJKTlpmSFVyaUVjZmYta29PeXA4S1M5ZTJKWlBlRDE5WjZ2T1Jtb292MFkxVEpieDRXWTVuMnRpSDZ2dlFRN2hVc3dvVF9LTUMzSzcxNjJvUEdhOVg2ZFc5R2RB?oc=5",
-   "titre": "\"Bismillah c'est les ténèbres\" : comment de présumés policiers infiltrés sur Snapchat ont offert son slogan au mouvement lycéen",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 28,
-   "nom": "La Dépêche",
-   "url": "https://www.ladepeche.fr/2026/12/09/budget-2027-le-rassemblement-national-decide-de-ne-pas-deposer-de-motion-de-censure-contre-sebastien-lecornu-et-son-gouvernement-et-ne-votera-pas-13694802.php",
-   "titre": "Budget 2027 : le Rassemblement national décide de ne pas déposer de motion de censure contre Sébastien Lecornu et son gouvernement, et ne votera pas celles de la gauche",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 29,
-   "nom": "Libération",
-   "url": "https://www.liberation.fr/economie/budget-2027-entre-menaces-de-censure-et-degradation-de-la-situation-economique-le-gouvernement-cherche-encore-des-milliards-20261209_37FRHHRXMFCUBA2J65VZ32EATM/",
-   "titre": "Budget 2027 : entre menaces de censure et dégradation de la situation économique, le gouvernement cherche (encore) des milliards",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 30,
-   "nom": "Le Monde",
-   "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/09/presidentielle-2027-dans-son-nouveau-livre-edouard-philippe-en-difficulte-dans-les-sondages-deroule-sa-vision-du-pouvoir_6819833_6205049.html",
-   "titre": "Présidentielle 2027 : Edouard Philippe, en difficulté dans les sondages, déroule sa vision du pouvoir dans son nouveau livre",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 31,
-   "nom": "20 Minutes",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUlpYTFQ4ZmF0a3RwMmxwV1I1ckdMRGJzdUwtbEdRd2lBbFVOb1lNaUlSWmF1b2ZjMG9VZVpJQkJtVEdaQVowdkpKMjdXUk9Hd3BYWHZQcEpKdkZWeXVGdUQxcjYyREFhVlJpOUhPVDR5WGdqYlVtNkFLSmYwTzhjVkk5eG5vRmtTbm9sMEJXMC03Und5OEx5elllM0luYURCZ3pPMTJBVHZqRndJYzIyMThSeU9Gd1MtdGlv?oc=5",
-   "titre": "Colère des lycéens : Plus de 1.000 élèves définitivement exclus de leurs établissements",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 32,
+   "n": 8,
    "nom": "Ouest-France",
    "url": "https://www.ouest-france.fr/education/colere-lyceenne-et-etudiante-plus-de-1-000-eleves-ont-ete-exclus-definitivement-de-leur-etablissement-depuis-le-debut-du-mouvement-3c892422-f3f3-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
    "titre": "Colère lycéenne et étudiante : plus de 1 000 élèves ont été exclus définitivement de leur établissement depuis le début du mouvement",
    "date": "2026-12-09"
   },
   {
-   "n": 33,
-   "nom": "Europe 1",
-   "url": "https://www.europe1.fr/politique/abattement-des-retraites-marine-le-pen-espere-faire-plier-sebastien-lecornu-a-peu-de-frais-estime-alexandre-chauveau-1254776?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
-   "titre": "Abattement des retraités : Marine Le Pen espère « faire plier Sébastien Lecornu à peu de frais », estime Alexandre Chauveau",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 34,
-   "nom": "Jean-Marc Morandini",
-   "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxPd21OVHdhSS1hcmdrV1FmeEpPQVNJVUNKUjNtYmh5V2E3OUZKM2NZRVRIRE5iTFI3cFZuRkVTWW9zd2lJdTI3ZmxsWUJ4U1ZUNXlHV25PUEMtbl84VGxWYlVDdm9OdkVBSEFzZ0F1T3FFMFN2MFRfWlN2QXVjU3ZkV1NoRWEta2plSWRPZjhpaEduYm5EOVZNdll1RnRDTloyRjNIZXVOV2hPZ3ItOThkZVZ5X3pha1dsYzB4Sl9jeDJoZmVGS2tpZjVLcndXeUlCaWxIZU1mUTk2OTlHekczaUxGYmNkRHNPVDZCMDN3TnpxNnByY1psMmlGUEFCNDZXQUJIbjRRNEl1a2VheHhkS0dQMTMxaEsxd2E0WkEtWllKOVFfeFotQmItZnRLcHFFcFZaX0ZjVGZLeXg1ZHNRMl9BTy1nYVNDOUJ6QXhvdHRZR2t1ZmJBUS1TLWpKVF84LXdUcDZlTjRIb0NvT3VBZ21iZw?oc=5",
-   "titre": "Plus de 1.000 élèves ont été définitivement exclus de leur établissement scolaire pour des actes de violence commis depuis le début de la mobilisation lycéenne, annonce le ministre de l’Éducation nationale",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 35,
-   "nom": "Le Monde",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/09/presidentielle-2027-sous-pression-emmanuel-macron-ouvre-la-porte-a-un-changement-des-dates-controversees-du-scrutin_6819826_823448.html",
-   "titre": "Présidentielle 2027 : sous pression, Emmanuel Macron ouvre la porte à un changement des dates controversées du scrutin",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 36,
-   "nom": "ici.fr",
-   "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOLXE1ZWZmVVhqUVIyVEtybk02SDZNNDVlS0lJXzM1SDhHMWJ1NzlmMk8yZ2FEbHhTcGNHd3JCR0d0NFRWNnZqRVlvS2JNcGJ1ZEZYcjItekVQeXNWX1JTMVFaUEF2blg5RnY4N3QzLXgzWXhJZnFzMVdWUjVydFNTZS1CVWx3a0J2RV81YjBqSEhrNXBlVjVDbkV5bGpKZnpicHBYWG0xR3E3RnBDREY2X1dkM1N6dmtib3dGYk5MUHgtWGNtSmMtd3l3b1FYUFpMb09rS0JoQWc0dGFsTGxFSk9MZzhuWUwwaXhLMXRJMzY0bzBfaUgzUFBXREVwU2Y1X3gxVTFSdGV2Xzl0b045WTVhOWFLSGdxWk9sVDJiNVY3ZF82?oc=5",
-   "titre": "Rassemblement devant le tribunal de Bayonne en soutien à une lycéenne mineure convoquée pour vol lors de la mobilisation",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 37,
+   "n": 9,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/plus-de-1-000-lyceens-exclus-de-leur-etablissement-pour-actes-de-violence_8322165.html#xtor=RSS-3-%5Bsociete%5D",
    "titre": "Plus de 1 000 lycéens exclus de leur établissement pour actes de violence",
    "date": "2026-12-09"
   },
   {
+   "n": 10,
+   "nom": "ici.fr",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONmlnSFllSF85M0JBb3pCVC0tUXVDVDJXSHVqSl9TVUhKUW05QTlRTW9KSWRHZjZBdEkxX045akZSMnlid1dvXzJNaTlWRHRnQUxIMFhidzM3TDJJd1p1c3NaYnBpTUp1cHpDTnozMTFrNU8tQzBIOTBSMW05SWs4VFA3Ump6STVwVTJLUFY3LU1RV2hUNTZiOTlUeFVYcEVBTmRzYzVJUTBYX29WNE9lMnpCREZ4TXBKSXJkQVptRDFaUUtKWmtTczJBZTNvWE5IZXVsOHg3ZDVLdUtUZ3c?oc=5",
+   "titre": "Mouvement lycéen : plus de 1.000 élèves exclus définitivement, selon le ministre de l'Éducation nationale",
+   "date": "2026-12-09"
+  },
+  {
+   "n": 11,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/police-justice/colere-lyceenne-plus-de-1000-eleves-exclus-definitivement-de-leur-etablissement-pour-des-faits-de-violence-1254785?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "Colère lycéenne : plus de 1.000 élèves exclus définitivement de leur établissement pour des faits de violence",
+   "date": "2026-12-09"
+  },
+  {
+   "n": 12,
+   "nom": "Creusot Infos",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRkJBSGx2TDExSml5YlZIdzFDMy1scWhVbURjUWE5UFl6V0Rtd29UTm5LakJpQUpDaFBNQ2FrXzg5b3BMZ1lFeDhibEY4NUxoN2xqdURwT0U5SjMzbElwYXh1SzlDckdGRldCVXdwYW1rWXlfVFFvMTlFUXRNcGR0RVJEajFQaVlNTDZoSnh1OWh4S1A5NUZUMXdzVm9sMDFocDVFeWFjV1ZOVldxUUd5QnJkNnlkMDZaYVlfamtZSGxGa0lZSEE5LTVjbWtOMnRnUEF5YlRR?oc=5",
+   "titre": "BOURGOGNE : L'UNSA dit «stop aux violences et aux blocus des lycées»",
+   "date": "2026-12-09"
+  },
+  {
+   "n": 13,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/09/presidentielle-2027-les-dates-des-18-avril-et-2-mai-vont-elles-changer-emmanuel-macron-demande-a-laurent-nunez-de-nouvelles-consultations-13693985.php",
+   "titre": "Présidentielle 2027 : les dates des 18 avril et 2 mai vont-elles changer ? Emmanuel Macron demande à Laurent Nuñez de \"nouvelles consultations\"",
+   "date": "2026-12-09"
+  },
+  {
+   "n": 14,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/politique/presidentielle-2027-emmanuel-macron-a-demande-de-nouvelles-consultations-sur-les-dates-du-scrutin-1254488?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "Présidentielle 2027 : Emmanuel Macron a demandé de «nouvelles consultations» sur les dates du scrutin",
+   "date": "2026-12-09"
+  },
+  {
+   "n": 15,
+   "nom": "Franceinfo",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNZ3VSQmJEVzRKaDZOaVpJX2pjV181ZUZwOVF3TFhkcFI1N2RWcEEyOFlyQ1dMbTAwbEIzYlB2Y2UxalJlWFRWT05BVUpPeElrT3FUblpCZzhWNVlqanBmWWFJZHQ5dE16OW05UUJrU3g5V2JxMGRlelpNSzNYdk9wQ1NkckZnTEplUFlObGYwZkppY3JWZ0tyZG1pY0xUdno1dUhHYkRXT1Fqby1rRlZIc0E0RUNZSEZCYjd5blZFZDZZMWJRSXNocWpwWC1LZHU3MHo5RmdrcE83dXowanFySk1GdW0zOUVkaVlpT2VFNjJOeWZ0MHR6Ug?oc=5",
+   "titre": "Mobilisation lycéenne : comment rattraper les cours après trois mois sans notes pour certains élèves",
+   "date": "2026-12-09"
+  },
+  {
+   "n": 16,
+   "nom": "Dijoncter (Dijon)",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85clBKcEdJSG11NG1pQ0VDb0swdlh6OVpSNFJ1Wmo3eURVdk5MQWo3LUFvVU1yaHBKVlJlUEJnWDZfcGJ3YUpaV0J4cHdWNEVIV2ZlWlpTNTNTVk5Cd1E?oc=5",
+   "titre": "Manifestation : Rendez-vous le 19 décembre",
+   "date": "2026-12-09"
+  },
+  {
+   "n": 17,
+   "nom": "RFI",
+   "url": "https://www.rfi.fr/fr/france/20261209-france-le-parti-de-marine-le-pen-accorde-un-sursis-au-gouvernement-de-s%C3%A9bastien-lecornu",
+   "titre": "France: le parti de Marine Le Pen accorde un sursis au gouvernement de Sébastien Lecornu",
+   "date": "2026-12-09"
+  },
+  {
+   "n": 18,
+   "nom": "franceinfo",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNU3kyTWE1RGc3SXNJQ0FWZUdnUFBqVkdjWF85bEpyNTBHS0RtSEVYOUZHTnlhelpCVTN2eE5IeFhHQXE5ZUVNNkYzQ09mZVlOSEpqTkFUeXlTSHJmcEtsWTdSMG81dVZqaEpYaDVoQWxkOTNQMENjekprQzVhVFk0ckowZVNTOGZIcjl3TFQ1LW44ZnB2Y1dGTml2MUdRNEc5Ukxj?oc=5",
+   "titre": "Des sanctions pour les blocus de lycées ?",
+   "date": "2026-12-09"
+  },
+  {
+   "n": 19,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/international/moyen-orient/en-direct-israel-laccord-de-coalition-deisenkot-devoile-le-vote-de-confiance-prevu-jeudi-a-la-knesset-20261209_YNHW6WSUKJDX7GTGL6QUEAWR2U/",
+   "titre": "Israël : Nétanyahou crie à la «fraude électorale» et affirme qu’il va «se battre» contre Eisenkot",
+   "date": "2026-12-09"
+  },
+  {
+   "n": 20,
+   "nom": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNU2NHQklqamhRSjgzUjNUV3pJQ3hKR0dDUEpvN19PQ1FIa2pkM09TNVllXzJvSWhZUURneTgyU29jZk5STHNCQjdmTGhFUWQtU1VDcTlmcmVzOEg3V2VMTVprMzNHd29kd3hXN2I1bkttVGx6UHFDdGJRWnpHUHZxX2oxN3dQRXZ6U0ZDYUJnbXFGRXFOQm5iUE9HamNfYkE2WmN4VXhzdzZkMmwyRlBobHI4QURxY0JYbjNaSmwxcXVVOW90WnNDYmR3eXM4M0dfUTc0LXd1VHdmOXFPeEtGdkpKS3I1aDY0WWkyTXNaa2p3OWMxdU9IYjdNME5SU25oeDIyalRXVHBZb1Y2UUZIV3FpaG1LQVp4cmhCeUtKYjZIVzN5TVNuX1FhZ1MwSjJj?oc=5",
+   "titre": "À Nantes, quatre hommes condamnés pour s’être servis en bijoux dans le commerce Histoire d’Or, le 24 octobre, jour de manifestation",
+   "date": "2026-12-09"
+  },
+  {
+   "n": 21,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/police-justice/affaire-libyenne-le-policier-ayant-enquete-sur-nicolas-sarkozy-vise-par-une-enquete-administrative-1254884?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "Affaire libyenne : le policier ayant enquêté sur Nicolas Sarkozy visé par une enquête administrative",
+   "date": "2026-12-09"
+  },
+  {
+   "n": 22,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/budget-2027-pas-de-censure-du-rassemblement-national-pour-l-instant_8322321.html#xtor=RSS-3-%5Bpolitique%5D",
+   "titre": "Budget 2027 : pas de censure du Rassemblement national, pour l’instant",
+   "date": "2026-12-09"
+  },
+  {
+   "n": 23,
+   "nom": "Le Devoir",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaEZ6a0tLNmlxYlNkTUVXOXkxaVE5QnNWdlZWX2N6WDZocnhIMFR0MTVuZ1FiRTFaWGljUnFWMzBMOFpaUVVIZ2J2YkFwZ2pYeWZhUTRtR0k1aHVBcXUxcDROWVdSNzhaRnJ6UEtCanVhMkNjRlB5Zm9sWWUwOTIzZUI1VHoyRDVvUFJpcy1NWGRtQk4xVmp1cjF2Vk1pUDd5cnJQZTJpRXZPLTZD?oc=5",
+   "titre": "Plus de 1000 lycéens français exclus de leur établissement",
+   "date": "2026-12-09"
+  },
+  {
+   "n": 24,
+   "nom": "La Croix",
+   "url": "https://www.la-croix.com/economie/budget-de-la-secu-le-rn-ne-votera-pas-les-premieres-motions-de-censure-de-la-gauche-20261209",
+   "titre": "Budget de la Sécu : le RN ne votera pas les premières motions de censure de la gauche",
+   "date": "2026-12-09"
+  },
+  {
+   "n": 25,
+   "nom": "Revolution Permanente",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSVB3NnFzMW1ZZUduR3lIVV9WNmVURlZDU2IyQXJpdlFDRmpDMnJBbWFfNmpFSjI0cGdMdTlMNXFEOWdBWkFHZEN5UWFBc0Fqc1ZmMTlaaS1HT3NXMWlrbUc0SjB4X1liVHV2WTBFYlRrM2NIRVM4V1FjYXJSTWI1cW5ZM3FBei1rZEZTb3hYVkEwa204Wlg0SGxkT2N6LUFCTjc0ZFpZd1hxRGJZN1dZUmxNbTJzR2diYm5JaE5acWVwSGhCVEVr0gHPAUFVX3lxTFBtM1g4QTZrOE1VS0hQMlBhNmhWT0hPSjRjdnJTNm84SUlKVmlLcV9FNG9TTmprUmtxVjdYcXYtWFUwdENyaGREaHdtV29HYXRFLVVYUWcwRGRLd2lEa29FZG5FRlk2ektRQkhuanZRNlprSjIzdlJZRV9GcDk3cVQ5a2NnaS1PdzFrcFpwNVlqR1pnUmhyVEVOWlZEeUpOalM1SXZ4ZjNXS2dSaWR1U21ZNl84UDdqYUxWNXJfQ19IQVpvUEhXYlNtOFhoS3BWWQ?oc=5",
+   "titre": "13h de garde à vue pour des palettes : une lycéenne de 15 ans poursuivie pour s'être mobilisée",
+   "date": "2026-12-09"
+  },
+  {
+   "n": 26,
+   "nom": "Midi Libre",
+   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQZFIwc1dTWWRxVnM1R1NoNUdxeFpIZ1VpUVV4MkJLTkhrcGVBMWplTmlsSC1ZZG5VYjBPRnhScmVYWk5Yc2kwc2Z5NFYyTHNVRGFPLXhLMVJydTRyNk41Q01UMG9GcFdJN1NUUVF0cjZVSzhlbWFFUWxVVkxZX0lYaU4tYmhWUm85YXBFdlhXOEtSQ1ZIdGVEYm5LM0NjeFRDS0VYUTNRZm5VVTJ3RkNfTGs3Q3htTWx5aWV6OWVFaWtkcmlGUk5mNTNwc0ZDRWR5SERDbWk2T1lqeXBfNF9NcTRwVE1hWUd2YzdFNTQ5bjR6RTN3YW5lckJYdnlxcU54c2c0dVU3eUZ1Sy1TWkxjY3BobVp2dnBHXzRz?oc=5",
+   "titre": "Mobilisation de la jeunesse : \"violence\", \"destruction\"… Plus de 1 000 élèves définitivement exclus de leur établissement depuis le début du mouvement",
+   "date": "2026-12-09"
+  },
+  {
+   "n": 27,
+   "nom": "La Croix",
+   "url": "https://www.la-croix.com/economie/budget-2027-le-senat-adopte-le-projet-de-loi-de-finances-apres-l-avoir-remanie-20261209",
+   "titre": "Budget 2027 : le Sénat adopte le projet de loi de finances, après l’avoir remanié",
+   "date": "2026-12-09"
+  },
+  {
+   "n": 28,
+   "nom": "France 24",
+   "url": "https://www.france24.com/fr/moyen-orient/20261209-liban-quelle-issue-au-bras-de-fer-existentiel-entre-le-hezbollah-et-le-gouvernement",
+   "titre": "Liban : quelle issue au bras de fer \"existentiel\" entre le Hezbollah et le gouvernement ?",
+   "date": "2026-12-09"
+  },
+  {
+   "n": 29,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/politique/motion-de-censure-marine-le-pen-remet-la-pression-sur-matignon-20261209_HOHW3TMRJZEU3FL543DU4HGS7A/",
+   "titre": "Motion de censure : Marine Le Pen remet la pression sur Matignon",
+   "date": "2026-12-09"
+  },
+  {
+   "n": 30,
+   "nom": "La Croix",
+   "url": "https://www.la-croix.com/societe/blocus-des-lycees-une-accalmie-encore-fragile-apres-les-annonces-du-gouvernement-20261209",
+   "titre": "Blocus des lycées : une accalmie encore fragile après les annonces du gouvernement",
+   "date": "2026-12-09"
+  },
+  {
+   "n": 31,
+   "nom": "franceinfo",
+   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOdmJrWlpuaGJZTXpGdVRkR2dYTmNzMWxIWURrUXpEck4zR1JQRjBGQVRuTkhjOF9NeDRGSURqTlhuOUlxcnBlLWJYVnFYbi10Zm9UTjFNaEJqWnZaaktObU1ZRlprZWR3VXd1STNtbkpKMW9MVG85MXRaS09CMC1hdTRvbkY5TFFtNUxCNDZlOERaQWdKN1JmRUdkemdBMVpTQnpOUDRCRV8tMUprX2kzeFVKQ1ZObm9pTUk4VEFyV21IdmJKTlpmSFVyaUVjZmYta29PeXA4S1M5ZTJKWlBlRDE5WjZ2T1Jtb292MFkxVEpieDRXWTVuMnRpSDZ2dlFRN2hVc3dvVF9LTUMzSzcxNjJvUEdhOVg2ZFc5R2RB?oc=5",
+   "titre": "\"Bismillah c'est les ténèbres\" : comment de présumés policiers infiltrés sur Snapchat ont offert son slogan au mouvement lycéen",
+   "date": "2026-12-09"
+  },
+  {
+   "n": 32,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/09/budget-2027-le-rassemblement-national-decide-de-ne-pas-deposer-de-motion-de-censure-contre-sebastien-lecornu-et-son-gouvernement-et-ne-votera-pas-13694802.php",
+   "titre": "Budget 2027 : le Rassemblement national décide de ne pas déposer de motion de censure contre Sébastien Lecornu et son gouvernement, et ne votera pas celles de la gauche",
+   "date": "2026-12-09"
+  },
+  {
+   "n": 33,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/economie/budget-2027-entre-menaces-de-censure-et-degradation-de-la-situation-economique-le-gouvernement-cherche-encore-des-milliards-20261209_37FRHHRXMFCUBA2J65VZ32EATM/",
+   "titre": "Budget 2027 : entre menaces de censure et dégradation de la situation économique, le gouvernement cherche (encore) des milliards",
+   "date": "2026-12-09"
+  },
+  {
+   "n": 34,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/09/presidentielle-2027-dans-son-nouveau-livre-edouard-philippe-en-difficulte-dans-les-sondages-deroule-sa-vision-du-pouvoir_6819833_6205049.html",
+   "titre": "Présidentielle 2027 : Edouard Philippe, en difficulté dans les sondages, déroule sa vision du pouvoir dans son nouveau livre",
+   "date": "2026-12-09"
+  },
+  {
+   "n": 35,
+   "nom": "20 Minutes",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUlpYTFQ4ZmF0a3RwMmxwV1I1ckdMRGJzdUwtbEdRd2lBbFVOb1lNaUlSWmF1b2ZjMG9VZVpJQkJtVEdaQVowdkpKMjdXUk9Hd3BYWHZQcEpKdkZWeXVGdUQxcjYyREFhVlJpOUhPVDR5WGdqYlVtNkFLSmYwTzhjVkk5eG5vRmtTbm9sMEJXMC03Und5OEx5elllM0luYURCZ3pPMTJBVHZqRndJYzIyMThSeU9Gd1MtdGlv?oc=5",
+   "titre": "Colère des lycéens : Plus de 1.000 élèves définitivement exclus de leurs établissements",
+   "date": "2026-12-09"
+  },
+  {
+   "n": 36,
+   "nom": "AEF info",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQY0huODZtdkllNjJkQUhwV3VPWGlSdjI0aWdWRDVLbXJtd1VJWEJpckhfcVdSbXhjSXZRTkVWejFnNjBtaThZYmVHRUs4bmlNaVpSSWhVRWx4NmVlMVdwZVp4X1RMd05tXzdvT084RXk3QXNueEVqUDRJa2E1QTNRZ1N6NXYxSVN6U0xLTDZCaW0xUlB5NHpFUTlTRDE1bVlkclNWYktrZndtWE1lX0FaYjAxR0MzRlNQekdqYnNsQVNxVTdFOWJ3TElMTWhHUFpfcmN0aFlrRGlSOEM4OFplOFpndldFMUxWSmxLbzBSRQ?oc=5",
+   "titre": "Mouvement lycéen : avocats, parents d'élèves et enseignants saisissent le Conseil d'État pour \"défendre les droits des mineurs\"",
+   "date": "2026-12-09"
+  },
+  {
+   "n": 37,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/politique/abattement-des-retraites-marine-le-pen-espere-faire-plier-sebastien-lecornu-a-peu-de-frais-estime-alexandre-chauveau-1254776?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "Abattement des retraités : Marine Le Pen espère « faire plier Sébastien Lecornu à peu de frais », estime Alexandre Chauveau",
+   "date": "2026-12-09"
+  },
+  {
    "n": 38,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/09/presidentielle-2027-sous-pression-emmanuel-macron-ouvre-la-porte-a-un-changement-des-dates-controversees-du-scrutin_6819826_823448.html",
+   "titre": "Présidentielle 2027 : sous pression, Emmanuel Macron ouvre la porte à un changement des dates controversées du scrutin",
+   "date": "2026-12-09"
+  },
+  {
+   "n": 39,
+   "nom": "ici.fr",
+   "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOLXE1ZWZmVVhqUVIyVEtybk02SDZNNDVlS0lJXzM1SDhHMWJ1NzlmMk8yZ2FEbHhTcGNHd3JCR0d0NFRWNnZqRVlvS2JNcGJ1ZEZYcjItekVQeXNWX1JTMVFaUEF2blg5RnY4N3QzLXgzWXhJZnFzMVdWUjVydFNTZS1CVWx3a0J2RV81YjBqSEhrNXBlVjVDbkV5bGpKZnpicHBYWG0xR3E3RnBDREY2X1dkM1N6dmtib3dGYk5MUHgtWGNtSmMtd3l3b1FYUFpMb09rS0JoQWc0dGFsTGxFSk9MZzhuWUwwaXhLMXRJMzY0bzBfaUgzUFBXREVwU2Y1X3gxVTFSdGV2Xzl0b045WTVhOWFLSGdxWk9sVDJiNVY3ZF82?oc=5",
+   "titre": "Rassemblement devant le tribunal de Bayonne en soutien à une lycéenne mineure convoquée pour vol lors de la mobilisation",
+   "date": "2026-12-09"
+  },
+  {
+   "n": 40,
+   "nom": "Jean-Marc Morandini",
+   "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxPd21OVHdhSS1hcmdrV1FmeEpPQVNJVUNKUjNtYmh5V2E3OUZKM2NZRVRIRE5iTFI3cFZuRkVTWW9zd2lJdTI3ZmxsWUJ4U1ZUNXlHV25PUEMtbl84VGxWYlVDdm9OdkVBSEFzZ0F1T3FFMFN2MFRfWlN2QXVjU3ZkV1NoRWEta2plSWRPZjhpaEduYm5EOVZNdll1RnRDTloyRjNIZXVOV2hPZ3ItOThkZVZ5X3pha1dsYzB4Sl9jeDJoZmVGS2tpZjVLcndXeUlCaWxIZU1mUTk2OTlHekczaUxGYmNkRHNPVDZCMDN3TnpxNnByY1psMmlGUEFCNDZXQUJIbjRRNEl1a2VheHhkS0dQMTMxaEsxd2E0WkEtWllKOVFfeFotQmItZnRLcHFFcFZaX0ZjVGZLeXg1ZHNRMl9BTy1nYVNDOUJ6QXhvdHRZR2t1ZmJBUS1TLWpKVF84LXdUcDZlTjRIb0NvT3VBZ21iZw?oc=5",
+   "titre": "Plus de 1.000 élèves ont été définitivement exclus de leur établissement scolaire pour des actes de violence commis depuis le début de la mobilisation lycéenne, annonce le ministre de l’Éducation nationale",
+   "date": "2026-12-09"
+  },
+  {
+   "n": 41,
    "nom": "Ouest-France",
    "url": "https://www.ouest-france.fr/economie/agriculture/manifestations-recours-devant-la-justice-arbres-abattus-pourquoi-les-habitants-de-ces-petits-villages-se-sont-indignes-il-y-a-50-ans-397b7736-f258-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
    "titre": "Manifestations, recours devant la justice, arbres abattus… Pourquoi les habitants de ces petits villages se sont indignés il y a 50 ans ?",
    "date": "2026-12-09"
   },
   {
-   "n": 39,
+   "n": 42,
    "nom": "Le Figaro",
    "url": "https://www.lefigaro.fr/politique/budgets-2027-le-premier-ministre-exhorte-le-parlement-a-ne-pas-precipiter-le-pays-dans-le-ravin-et-l-incertitude-en-le-censurant-20261209",
    "titre": "Budget 2027 : Sébastien Lecornu exhorte le Parlement à ne pas «précipiter le pays dans le ravin et l'incertitude» en le censurant",
    "date": "2026-12-09"
   },
   {
-   "n": 40,
+   "n": 43,
    "nom": "Le Figaro",
    "url": "https://www.lefigaro.fr/politique/budget-dans-un-courrier-les-deputes-lr-demandent-a-lecornu-de-revoir-sa-copie-20261209",
    "titre": "Budget : dans un courrier, les députés LR demandent à Sébastien Lecornu de revoir sa copie",
    "date": "2026-12-09"
   },
   {
-   "n": 41,
+   "n": 44,
    "nom": "News Tank Education",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNR01RM1lmQUo1NTM0TkJYYUpFS0pYM3RwZnZ4RVNWd1kyX3lEUXh5TXlfODY5a0VmakdYZmVmSjNQN2tYTHFQVGVRYUZMbGg5N0JPZjgxQXNRN0ZjTEtrN0piQ1JvYm9mRVRVWGJlSWg1QTJ5NWM5VllFVXpPM0otWlMydUxUM1FkV0QxVHBIUnZpRmFvT3dMSWluekJ5R3BVbjVYTGc1NmpzSGxSMGhYU1NwdUpiMVdDU3BkZFh2RFdBWmJiLTl5Ng?oc=5",
    "titre": "Mobilisation lycéenne : 1 000 exclusions définitives (É. Geffray au Sénat) ; + 150 % en deux semaines",
    "date": "2026-12-09"
   },
   {
-   "n": 42,
+   "n": 45,
    "nom": "Le Figaro",
    "url": "https://www.lefigaro.fr/vox/societe/les-annonces-du-gouvernement-ne-modifieront-pas-la-trajectoire-du-vaste-titanic-qu-est-devenue-notre-ecole-20261209",
    "titre": "Madeleine de Jessey : « Les annonces du gouvernement ne modifieront pas la trajectoire du vaste “Titanic” qu’est devenue notre école »",
    "date": "2026-12-09"
-  },
-  {
-   "n": 43,
-   "nom": "La Croix",
-   "url": "https://www.la-croix.com/politique/presidentielle-2027-jour-130-candidats-programmes-propositions-election-aujourdhui-20261209",
-   "titre": "Présidentielle 2027 : Macron rouvre le débat sur la date du scrutin ; Lisnard promet de « déranger »",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 44,
-   "nom": "Ouest-France",
-   "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOd0htQzhvWkxSQ003YXdERFBmNjIwUW15UHk1VXVHWVpIODVQVnJSODJfc1gyVVJSbkNEeWREOGdrWk9nVklaU2pUX1lwWnh6MmZVeFBmTTUzRU9veElLRDNNX0Iydk9RWmh1WXJtSUEzbkNSRURZZ1dwMHdrcndsb0F5VnhfU0lmc2o4RGZQeGw0VXdYTWk0eU5xbGg5Zk1pUFRRbWN6T0pfZ3RwcEQ2Q0I1b2tkTFNjd1YzMmFwMm5KOVBIQlVwSWpBODhDQ1E4bXc5Q2NyTUExTFhUSEtSbE9ITUZPQy1ZSGxjYm9oUTM0eGhSTUt6ZGdDUFgxTVRRazBKX1VCWVloTzM5bEQwb1BZTVMwUEl2bUNORmtHbTUyTi1JbTlyM0R5aUFuU0Qwd0NEbDdqSGQyNlpy?oc=5",
-   "titre": "« Ceux qui refusaient de reculer se mettaient en danger » : selon le préfet, la réaction musclée contre les manifestants était justifiée",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 45,
-   "nom": "La Croix",
-   "url": "https://www.la-croix.com/international/liban-face-aux-partisans-du-hezbollah-l-etat-a-lepreuve-de-ses-limites-20261209",
-   "titre": "Liban : face aux partisans du Hezbollah, l’État à l’épreuve de ses limites",
-   "date": "2026-12-09"
   }
  ],
- "genere": "2026-12-10T07:31:24.208258+00:00"
+ "genere": "2026-12-11T01:24:20.445980+00:00"
 }
