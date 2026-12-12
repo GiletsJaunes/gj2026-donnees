@@ -1,0 +1,382 @@
+{
+ "titre": "Vendredi 11 décembre : ce que dit la presse",
+ "chapeau": "45 articles ont parlé du mouvement ce jour-là ; aucun chiffre n’a pu être recoupé par des médias de bords différents.",
+ "chiffres": [],
+ "points": [],
+ "recit": [
+  {
+   "texte": "Selon La Voix du Nord, Lille : un élève de Fénelon placé en garde à vue et convoqué en justice après les blocus lycéens. Selon CAPJPO EuroPalestine, Des drones israéliens équipés de gaz lacrymogène contre les manifestants en Albanie. Selon La Croix, Encadrer le maintien de l’ordre.",
+   "sources": [
+    20,
+    36,
+    45
+   ],
+   "theme": "Répression"
+  },
+  {
+   "texte": "Selon ladepeche.fr, Mobilisation des lycéens : tension puis déblocage au lycée Saint-Sernin de Toulouse. Selon Web86.info, Les cahiers de doléances des Gilets jaunes de Nouvelle-Aquitaine – l'actualité rouge et verte de la Vienne. Selon Ici-Grenoble.org, Cinéma : L'histoire des Gilets Jaunes par nous (en soutien aux inculpé-e-s des luttes actuelles). Selon France 24, Nouveau gouvernement israélien, manifestations du Hezbollah, examen du budget français.",
+   "sources": [
+    2,
+    5,
+    8,
+    14
+   ],
+   "theme": "Le mouvement"
+  },
+  {
+   "texte": "Selon Algerie Patriotique, Pouvoir d’achat et 343 000 sans-abris : la France au bord de la rupture sociale.",
+   "sources": [
+    25
+   ],
+   "theme": "Colère sociale"
+  },
+  {
+   "texte": "Selon franceinfo, Sébastien Lecornu engage à nouveau sa responsabilité par un 49.3 sur la partie recettes du budget de la Sécurité sociale. Selon BFMTV, DIRECT. Budget de l’État: Sébastien Lecornu déclenche un nouveau 49.3, le RN ne censurera pas le gouvernement. Selon Le Monde, Prêt à taux zéro, investissement locatif… Sébastien Lecornu annonce des mesures surprises sur le logement dans le budget 2027. Selon franceinfo, Budget 2027 : comment Sébastien Lecornu a-t-il obtenu la non-censure du RN ?.",
+   "sources": [
+    1,
+    3,
+    6,
+    7
+   ],
+   "theme": "Argent et crise"
+  },
+  {
+   "texte": "Selon France 24, Présidentielle 2027 : les outre-mer, simple réservoir de voix ?. Selon Europe 1, Présidentielle 2027 : «On ne peut pas faire une politique sur le bon sens», estime un philosophe après les propos de David Lisnard. Selon La Dépêche, Présidentielle 2027 : après les sondages, la bataille des algorithmes ? Comment les candidats tentent de faire grimper leur influence en ligne. Selon Le Monde, Présidentielle 2027 : Edouard Philippe, en visite à Berlin, joue de sa germanophilie et entend renforcer sa stature d’homme d’Etat.",
+   "sources": [
+    4,
+    10,
+    18,
+    21
+   ],
+   "theme": "Politique"
+  }
+ ],
+ "a_suivre": {
+  "texte": "Le prochain rendez-vous du mouvement est le samedi suivant ; les chiffres de chaque journée sont mis à jour au Baromètre.",
+  "sources": []
+ },
+ "date": "2026-12-11",
+ "numero": 71,
+ "jour_long": "vendredi 11 décembre",
+ "acte": "",
+ "auteur": "automatique",
+ "essais_ia": 1,
+ "sources": [
+  {
+   "n": 1,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/economie/budget/sebastien-lecornu-engage-a-nouveau-sa-responsabilite-par-un-49-3-sur-la-partie-recettes-du-budget-de-la-securite-sociale_8325156.html#xtor=RSS-3-[lestitres]",
+   "titre": "Sébastien Lecornu engage à nouveau sa responsabilité par un 49.3 sur la partie recettes du budget de la Sécurité sociale",
+   "date": "2026-12-11"
+  },
+  {
+   "n": 2,
+   "nom": "ladepeche.fr",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOT2pHbVV1R3VMUXh3alFJcVFtUkpDLTJ6RzBaSk5FcU9udXMxWVE1UWlwZTRLOGJkMXcxV2laUWNYS3A4NklBS01FbjJwTVN1ZjR1LVRjc2FvWENldjlGRUdIRlo1SHdjeXBIbEJYV21QaVFyc0dKVG5sQ0xHZzNwcEV3eDVGcktOTWxfankxb1BLUm5lOFNIWnJUZzlvTTl5TDhxNmRtRDdmSG5EbExjS2F6R1VodVFHc3RXckpmSllIRVVhRnRLVV9B?oc=5",
+   "titre": "Mobilisation des lycéens : tension puis déblocage au lycée Saint-Sernin de Toulouse",
+   "date": "2026-12-11"
+  },
+  {
+   "n": 3,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-l-assemblee-nationale-examine-les-deux-motions-de-censure-de-la-gauche-le-gouvernement-joue-sa-survie_LN-202612110118.html",
+   "titre": "DIRECT. Budget de l’État: Sébastien Lecornu déclenche un nouveau 49.3, le RN ne censurera pas le gouvernement",
+   "date": "2026-12-11"
+  },
+  {
+   "n": 4,
+   "nom": "France 24",
+   "url": "https://www.france24.com/fr/%C3%A9missions/la-question-qui-f%C3%A2che/20261211-pr%C3%A9sidentielle-2027-les-outre-mer-simple-r%C3%A9servoir-de-voix",
+   "titre": "Présidentielle 2027 : les outre-mer, simple réservoir de voix ?",
+   "date": "2026-12-11"
+  },
+  {
+   "n": 5,
+   "nom": "Web86.info",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTUZFQnJwM3lWX09fdW1ZZnBvTmpEdnVCWEVIVEZZNTU4VW5EZ1ZOcl9aa3dCVU9HZnJsMXVsalE4UjdoM3hGZmhNU3pUM3R4dFItbDFkd1Rjd3R1QnhTUkRYa05DVTdzbG9UU1RBb1I5Wk9jel8xaTlNLU1LZTZidDFzeF9kWkx1TF9JMA?oc=5",
+   "titre": "Les cahiers de doléances des Gilets jaunes de Nouvelle-Aquitaine – l'actualité rouge et verte de la Vienne",
+   "date": "2026-12-11"
+  },
+  {
+   "n": 6,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/11/pret-a-taux-zero-investissement-locatif-sebastien-lecornu-annonce-des-mesures-surprises-sur-le-logement-dans-le-budget-2027_6820775_3224.html",
+   "titre": "Prêt à taux zéro, investissement locatif… Sébastien Lecornu annonce des mesures surprises sur le logement dans le budget 2027",
+   "date": "2026-12-11"
+  },
+  {
+   "n": 7,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/budget-2027-comment-sebastien-lecornu-a-t-il-obtenu-la-non-censure-du-rn_8325903.html#xtor=RSS-3-%5Bpolitique%5D",
+   "titre": "Budget 2027 : comment Sébastien Lecornu a-t-il obtenu la non-censure du RN ?",
+   "date": "2026-12-11"
+  },
+  {
+   "n": 8,
+   "nom": "Ici-Grenoble.org",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTEo2aHFOaFFCd2JVVDdtUFZUU3cwUWR0V1QyNVF1bTgwY3NvOVdYOHlTb0lnMlN3a2VlbnFTa1Q2ZnZYaTlpUXYtZmF2RFUyX2M1X0tKUkt2OFJSdTRLaXhGWWhnbnFtRWhJRFM0VEZrLURURnVfaGc1SjR4V080MGRUMzBpR01tMU14eXV3RHJ0cloxWmNBbjVDMzNpcE1kUGVsa2Jlck5Md2Z0S3ZZaGlBbmsyLWhqVDBlUDZwY1N5Q3JkSUxiSGN3?oc=5",
+   "titre": "Cinéma : L'histoire des Gilets Jaunes par nous (en soutien aux inculpé-e-s des luttes actuelles)",
+   "date": "2026-12-11"
+  },
+  {
+   "n": 9,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/international/moyen-orient/en-direct-examens-des-motions-de-censure-et-nouveaux-493-suivez-la-journee-chargee-du-gouvernement-lecornu-20261211_LJXKNDFWTJH6FD2D6LNAKVAXPM/",
+   "titre": "Budget : le risque de censure s’éloigne, Sébastien Lecornu estime que la «crise financière» aussi",
+   "date": "2026-12-11"
+  },
+  {
+   "n": 10,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/politique/presidentielle-2027-on-ne-peut-pas-faire-une-politique-sur-le-bon-sens-estime-un-philosophe-apres-les-propos-de-david-lisnard-1256240?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "Présidentielle 2027 : «On ne peut pas faire une politique sur le bon sens», estime un philosophe après les propos de David Lisnard",
+   "date": "2026-12-11"
+  },
+  {
+   "n": 11,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/replay-radio/les-informes-de-france-info/budget-49-3-la-censure-s-eloigne-pour-lecornu-les-informes-du-vendredi-11-decembre-2026_8302224.html#xtor=RSS-3-%5Bpolitique%5D",
+   "titre": "Budget, 49.3 : la censure s'éloigne pour Lecornu... Les informés du vendredi 11 décembre 2026",
+   "date": "2026-12-11"
+  },
+  {
+   "n": 12,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/politique/sebastien-lecornu/budget-2027-le-gouvernement-ecarte-le-risque-de-crise-financiere-apres-un-compromis-sur-les-retraites-31884723.php",
+   "titre": "Budget 2027 : le gouvernement écarte le risque de crise financière après un compromis sur les retraites",
+   "date": "2026-12-11"
+  },
+  {
+   "n": 13,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/economie/budget-2027-retraites-entreprises-chomeurs-famille-qui-est-mis-a-contribution-ou-pas-dans-la-copie-finale-de-sebastien-lecornu-20261211_KZE3KZLD6ZH55M5PD4LXNAKVOE/",
+   "titre": "Budget 2027 : retraités, entreprises, chômeurs, famille… Qui est mis à contribution (ou pas) dans la copie finale de Sébastien Lecornu ?",
+   "date": "2026-12-11"
+  },
+  {
+   "n": 14,
+   "nom": "France 24",
+   "url": "https://www.france24.com/fr/%C3%A9missions/une-semaine-dans-le-monde/20261211-nouveau-gouvernement-isra%C3%A9lien-manifestations-du-hezbollah-examen-du-budget-fran%C3%A7ais",
+   "titre": "Nouveau gouvernement israélien, manifestations du Hezbollah, examen du budget français",
+   "date": "2026-12-11"
+  },
+  {
+   "n": 15,
+   "nom": "Mediapart",
+   "url": "https://www.mediapart.fr/journal/politique/111226/convoque-par-la-justice-apres-un-signalement-du-rn-eric-coquerel-denonce-une-procedure-ahurissante",
+   "titre": "Convoqué par la justice après un signalement du RN, Éric Coquerel dénonce «une procédure ahurissante»",
+   "date": "2026-12-11"
+  },
+  {
+   "n": 16,
+   "nom": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPbjVqUkZiTU9YQkI0cW1hVU12WXlHWXZ0UHo5dWRoM3VSQnU3Ti1Rb19kbkNCN3Y1Mzd0cUxld0gyVmpETGt6bWFtdXhaeThIUVl0RFUwTWZneEtwSEVpWFdDanAxeG56RHV2dUVPU0JPb3l5NnFWbTMxNXg3aUk0ZGdPVTBpcE5yYVhhZE1EUnRhTjlFeXp3OXN2YmxQV0VCUW1wbXl1Z3k0QXpDNmpGSWs1Mnp2c3lHNjkxNWNDWVd6WnpxN0M4Z2EzZm95VV80ZGc2dDVYQ25rU280N1hEVDg1dUJ4RXV6b0N0T0tiSHhRTU5BQ1I4aDZNenpDdFV3ZlhDcm9nVDZZRUdTZGxTN3c4RDI3UWlQMGp4SUFDSGJnNXBPSVpCQWkxX3pwSzR6VGcw?oc=5",
+   "titre": "Deux manifestants relaxés à Nantes : « Au départ, j’ai eu l’impression que c’était le dossier d’un camion un peu fou qui force un barrage »",
+   "date": "2026-12-11"
+  },
+  {
+   "n": 17,
+   "nom": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPVGVrdmpTS2JvN1ZaZVc0cHpTbzhxMjZaQkpybDJSaFlRRTVTSkpPV29mYVJPNGI1VGNmVkMtT2xmWGg2d0FqS0FINWR2UU52dmZNNDFhTk9ad2hrbTI4M1hDNXBwZ2R5alRiMm8wYzgxWHNYcWQ2eW5aYUlaNFhySzhva1VtbTEzSld2WWpRdTRyaWI4Y25XRHByaTByY0ltVmRpbW5GSXBBNnRLTEkyeDRxZVBWczQwWDFGWktUSVI5TjRMVVVOVFpwb09TWDROR2dIMjhpRzdpVTU4TlhzOEhqVkh1OGRLRWdvZUF4X2hPZEpLX1AtV3hQeE9ZTTM3a1VNa2lMRll3amd6VFBaX0ZrMWJ4UQ?oc=5",
+   "titre": "Après près d’un mois sans mobilisation, un rassemblement citoyen contre « l’austérité » est annoncé à Flers",
+   "date": "2026-12-11"
+  },
+  {
+   "n": 18,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/11/presidentielle-2027-apres-les-sondages-la-bataille-des-algorithmes-comment-les-candidats-tentent-de-faire-grimper-leur-influence-en-ligne-13697825.php",
+   "titre": "Présidentielle 2027 : après les sondages, la bataille des algorithmes ? Comment les candidats tentent de faire grimper leur influence en ligne",
+   "date": "2026-12-11"
+  },
+  {
+   "n": 19,
+   "nom": "www.horizons.dz",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMW1ubjFuYmRzY1NKSW1QYW41UlhYelhsUGI1S0VpazdxRGQ1eGpYUGtjWXA1dmpjcEtZVkdUcUZndnRhXzBDOWhndXJwNVM4OUNzTnN4YTAtMzU5R05mN2JaQzBxN083NUVJZDNxZ1ZFTURwd2VqSmZqMlR6UmJxa0lWZnFOb2Nka0VPRXoyN1oySWhKY1N2ZmNPbVloXzJqaG1FUU5UblVrZ3lfRFE?oc=5",
+   "titre": "Les Gilets jaunes appellent à une nouvelle journée de mobilisation en France",
+   "date": "2026-12-11"
+  },
+  {
+   "n": 20,
+   "nom": "La Voix du Nord",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSzBLemI4bEJCdUlFNW85VWltc1FfY3JLU3BCODJ1UGFuVDluejU5a19zMmE4SFA3OWhtOC1fNUdwcDJEdUxDaW9LbmdDaFFsaWstdjBFZjRCNUdhQ2w4NGZ5dWpMOHZPSFU0c0pYM3hhcWFTUXp0TUVJNFBCTXg1cTd6bGlYT1J6TXdzSE90QkM0N25kZUVZNngzQU1LX0ZWNWI2Z3Jfb0NVcFlYWS1UNTg3X2ZuMElFTncwdTJHVzF1cFRYTVZRT0ZzNGs?oc=5",
+   "titre": "Lille : un élève de Fénelon placé en garde à vue et convoqué en justice après les blocus lycéens",
+   "date": "2026-12-11"
+  },
+  {
+   "n": 21,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/11/presidentielle-2027-edouard-philippe-en-visite-a-berlin-joue-de-sa-germanophilie-et-entend-renforcer-sa-stature-d-homme-d-etat_6820760_823448.html",
+   "titre": "Présidentielle 2027 : Edouard Philippe, en visite à Berlin, joue de sa germanophilie et entend renforcer sa stature d’homme d’Etat",
+   "date": "2026-12-11"
+  },
+  {
+   "n": 22,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/11/a-lisbonne-les-nouvelles-generations-consacrent-80-de-leurs-revenus-a-la-location-le-portugal-englue-dans-la-crise-du-logement_6820756_3210.html",
+   "titre": "« A Lisbonne, les nouvelles générations consacrent 80 % de leurs revenus à la location » : le Portugal englué dans la crise du logement",
+   "date": "2026-12-11"
+  },
+  {
+   "n": 23,
+   "nom": "France 24",
+   "url": "https://www.france24.com/fr/%C3%A9missions/la-semaine-de-l-%C3%A9co/20261211-crise-du-logement-une-bombe-sociale-pr%C3%AAte-%C3%A0-exploser",
+   "titre": "Crise du logement : une bombe sociale prête à exploser ?",
+   "date": "2026-12-11"
+  },
+  {
+   "n": 24,
+   "nom": "Le Figaro",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOS3BSN1NsMjVnT3RaWk9ESzk2MU1TUnc4cmhYSkxsSHJrQWN1c2tLeE5oVzlpb3EtYThqdGJIaXN6My11bG0yQTE5cGgyQVQ1UlRvd1RuaGZPNHNUcVZXSmZBVWdjYUVya3hwT2dmNjNrWmZHZEVibXhMSy1mWUJJLUFURTZ5VExIQWxFMVZPamMxT2J1ZjR6UnNrajV0aHdZSUtQUTI1LTBfaWctVzlqWUlSSmc1TW1FcXJOcnE3eU5wdnBkVWVkVXFPalRUREFDckQ3Y1FjQXc1cVhsVGFZTFRJRzF5bk9kQmVfa2ZqZldXa0tCVnE1bjB6ZUdaT2xOMVBn?oc=5",
+   "titre": "«La colère va s’exprimer sous différentes formes» : les appels à manifester le 19 décembre éveillent la vigilance des autorités",
+   "date": "2026-12-11"
+  },
+  {
+   "n": 25,
+   "nom": "Algerie Patriotique",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUDJOVnBvZjk2bFNvQzFNcENueHBkSm5DVkZOWm9odFliLWE3XzdIR3VRYjlGdURKX3l2eVRVdV9EbnlxTkotQklndTFVNzBJcHZfS2cyWjEyMkVhMnJNeUdtaFVrbmZSYlN1T2VRdm9RM3ZUY0RYNXVzNHZHVV9Ib3pDSlNiejlEeTRTcU45Qnl2d0FMZ2ROeF9wbkRBVE1jaHA1SU5BVmcyNFVYSmM4V2NqVG9pTmxKUGg0cERpd1NFUFdp?oc=5",
+   "titre": "Pouvoir d’achat et 343 000 sans-abris : la France au bord de la rupture sociale",
+   "date": "2026-12-11"
+  },
+  {
+   "n": 26,
+   "nom": "L'Humanité",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNemhBLTlqRGgzSUhBWEd3YzBYWUdCZkZPVVlIUjlLcmhjc0JHZlRWZ1Bab1lHeGhXWGowVnRQMGtrTUFqRnpCcW9TRlJOb2tCaTgzdmNNLXVFYUpUbmFIMnM5TzF0LWtoZVB6QUpKUzBhSnlzaF93WmlKRzRVcExEOEVfRXJfVnB1cndwc25YMFZpSmxSNmlqSHh0TkN6dF83VTA3RlpRNXpuQU45aDlBVHFYZjZIM2xzTXcyRXlhUFZBTHc1RHllQm92OEVPLVREMllmVHl4OHZUTFMtRVp2QWpmTQ?oc=5",
+   "titre": "Colère sociale : « Noël pour tous et toutes », vers une nouvelle mobilisation le samedi 19 décembre",
+   "date": "2026-12-11"
+  },
+  {
+   "n": 27,
+   "nom": "www.prudencia.media",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd2JRXzJNSkhKTVBDYUtCZURyMkcwandSeG81NS1jUWVfOGtMZ1ZVX1p5NUpESEZ4M0gtMUVBbklxN1VCYTUtQUFxN2REUU1FU3dtSHlMOGJ3RlNXQk9YbnVJNWdXRUMwWmtKdld4RGp6MVNYdWF1dHVaaDBwbU5IX01RbHJrV0FxaWhPaURQUGJnSENmdldiMDBB?oc=5",
+   "titre": "Des appels à manifester en France le 19 décembre",
+   "date": "2026-12-11"
+  },
+  {
+   "n": 28,
+   "nom": "La Croix",
+   "url": "https://www.la-croix.com/economie/presidentielle-2027-faut-il-mettre-en-concurrence-la-secu-comme-le-propose-david-lisnard-20261211",
+   "titre": "Présidentielle 2027 : faut-il mettre en concurrence la Sécu, comme le propose David Lisnard ?",
+   "date": "2026-12-11"
+  },
+  {
+   "n": 29,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/politique/budget-satisfait-de-ses-victoires-le-rn-na-desormais-pas-de-raison-de-censurer-le-gouvernement-lecornu-20261211_RL2VZZWFGNG75IRN4ZX4BSFABA/",
+   "titre": "Revendiquant des victoires sur le budget, le RN assure qu’il ne votera pas la censure du gouvernement",
+   "date": "2026-12-11"
+  },
+  {
+   "n": 30,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/videos/video/2026/12/11/presidentielle-2027-la-jeunesse-pesera-t-elle-sur-le-scrutin_6820739_1669088.html",
+   "titre": "Présidentielle 2027 : la jeunesse pèsera-t-elle sur le scrutin ?",
+   "date": "2026-12-11"
+  },
+  {
+   "n": 31,
+   "nom": "Ouest-France",
+   "url": "https://www.ouest-france.fr/economie/budget-collectivites-etat/pas-de-censure-pour-la-partie-recettes-du-budget-de-la-securite-sociale-pari-reussi-pour-sebastien-lecornu-bcd609c8-f575-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+   "titre": "Budget de la Sécurité sociale : pas de censure pour la partie « recettes », pari réussi pour Sébastien Lecornu",
+   "date": "2026-12-11"
+  },
+  {
+   "n": 32,
+   "nom": "Le Figaro",
+   "url": "https://www.lefigaro.fr/elections/presidentielles/budget-de-la-securite-sociale-le-gouvernement-repousse-une-premiere-motion-de-censure-a-l-assemblee-20261211",
+   "titre": "Budget : le RN renonce à censurer le gouvernement, ouvrant la voie à une adoption par 49-3",
+   "date": "2026-12-11"
+  },
+  {
+   "n": 33,
+   "nom": "وكالة الأنباء الجزائرية",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNR2I4c21wRi1BUjluSmJBdUJKMWFZLWlxZXJ6UGJxQkRXMXRzUG00N25BWlE4a3NHbzVGSEVjMk9pcUVQSUZEUnBMcFNXU2NvM0JWMXEtaHk4V21HWDBuckZ4d0kzbVV3WkRuanFTUGtwb2VFdGxVVEpWSUhETEpFTlRuTE9JN1k3N1BwbXIzeXZhUEFtZHNLWlZIejh5QlV2WXJ2QW5CUVJ3Z1picmh2M0NNTXZ4UUFTQnJLQkZxYVdTV3RSdEpz?oc=5",
+   "titre": "De nouveaux appels à manifester le 19 décembre sur fond de colère sociale persistante",
+   "date": "2026-12-11"
+  },
+  {
+   "n": 34,
+   "nom": "Ouest-France",
+   "url": "https://www.ouest-france.fr/elections/presidentielle/marine-le-pen-peut-elle-etre-candidate-a-la-presidentielle-2027-parrainages-pourvoi-en-cassation-bracelet-un-calendrier-seme-dembuches-ec44cb10-f546-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+   "titre": "Marine Le Pen peut-elle être candidate à la présidentielle 2027 ? Parrainages, pourvoi en cassation, bracelet… Un calendrier semé d’embûches",
+   "date": "2026-12-11"
+  },
+  {
+   "n": 35,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/11/direct-presidentielle-2027-david-lisnard-cest-javier-milei-en-personne-avec-lui-ce-sera-la-fin-de-lecole-publique-declare-jean-luc-melenchon-13697782.php",
+   "titre": "DIRECT. Budget 2027 : troisième 49.3 déclenché en deux jours par Sébastien Lecornu, LFI et le PS déposent une nouvelle motion de censure",
+   "date": "2026-12-11"
+  },
+  {
+   "n": 36,
+   "nom": "CAPJPO EuroPalestine",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMmdNLXRHZ18xSzI0a1JyVzI1VUQ1dEt0cWc5bXBEVl9lNFl4b1RVeERSZGNHSmhFZzVGQURrNEQ2UGFjYy1UdExocHdtSTF2UmtmVVZKUlZwc1dXLU40WEZFbjVLWGtPdWJMTFE5LXNjcnlxcTBFWmoyLVA4eUtIa3pTOHlLOTZOU3ZDWnM3c3ZaQ0p6dXZIaThLNU5MMHZhUldidXNqejhRMG5GSFNNck1WTFAwWFNMSG14RlRn?oc=5",
+   "titre": "Des drones israéliens équipés de gaz lacrymogène contre les manifestants en Albanie",
+   "date": "2026-12-11"
+  },
+  {
+   "n": 37,
+   "nom": "Le Figaro",
+   "url": "https://www.lefigaro.fr/international/russie-le-dissident-politique-alexander-podrabinek-arrete-a-moscou-apres-avoir-participe-a-une-manifestation-pour-les-droits-de-l-homme-20261211",
+   "titre": "Russie : le dissident politique Alexander Podrabinek arrêté à Moscou après avoir participé à une manifestation pour les droits de l’homme",
+   "date": "2026-12-11"
+  },
+  {
+   "n": 38,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/video-budget-nour-durand-raucher-conseiller-les-ecologistes-de-paris-et-soutien-de-marine-tondelier-deplore-un-accord-entre-les-macronistes-et-le-rassemblement-national_VN-202612110652.html",
+   "titre": "Budget : Nour Durand-Raucher, conseiller \"Les Écologistes\" de Paris et soutien de Marine Tondelier, déplore \"un accord entre les macronistes et le Rassemblement national\"",
+   "date": "2026-12-11"
+  },
+  {
+   "n": 39,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/11/budget-2027-la-copie-finale-de-sebastien-lecornu-avant-de-faire-adopter-le-texte-par-le-biais-du-49-3_6820729_823448.html",
+   "titre": "Budget 2027 : la copie finale de Sébastien Lecornu avant de faire adopter le texte par le biais du 49.3",
+   "date": "2026-12-11"
+  },
+  {
+   "n": 40,
+   "nom": "La Croix",
+   "url": "https://www.la-croix.com/politique/budget-de-l-etat-sebastien-lecornu-degaine-un-493-sur-la-partie-recettes-deux-motions-de-censure-deposees-20261211",
+   "titre": "Budget de l’État : Sébastien Lecornu dégaine un 49.3 sur la partie recettes, deux motions de censure déposées",
+   "date": "2026-12-11"
+  },
+  {
+   "n": 41,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/live/2026/12/11/en-direct-budget-2027-la-france-insoumise-les-ecologistes-et-les-communistes-d-une-part-ainsi-que-les-socialistes-d-autre-part-annoncent-deux-motions-de-censure-apres-un-nouveau-49-3_6819389_823448.html",
+   "titre": "EN DIRECT, budget 2027 : La France insoumise, les écologistes et les communistes d’une part, les socialistes d’autre part, annoncent deux motions de censure après un nouveau 49.3",
+   "date": "2026-12-11"
+  },
+  {
+   "n": 42,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/economie/budget/sebastien-lecornu-declenche-le-49-3-sur-la-partie-recettes-du-projet-de-loi-de-finances-la-gauche-depose-deux-motions-de-censure-en-reaction_8325534.html#xtor=RSS-3-[lestitres]",
+   "titre": "Sébastien Lecornu déclenche le 49.3 sur la partie \"recettes\" du projet de loi de finances, la gauche dépose deux motions de censure en réaction",
+   "date": "2026-12-11"
+  },
+  {
+   "n": 43,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/gouvernement/video-budget-2027-le-budget-qui-va-sortir-est-imparfait-mais-ca-aurait-ete-encore-plus-catastrophique-pour-les-francais-que-le-gouvernement-tombe-estime-jad-zahab-porte-parole-de-la-campagne-de-gabriel-attal_VN-202612110647.html",
+   "titre": "Budget 2027 : \"Le budget qui va sortir est imparfait mais ça aurait été encore plus catastrophique pour les Français que le gouvernement tombe\", estime Jad Zahab, porte-parole de la campagne de Gabriel Attal",
+   "date": "2026-12-11"
+  },
+  {
+   "n": 44,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/front-national/video-budget-2027-il-n-y-a-plus-de-ligne-rouge-pour-le-rassemblement-national-declare-jean-philippe-tanguy-rn_VN-202612110646.html",
+   "titre": "Budget 2027 : \"Il n'y a plus de ligne rouge pour le Rassemblement national\", déclare Jean-Philippe Tanguy (RN)",
+   "date": "2026-12-11"
+  },
+  {
+   "n": 45,
+   "nom": "La Croix",
+   "url": "https://www.la-croix.com/a-vif/encadrer-le-maintien-de-l-ordre-20261211",
+   "titre": "Encadrer le maintien de l’ordre",
+   "date": "2026-12-11"
+  }
+ ],
+ "genere": "2026-12-12T08:56:17.504902+00:00"
+}
