@@ -5,17 +5,17 @@
  "points": [],
  "recit": [
   {
-   "texte": "Selon Le Monde, Dans les écoles d’architecture, deux mois de mobilisation inédite : « Ce que les étudiants ont perdu en connaissance du dessin, ils l’ont gagné en expérience politique ». Selon Le Populaire du Centre, Limoges Acte IX : la manifestation contre la vie chère se termine dans les gaz lacrymogènes. Selon franceinfo, \"Sans école, sans travail, la jeunesse se soulève\" : en Turquie, des milliers de personnes manifestent contre la pauvreté et pour la démocratie. Selon Agenzia Nova, Rome : Affrontements lors d'une marche de l'USB contre le coût élevé de la vie ; 22 manifestants arrêtés et huit policiers blessés – vidéo.",
+   "texte": "Selon Le Monde, Dans les écoles d’architecture, deux mois de mobilisation inédite : « Ce que les étudiants ont perdu en connaissance du dessin, ils l’ont gagné en expérience politique ». Selon Revolution Permanente, 1 000 exclusions définitives : personnels et lycéens, faisons front commun contre la répression !. Selon Le Populaire du Centre, Limoges Acte IX : la manifestation contre la vie chère se termine dans les gaz lacrymogènes. Selon franceinfo, \"Sans école, sans travail, la jeunesse se soulève\" : en Turquie, des milliers de personnes manifestent contre la pauvreté et pour la démocratie.",
    "sources": [
     9,
-    30,
-    40,
+    18,
+    32,
     42
    ],
    "theme": "Répression"
   },
   {
-   "texte": "Selon France 24, Appels à manifester dans plusieurs villes de France samedi pour \"débrancher CNews\" (repris par 4 médias). Selon Yahoo Actualités, Liban: la mobilisation du Hezbollah contre le pouvoir s'étend, violents affrontements à Beyrouth. Selon France 24, Israël : deux manifestations rivales pour et contre le gouvernement Eisenkot. Selon Le Monde, En Allemagne, des dizaines de milliers de personnes manifestent contre l’arrivée au pouvoir de l’AfD en Saxe-Anhalt.",
+   "texte": "Selon France 24, Appels à manifester dans plusieurs villes de France samedi pour \"débrancher CNews\" (repris par 4 médias). Selon Yahoo Actualités, Liban: la mobilisation du Hezbollah contre le pouvoir s'étend, violents affrontements à Beyrouth. Selon France 24, Israël : deux manifestations rivales pour et contre le gouvernement Eisenkot. Selon RFI, Italie: à Rome, une nouvelle mobilisation massive contre la politique budgétaire du gouvernement Meloni.",
    "sources": [
     1,
     2,
@@ -27,26 +27,25 @@
   {
    "texte": "Selon franceinfo, Marine Le Pen et Jean-Luc Mélenchon à la conquête des électeurs ultramarins.",
    "sources": [
-    12
+    13
    ],
    "theme": "Colère sociale"
   },
   {
-   "texte": "Selon Europe 1, Retraites, taxe «sucres», frais de scolarité... Ce que le budget 2027 va changer pour les ménages. Selon franceinfo, L'effort supplémentaire de 4 milliards d'euros pour le budget 2027 reposera, pour \"plus de la moitié\" sur l'Etat et ses opérateurs. Selon Europe 1, Budget : les chefs de la majorité sénatoriale fustigent les premiers arbitrages de Lecornu.",
+   "texte": "Selon Europe 1, Retraites, taxe «sucres», frais de scolarité... Ce que le budget 2027 va changer pour les ménages. Selon franceinfo, L'effort supplémentaire de 4 milliards d'euros pour le budget 2027 reposera, pour \"plus de la moitié\" sur l'Etat et ses opérateurs.",
    "sources": [
-    18,
-    19,
-    44
+    20,
+    21
    ],
    "theme": "Argent et crise"
   },
   {
    "texte": "Selon franceinfo, Présidentielle 2027 : \"Je suis la candidate de cette civilisation à la française\", lance Natacha Polony lors de son premier meeting de campagne. Selon Le Figaro, Présidentielle 2027 : David Lisnard en embuscade derrière Jean-Luc Mélenchon pour se qualifier au second tour, selon un sondage. Selon La Dépêche, Présidentielle 2027 - Sondage : David Lisnard toujours en progression menace la deuxième place de Jean-Luc Mélenchon et talonne Marine Le Pen au second tour. Selon BFMTV, Présidentielle 2027: le nouveau sondage Elabe pour BFMTV et La Tribune Dimanche.",
    "sources": [
-    14,
-    16,
+    15,
     17,
-    20
+    19,
+    22
    ],
    "theme": "Politique"
   }
@@ -60,7 +59,7 @@
  "jour_long": "samedi 12 décembre",
  "acte": "Acte IX",
  "auteur": "automatique",
- "essais_ia": 1,
+ "essais_ia": 2,
  "sources": [
   {
    "n": 1,
@@ -85,37 +84,37 @@
   },
   {
    "n": 4,
+   "nom": "RFI",
+   "url": "https://www.rfi.fr/fr/europe/20261213-italie-%C3%A0-rome-une-nouvelle-mobilisation-massive-contre-la-politique-budg%C3%A9taire-du-gouvernement-meloni",
+   "titre": "Italie: à Rome, une nouvelle mobilisation massive contre la politique budgétaire du gouvernement Meloni",
+   "date": "2026-12-12"
+  },
+  {
+   "n": 5,
    "nom": "Le Monde",
    "url": "https://www.lemonde.fr/international/article/2026/12/12/en-allemagne-des-dizaines-de-milliers-de-personnes-manifestent-contre-l-arrivee-au-pouvoir-de-l-afd-en-saxe-anhalt_6821195_3210.html",
    "titre": "En Allemagne, des dizaines de milliers de personnes manifestent contre l’arrivée au pouvoir de l’AfD en Saxe-Anhalt",
    "date": "2026-12-12"
   },
   {
-   "n": 5,
+   "n": 6,
    "nom": "ladepeche.fr",
    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTGppMnV0aEtBNi1jRkl2X1FYYUF1QndCbEFpQTV4MWxoQTFnZjVUX1ZaME04V3BqTi03eWhhQ2p4d2JDaG9kUUp4VmhWM3daSGlISXVKZUM3S082aUxFLXJDN1R3ZjVJcDAyTS1UUHBCMEk4eHUwVzdLNjlBTF9vVmxma1hfYWFUaE1ud0VlQ0JpazRvUWY1YzZvclRzZUZkYU9rUDVGWkFwY3VKbDdrMHVwaXN4RHJIcDRkX2xHRmg4NnZUdUsxZmQtemxoMjVTQ2ZjZ3BSa0FSNlYycXVFN0VpYmdLMENlTHlVZ2ptR1dMUQ?oc=5",
    "titre": "Manifestation à Toulouse : malgré un rassemblement avorté, plusieurs centaines de personnes défilent pour l’Acte IX",
    "date": "2026-12-12"
   },
   {
-   "n": 6,
+   "n": 7,
    "nom": "Ouest-France",
    "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPTnNQNndnb3ZJSW9yOXJ4YWp2cXdNeFRiQ1BwS1JxX2xYak10SGpNdEczNzZXT0x5Y2pVU1NSMDhKdTFTVEhqTHg0Y0tpeU04SmlncE1YajdXS1g3Qm1GU0Q5aks5elkyQ2Vlc3JXMHBMQVlMMXpXUWVhZjl2VXJOaHFHUU9kbEliRkNVRGY4Wnkwa0xEUHBDMXY0VnIxRVBZMVltR3BMbHRLMTkwNEkzeU1ZaVhtVDgtZTBtRWNHWFE3QTh5RFJfc3dHblJvYU9PZjVnR1llemxGQnAyUndfN2RGdDJmbjhNdGpYZ0ZUdjhVT040OWtkSDlFSU1BYklMNkhIOHF1Q2RpUVJLbElYZDN6QUhFTWtTSXVnUkkyT2RxcS10WlZkbXdkcG5Va3hWQ0tfWg?oc=5",
    "titre": "Avec une centaine de participants, une manifestation contre la vie chère toujours plus discrète, ce samedi 12 décembre, à Caen",
    "date": "2026-12-12"
   },
   {
-   "n": 7,
+   "n": 8,
    "nom": "Ouest-France",
    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVS01TnZQcXVpRWp6TkNuakJvcUtzTkxqeHBDQktVWDNpRDdKeTlLOWJRbFFMRUJrMERqVzBWOG9WOGVuTE1Oa3RXNWJnd2VqaGNsSmRMTVhKeGlRZGw5TEh3aUlnNnFUelVmU1NNSnlsYm9EZURvODRQMEFTNm9JOGJ4NFYxcTFiR1NSV3dnWGxzal91OE9LUDc1bW14Y1lrUkJWbk1wTW9EU2Z1V1JYSmxZakJxNnhsU3Jkd0dNZ3FOYnR1b3dzUEJYU1NUVU5rVFhhR0JYVFk4VERZaW1sRTFLamtia1VwQ0swTUx4NjZuTWdKdXpRcm45emNkTUJoc0NFSnUzMy0?oc=5",
    "titre": "Manifestation à Angers : une mobilisation contre la vie chère en baisse ce samedi après-midi",
-   "date": "2026-12-12"
-  },
-  {
-   "n": 8,
-   "nom": "Le Progrès",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaWtBZzdyVE01OWVRSWdzbVF0TXdFVmNJdWJpSjBfQUgtNVl2MEIxcHhWMGprSm85SF9yU2RwM2F3SVV0OFRYMjFPU3Vna1RCVW45SW1ncDRRS0lMVTRfWDRKTFNLUk0tQ0Y2UTFyaWY2WXQ4TGN6MDA3N3U4eHpoeGI4SXYxMkc4dXUyd3c4cU1iZnRxTXJzYURXangxYjF1Zlo4QjRyaFp2V1RfZmh5Q0d4S0VTdHdNcGhDU1dtUTF0NmdiWVlrOG9XSmxlZ28?oc=5",
-   "titre": "Lyon. Les manifestations contre la vie chère toujours interdites dans le centre-ville ce week-end",
    "date": "2026-12-12"
   },
   {
@@ -127,256 +126,256 @@
   },
   {
    "n": 10,
+   "nom": "Le Progrès",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaWtBZzdyVE01OWVRSWdzbVF0TXdFVmNJdWJpSjBfQUgtNVl2MEIxcHhWMGprSm85SF9yU2RwM2F3SVV0OFRYMjFPU3Vna1RCVW45SW1ncDRRS0lMVTRfWDRKTFNLUk0tQ0Y2UTFyaWY2WXQ4TGN6MDA3N3U4eHpoeGI4SXYxMkc4dXUyd3c4cU1iZnRxTXJzYURXangxYjF1Zlo4QjRyaFp2V1RfZmh5Q0d4S0VTdHdNcGhDU1dtUTF0NmdiWVlrOG9XSmxlZ28?oc=5",
+   "titre": "Lyon. Les manifestations contre la vie chère toujours interdites dans le centre-ville ce week-end",
+   "date": "2026-12-12"
+  },
+  {
+   "n": 11,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/on-voit-que-ca-avance-le-chantier-titanesque-de-la-mairie-de-limoges_8327025.html#xtor=RSS-3-[lestitres]",
    "titre": "\"On voit que ça avance\" : le chantier titanesque de la mairie de Limoges",
    "date": "2026-12-12"
   },
   {
-   "n": 11,
+   "n": 12,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/des-debris-sont-tombes-juste-a-cote-de-mon-petit-fils-plusieurs-morts-apres-l-explosion-d-une-usine-en-serbie_8327037.html#xtor=RSS-3-[lestitres]",
    "titre": "\"Des débris sont tombés juste à côté de mon petit-fils\" : plusieurs morts après l’explosion d’une usine en Serbie",
    "date": "2026-12-12"
   },
   {
-   "n": 12,
+   "n": 13,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/elections/marine-le-pen-et-jean-luc-melenchon-a-la-conquete-des-electeurs-ultramarins_8327052.html#xtor=RSS-3-%5Bpolitique%5D",
    "titre": "Marine Le Pen et Jean-Luc Mélenchon à la conquête des électeurs ultramarins",
    "date": "2026-12-12"
   },
   {
-   "n": 13,
+   "n": 14,
    "nom": "RFI",
    "url": "https://www.rfi.fr/fr/moyen-orient/20261212-isra%C3%ABl-des-milliers-de-partisans-de-netanyahu-manifestent-contre-le-nouveau-gouvernement-%C3%A0-tel-aviv",
    "titre": "Israël: des milliers de partisans de Netanyahu manifestent contre le nouveau gouvernement à Tel-Aviv",
    "date": "2026-12-12"
   },
   {
-   "n": 14,
+   "n": 15,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html#xtor=RSS-3-[lestitres]",
    "titre": "Présidentielle 2027 : \"Je suis la candidate de cette civilisation à la française\", lance Natacha Polony lors de son premier meeting de campagne",
    "date": "2026-12-12"
   },
   {
-   "n": 15,
+   "n": 16,
    "nom": "France 24",
    "url": "https://www.france24.com/fr/moyen-orient/20261212-isra%C3%ABl-manifestations-rivales-%C3%A0-tel-aviv-entre-soutiens-d-einsekot-et-de-netanyahu",
    "titre": "Israël : deux manifestations rivales des soutiens d'Einsekot et de Netanyahu à Tel-Aviv",
    "date": "2026-12-12"
   },
   {
-   "n": 16,
+   "n": 17,
    "nom": "Le Figaro",
    "url": "https://www.lefigaro.fr/elections/presidentielles/sondages/presidentielle-2027-david-lisnard-en-embuscade-derriere-jean-luc-melenchon-pour-se-qualifier-au-second-tour-selon-un-sondage-20261212",
    "titre": "Présidentielle 2027 : David Lisnard en embuscade derrière Jean-Luc Mélenchon pour se qualifier au second tour, selon un sondage",
    "date": "2026-12-12"
   },
   {
-   "n": 17,
+   "n": 18,
+   "nom": "Revolution Permanente",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTjU0MGM1czE3QWZabFpRTzQ5RjFQYXdxZzR4Z2pGaGVZZEdMQTdyVV80b2RzdWpzWXVEYUhwdGFHZFJYeW9ZR2NqTVRoM0RBSVRHdmxCTnNKblNoSkY4dWdkNGVMbzZQWldpUURYNndaVDd1d3c0YVMyLWh1RU9QaGwzaEM0VFBsV2VPSkxrVjBJNHZSVktZRFFKRzhnYnBCQWZ0NFY3c3cwVEZ0TUhPc2d4N0RqdnJ1LTViYXloWGlGYl91Qk1MV1Q2SE9JQWfSAc8BQVVfeXFMTk41NDBjNXMxN0FmWmxaUU80OUYxUGF3cWc0eGdqRmhlWWRHTEE3clVfNG9kc3Vqc1l1RGFIcHRhR2RSWHlvWUdjak1UaDNEQUlUR3ZsQk5zSm5TaEpGOHVnZDRlTG82UFpXaVFEWDZ3WlQ3dXd3NGFTMi1odUVPUGhsM2hDNFRQbFdlT0pMa1YwSTR2UlZLWURRSkc4Z2JwQkFmdDRWN3N3MFRGdE1IT3NneDdEanZydS01YmF5aFhpRmJfdUJNTFdUNkhPSUFn?oc=5",
+   "titre": "1 000 exclusions définitives : personnels et lycéens, faisons front commun contre la répression !",
+   "date": "2026-12-12"
+  },
+  {
+   "n": 19,
    "nom": "La Dépêche",
    "url": "https://www.ladepeche.fr/2026/12/12/presidentielle-2027-sondage-david-lisnard-toujours-en-progression-menace-la-deuxieme-place-de-jean-luc-melenchon-et-talonne-marine-le-pen-au-second-13700549.php",
    "titre": "Présidentielle 2027 - Sondage : David Lisnard toujours en progression menace la deuxième place de Jean-Luc Mélenchon et talonne Marine Le Pen au second tour",
    "date": "2026-12-12"
   },
   {
-   "n": 18,
+   "n": 20,
    "nom": "Europe 1",
    "url": "https://www.europe1.fr/economie/retraites-taxe-sucres-frais-de-scolarite-ce-que-le-budget-2027-va-changer-pour-les-menages-1256840?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
    "titre": "Retraites, taxe «sucres», frais de scolarité... Ce que le budget 2027 va changer pour les ménages",
    "date": "2026-12-12"
   },
   {
-   "n": 19,
+   "n": 21,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/economie/budget/l-effort-supplementaire-de-4-milliards-d-euros-pour-le-budget-2027-reposera-pour-plus-de-la-moitie-sur-l-etat-et-ses-operateurs_8327028.html#xtor=RSS-3-[lestitres]",
    "titre": "L'effort supplémentaire de 4 milliards d'euros pour le budget 2027 reposera, pour \"plus de la moitié\" sur l'Etat et ses opérateurs",
    "date": "2026-12-12"
   },
   {
-   "n": 20,
+   "n": 22,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-le-nouveau-sondage-elabe-pour-bfmtv-et-la-tribune-dimanche_VN-202612120368.html",
    "titre": "Présidentielle 2027: le nouveau sondage Elabe pour BFMTV et La Tribune Dimanche",
    "date": "2026-12-12"
   },
   {
-   "n": 21,
+   "n": 23,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/reportage-si-on-s-arrete-maintenant-on-n-a-rien-gagne-apres-trois-mois-de-mobilisation-des-lyceens-determines-a-poursuivre-la-lutte_8326881.html#xtor=RSS-3-[lestitres]",
    "titre": "\"Si on s'arrête maintenant, on n'a rien gagné\" : après trois mois de mobilisation, des lycéens déterminés à poursuivre la lutte",
    "date": "2026-12-12"
   },
   {
-   "n": 22,
+   "n": 24,
    "nom": "Europe 1",
    "url": "https://www.europe1.fr/politique/election-presidentielle-2027-a-lyon-ce-dimanche-david-lisnard-veut-marquer-les-esprits-pour-son-premier-grand-meeting-1256816?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
    "titre": "Élection présidentielle 2027 : à Lyon ce dimanche, David Lisnard veut marquer les esprits pour son premier grand meeting",
    "date": "2026-12-12"
   },
   {
-   "n": 23,
+   "n": 25,
    "nom": "Sud Ouest",
    "url": "https://www.sudouest.fr/international/moyen-orient/turquie/turquie-des-milliers-de-manifestants-a-ankara-contre-la-pauvrete-et-pour-la-democratie-31895339.php",
    "titre": "Turquie : des milliers de manifestants à Ankara contre la pauvreté et pour la démocratie",
    "date": "2026-12-12"
   },
   {
-   "n": 24,
+   "n": 26,
    "nom": "ici.fr",
    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOTlpwSzJOWUZIaE81Sm92RzIwUkZBWEg2ZkllaWplT0dlcHF4cUQtOW1DYW9jUHpkdEh3ZkFQUEJJZmFGOUZ4dmh6WG5wMk9jcGdYT2xKbWJFYjdPMEpUUXd3VjdOVG1lbXcydzMyV2tzZENibW1mU0ZpaHRpeDNyeXZVTVRUSXB3Zmk4elhrMWI4NW9kRFdwZFBkbzBBX2o4OS1Bbk1jQVAzWndJdlFwMll6QXU2SzM5c1NNTUJxTHM1UmlZaGM2NE1HR0RGcnQ2dHZ3aU9HdFoxaEZtLUVBUEZTbGQwbGRtY3I4?oc=5",
    "titre": "Acte 9 de la mobilisation contre la vie chère à Grenoble : \"ce n'est pas le moment de lâcher\"",
    "date": "2026-12-12"
   },
   {
-   "n": 25,
+   "n": 27,
    "nom": "Mediapart",
    "url": "https://www.mediapart.fr/journal/france/121226/paris-une-manifestation-pour-debrancher-l-empire-bollore",
    "titre": "À Paris, une manifestation pour «débrancher» l’empire Bolloré",
    "date": "2026-12-12"
   },
   {
-   "n": 26,
+   "n": 28,
    "nom": "France 3 Régions",
    "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNUWpUOHBYUGRENTdQZV9TcGtrTkZLQ3FTNkw5QXhwQ3hRUG5lTEVIVXBiOU50VHdqQmV5ejZpeVNIbHBCeU5sVEFQUE44V3NTcW5veENxMkFTSE9UTHZyTEQxSWZORXpNS0NDU3hLMzlUVDNCTldxSGplT2k2WndRZ2R3bDhwNFdIM05HMHpsMDdmNnRVdnZaOFY0SlNoNmp6Z2lzS2ZmcmFsbFNXY003dk1mVmdvMzlKZW9oQ1hsY0hnN2hzRnhNVXVRc19GYkQ5NXI3QTgzM3RacHhFdzA4ZjVVZC1rZ3pzSmZNTVBYelJkMkZtam8zaElJZW1sbFFEYkdMTjh4bDlKVUdqbkJqRmdvV3pBcV9seEtaQXpxSEJuMFpSbG5pQzdBdmdnS3VWNFE4b2Jn?oc=5",
    "titre": "Mobilisation lycéenne. \"Nous sommes prêts à adapter nos modes de lutte\", une grande AG régionale à Toulouse pour parler de la suite",
    "date": "2026-12-12"
   },
   {
-   "n": 27,
+   "n": 29,
    "nom": "Le Monde",
    "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/12/presidentielle-2027-edouard-philippe-en-deplacement-en-mayenne-appelle-david-lisnard-a-debattre_6821196_6205049.html",
    "titre": "Présidentielle 2027 : Edouard Philippe, en déplacement en Mayenne, appelle David Lisnard à débattre",
    "date": "2026-12-12"
   },
   {
-   "n": 28,
+   "n": 30,
    "nom": "lejdd.fr",
    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPYWJ1aElOZWF3WjRIakxVRVZWZWhKQTVraEpiVXo4LWJraXJ0NHEwYmg2eUo4ck5yQmR4dVU3WjBCM1ptczdEZnB2Q2Q3OTluOFpwaFVleFVETVhSUFFvWXluS0hldXRrWEl6VWM1TERnYm4yVkJ4aUdsaTNzZVJDdmZqc2V6Nkt4NUY4amxsYmtvczIzTnk2WVlyNkZOOTZ0WlZETmNyTzJrYjBRZUlXcDdvMmh6RldRbVJWLU96T3VIRHhYRXNmeDlvXzFjZlQ0V0p0UUF5NlV4cDZzQ3NsNjBydWdONXc?oc=5",
    "titre": "Slogans hostiles, feux de poubelles : des milliers de manifestants défilent à Paris pour réclamer la fermeture de CNews",
    "date": "2026-12-12"
   },
   {
-   "n": 29,
+   "n": 31,
    "nom": "Ouest-France",
    "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPZTZmRmFybVdJRk9WaGxpbkNCSml0eW9PVUNaTENmdnJ6R2t5WS1OTThSbWZuOXladzZPbDJkT2pvQlNCd0Z3NmJreXZlcXZmZnZNV1hMYm5VZWZ6OVU2ZDVFdzVJaE1pdGJuLWdTUGptUjN0TDhSTGtPMzd1Z0p1emJacDJqYjBHdjduWk1qVVlZNTJER0VQcnFMbzRHbHdldnh1czZzam9jV01CNG1waHlteG9Pdk8yQUhGby1QU0ZlaGxYZndUUXhlNV9qQ1BkdnVBRjMybV85RXpyeWxTTi14c3JXYVBYR1VOZXhSdWQ3ZDFWY29Cb1hXbUU3Y0VNWFdTQWlqX3A3a3N4TV9ULW5tWlZVLXQxcFBPdWFqM1NJeEtSNDNIbm5QZkpkRVk2TUdkT3pHUno4Y1lBaHlCYllGU2I?oc=5",
    "titre": "Présidentielle 2027 : piques contre David Lisnard et Jean-Luc Mélenchon, premières mesures… Natacha Polony a réalisé son premier meeting",
    "date": "2026-12-12"
   },
   {
-   "n": 30,
+   "n": 32,
    "nom": "Le Populaire du Centre",
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVHlyUlFMdjlQRmxMOHJXNzA2RHk4ZkpRQ2RvSG51XzBUYXhXU01HWDZ5WXhVWFN5UkM4YnR5SDBySGRiLUxCb0pBY1NYVm9hcUpHZENIY0RqbWZZM3BMOWVVR0F2azdnNjZjN2pWdWJBeC1IQ3lyaHhyb0kzVU1IQmNsX19Kc3hWWUlneDFsVmpPd3FkN052SFpMWDk0NXU1ZDl6LWpjRTJ3S0tJV256ZVN6V2RlM3VXa1Bvd1lleFpGWE1ITkhIWnVRc2ZKSU9FV0VoN2FQSDdXRmFReGVBSmNCUGY?oc=5",
    "titre": "Limoges Acte IX : la manifestation contre la vie chère se termine dans les gaz lacrymogènes",
    "date": "2026-12-12"
   },
   {
-   "n": 31,
+   "n": 33,
    "nom": "Watson",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOU29xYVRUNHJuYXlyMTZSQThuU01JbkZfeXpQMXNRWXZFOEZ1cmRibEZ1Y0FnVkFCeVE2R005ZzlJZHRGTWlMSnVwVG5kZl9VcUNkVUpHZldtTUd3eFNWUXVrNlNzcl84UEEwOUhpWWlGTjJ5R09UYm5ZSGhXN0l1VzYwSnkxb0ZPbHZ0NlR4UWlreElrc1FpbktUR2dTNHJHZWZkRXZWWlpQV3ZDRVE?oc=5",
    "titre": "Après les heurts à Zurich, une nouvelle manifestation non autorisée à Bâle",
    "date": "2026-12-12"
   },
   {
-   "n": 32,
+   "n": 34,
    "nom": "Ouest-France",
    "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPdjVIVHhxMTRrYV9KaEZpcEhZTWhUdWZTQ3NCcEg4eWI4anhsejVmcUExWTJwejUxMkdyTS1HZm1wVGt6MmNQVTZLaHJXQ21hX2l5Z3lDejdNam1Oa3RmUW9zUkdJQnBZN0hRM0pjVmRQWDJSWFZGbmtPclA2R0hJQkoyUVlRZEFUSHpKRFZHR250QkRidDYyZWpBOFBhTzAybEJuZTdxTWdEcWxybFhTdWNGaWNkQWxyb3pBVXRmczB2MDRGSkRBQ3pVc2dzLTFjSHVibnZoRzEyTHJWbHVqU0ZUMU5KLUZQUEViM1lVaVVHR2VUOGlxSlUyRzcxYUkzXzV6M0NOdDQxWU9Nalljd0NQemt2aXp5OFFnN1h3SkZ6bUFQSFF4UWRpSjdRQU5YSmc?oc=5",
    "titre": "Lors d’une manifestation à Angers, un appel à commettre « une action symbolique » vise une usine d’armement des Pays de la Loire",
    "date": "2026-12-12"
   },
   {
-   "n": 33,
+   "n": 35,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux-junior/certains-produits-alimentaires-sont-ils-interdits-sur-les-marches-de-noel_8303997.html#xtor=RSS-3-%5Bsociete%5D",
    "titre": "Certains produits alimentaires sont-ils interdits sur les marchés de Noël ?",
    "date": "2026-12-12"
   },
   {
-   "n": 34,
+   "n": 36,
    "nom": "Le Monde",
    "url": "https://www.lemonde.fr/politique/article/2026/12/12/manifestation-contre-cnews-a-paris-plusieurs-milliers-de-personnes-demandent-a-l-arcom-de-debrancher-la-chaine-de-vincent-bollore_6821135_823449.html",
    "titre": "Manifestation contre CNews : à Paris, plusieurs milliers de personnes demandent à l’Arcom de « débrancher » la chaîne de Vincent Bolloré",
    "date": "2026-12-12"
   },
   {
-   "n": 35,
+   "n": 37,
    "nom": "Sud Ouest",
    "url": "https://www.sudouest.fr/france/manifestations-contre-cnews-plusieurs-milliers-de-personnes-defilent-a-travers-le-pays-pour-reclamer-la-fermeture-de-la-chaine-31893307.php",
    "titre": "CNews : plusieurs milliers de personnes ont défilé à travers le pays pour réclamer la fermeture de la chaîne",
    "date": "2026-12-12"
   },
   {
-   "n": 36,
+   "n": 38,
    "nom": "Actu.fr",
    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQbUFCXzNTcGExQUtBa3JVMWRheUhQaU1zc0tYZ1BUenlTQUozRDEzMlNadzd3emdRd0NLalpXN2JDRl8zVmtMQ0xQV2FBVDAxODJtT2JqaTVnLVJFVGxoeThURXN4VjFINXBHczliblpfLVNkallwRVZ0d3Z0V2lOclJiZzlZYjZldy1fZWdFaTNCXzBtTkxuTFZHaEpjWGtPekEzLXZ3dGlrblJaYkxOYnRqYndiVkYyeC12d196eWM0V2cxNV9KdmRlZlBiNGFVVXRaTkN6RUM4alQzMnktcUpYakNrQ2FGRThFTFdvOXd3eEJaMkE?oc=5",
    "titre": "Mobilisation des lycéens : à Rennes, la préfecture et le rectorat sommés de \"rétablir un accès sécurisé\" à Jean-Macé",
    "date": "2026-12-12"
   },
   {
-   "n": 37,
+   "n": 39,
    "nom": "lanouvellerepublique.fr",
    "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxONElvTnZKSnZmdWdvU1dYaXkyX2RJT1owZ2RaWVU5RkhEdWpPbjNNY2xwWkxVQ0ZJUklFekZFMjd4ellxREl2MG1yVzJMelhPajFYdnZsTlI0QXhJbEV1T3lnYkJCQy1VakRyMENpSnR1NXRHenZaQllwamlhN3pScFRNb2RJZDZuVXZPclhJTTFWbnV5WUg2MElOMXpHb2dheVdwV0xzSjZ1MV9RRGZzWVFLZFpXQ2ZGVktBRXM3Ti1TWk5vNDJ2aGJiQ3N0VUpHWFRmQ3lUenpNdjN5NmFjeWo1aXQxS2w2T1FwU1ZQbC1UNVE0TTFiYmNHTVJqNy05M2ZYM2VyTkF1RkxoWEdXQnc4YWlpLTFzSFppMUd1UldqcXdpRDBpNDhRTTA2TU0?oc=5",
    "titre": "\"Le 19 décembre, ce sera comme le 17 octobre\" : à Tours, l’acte IX de la mobilisation n’attire pas les foules mais les manifestants comptent sur le 19 décembre",
    "date": "2026-12-12"
   },
   {
-   "n": 38,
+   "n": 40,
    "nom": "Sud Ouest",
    "url": "https://www.sudouest.fr/societe/greves-et-manifestations/avec-ce-parti-tout-est-de-la-faute-des-migrants-quand-les-lyceens-mobilises-emmerdent-le-front-national-31071999.php",
    "titre": "« Avec ce parti, tout est de la faute des migrants » : quand les lycéens mobilisés « emmerdent le Front national »",
    "date": "2026-12-12"
   },
   {
-   "n": 39,
+   "n": 41,
    "nom": "Sud Ouest",
    "url": "https://www.sudouest.fr/elections/presidentielle/presidentielle-2027-david-lisnard-a-rendez-vous-avec-sa-premiere-demonstration-de-force-31882124.php",
    "titre": "Présidentielle 2027 : David Lisnard a rendez-vous avec sa première démonstration de force",
    "date": "2026-12-12"
   },
   {
-   "n": 40,
+   "n": 42,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/monde/turquie/sans-ecole-sans-travail-la-jeunesse-se-souleve-en-turquie-des-milliers-de-personnes-manifestent-contre-la-pauvrete-et-pour-la-democratie_8326821.html#xtor=RSS-3-[lestitres]",
    "titre": "\"Sans école, sans travail, la jeunesse se soulève\" : en Turquie, des milliers de personnes manifestent contre la pauvreté et pour la démocratie",
    "date": "2026-12-12"
   },
   {
-   "n": 41,
+   "n": 43,
    "nom": "Sud Ouest",
    "url": "https://www.sudouest.fr/elections/presidentielle/presidentielle-2027-en-charente-maritime-le-candidat-lr-bruno-retailleau-est-venu-convaincre-la-france-silencieuse-qui-bosse-31890553.php",
    "titre": "Présidentielle 2027 : en Charente-Maritime, le candidat LR Bruno Retailleau est venu convaincre « la France silencieuse qui bosse »",
    "date": "2026-12-12"
   },
   {
-   "n": 42,
+   "n": 44,
    "nom": "Agenzia Nova",
    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPRkJCMXViX0ZmUndSYTlpSlI2UTlZbTEyQmw5VlN3SVRGV0V4SERZVjlOR080bzQwRU03TkZaMVNSb2pyemJialNMelk5UVdFbWRwMWxKUmFoQ3ltSlZmTkhaUDNHSUhjeUtkdkZrTU9YdTIxWjJDUW91X1E2VFpmWkhFYmY2Vl90d3dDa3dBT3AyQkk2RnpJNUx5QUpmVlJSUGtvNFVJZm9Ud1FqNGY5VkJqOUxmSUZEdXpNTHF5RWFVVmo2TTBzU1FJNzdGM2NVQ3BOWWl6bU1CcUxQdTFzUTM0b21pYXlULUZxX25Db1lIYWVnWHhxWEZxSGkyVzlpOHBINFg0a0NmWjVsVlpFcDR1Y3EtYmpmWTlKN2tkS3A2RDFnV3p4cnpFRUtBQTNnaVV5cHl3XzB3dDk0cGFvRE96Zk5Qd21RX2ZMdGNZSk56eU1aNVJZTTRnNmJ6STdUSXJVMQ?oc=5",
    "titre": "Rome : Affrontements lors d'une marche de l'USB contre le coût élevé de la vie ; 22 manifestants arrêtés et huit policiers blessés – vidéo",
    "date": "2026-12-12"
   },
   {
-   "n": 43,
+   "n": 45,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/presidentielle-2027-la-bataille-des-outre-mer_8326680.html#xtor=RSS-3-%5Bpolitique%5D",
    "titre": "Présidentielle 2027 : la bataille des Outre-mer",
    "date": "2026-12-12"
-  },
-  {
-   "n": 44,
-   "nom": "Europe 1",
-   "url": "https://www.europe1.fr/politique/budget-les-chefs-de-la-majorite-senatoriale-fustigent-les-premiers-arbitrages-de-lecornu-1256762?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
-   "titre": "Budget : les chefs de la majorité sénatoriale fustigent les premiers arbitrages de Lecornu",
-   "date": "2026-12-12"
-  },
-  {
-   "n": 45,
-   "nom": "20 Minutes",
-   "url": "https://www.20minutes.fr/societe/4269579-20261212-cnews-manifestations-debrancher-chaine-information-continu-plusieurs-villes-france?at_medium=display&at_campaign=149",
-   "titre": "CNews : Des manifestations pour « débrancher » la chaîne d’information en continu dans plusieurs villes de France",
-   "date": "2026-12-12"
   }
  ],
- "genere": "2026-12-13T14:56:50.487033+00:00"
+ "genere": "2026-12-14T05:33:29.174091+00:00"
 }

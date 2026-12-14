@@ -1,0 +1,387 @@
+{
+ "titre": "Dimanche 13 décembre : ce que dit la presse",
+ "chapeau": "45 articles ont parlé du mouvement ce jour-là ; aucun chiffre n’a pu être recoupé par des médias de bords différents.",
+ "chiffres": [],
+ "points": [],
+ "recit": [
+  {
+   "texte": "Selon The Times of Israël, Retour sur la manifestation de droite à Kaplan : slogans racistes, arrestations, Ayalon bloquée, policiers blessés ; Netanyahu : « Ce n’est que le début ». Selon Ouest-France, Un rassemblement « pour dénoncer les violences policières » tourne court à Angers : les manifestants refoulés devant le Village Santa Claus.",
+   "sources": [
+    31,
+    33
+   ],
+   "theme": "Répression"
+  },
+  {
+   "texte": "Selon ladepeche.fr, Colère lycéenne : \"En Occitanie, il n’y a pas que Toulouse !\" Comment le mouvement entend s’étendre au-delà des grandes villes. Selon Ouest-France, « C’est un peu la course aux notes » : blocus, cours à distance… Comment évaluer les élèves après un trimestre perturbé dans les lycées ?. Selon Ouest-France, Mobilisation lycéenne. Menaces de mort, plaintes, nouvelle association : les derniers mois « intenses » de ce militant de la Sarthe. Selon Le Monde.fr, Mouvement lycéen : la Préfecture de police de Paris interdit tout rassemblement près de 16 établissements de la capitale la semaine prochaine.",
+   "sources": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "theme": "Le mouvement"
+  },
+  {
+   "texte": "Selon Sud Ouest, Présidentielle et pouvoir d’achat : « on compte tout », les habitudes du quotidien ont changé. Selon Sud Ouest, Présidentielle : salaires, cotisations, TVA… Quelles sont les propositions des candidats en faveur du pouvoir d’achat ?. Selon Sud Ouest, Vie chère : « On ne mangerait plus de viande sans ce système », ils font 700 km en car jusqu’à la frontière espagnole pour remplir leur chariot.",
+   "sources": [
+    12,
+    13,
+    24
+   ],
+   "theme": "Colère sociale"
+  },
+  {
+   "texte": "Selon franceinfo, Présidentielle 2027 : Laurent Nuñez réunira mardi les partis politiques pour une \"nouvelle consultation\" sur les dates du scrutin (repris par 4 médias). Selon Le Monde, EN DIRECT, présidentielle 2027 : David Lisnard prend la parole pour son premier grand meeting de campagne à Lyon (repris par 3 médias). Selon La Dépêche, PORTRAIT. Présidentielle 2027 : dans l'ombre de David Lisnard, qui est Alexandra Borchio Fontimp, l'un des rouages essentiels de la campagne du candidat Nouvelle Énergie ?. Selon 20 Minutes, Présidentielle 2027 : La promesse de Marine Le Pen et Marine Tondelier range sa veste verte.",
+   "sources": [
+    1,
+    2,
+    10,
+    14
+   ],
+   "theme": "Politique"
+  }
+ ],
+ "a_suivre": {
+  "texte": "Le prochain rendez-vous du mouvement est le samedi suivant ; les chiffres de chaque journée sont mis à jour au Baromètre.",
+  "sources": []
+ },
+ "date": "2026-12-13",
+ "numero": 73,
+ "jour_long": "dimanche 13 décembre",
+ "acte": "",
+ "auteur": "automatique",
+ "essais_ia": 1,
+ "sources": [
+  {
+   "n": 1,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/elections/presidentielle-2027-laurent-nunez-reunira-mardi-les-partis-politiques-pour-une-nouvelle-consultation-sur-les-dates-du-scrutin_8328072.html#xtor=RSS-3-[lestitres]",
+   "titre": "Présidentielle 2027 : Laurent Nuñez réunira mardi les partis politiques pour une \"nouvelle consultation\" sur les dates du scrutin",
+   "date": "2026-12-13"
+  },
+  {
+   "n": 2,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/live/2026/12/13/en-direct-presidentielle-2027-marine-le-pen-improvise-un-meeting-a-mayotte-tandis-que-david-lisnard-s-apprete-a-faire-son-premier-grand-discours-a-lyon_6821351_823448.html",
+   "titre": "EN DIRECT, présidentielle 2027 : David Lisnard prend la parole pour son premier grand meeting de campagne à Lyon",
+   "date": "2026-12-13"
+  },
+  {
+   "n": 3,
+   "nom": "ladepeche.fr",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxObGw1MGQ0MXNyZWpMRGRCV2xCZlRnN1l6QnJZeHAwaUtzejVmdmhwYTFNZmhCNnlzMWRSNHl4Qlo5cWZRNmRhRHJ2U3ZOSXhHcnUydVBKYUhaUjdMcnYyMFpMaXJrRm5XUGVoOUdvejViZV9UejQ0Z3JWaHZGZFlqeHNDdnpMVDJCWkR1LVRtUlJlQ19uamluYXpvZ3hUSFlhQmxSdWVYbklmZUxzUVBaMk9xZm96Z2xfZmRIZDhfTE50WGl4Ry1XQXBRZDdjZ19nY3NFeHBFU0Y3M21CNXhYWm43bTc2RDBUczNvNmdSUDk0NlpoZzVDNGVn?oc=5",
+   "titre": "Colère lycéenne : \"En Occitanie, il n’y a pas que Toulouse !\" Comment le mouvement entend s’étendre au-delà des grandes villes",
+   "date": "2026-12-13"
+  },
+  {
+   "n": 4,
+   "nom": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOX3FuNFpIZXF0aW5uak1BV3lFOHdIbTMxbG1kTWVSb1d2ZzQ5RmdMMkpJSHlheG96UW9nbGtHTGlOT0xDTGRkc3Z6WnJWOUltZlBjNEZUWEhZN0llOThDcDVCbm5pa0xIbFJfcVp1eFJnY0Z2MEVMRi15NWxLTkxtVjhrdDNhb05Bb1d2bThlSkRRWGNLYjZFbUhoY0NsSGNOQUx2dWpOZlRjNDlLWTZHcDM3Q2xrS2pTLXotWDBVYW4tTWVzS1dtNlJBQ0lic0tIcHJWYlJFOWstcXlPdGRMV1ZRdEJFNkNSSWN3MGNjSGlwaVZ5T2ZTYnAwRmFIRjRKUEwtVXp3eVZLblBqaXFrUVNyTUM5bWJwTzZpSmxoSXBpei1GQWl0Wnh1N1duNHZi?oc=5",
+   "titre": "« C’est un peu la course aux notes » : blocus, cours à distance… Comment évaluer les élèves après un trimestre perturbé dans les lycées ?",
+   "date": "2026-12-13"
+  },
+  {
+   "n": 5,
+   "nom": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNVXMxMmtCenkycjVLcDFBWnZhYmp6M0tXUkJYY3VEM1lwcUFIQXJBazZGdFNkXzNYTUxxRVlSV256c2hPc1ZNNzFaaWtlMExGTncwVTBaQmJ3OVIzUk1fa3J5c3VVdmVDUzdGcllkUm9DczBpWWR5X1JHLTNJeW5BOWFKRjNjR1c0ZlhYRmQ4WTFiX01oRmptYlB0U0VzLUdBbHVCMnRseVF2RkdsQkRxVlJkcHZxSFdyNkp1UnlBRnlCWEtfekxQYTFuUk9aYzNxQWUySjJKbVNPaElDck41TVVZeE9mTmJDZU9ONHIydVVubkxaMUtxdThnV2dfbXlWXzFtVjRMZDJ3alBScmFIeG9wX1E4bjZSRVVnUTRDaEJKVDQ?oc=5",
+   "titre": "Mobilisation lycéenne. Menaces de mort, plaintes, nouvelle association : les derniers mois « intenses » de ce militant de la Sarthe",
+   "date": "2026-12-13"
+  },
+  {
+   "n": 6,
+   "nom": "Le Monde.fr",
+   "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNZ19tM19qNVN6RXc3UWJUS2xJYTlkMTNPc3UyYl9IaVota0YzVjk3QlFrbkRxVkdGUkc0LWI2MFVkWFdpVHRNWUZFeUFuZ1A2dU1LdW5TTjlKUjBNYlo2RHpTLTNmaFZTTkI1QUNCZGxvMW5VdUNXVGxHZnhjNElPM0VlcXdDZ0tuLTJhNDZYSzJHbXA3VjhQQ1RPLWd5ZWdSaDVielliaDV3dUNIQjhlVGNrMjNUTFJYa0drQkhrSzgwYXFUTHp6VGJWdENwQVloZm1HZHpWaUljdzdCYzdIZkVTMzR0clYzZHVmSk1XaExQeERQVXBrdkU0dWNmbE9Lb2RkVm9VQVoxZm9mRFE1U1ZIMEJoc01ORmJQTEpqMXhmZ25CbC1rRDJnNXFfNnZS?oc=5",
+   "titre": "Mouvement lycéen : la Préfecture de police de Paris interdit tout rassemblement près de 16 établissements de la capitale la semaine prochaine",
+   "date": "2026-12-13"
+  },
+  {
+   "n": 7,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/faits-divers/serbie-le-bilan-grimpe-a-14-morts-apres-l-explosion-d-une-usine-d-explosifs-dont-les-causes-restent-inconnues-deuil-national-de-trois-jours-31910629.php",
+   "titre": "Serbie : le bilan grimpe à 14 morts après l’explosion d’une usine d’explosifs dont les causes restent inconnues, deuil national de trois jours",
+   "date": "2026-12-13"
+  },
+  {
+   "n": 8,
+   "nom": "Le Parisien",
+   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNcEw1blBWU0JNM1ZkZFVNTDZEY2thLUZxRmh5M2pWNGM4ckdLS1U3SmdYeExhemNralRWVURWZTBZNlpOeFZWQVBQNWdGb1hEV19hdWxIT3VubTREQTYyQlFHQ2VXd2lwNkJYc3NOem92RHdCSzRDTENRaGQ1b0lLaTJ3b1A2QmJnWDNMOXJpSHFZR1pjNDRPTFU1LThMT2wwRlhjMVU0WkpRTGpBeHl4LTlaQ045ajdlRnRqUU9YR2ZpUlhMMlAzMlZ3bHNGRjlqcUFoZlpGM3JtN21IOGhISWZDblV3U0lKWk1rTnR0QnFfUWQyR1kybk55ZEN3UW03STQ4bEZ5bUNxX0M5SV9rRzQ4dlVZQQ?oc=5",
+   "titre": "Mobilisation lycéenne en Occitanie : une coordination régionale lancée pour ne pas laisser s’éteindre le mouvement",
+   "date": "2026-12-13"
+  },
+  {
+   "n": 9,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/etudiant/lycee/mouvement-lyceen-en-occitanie-les-jeunes-creent-une-coordination-regionale-pour-structurer-et-elargir-leur-mobilisation-31909602.php",
+   "titre": "Mouvement lycéen : en Occitanie, les jeunes créent une coordination régionale pour structurer et élargir leur mobilisation",
+   "date": "2026-12-13"
+  },
+  {
+   "n": 10,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/13/portrait-presidentielles-2027-dans-lombre-de-david-lisnard-qui-est-alexandra-borchio-fontimp-lun-des-rouages-essentiels-de-la-campagne-du-candidat-13701353.php",
+   "titre": "PORTRAIT. Présidentielle 2027 : dans l'ombre de David Lisnard, qui est Alexandra Borchio Fontimp, l'un des rouages essentiels de la campagne du candidat Nouvelle Énergie ?",
+   "date": "2026-12-13"
+  },
+  {
+   "n": 11,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/faits-divers/mort-de-valentin-a-nimes-plusieurs-centaines-de-personnes-participent-a-un-hommage-interdit-par-la-prefecture_8327847.html#xtor=RSS-3-[lestitres]",
+   "titre": "Mort de Valentin à Nîmes : plusieurs centaines de personnes participent à un hommage interdit par la préfecture",
+   "date": "2026-12-13"
+  },
+  {
+   "n": 12,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/elections/presidentielle/presidentielle-et-pouvoir-d-achat-on-compte-tout-les-habitudes-du-quotidien-ont-change-31850274.php",
+   "titre": "Présidentielle et pouvoir d’achat : « on compte tout », les habitudes du quotidien ont changé",
+   "date": "2026-12-13"
+  },
+  {
+   "n": 13,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/elections/presidentielle/presidentielle-salaires-cotisations-tva-quelles-sont-les-propositions-des-candidats-pour-le-pouvoir-d-achat-31838812.php",
+   "titre": "Présidentielle : salaires, cotisations, TVA… Quelles sont les propositions des candidats en faveur du pouvoir d’achat ?",
+   "date": "2026-12-13"
+  },
+  {
+   "n": 14,
+   "nom": "20 Minutes",
+   "url": "https://www.20minutes.fr/politique/4269707-20261213-presidentielle-2027-promesse-marine-pen-marine-tondelier-range-veste-verte?at_medium=display&at_campaign=149",
+   "titre": "Présidentielle 2027 : La promesse de Marine Le Pen et Marine Tondelier range sa veste verte",
+   "date": "2026-12-13"
+  },
+  {
+   "n": 15,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/13/en-periode-de-campagne-electorale-le-mauvais-algorithme-c-est-bien-sur-toujours-celui-qui-pousse-les-messages-du-camp-d-en-face_6821413_3232.html",
+   "titre": "« En période de campagne électorale, le mauvais algorithme, c’est bien sûr toujours celui qui pousse les messages du camp d’en face »",
+   "date": "2026-12-13"
+  },
+  {
+   "n": 16,
+   "nom": "20 Minutes",
+   "url": "https://www.20minutes.fr/politique/4269664-20261213-presidentielle-2027-rallume-flamme-lyon-david-lisnard-reussi-demonstration-force?at_medium=display&at_campaign=149",
+   "titre": "Présidentielle 2027 : « Il rallume la flamme… » A Lyon, David Lisnard a-t-il réussi sa « démonstration de force ? »",
+   "date": "2026-12-13"
+  },
+  {
+   "n": 17,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/un-nouveau-bilan-fait-etat-de-13-morts-apres-l-explosion-d-une-usine-en-serbie_8327559.html#xtor=RSS-3-[lestitres]",
+   "titre": "Un nouveau bilan fait état de 14 morts après l'explosion de l'usine près de la capitale serbe",
+   "date": "2026-12-13"
+  },
+  {
+   "n": 18,
+   "nom": "Place Gre'net",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNanM3ZkFpVVUtVlNxS04xV1dkWmk4ZTZKOHFibFJHN0wxQS00ZmduRjRjQUd0ajF5WUJvS2tzdTltalUxTkFIVHI2WktDMU9nS3AtUGphbW1xRnpnRW9yVU1ISGRuU01YUUVIZEdZanFDRVV2cVJQWVZ6a2dUMlN0dXlhVkZLQnZ2VHdOU01CTFUzYU42TzRDS29XSWFmSEx6OXQzRmw3NlVMSTdFYzloRWJPMXFodjdiVjVOTkZYbGdsZ3k0VWhwZnpvZmlJQ1VYbkIyR3dBYUR4SjVfUWQzWWh1ZFhnZw?oc=5",
+   "titre": "Acte IX contre la vie chère à Grenoble : une mobilisation en recul avant le grand rendez-vous du 19 décembre",
+   "date": "2026-12-13"
+  },
+  {
+   "n": 19,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/13/presidentielle-2027-oppose-au-ralliement-des-ecologistes-a-jean-luc-melenchon-le-chef-de-file-des-verts-a-toulouse-rejoint-yannick-jadot-13701303.php",
+   "titre": "Présidentielle 2027 : opposé au ralliement des Écologistes à Jean-Luc Mélenchon, le chef de file des Verts à Toulouse rejoint Yannick Jadot",
+   "date": "2026-12-13"
+  },
+  {
+   "n": 20,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/13/apres-le-meurtre-brutal-de-jacky-liang-par-des-adolescents-a-new-york-le-debat-sur-la-justice-des-mineurs-monte-aux-etats-unis_6821412_3210.html",
+   "titre": "Après le meurtre brutal de Jacky Liang par des adolescents à New York, le débat sur la justice des mineurs monte aux Etats-Unis",
+   "date": "2026-12-13"
+  },
+  {
+   "n": 21,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/societe/meurtre-de-valentin-plus-de-500-personnes-rassemblees-a-nimes-pour-denoncer-la-justice-nulle-part-1257215?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "Meurtre de Valentin : plus de 500 personnes rassemblées à Nîmes pour dénoncer la «justice nulle part»",
+   "date": "2026-12-13"
+  },
+  {
+   "n": 22,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/13/presidentielle-2027-apres-leur-ralliement-a-jean-luc-melenchon-les-ecologistes-esperent-ne-pas-etre-dilues-dans-la-campagne-de-lfi_6821410_823448.html",
+   "titre": "Présidentielle 2027 : après leur ralliement à Jean-Luc Mélenchon, les écologistes espèrent ne pas être dilués dans la campagne de LFI",
+   "date": "2026-12-13"
+  },
+  {
+   "n": 23,
+   "nom": "L'Express",
+   "url": "https://www.lexpress.fr/politique/presidentielle-2027-comment-david-lisnard-impose-sa-droite-liberale-PZAHE2UUYNFWNND3HJQ2OAFIZM/",
+   "titre": "Présidentielle 2027 : comment David Lisnard impose sa droite libérale",
+   "date": "2026-12-13"
+  },
+  {
+   "n": 24,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/economie/inflation/vie-chere-on-ne-mangerait-plus-de-viande-sans-ce-systeme-ils-font-700-km-en-car-jusqu-a-la-frontiere-espagnole-pour-remplir-leur-chariot-31902948.php",
+   "titre": "Vie chère : « On ne mangerait plus de viande sans ce système », ils font 700 km en car jusqu’à la frontière espagnole pour remplir leur chariot",
+   "date": "2026-12-13"
+  },
+  {
+   "n": 25,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/13/presidentielle-2027-marine-tondelier-nest-plus-candidate-et-soutient-jean-luc-melenchon-les-militants-ecologistes-ont-vote-laccord-de-coalition-avec-13701474.php",
+   "titre": "Présidentielle 2027 : Marine Tondelier n'est plus candidate et soutient Jean-Luc Mélenchon, les militants écologistes ont voté l'accord de coalition avec LFI à 67 %",
+   "date": "2026-12-13"
+  },
+  {
+   "n": 26,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/elections/presidentielle/presidentielle-2027-fin-des-35-heures-et-contrat-de-travail-unique-david-lisnard-veut-supprimer-les-contraintes-et-cible-lfi-31905431.php",
+   "titre": "Présidentielle 2027 : fin des 35 heures et contrat de travail unique, David Lisnard veut supprimer « les contraintes » et cible LFI",
+   "date": "2026-12-13"
+  },
+  {
+   "n": 27,
+   "nom": "Paris Normandie",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVUJOTjV2cEF0WXVxU2VyTDV4SFZ1OHlVRGhjbFpmQm9Zb01XNURTeThsUUhtTjBNVFd6RWJJR0d4Q0lSd194UDlZSk01Ujc3dGhDNHRGV1Q4Mk50NzlKc0ExRkR1VEM4SGVQZHFSbmhqM3llajVFNUxMbk9vamdlRHhMYzRkNTNkM0FYbmt4aVN1VDNZemNMczVFV3V6VkU2aTFlWU9xZTF3Y2FQR3dPSkVoS0JVbi14eVA4ZkwyUnBlZmYyejBEY3M2UWlzazFDUTVXZg?oc=5",
+   "titre": "Qui a peint cette longue fresque en soutien à la mobilisation lycéenne, sous un pont de Rouen",
+   "date": "2026-12-13"
+  },
+  {
+   "n": 28,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/politique/election-presidentielle-2027-pour-son-premier-grand-meeting-david-lisnard-salue-le-vent-de-liberte-qui-souffle-sur-sa-candidature-1257176?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "Élection présidentielle 2027 : pour son premier grand meeting, David Lisnard salue «le vent de liberté» qui souffle sur sa candidature",
+   "date": "2026-12-13"
+  },
+  {
+   "n": 29,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/societe/education/mouvement-lyceen-la-prefecture-de-police-de-paris-interdit-les-rassemblements-pres-de-16-lycees-jusquaux-vacances-de-noel-20261213_AGQZTEZ7LJGBPIQA6I2XH5YJ2I/",
+   "titre": "Mouvement lycéen : la préfecture de police de Paris interdit les rassemblements près de 16 lycées jusqu’aux vacances de Noël",
+   "date": "2026-12-13"
+  },
+  {
+   "n": 30,
+   "nom": "20 Minutes",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNSWg0LUdFZlBlMlNILXNTVzdxX1ZIb3RTWF9wQ05kQk14U21nRm1tTkhCamxZYzQxSEE1RV9QVzRta3lUS0oxRzRtY1JUQUZvc1FRWDVSQ19FQUpIaEEza3RIYW5kMS11ZkNFdWdJRE9JS2NxYXluS2xXOTJDMVdhNjZDUWl4Z2RVLWEyVFVqdE1ZQWp3enYyWnJyQnZXVUVLUzllTXh3ZXF2dlB5VU9hVnhtYkE2WUNDdmoyWGxLeEZuZXpzbXBmVVpHUTczZk9kQjQ0b3g0a1VjYjNueDhRVnRUeHFZVFVBRjEyRG9qaVN2M1lKZ19TaXJXc2xHUWpheWFULQ?oc=5",
+   "titre": "Mobilisation lycéenne : La préfecture de police de Paris interdit tout rassemblement non déclaré près de 16 lycées",
+   "date": "2026-12-13"
+  },
+  {
+   "n": 31,
+   "nom": "The Times of Israël",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQb2E2amJNWkZRTWNCYVFOdFZuYmk2bExUdXp6U0FmTHROSDRPa3hvalBSZnU1c2NManFtYjE4UDB3SkNuWWtheHRuNnFMck9OY3dqNnJaWkl6R0hiS3A1ajhhNHRVeVVtX3VRSHM3Z09XYzJmZXdRZDducmxpWUphUGF3ZEdnMjZsZXVoR1d2am40VHJjdndwd3VFdTRZb3JyNUhMSlpGcGhZOW96eHZkZUd3VEQ1NlgzWjVYWFRRQmN5N0dxRkZWSC02WnNkdHF4QkJObElLWVVNTEk0NXNyR09EZTFYXzctZ1owTDdBZHFFNE1RamttOVV0RENiRktrLWZIbNIBhAJBVV95cUxQb2E2amJNWkZRTWNCYVFOdFZuYmk2bExUdXp6U0FmTHROSDRPa3hvalBSZnU1c2NManFtYjE4UDB3SkNuWWtheHRuNnFMck9OY3dqNnJaWkl6R0hiS3A1ajhhNHRVeVVtX3VRSHM3Z09XYzJmZXdRZDducmxpWUphUGF3ZEdnMjZsZXVoR1d2am40VHJjdndwd3VFdTRZb3JyNUhMSlpGcGhZOW96eHZkZUd3VEQ1NlgzWjVYWFRRQmN5N0dxRkZWSC02WnNkdHF4QkJObElLWVVNTEk0NXNyR09EZTFYXzctZ1owTDdBZHFFNE1RamttOVV0RENiRktrLWZIbA?oc=5",
+   "titre": "Retour sur la manifestation de droite à Kaplan : slogans racistes, arrestations, Ayalon bloquée, policiers blessés ; Netanyahu : « Ce n’est que le début »",
+   "date": "2026-12-13"
+  },
+  {
+   "n": 32,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/13/direct-presidentielle-2027-les-militants-ecologistes-votent-pour-le-ralliement-a-la-candidature-de-jean-luc-melenchon-a-67-13701101.php",
+   "titre": "DIRECT. Présidentielle 2027 : \"Quelle est belle la nouvelle énergie pour la France\", lance David Lisnard en préambule de son meeting à Lyon",
+   "date": "2026-12-13"
+  },
+  {
+   "n": 33,
+   "nom": "Ouest-France",
+   "url": "https://www.ouest-france.fr/societe/manifestation/un-rassemblement-pour-denoncer-les-violences-policieres-tourne-court-a-angers-les-manifestants-refoules-devant-le-village-santa-claus-e9cebe12-f6fa-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+   "titre": "Un rassemblement « pour dénoncer les violences policières » tourne court à Angers : les manifestants refoulés devant le Village Santa Claus",
+   "date": "2026-12-13"
+  },
+  {
+   "n": 34,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/",
+   "titre": "EN DIRECT – Présidentielle 2027 : 15 000 personnes attendent la prise de parole de David Lisnard à Lyon, second crash test après «l’Heure de vérité»",
+   "date": "2026-12-13"
+  },
+  {
+   "n": 35,
+   "nom": "Le Devoir",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSTNoa3FxOTNCSVV1OWl1eGFDcVh6bVVLcDBKR2R3RS1XRHl5RkNYWnRHNlI4NGhsTENJM1dxSWgxb1FQVTAtLUJLWkpNRFBrbTJTbk8xRmdIR0hmalptZkNUdHhKRnBNd3dzWUo5MXNPWTdlUmZIUWY4XzFVQkZMeEhhZHgyQlZkajgyd0dkSEZSd25LdXZuVmRIUGZONVFlc19fanQwZDVQbFc1MWNKLUJGVHduOUgtbUxz?oc=5",
+   "titre": "16 arrestations dans une manifestation contre le nouveau gouvernement israélien",
+   "date": "2026-12-13"
+  },
+  {
+   "n": 36,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/gouvernement/le-ministre-de-l-education-nationale-assure-que-l-ensemble-des-mesures-annoncees-pour-les-lyceens-depend-de-l-adoption-du-budget_AN-202612130301.html",
+   "titre": "Le ministre de l'Éducation nationale assure que \"l'ensemble des mesures\" annoncées pour les lycéens \"dépend de l'adoption du budget\"",
+   "date": "2026-12-13"
+  },
+  {
+   "n": 37,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/13/presidentielle-2027-en-nouvelle-caledonie-les-independantistes-tournent-la-page-du-parti-socialiste-et-misent-sur-jean-luc-melenchon_6821390_823448.html",
+   "titre": "Présidentielle 2027 : en Nouvelle-Calédonie, les indépendantistes tournent la page du Parti socialiste et misent sur Jean-Luc Mélenchon",
+   "date": "2026-12-13"
+  },
+  {
+   "n": 38,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/politique/dominique-de-villepin/presidentielle-2027-pour-villepin-le-phenomene-lisnard-est-un-malentendu-31902397.php",
+   "titre": "Présidentielle 2027 : pour Villepin, « le phénomène Lisnard » est « un malentendu »",
+   "date": "2026-12-13"
+  },
+  {
+   "n": 39,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/13/presidentielle-2027-l-etat-francais-a-ete-concu-pour-etre-place-au-dessus-et-en-dehors-de-la-societe_6821383_3232.html",
+   "titre": "Présidentielle 2027 : « L’Etat français a été conçu pour être placé au-dessus et en dehors de la société »",
+   "date": "2026-12-13"
+  },
+  {
+   "n": 40,
+   "nom": "www.prudencia.media",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUUstRnpyWDJOaXZHU0dFUTlNUkVLN3NzaEFUbDRoWlZGTDRSZTQzLXdORkowcnNSb0JfNUI1TnVBREhhZjJsSlczZVN2emZaNldWTG0yWndqSUd1RUdxSnlNblo0QTV4TmRoZUJOQ09hbFFjX0tpVWNsdFVmczB0WFNtOTBVZWwyRVpjaUJnaHJJdVcxTGdiM3pfc0hmaXljaUpDRndnUjFKeGtPNkU3TXdzM1lTSHM?oc=5",
+   "titre": "Manifestations rivales à Tel-Aviv après l’investiture de Gadi Eisenkot",
+   "date": "2026-12-13"
+  },
+  {
+   "n": 41,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/politique/presidentielle-2027-la-gauche-a-gagne-assure-un-auditeur-1257104?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "Présidentielle 2027 : « La gauche a gagné », assure un auditeur",
+   "date": "2026-12-13"
+  },
+  {
+   "n": 42,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/politique/education/colere-des-lyceens-le-ministre-de-l-education-denonce-un-niveau-de-violence-qu-on-n-a-jamais-connu-et-appelle-au-retour-en-cours-31901678.php",
+   "titre": "Colère des lycéens : le ministre de l’Éducation dénonce « un niveau de violence qu’on n’a jamais connu » et appelle au retour en cours",
+   "date": "2026-12-13"
+  },
+  {
+   "n": 43,
+   "nom": "France 24",
+   "url": "https://www.france24.com/fr/moyen-orient/20261213-manifestations-hezbollah-explosion-serbie-gouvernement-isra%C3%A9lien-semaine-en-images",
+   "titre": "Manifestations du Hezbollah, explosion en Serbie, gouvernement israélien : la semaine en images",
+   "date": "2026-12-13"
+  },
+  {
+   "n": 44,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/video/2026/12/13/presidentielle-2027-marine-tondelier-annonce-le-retrait-de-sa-candidature_6821372_823448.html",
+   "titre": "Vidéo - Présidentielle 2027 : l’annonce par Marine Tondelier du retrait de sa candidature",
+   "date": "2026-12-13"
+  },
+  {
+   "n": 45,
+   "nom": "Anadolu Ajansı",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPNGZ1NlJ3QXBSXzZFdmJnaTFIbUtHWC1DV3pCV2hZLWRpbWYzQjB5cHROZkRCQUhEdUpzQjZ4cXpnWGNPa1pCS3lKQ0s2LWNaVjRXcVkwNkxrLTROYkY2NTN2Ni1ubk1IcE9aVVFhem9QZHdQenFVaUxsM0N3Njh2TFNfU0YzZXVpR0xQbzZmZmxkQ1hHSEgzSkdaeENVVmQ3bF9Wdm10MkNFWVI1ZkNybzJxa1ZaaVBrVHhUTnR5MzJsbkxEVXBIV2ZLcHRUSkhqdGRoQmJ2d2k3V1JIUk9YU0pSbnJYUU04LWRhTzl3d0hJSk1TRy1YWnNDOE9DNFpfZVZQNzlHV1Y1RFg3empz?oc=5",
+   "titre": "France : Édouard Geffray appelle les lycéens à reprendre les cours et défend les mesures annoncées face à la crise",
+   "date": "2026-12-13"
+  },
+  {
+   "n": 46,
+   "nom": "IsraJ",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQYUFPV1hsZEhZeFZ2M3MzSzhqTWFLU0VaVFcxX2IzUE8zOGRNak9wbFlqd01Gc0VsN1lBNlpwcmwtTFZISjluTVl4Z2p5bWJFMWdwcnRkbWpwNU16WkVzeWlmZDZVeFR5Ul95VFNaRFhsbjc3WjNldC14Y3dQVVRUUUJlcWY4MXMzYXF5ZzZVYTNUd0RoYUJCZl9wNXpWTVByMUlGekI2OUFiTUVKNF9NRXFQakVJOHN2VGNxekFFZW14SklIeEpvVjBLVUxrT1hoTElqbXhscDdUU3JvZGFXUlJBaU5NYnRoaUt3dno4M0lKQ1FFd3ZVLUhR?oc=5",
+   "titre": "30 interpellations, le périphérique Ayalon bloqué pendant 5 heures: le bilan de la manifestation contre le gouvernement Eisenkot",
+   "date": "2026-12-13"
+  },
+  {
+   "n": 47,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/si-le-budget-n-est-pas-attribue-je-n-ai-pas-les-400-000-heures-de-rattrapage-previent-le-ministre-de-l-education-nationale-apres-trois-mois-de-mobilisation-des-lyceens_8185382.html#xtor=RSS-3-[lestitres]",
+   "titre": "\"Si le budget n'est pas attribué, je n'ai pas les 400 000 heures de rattrapage\", prévient le ministre de l'Éducation nationale après trois mois de mobilisation des lycéens",
+   "date": "2026-12-13"
+  }
+ ],
+ "genere": "2026-12-14T05:33:29.078157+00:00"
+}
