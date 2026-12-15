@@ -1,0 +1,383 @@
+{
+ "titre": "Lundi 14 décembre : ce que dit la presse",
+ "chapeau": "45 articles ont parlé du mouvement ce jour-là ; aucun chiffre n’a pu être recoupé par des médias de bords différents.",
+ "chiffres": [],
+ "points": [],
+ "recit": [
+  {
+   "texte": "Selon Libération, Chaos du 17 octobre : plusieurs suspects identifiés par les enquêteurs et placés en garde à vue. Selon Mediapart, Blessés en manifestation: des témoignages inédits pour documenter la répression. Selon Mediapart, Blessés, grenades: cinq questions auxquelles le ministre de l’intérieur refuse de répondre. Selon Libération, «Acab» : la police récupère le slogan antiflic et relance malgré elle le débat juridique l’entourant.",
+   "sources": [
+    10,
+    25,
+    26,
+    37
+   ],
+   "theme": "Répression"
+  },
+  {
+   "texte": "Selon ladepeche.fr, L'incendie a causé près d'un million d'euros de dégâts dans un lycée près de Toulouse lors de la manifestation : quatre adolescents scolarisés dans l'établissement arrêtés par la Police nationale. Selon Le Parisien, Vitry-sur-Seine : figure de la mobilisation lycéenne et fils d’une élue LFI, Hamet exclu définitivement de son lycée. Selon Libération, Présidentielle 2027 : conserver le 2 mai ou changer les dates, c’est quand qu’on vote ?. Selon ici.fr, À Limoges, des manifestants blessés en tombant sur les bords de Vienne en marge de la mobilisation contre la vie chère.",
+   "sources": [
+    1,
+    7,
+    11,
+    13
+   ],
+   "theme": "Le mouvement"
+  },
+  {
+   "texte": "Selon franceinfo, \"Les boutons d'alarme ne fonctionnent pas\" : la colère des habitants face aux pannes d'ascenseurs. Selon Europe 1, Hausse du prix des péages : «Ceux qui payent, c'est toujours nous», déplore un automobiliste.",
+   "sources": [
+    3,
+    22
+   ],
+   "theme": "Colère sociale"
+  },
+  {
+   "texte": "Selon 20 Minutes, Budget 2027 : Lecornu retient la « taxe lapin » qui sanctionne les rendez-vous médicaux non honorés. Selon La Croix, Budget 2027 : à quelques mètres de l’arrivée, tout le monde mis à contribution. Selon RFI, France: Lecornu esquive les motions de censure et enchaîne les 49.3 pour faire passer le budget de l'État.",
+   "sources": [
+    4,
+    23,
+    34
+   ],
+   "theme": "Argent et crise"
+  },
+  {
+   "texte": "Selon franceinfo, Présidentielle 2027 : Gabriel Attal acte l'impossibilité d'une primaire de la droite et du centre et assure qu'il maintiendra sa candidature \"jusqu'au bout\". Selon BFMTV, Accord Écolos-LFI : \"Le bal des faux-culs\" (Lecornu) - 14/12. Selon La Dépêche, REPLAY. Présidentielle 2027 : Gabriel Attal prend acte que la primaire de la droite et du centre n'aura \"pas lieu\" et maintient sa candidature. Selon La Croix, Présidentielle 2027 : la primaire « n’aura pas lieu » dit Attal… Le résumé de ce lundi 14 décembre.",
+   "sources": [
+    2,
+    5,
+    6,
+    8
+   ],
+   "theme": "Politique"
+  }
+ ],
+ "a_suivre": {
+  "texte": "Le prochain rendez-vous du mouvement est le samedi suivant ; les chiffres de chaque journée sont mis à jour au Baromètre.",
+  "sources": []
+ },
+ "date": "2026-12-14",
+ "numero": 74,
+ "jour_long": "lundi 14 décembre",
+ "acte": "",
+ "auteur": "automatique",
+ "essais_ia": 1,
+ "sources": [
+  {
+   "n": 1,
+   "nom": "ladepeche.fr",
+   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQZkN6dFh3V2JIX0lmUTBGMGdrMEVHR2lZaWVnOTk3U3Z2czQxUnhPY0dqY2Jub2lhTWtXZzk5YzJyb2VBMjg1dGRTUGdPX01zWGNQRkJfNk96dHpkLUF5QzBhWU1yUmJka0otV21TQmNya0NSV000Tk5CMHliZFdwMGNJTnk5NE13bWlucXNMY2xxaFBkRmtiZFJWRkhkalkyZFh3Z2dqcUUteXZ6Y3JzcVJTWVpKYVd2QTdxaHhOa0dlVHpZcnZwWUF3a1dvNmxFNWloYTFWalBWLWNRdXNQcEZtejlwdVg0SWF5V1B5XzRMb0tXdUwzUmhFVWFVbDBfZHJZbHFoRlJ6b2pxTk1Vc3ZCNk80MnZ3eDRfSGRuVFpCNkpSbWc?oc=5",
+   "titre": "L'incendie a causé près d'un million d'euros de dégâts dans un lycée près de Toulouse lors de la manifestation : quatre adolescents scolarisés dans l'établissement arrêtés par la Police nationale",
+   "date": "2026-12-14"
+  },
+  {
+   "n": 2,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/elections/presidentielle-en-meeting-en-martinique-jean-luc-melenchon-accuse-david-lisnard-de-vouloir-saccager-la-securite-sociale_8328261.html#xtor=RSS-3-[lestitres]",
+   "titre": "Présidentielle 2027 : Gabriel Attal acte l'impossibilité d'une primaire de la droite et du centre et assure qu'il maintiendra sa candidature \"jusqu'au bout\"",
+   "date": "2026-12-14"
+  },
+  {
+   "n": 3,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/societe/les-boutons-d-alarme-ne-fonctionnent-pas-la-colere-des-habitants-face-aux-pannes-d-ascenseurs_8329338.html#xtor=RSS-3-%5Bsociete%5D",
+   "titre": "\"Les boutons d'alarme ne fonctionnent pas\" : la colère des habitants face aux pannes d'ascenseurs",
+   "date": "2026-12-14"
+  },
+  {
+   "n": 4,
+   "nom": "20 Minutes",
+   "url": "https://www.20minutes.fr/politique/assemblee_nationale/4270082-20261214-budget-2027-lecornu-retient-taxe-lapin-sanctionne-rendez-medicaux-non-honores?at_medium=display&at_campaign=149",
+   "titre": "Budget 2027 : Lecornu retient la « taxe lapin » qui sanctionne les rendez-vous médicaux non honorés",
+   "date": "2026-12-14"
+  },
+  {
+   "n": 5,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-accord-ecolos-lfi-le-bal-des-faux-culs-lecornu-14-12_VN-202612140904.html",
+   "titre": "Accord Écolos-LFI : \"Le bal des faux-culs\" (Lecornu) - 14/12",
+   "date": "2026-12-14"
+  },
+  {
+   "n": 6,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/14/direct-presidentielle-2027-traite-de-neofasciste-par-lisnard-melenchon-replique-depuis-la-martinique-et-oppose-notre-collectivisme-a-la-propriete-13702264.php",
+   "titre": "REPLAY. Présidentielle 2027 : Gabriel Attal prend acte que la primaire de la droite et du centre n'aura \"pas lieu\" et maintient sa candidature",
+   "date": "2026-12-14"
+  },
+  {
+   "n": 7,
+   "nom": "Le Parisien",
+   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPUnExVk1rZE4tOUg1S3gzUFhpbmRDM0xhSFV1NTRJekZQdkFTSmF4MkJrcV9vNWUzUXV1X0NGbUQ5ai1OalJhUjNCSFVGaGVacm10NDBEVjE3VzVKSWF5aDV2eVJOb0lnclA5NHYwbkpoVUNwdmp0Y2xGZkNSQmRndlBxcUZUSk9nREFsLUZxM2IzeTl3Xy0wZE1ZcHZCcExnMzV1ODJVelJEbUpxYnJBSFFjbWtGbGpIcHlOcE5YNmNEV1ZnWVFpT2hSYTdNUTNqWjdBX0VVQ05uRmoxQU13Ym1oRENIcjBMWFhIcHZ0TzlmUlk0c2lHc19ENHN4YVQ4eV9ZNGw3NzdldEMtVUR6WW5Va1ZUbUUyb09iMXZkS0xVZw?oc=5",
+   "titre": "Vitry-sur-Seine : figure de la mobilisation lycéenne et fils d’une élue LFI, Hamet exclu définitivement de son lycée",
+   "date": "2026-12-14"
+  },
+  {
+   "n": 8,
+   "nom": "La Croix",
+   "url": "https://www.la-croix.com/politique/presidentielle-2027-jour-125-candidats-programmes-propositions-election-aujourdhui-20261214",
+   "titre": "Présidentielle 2027 : la primaire « n’aura pas lieu » dit Attal… Le résumé de ce lundi 14 décembre",
+   "date": "2026-12-14"
+  },
+  {
+   "n": 9,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/14/presidentielle-2027-lerreur-est-humaine-repond-jean-luc-melenchon-a-marine-tondelier-qui-a-reclame-des-mots-forts-contre-lantisemitisme-13703226.php",
+   "titre": "Présidentielle 2027 : \"L'erreur est humaine\", répond Jean-Luc Mélenchon à Marine Tondelier qui a réclamé des mots forts contre l'antisémitisme",
+   "date": "2026-12-14"
+  },
+  {
+   "n": 10,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/societe/police-justice/chaos-du-17-octobre-plusieurs-suspects-identifies-par-les-enqueteurs-et-places-en-garde-a-vue-20261214_S2E55U6IPRA3DAD4OJGLQ5MCXA/",
+   "titre": "Chaos du 17 octobre : plusieurs suspects identifiés par les enquêteurs et placés en garde à vue",
+   "date": "2026-12-14"
+  },
+  {
+   "n": 11,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/politique/elections/presidentielle-2027-conserver-le-2-mai-ou-changer-les-dates-cest-quand-quon-vote-20261214_5IYCGQH6CBCEVMW4A72VO5CRPM/",
+   "titre": "Présidentielle 2027 : conserver le 2 mai ou changer les dates, c’est quand qu’on vote ?",
+   "date": "2026-12-14"
+  },
+  {
+   "n": 12,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/politique/presidentielle-2027-gabriel-attal-prend-acte-de-l-absence-de-primaire-et-entend-maintenir-sa-candidature-31921497.php",
+   "titre": "Présidentielle 2027 : Gabriel Attal prend acte de l’absence de primaire et entend « maintenir » sa candidature",
+   "date": "2026-12-14"
+  },
+  {
+   "n": 13,
+   "nom": "ici.fr",
+   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPelZpTFZGYWdHMzR1WHdEWVVRUDJEWlNRbEY4Z0RnUkdzWkhfZ0xSYWhoLTVjVnJUWnpCUm5MbVZYdUxvWUJNOW9id1ZxTEdKNlJLMlZselV1a3p5X0RMLXNER1hxWkF5ZldPd2lfT1I3a3AxaGxkUkdac1ZHUlV2cXhRUzRVdnBIQ0w3eWV6V1JzaDR6T2FsNkhzTTlJaXNadE43TEFqejN6bUNQbkxmMnhYNzdMdGpiM1RyUWlWRWcwWjNsVFFXLVBBR0h1cGlEQ0hza3YxR0Q5bVlNUkp2ckFHZ0d3cTJDdkNxRm5PdGJXdDNEejVDR3FWYklQRjRyQ2IxUFRyOF9HVks3eFJ2ckxnMGdYZw?oc=5",
+   "titre": "À Limoges, des manifestants blessés en tombant sur les bords de Vienne en marge de la mobilisation contre la vie chère",
+   "date": "2026-12-14"
+  },
+  {
+   "n": 14,
+   "nom": "RFI",
+   "url": "https://www.rfi.fr/fr/france/20261214-pr%C3%A9sidentielle-en-france-tondelier-estime-que-m%C3%A9lenchon-n-a-plus-le-droit-%C3%A0-l-erreur-sur-l-antis%C3%A9mitisme",
+   "titre": "Présidentielle en France: Tondelier estime que Mélenchon «n'a plus le droit à l'erreur» sur l'antisémitisme",
+   "date": "2026-12-14"
+  },
+  {
+   "n": 15,
+   "nom": "Le Figaro",
+   "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-comment-la-percee-de-david-lisnard-place-les-heritiers-d-emmanuel-macron-en-grande-difficulte-20261214",
+   "titre": "Présidentielle 2027 : comment la percée de David Lisnard place les héritiers d’Emmanuel Macron en grande difficulté",
+   "date": "2026-12-14"
+  },
+  {
+   "n": 16,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/14/presidentielle-2027-pourquoi-gabriel-attal-torpille-edouard-philippe-et-choisit-de-maintenir-sa-candidature-jusquau-bout-13703365.php",
+   "titre": "Présidentielle 2027 : pourquoi Gabriel Attal \"torpille\" Édouard Philippe et choisit de maintenir sa candidature \"jusqu'au bout\"",
+   "date": "2026-12-14"
+  },
+  {
+   "n": 17,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/politique/presidentielle-2027-comment-expliquer-la-percee-de-david-lisnard-dans-les-sondages-lanalyse-de-bruno-jeanbart-1257947?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "Présidentielle 2027 : comment expliquer la percée de David Lisnard dans les sondages ? L'analyse de Bruno Jeanbart",
+   "date": "2026-12-14"
+  },
+  {
+   "n": 18,
+   "nom": "Le Figaro",
+   "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-dans-l-ocean-indien-marine-le-pen-trace-son-sillon-sans-oublier-ses-adversaires-20261214",
+   "titre": "Présidentielle 2027 : dans l’océan Indien, Marine Le Pen trace son sillon, sans oublier ses adversaires",
+   "date": "2026-12-14"
+  },
+  {
+   "n": 19,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/politique/presidentielle-2027-les-francais-se-sentent-de-moins-en-moins-sympathisants-constate-bruno-jeanbart-1257938?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "Présidentielle 2027 : «Les Français se sentent de moins en moins sympathisants», constate Bruno Jeanbart",
+   "date": "2026-12-14"
+  },
+  {
+   "n": 20,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/politique/presidentielle-2027-je-ne-travaille-pas-avec-lui-franck-tapiro-precise-son-role-aux-cotes-de-david-lisnard-1257932?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "Présidentielle 2027 : «Je ne travaille pas avec lui», Franck Tapiro précise son rôle aux côtés de David Lisnard",
+   "date": "2026-12-14"
+  },
+  {
+   "n": 21,
+   "nom": "AEF info",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPaE54bVU4aHJBZ0hiLXNSaHhlcklHQzBkNkJBa2NRcFRZU0FycjhoYzNPZUxqZE9lRG5PYjl5UVBZX0NhMU1RR3lPQk5iM0w3NzB3V3poYWZZREJjNFNBdXB0M09NXzJUMkM2Z1hZMnc0SjhfZE1Kc2dZSUZnbnpNdnZoZVY4N2F1MmFZblN5SnpKM3JkSVo0TWE4VlpuSVFrZkVnSTBndUZLMURobURvcG05ZFJudzRzODZVM2haWUhlZERtZTA3Qk44UGx0NFhrLXpEcnBuRlpCOTVBdU4tS2pRdWVROHVVdDItRmZR?oc=5",
+   "titre": "PLF : ce que prévoit le gouvernement pour financer les postes médico-sociaux, le \"pacte reprise\" et le fonds de vie lycéenne",
+   "date": "2026-12-14"
+  },
+  {
+   "n": 22,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/societe/hausse-du-prix-des-peages-ceux-qui-payent-cest-toujours-nous-deplore-un-automobiliste-1257929?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "Hausse du prix des péages : «Ceux qui payent, c'est toujours nous», déplore un automobiliste",
+   "date": "2026-12-14"
+  },
+  {
+   "n": 23,
+   "nom": "La Croix",
+   "url": "https://www.la-croix.com/economie/budget-2027-a-quelques-metres-de-l-arrivee-tout-le-monde-mis-a-contribution-20261214",
+   "titre": "Budget 2027 : à quelques mètres de l’arrivée, tout le monde mis à contribution",
+   "date": "2026-12-14"
+  },
+  {
+   "n": 24,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/societe/education/nombre-de-places-possibilites-de-reorientation-moyens-alloues-parcoursup-concentre-des-inquietudes-qui-depassent-son-fonctionnement-pointe-le-haut-commissariat-au-plan-20261214_2DKWIZBXHVAVJEPG67M2SBQ4PA/",
+   "titre": "Nombre de places, possibilités de réorientation, moyens alloués… Parcoursup concentre «des inquiétudes qui dépassent son fonctionnement», pointe le haut-commissariat au Plan",
+   "date": "2026-12-14"
+  },
+  {
+   "n": 25,
+   "nom": "Mediapart",
+   "url": "https://www.mediapart.fr/journal/france/141226/blesses-en-manifestation-des-temoignages-inedits-pour-documenter-la-repression",
+   "titre": "Blessés en manifestation: des témoignages inédits pour documenter la répression",
+   "date": "2026-12-14"
+  },
+  {
+   "n": 26,
+   "nom": "Mediapart",
+   "url": "https://www.mediapart.fr/journal/france/141226/blesses-grenades-cinq-questions-auxquelles-le-ministre-de-l-interieur-refuse-de-repondre",
+   "titre": "Blessés, grenades: cinq questions auxquelles le ministre de l’intérieur refuse de répondre",
+   "date": "2026-12-14"
+  },
+  {
+   "n": 27,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/14/pourquoi-des-fontaines-du-centre-ville-de-toulouse-sont-devenues-rouges-ce-dimanche-13-decembre-13702418.php",
+   "titre": "Pourquoi des fontaines du centre-ville de Toulouse sont devenues rouges ce dimanche 13 décembre ?",
+   "date": "2026-12-14"
+  },
+  {
+   "n": 28,
+   "nom": "AEF info",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQjVYczctMFVVdm9aNEx3TkxqelUwLXBmWUpTWUJRUW1LR29wYTdpaWFLcUROa09KcFRESGlBeW9ySDFBZGtEeENQVmhHaFpEWERDZEVvWkFJczRPOVp5bW5aQTA5aUlqbTFNbWdxdHBWUkJpd2I4bDVqYTdiaHJlYzlnbG80QVZpVHd1c3JSdXhRcjd0Tk1IMURsV1ZsSnBpZTdMeHRXSExUVTJGczA1dXJnVk53ZFE2V2FZTVZJaklKdFZaekdpR2VPd3Fua1lXc0E?oc=5",
+   "titre": "Mobilisation étudiante : les partiels prévus cette semaine sont annulés à l'université Paris Nanterre",
+   "date": "2026-12-14"
+  },
+  {
+   "n": 29,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/politique/presidentielle-2027-quest-ce-quune-qpc-cette-procedure-qui-pourrait-repousser-lecheance-judiciaire-de-marine-le-pen-1257914?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "Présidentielle 2027 : qu'est-ce qu'une QPC, cette procédure qui pourrait repousser l'échéance judiciaire de Marine Le Pen ?",
+   "date": "2026-12-14"
+  },
+  {
+   "n": 30,
+   "nom": "Midi Libre",
+   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNOWFmMnhsRHJlMU0tYnJ1dHhGcXp6dm9RSnpfaGJLUEQtX21WRWsteDYyQVlzbGVkVEhqX0JxT3Nqa0g5RU54enB2eXZka2YtNzIzRjJfSjM4S2xiVTR0SFBUc1J1WTZaSHVoQWJUUllyd2JZajBWREVRNEZDaWIxa0xHS0VnR1RTX1JnWk5mbmNYWXBvbl9wS3htTEREWFRDRlp4TUZGWG52b0dWczN4NDBhVkRnQ0VId0pJMHRFN3NqYlp3RWZaYlhNaGctN2RNbnpUR1o3eWhGODhPN2J3VWJqbnlCY19ZUDhRQ1lSWXdoTnh4dnF0QTNieFJ3QW5hNHZ6VmludFVoRVhVR2R6a0tVMllfR1U?oc=5",
+   "titre": "\"Il faut une réponse forte de l’Etat !\" : le sénateur Burgoa saisit Darmanin et Nunez après les saluts nazis lors de la manifestation d’ultradroite",
+   "date": "2026-12-14"
+  },
+  {
+   "n": 31,
+   "nom": "RFI",
+   "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261214-pr%C3%A9sidentielle-en-france-il-y-a-un-peu-tromperie-sur-la-marchandise-avec-lisnard-estime-le-d%C3%A9put%C3%A9-rn-philippe-ballard",
+   "titre": "Présidentielle en France: «Il y a un peu tromperie sur la marchandise avec Lisnard», estime le député RN Philippe Ballard",
+   "date": "2026-12-14"
+  },
+  {
+   "n": 32,
+   "nom": "20 Minutes",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcmg0bzNzWlVZUHkwMlhNV3ZGMjVxS3JKaTU1VlV6M1lxWmxxMEVOLWVlZnRxU1B6TnN2OWRfQjloNUEzVW5CWmtkVTZDV0N6X0pLbGMzUEtxbWlIZV9TWkRsM1o4dnM1cTJYOWUzYnlxS1NMYXFvSDhhMVpIcXFOOFo0c3NlTFVPTENncGNVajlHX09uYlpZWDVFUDJUOEhpS2JlRUdpY0hPLVI2UnhRS09WNVVTVFk3ejBtZ3lCTUV3YkE?oc=5",
+   "titre": "Mobilisation étudiante : L’université de Nanterre à nouveau bloquée, les examens reportés",
+   "date": "2026-12-14"
+  },
+  {
+   "n": 33,
+   "nom": "ici.fr",
+   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQd1I2OGloZVBWMHRUZnIwV1RsN0lVVDhEOW4zcVdkaHJkZXJuaWV4NzRyTGNXa1NVMzNQTnk5WmtZTW1jNWxyaTVXNUliNlVlY2N1ZzJPVC1TQzI0RTNNV21DbWpTejFRVGUtOXdQU1NPVmw4M09DRjBrampJNS1rZ1VIdFRKdXdnQWRvb21uSVlldHhHWHB4dXFfbHpZS2d5ekdEYnMxOWpRZE55RTNuVXNFTklnVDg4NTlBSUNjT003cE1JbHRGcnRYUlNkeVVkM3FpdnBsNkpzX2FEV1ZEMUZ2VF9LblhxSERrdUJsMU5NZVdwSHByTmZxWGNWeFRSdUJ4SXoxZ0xrdXFv?oc=5",
+   "titre": "\"On a voulu écraser un moustique avec un obus\" : après un blocus, quatre lycéens convoqués devant la justice à Bordeaux",
+   "date": "2026-12-14"
+  },
+  {
+   "n": 34,
+   "nom": "RFI",
+   "url": "https://www.rfi.fr/fr/france/20261214-france-lecornu-esquive-les-motions-de-censure-et-encha%C3%AEne-les-49-3-pour-faire-passer-le-budget-de-l-%C3%A9tat",
+   "titre": "France: Lecornu esquive les motions de censure et enchaîne les 49.3 pour faire passer le budget de l'État",
+   "date": "2026-12-14"
+  },
+  {
+   "n": 35,
+   "nom": "France 3 Régions",
+   "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOS0JtVDJqVzlYTTNMajYwdGZLV285RDNfTzd3TUtneXJnTGJ2YXZzOUlWX3dwd1UzZTh4QzNlRkJiNXRXOHBaVFRRNk9zVU9hNzl2RjE4SENhaVRfZ2NjZU00ZzRhbkptdTFEclc0WHBTM2hlRE9ZdHpZaDFqNU9mZUswOEdMdHpFWExSSEVxTW1fbzNuLVhBdVpuVFZ3VFZhbm1HUjFVci1HaFVEa20tNjFPU3hqbEI1RWFQS2l6T25URkNyTnhwQ0ZyaWZjQ1U3bmpuRnhJRHZFNWhISXFEY2l0bWF2aU0wSDVoaE92TVlvVHhMMGVOU2FsWUlqYnYxdUFvV3lLSjJHcUgwWTdJa2t3bWxEek9CQXFuRzBSei1Wd25MRDJIY1JQU05LUQ?oc=5",
+   "titre": "\"Les vitrines brisées, c'est une colère exprimée\" : une vingtaine de commerçants de Grenoble soutiennent les manifestations",
+   "date": "2026-12-14"
+  },
+  {
+   "n": 36,
+   "nom": "Sud Radio",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNlVkZldGSVdfaERLMUFMQUhRU2dnN3UyOTdfM1R2SjFqcWZtMHdfNDlzOGRMaWMwTUs1dTlxUk9yc0JsaERuMDNTQ254OGZoTGstTzRhYjN0WUs2aldKMUJkcWJfaHVCX1RHTHFpRExCRFByVUZfLXlTNFZuYTFkSlo3cDdmZ3FPS25QM1NmSFB0Uk5BR2JwTkdHUHdqRnVDVjYwODEwUQ?oc=5",
+   "titre": "Mobilisations du samedi 19 décembre : une journée de \"ténèbres avant Noël\" ?",
+   "date": "2026-12-14"
+  },
+  {
+   "n": 37,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/societe/police-justice/acab-la-police-recupere-le-slogan-antiflic-et-relance-malgre-elle-le-debat-juridique-lentourant-20261214_MFXEDG5QWVAC7EUYMZ6CXSYIAQ/",
+   "titre": "«Acab» : la police récupère le slogan antiflic et relance malgré elle le débat juridique l’entourant",
+   "date": "2026-12-14"
+  },
+  {
+   "n": 38,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/14/presidentielle-2027-un-chanteur-critique-apres-avoir-rencontre-jordan-bardella-en-seance-de-dedicaces-lartiste-se-defend-detre-facho-13702850.php",
+   "titre": "Présidentielle 2027 : un chanteur critiqué après avoir rencontré Jordan Bardella en séance de dédicaces, l'artiste se défend d'être \"facho\"",
+   "date": "2026-12-14"
+  },
+  {
+   "n": 39,
+   "nom": "MAGNUM LA RADIO",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdmZzeFdyOUpwOGQ3THZfZndod2s3S1pZMUZxTGczWDItUHoxQVIweUFMalNZMHAzN2FjYnVNNC16YnpxdlR4cVpEV2xIV0x4eWtvcC1GdVVIVy1OVFdCUTU3OUhOb2o5Z2R6WnZmQVMzaTBsQnVIQm9MVVlnWmlZY0x0YllGRS1wRkJhek5naXg5eGg4TDZCQnRMYlV3LVl4SGdSZEJiV2hBZDRiVFpxVTZnekt4OHZBU1ZN?oc=5",
+   "titre": "12 décembre à Nancy : près de 400 manifestants, cinq interpellations et un bilan sans blessé",
+   "date": "2026-12-14"
+  },
+  {
+   "n": 40,
+   "nom": "Actu.fr",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPa0xOS3hDY0VwQm83UjZ6aVk3M1d6ejVOQmQ4bWQ3WDEwMHVDaVF0cHJiNTBEaGQ4ejdkd05XQjRweVBkcnBRclM4SzZBbnVPa1YzUi1aUUpPaXdnQWNFbmF1SEN0OE1pb0VYckhMSS1EMjhFUkJ4SUpnaDE4anNoQ25oMEFadlpDRWFGbmhNWFJLRGRmVWZ3dVA0RTZZQlNqbmhYT3htU3ZnNDlkMlBCQ1UzT3lHMGhrS3pYZUZ6Y2IteUtZR3pKMmdMVFhjY0tnY3piVGFNM3RQUEp3Q2JDOERMblUxMUNTNEdYV2dOZ2p2Yy1rX2dlLU1jRk0tUQ?oc=5",
+   "titre": "Manifestations du 19 décembre : de nombreux blocages et rassemblements annoncés dans la métropole d'Orléans",
+   "date": "2026-12-14"
+  },
+  {
+   "n": 41,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/idees-et-debats/tribunes/amnistie-generale-pour-les-eleves-exclus-on-ne-sanctionne-pas-une-jeunesse-qui-nous-a-ouvert-les-yeux-20261214_KZMOG76JSRFTBOR3AW3UHOBFW4/",
+   "titre": "Amnistie générale pour les élèves exclus : on ne sanctionne pas une jeunesse qui nous a ouvert les yeux",
+   "date": "2026-12-14"
+  },
+  {
+   "n": 42,
+   "nom": "Pokaa",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObHAyendmUUlGaE5qYzJDVWQ5YU9fU3oxSkF1SThVcWRUcmxTc2VDX1lUSXduak1DSlNVamVTMjNvRzducmlvMDZWQ3lUU2RCOE5tUzMybVpDTDg2MDdRNGJ2b2syTkNfdkNobUNiUzdDYktscDNOTUY4Vkw3dXJyZlAxd1NZbWFGLU9JSUNoeFlHWnVEY0hGaHhJcVptNTFGc2VrNzA5eHotT3pwVkxBMA?oc=5",
+   "titre": "« Pour défendre la liberté d’expression », 150 personnes ont manifesté hier à Strasbourg",
+   "date": "2026-12-14"
+  },
+  {
+   "n": 43,
+   "nom": "AEF info",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPYkpJbEQ5QkdkMEVtYnFiN09WMHI1ck4wZzV4aHhLY2YtLUwwZEVmS3RIbEdvUGZZWWdVUFQyVGl1a3Y4NGlVd2dfcFB0QnAwYzlYemIzQmE5WkczZlpLdXVERW9NQ0ZVSXQ2ZnZFYnhqS3U2UzZGWEp2eGk3Z0VsemdSemVVcks2a2o4TVIzY19EemRmQnA0ejRPZ2JKXzVGT21UN1dabGxPN2NvOVFuY3FDbWt2bWdVeVU5UFZzTkdGcV9VaGR5di05SXQwUkJVcGJNaEJKNy1mTXQyWEE?oc=5",
+   "titre": "Mobilisation lycéenne : à Lille comme à Denain, \"il suffit de très peu de choses pour que l'étincelle se rallume\"",
+   "date": "2026-12-14"
+  },
+  {
+   "n": 44,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/14/meurtre-de-valentin-a-nimes-la-procureure-menacee-de-mort-apres-ses-revelations-sur-le-profil-de-la-victime-13702737.php",
+   "titre": "Meurtre de Valentin à Nîmes : la procureure menacée de mort après avoir refusé de divulguer les noms des mis en cause et avoir confirmé les antécédents de la victime",
+   "date": "2026-12-14"
+  },
+  {
+   "n": 45,
+   "nom": "Snep-FSU",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxVmhFOERYb2FFcWhzcnRDU2x2ME9RbGN4NGt1T0xqalBWZEZVemlGWjFRZUpqSTZvcERrYlZDX0V2SDNuS2VFNVJKM0M5TFF4TEpwMU1YY1JmVDNLZTRtbG1KYnF5a2o2dUpRakpxTHNLZTQ0Q1I2Wk42UUY1ZUE?oc=5",
+   "titre": "Une mobilisation réussie !",
+   "date": "2026-12-14"
+  }
+ ],
+ "genere": "2026-12-15T20:51:29.365994+00:00"
+}
