@@ -5,11 +5,10 @@
  "points": [],
  "recit": [
   {
-   "texte": "Selon ladepeche.fr, Blocage des lycées à Toulouse : \"des gazages intempestifs, des bousculades dangereuses, des interpellations virulentes\", près de 300 personnes, profs, élèves et parents d'élèves réunis devant le lycée Saint-Sernin \"pour dénoncer les violences policières\". Selon Le Figaro, «Les casseurs rêvent de rejouer le chaos du 17 octobre» : les forces de l’ordre sur le qui-vive à l’approche d’un week-end à hauts risques. Selon La République du Centre, Il y a eu au moins 105 gardes à vue, dont 87 mineurs, en octobre et novembre, lors de la mobilisation lycéenne dans le Loiret.",
+   "texte": "Selon ladepeche.fr, Blocage des lycées à Toulouse : \"des gazages intempestifs, des bousculades dangereuses, des interpellations virulentes\", près de 300 personnes, profs, élèves et parents d'élèves réunis devant le lycée Saint-Sernin \"pour dénoncer les violences policières\". Selon Le Figaro, «Les casseurs rêvent de rejouer le chaos du 17 octobre» : les forces de l’ordre sur le qui-vive à l’approche d’un week-end à hauts risques.",
    "sources": [
     2,
-    25,
-    44
+    26
    ],
    "theme": "Répression"
   },
@@ -26,7 +25,7 @@
   {
    "texte": "Selon franceinfo, Les députés Renaissance dénoncent des mesures \"rétroactives\" du budget 2027 et veulent saisir le Conseil constitutionnel.",
    "sources": [
-    20
+    21
    ],
    "theme": "Argent et crise"
   },
@@ -35,8 +34,8 @@
    "sources": [
     4,
     8,
-    9,
-    12
+    10,
+    13
    ],
    "theme": "Politique"
   }
@@ -50,7 +49,7 @@
  "jour_long": "mardi 15 décembre",
  "acte": "",
  "auteur": "automatique",
- "essais_ia": 1,
+ "essais_ia": 2,
  "sources": [
   {
    "n": 1,
@@ -110,263 +109,270 @@
   },
   {
    "n": 9,
+   "nom": "Marie Claire",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNYVd1SVRzZ2dJWFFXT1FUTllpMWZhVGZZZUt2YVpvYmdsWHJOeFZ0dkNQNEJBUzFzWFdKVDZWcmM3QTQ2RWhrb3ljRE1vRVhBX2I2WnYycVVabXluZU5mREdvWjZWbDU3c2h2bHZ5RnBoN0RqLUxPbVUtMzliYXoyUU4zUVB5Si0wSE9xeHdaVDF1N2Iya1RvLUg2ZWx2QUZiTHRXTDBKeDBnNzRlb1BxZUJTaVR0RkpoOGRqQnUwZHNCT3NhMjJFeEJ5NzdjbXlrdG9kT2ViOEJHNUxiM1VXZGVEdWV1RXpjZXZ2b2N3RXk?oc=5",
+   "titre": "Marlène Schiappa : les Gilets jaunes qui avaient manifesté devant chez elle condamnés",
+   "date": "2026-12-15"
+  },
+  {
+   "n": 10,
    "nom": "La Croix",
    "url": "https://www.la-croix.com/politique/presidentielle-2027-jour-124-candidats-programmes-propositions-election-aujourdhui-20261215",
    "titre": "Présidentielle 2027 : le RN sera à l’hommage pour Kolinka… Le résumé de ce mardi 15 décembre",
    "date": "2026-12-15"
   },
   {
-   "n": 10,
+   "n": 11,
    "nom": "CNews",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNGN2Z0x6WHNHbFBrT2dVc3lQaEhUUVl4Mk1LRHhWNTEzWC0wbkY4N1RXWVYwWG15TDUxSHB2eUM2YjFISFFWOFlSN2VtMVc0dzFaeDZXcjFocXJITml0eUJuSFotTVF3cW9jWS04QTkzLW1vUVh6N09wSjM0dko4X2lqSTBhU0w5bTNpMkIxN2dlWGN3RzFxQzYzMFRoNUJzMTI0UHg5Nl9nQkFfdmhlTFY2NEpxcTFESmVV?oc=5",
    "titre": "«On ne peut pas redresser le pays sans la légitimité populaire» : Nicolas Dupont-Aignan favorable à l'instauration du référendum d'initiative citoyenne",
    "date": "2026-12-15"
   },
   {
-   "n": 11,
+   "n": 12,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/police-justice/meurtre-de-valentin-une-enquete-ouverte-apres-l-organisation-d-un-rassemblement-pourtant-interdit-par-la-prefecture_AD-202612150848.html",
    "titre": "Meurtre de Valentin: une enquête ouverte après l'organisation d'un rassemblement, pourtant interdit par la préfecture",
    "date": "2026-12-15"
   },
   {
-   "n": 12,
+   "n": 13,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/replay-emissions/100-mabrouk/video-presidentielle-2027-je-ne-suis-pas-favorable-a-passer-de-18-a-16-ans-l-age-du-droit-de-vote-affirme-edouard-philippe-candidat-horizons_VN-202612150841.html",
    "titre": "Présidentielle 2027: \"Je ne suis pas favorable à passer de 18 à 16 ans l'âge du droit de vote\", affirme Édouard Philippe, candidat Horizons",
    "date": "2026-12-15"
   },
   {
-   "n": 13,
+   "n": 14,
    "nom": "Midi Libre",
    "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQTGM0WEpzcks0RzA0V3F4LU1YRTBUS0k4WjQzM0ZNczBGaFg4eXVJN1NNRDR1M0l2eW83dVF2bXYwUEUxTVJybXVyUVAwZVBLSUdUU1RMUDA0OW0zaTNEVllldWJKdGNxMzZjOGNzRV9acHNRYTI3eERtSUU3a0wxWGpWeXphWUhMZmpiZFZWeGxjaERIN1QzcDhhOS1pejhqaFU1ZVJpcWVaOFgzQ0l2UWcwVklBbDFnem41Q3Y4a2lEeHU5akRBVWJ5ZTNsSjNPLUMzbkh4RTA4T1l1TnZTMGI3SU5ydm1aVDRXd2s1LURNd0l0NmRPalpOaHJHWEpIQzNEYUVrMGdadXRiY2hLSg?oc=5",
    "titre": "Fin des poursuites pour le ministre de l’Intérieur Laurent Nuñez : la justice classe sans suite les plaintes de blessés en manifestations",
    "date": "2026-12-15"
   },
   {
-   "n": 14,
+   "n": 15,
    "nom": "lanouvellerepublique.fr",
    "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQTmJnTTAwR0xteEJLV254bFZiUE9xemtqLU1Vb1V2UUxwNURhLWozd1NvSUlJQlpkWWZHTEdOellzaE5RVTVzRmlMS0NUdkNmMEpFM1dVZzhjSjdScU4zakY3Y1lERHlWYmhDTXp2a1oxdFBvY0ZENzNoXzhteFFPSjY1amhQcVBRR243RmM1cWNCMDNNREtqVWIwSU5FQWNZQnlJb1pqa1c0Sl84Y0tZSG5WVWtpemFiN2hTd3phemM0cHY4a3MtT1RvMGVReVpueUF4TVVSbGw3amxqX25US0Zaa2lnUlJqZUZUSjRPTWlyd3UtUTFXRkhFUkVPeGMwT2l5RmI5MzByUDA?oc=5",
    "titre": "\"Par crainte de voir leur salaire amputé\" : la mobilisation des employés de la Caf se poursuit à Tours face à l’inflation",
    "date": "2026-12-15"
   },
   {
-   "n": 15,
+   "n": 16,
    "nom": "Le Figaro",
    "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-marine-le-pen-assume-le-choc-frontal-avec-david-lisnard-20261215",
    "titre": "Présidentielle 2027 : Marine Le Pen assume le choc frontal avec David Lisnard",
    "date": "2026-12-15"
   },
   {
-   "n": 16,
+   "n": 17,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/replay-emissions/100-mabrouk/video-presidentielle-2027-edouard-philippe-candidat-horizons-a-l-election-veut-rassembler-la-droite-et-le-centre_VN-202612150823.html",
    "titre": "Présidentielle 2027: Édouard Philippe, candidat Horizons à l'élection, \"veut rassembler la droite et le centre\"",
    "date": "2026-12-15"
   },
   {
-   "n": 17,
+   "n": 18,
    "nom": "Le Monde",
    "url": "https://www.lemonde.fr/politique/live/2026/12/15/en-direct-presidentielle-2027-david-lisnard-marine-le-pen-ou-encore-segolene-royal-les-laureats-du-prix-de-l-humour-politique_6821351_823448.html",
    "titre": "EN DIRECT, présidentielle 2027 : les dernières informations politiques",
    "date": "2026-12-15"
   },
   {
-   "n": 18,
+   "n": 19,
    "nom": "Europe 1",
    "url": "https://www.europe1.fr/politique/presidentielle-2027-pierre-gattaz-juge-catastrophique-la-perspective-dun-second-tour-melenchon-le-pen-1258814?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
    "titre": "Présidentielle 2027 : Pierre Gattaz juge «catastrophique» la perspective d'un second tour Mélenchon-Le Pen",
    "date": "2026-12-15"
   },
   {
-   "n": 19,
+   "n": 20,
    "nom": "La Dépêche",
    "url": "https://www.ladepeche.fr/2026/12/15/direct-guerre-en-ukraine-donald-trump-minimise-encore-la-responsabilite-du-kremlin-il-faut-deux-personnes-pour-mettre-fin-a-cette-guerre-pas-une-seule-13704158.php",
    "titre": "DIRECT. Guerre en Ukraine : Volodymyr Zelensky à Paris mercredi pour une réunion sur la défense antiaérienne",
    "date": "2026-12-15"
   },
   {
-   "n": 20,
+   "n": 21,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/economie/budget/les-deputes-renaissance-denoncent-des-mesures-retroactives-du-budget-2027-et-veulent-saisir-le-conseil-constitutionnel_8330679.html#xtor=RSS-3-[lestitres]",
    "titre": "Les députés Renaissance dénoncent des mesures \"rétroactives\" du budget 2027 et veulent saisir le Conseil constitutionnel",
    "date": "2026-12-15"
   },
   {
-   "n": 21,
+   "n": 22,
    "nom": "La Dépêche",
    "url": "https://www.ladepeche.fr/2026/12/15/presidentielles-2027-teddy-riner-fait-son-retour-mercredi-a-toulouse-apres-un-long-silence-comment-le-candidat-judoka-vient-relancer-une-marque-de-13705081.php",
    "titre": "Présidentielle 2027 : Teddy Riner fait son retour mercredi à Toulouse après un long silence, comment le candidat judoka vient relancer une marque de bonbons iconique",
    "date": "2026-12-15"
   },
   {
-   "n": 22,
+   "n": 23,
    "nom": "La Dépêche",
    "url": "https://www.ladepeche.fr/2026/12/15/direct-presidentielles-2027-laurent-nunez-relance-les-consultations-sur-les-dates-du-scrutin-fixees-aux-18-avril-et-2-mai-13704152.php",
    "titre": "DIRECT. Présidentielle 2027 : Marine Le Pen tiendra un “grand meeting présidentiel” à Vannes le 16 janvier prochain",
    "date": "2026-12-15"
   },
   {
-   "n": 23,
+   "n": 24,
    "nom": "Ouest-France",
    "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOZ3R6c0wwWTBuUlJfRjdqM01NSEFFWWdNei1QYjREV3paN0RTbUxTTERRSXhoOXRXQ3NfWWJyUGFFTkNOai0yUm1zNEpWY2NUaXdHalprUjA5eWF3eDZ4eWxkXzl6TE1hRXk4WGVxa0RjTnFsemFOUzg4dzJDbGNvQ3ZBa3F6T056OENSaUNfSHpudVZFaUZGOFQzckZfOWZRVElLYllCTHgzRkVYbFFiZl9SczhEV1hHOHQwczJaSjdJUllnNWpKeUdqYlpTS25xenpXS3B6d0hkZGdBVmFRcHpyTW1WS00wUWp3RGRYUFh1QUNYVVYtWTg0cGRYNWZXb0tSYUpuSEFZM1VNb0tpODdXSmJXNGZlenU1d0ZQVjh0TXJKc2U4THdVYXRhRWg5NVE?oc=5",
    "titre": "Une centaine de manifestants rassemblés devant la préfecture de Maine-et-Loire pour défendre le droit de manifester",
    "date": "2026-12-15"
   },
   {
-   "n": 24,
+   "n": 25,
    "nom": "ici.fr",
    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPeWRraV84YXNGUGl2MV9nUUo2Y2dlVEltYVlPSEJjOFU0WEpadDZtQW1ySGVRWThDcjZvTFZ6MzN0Y1lZZFE0VmRMOWpadnU0SkNRblo4b3Z1TTdtUnBMR3p4VWllV0lxQTBwOUxzLXlXVl8zVWZtREpNcG82c1ZvX3BFX29QMEdUZE9ZZVBPMHlMWGtyVXZQMmQ5amlhaHZMYkhZeXpkaWdoQ3VtNXVNRm5ESzVSOGsxV05LTTN6YXFtMHVld1lZQTdHWkhLVDZTYlJLUHFvOE1nRnRYWTg5SU0tNWYwNU9mOGZaay1VV2lfckpJNmhwZi1oVXZibzgtQlNLcXNLMzg?oc=5",
    "titre": "Manifestant gravement blessé à une main à Toulouse : la plainte contre le ministre de l'Intérieur classée sans suite",
    "date": "2026-12-15"
   },
   {
-   "n": 25,
+   "n": 26,
    "nom": "Le Figaro",
    "url": "https://www.lefigaro.fr/actualite-france/les-casseurs-revent-de-rejouer-le-chaos-du-17-octobre-les-forces-de-l-ordre-sur-le-qui-vive-a-l-approche-d-un-week-end-a-hauts-risques-20261215",
    "titre": "«Les casseurs rêvent de rejouer le chaos du 17 octobre» : les forces de l’ordre sur le qui-vive à l’approche d’un week-end à hauts risques",
    "date": "2026-12-15"
   },
   {
-   "n": 26,
+   "n": 27,
    "nom": "Midi Libre",
    "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOYk40bjNzUTVPRk5Zak9ud1NTUTl4UU0wc0Z1bVc2VEw1ZF9rZHNxQVhrcnFMWGtYenVJTXh6Sm1heEY1cXZhbmFKVnJRTWVya1BQWFNIbjcyaURQM0RfaDdtbDVLWmJYTHlCOC1zM1pEYkxZWGVHWjJBQVEzY3VRUVBXdDZGaXNCXzEzMEdKV3I1cU1nUkJQa2lGLTdIVlJkYklGMGdIOHpSUUxlQTZEWGNqa0dGblY1T243SDJmQU1ocE50amRNeThMRHBsb3QzU0RJVk8tSTk1NDQ2NjdIVU5iNkVuaTN4Rmw5QzZzVDRGaFhmb25hNERfQjZaamJsaW9Pb2t1NGs2TlNnQXJ0QXI3YnlZUGcyUVE?oc=5",
    "titre": "Manifestation du 19 décembre : syndicats mobilisés, vigilance sur les marchés de Noël, près de 1 200 actions annoncées… à quoi s’attendre ce samedi",
    "date": "2026-12-15"
   },
   {
-   "n": 27,
+   "n": 28,
    "nom": "Ouest-France",
    "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOdEVQS0JGUFVVaXVpU052UC16WF8tTlByNTdRa1BiUWpVVEpNS0c2bUZLZWZaR0tyQ2tDZnBReE9WVi1iUTB1YllJb1lSMzJ3YURpTXkzM29kYlpYRmZBUjdlZ2VwVFFKVFVNcGZtblhSRU1TbEVNU1JDQVJLSmVWLWY1V1VrRlR1dUNjbUNvZS1jaXJwMUpRZFFBQTQ2ZkdTalpVaEVUb0RCZk83TnJpZXdiUVM1VWVBMl9Ja1pzM3RQRndxU1o5RVpHUXJzZnpYX05NUE5QMjk2SmJReDdSM05uUWNYX0pka2M0VkV6MUNqMXdwZVByclhaRkRuTnEtejhxU183Z0FGLWI5M2RHRV9LM1R1Y0tJWHNHTzdWUlJLc2VL?oc=5",
    "titre": "Manifestations lycéennes : à Quimper, une centaine de personnes devant le tribunal en soutien à un élève convoqué",
    "date": "2026-12-15"
   },
   {
-   "n": 28,
+   "n": 29,
    "nom": "France 3 Régions",
    "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxONTlDWXNWTHNBM3p6aDRLU2N3a1loOEhmWXNRa3JyR29Mb2ptNlF3TW92SnJ4ZHM1MndBcC16TkkzcUhSVHdnYVBtcVI3bWFLT2VheWY5NUFuZEpCc1VXcWpXaFdpSGRDbGRCbXFvY0JiM0JiUXBaU0ViVGtJRE5GNVlwMDFiTmpQdlNIbmRGR3FfaElpVUxYRFRJVGNDX1ZKd0RGQ0FmUVRiQ1NYVG9hWndBaTF4U2ZvYldaZGF2VkJnSG52WGhLU0tsTlQ3R3B3enZKMFpLTlFTOG1MVk1ydnIxamNkMEUtMFUyVl9Nd1NZVmt0eWJqT1pXbThjQU5ianRvSktlMW9MbWhGOHVjb1NGVXRPeHBpNXFneFRacmZGeGpuMEQyQlZSOTExbnlhX0xhNHFvTGlSM0V2Ym4w?oc=5",
    "titre": "\"On vient faire la quête\" : une manifestation pour demander \"plus de moyens\" pour les lycées devant le conseil régional d’Île-de-France",
    "date": "2026-12-15"
   },
   {
-   "n": 29,
+   "n": 30,
    "nom": "Le Monde",
    "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/15/presidentielle-2027-a-mayotte-les-derniers-chiffres-du-recensement-contredisent-encore-marine-le-pen_6821887_6205049.html",
    "titre": "Présidentielle 2027 : à Mayotte, les derniers chiffres du recensement contredisent encore Marine Le Pen",
    "date": "2026-12-15"
   },
   {
-   "n": 30,
+   "n": 31,
    "nom": "Sud Ouest",
    "url": "https://www.sudouest.fr/societe/greves-et-manifestations/agir-avec-courage-affronter-avec-bravoure-la-police-nationale-detourne-le-slogan-acab-sur-les-reseaux-sociaux-31930737.php",
    "titre": "« Agir avec courage, affronter avec bravoure » : la police nationale détourne le slogan « ACAB » sur les réseaux sociaux",
    "date": "2026-12-15"
   },
   {
-   "n": 31,
+   "n": 32,
    "nom": "Europe 1",
    "url": "https://www.europe1.fr/societe/mobilisation-lyceenne-des-parents-deleves-manifestent-devant-la-region-ile-de-france-pour-reclamer-plus-de-moyens-1258742?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
    "titre": "Mobilisation lycéenne : des parents d'élèves manifestent devant la région Ile-de-France pour réclamer plus de moyens",
    "date": "2026-12-15"
   },
   {
-   "n": 32,
+   "n": 33,
    "nom": "Lyon Mag",
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZEV5T2NfU0FwMXBCS0x6SWlVdHF5TEkyQjg2RG1kUXV6UVpUWElwUWtIVmU3TnFYNkVyMGw5ZEw5ZVlYaWlhX2k0dWZMaHQ0dGNxWGRydWgybzZ1ODl5MU4wZnhqUENsTXh0NVhaRXg2WklIQ21XT1BhTWdQVE1HZ1NsZlBrdGpETnk2RFRLZU9keGhkTXh0OXItcXc0LXl6Q1lkZ2xvaC1JelJDMTUwR1NLV3Q2eC1oWERtUi1TN3NZNzVtZWdyeUZEeHVlOC1zQi1VZ0R6MDcxaTA?oc=5",
    "titre": "\"Noël du peuple\" : de nouveaux appels à manifester à Lyon pour le 19 décembre, dernier samedi avant les fêtes",
    "date": "2026-12-15"
   },
   {
-   "n": 33,
+   "n": 34,
    "nom": "Politique Matin",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOVlPVVk0bzJnYTJsd0pXODRiS2JHQVRTYzRwSHZreEVBV0pmMGVrQXd3RGxkWU5mTGdiXzhVU1djZlhud2pFc2NZcGpDcEdtb1RuMHV3aktaY0xNYkk5aFhmOFB6TDh6amxtM3ktVVEwMWxJRGgwWUY2dU1NOUtxdGE3MU9xcENLQmgteF9iU3BZUnZhUnpaMEln?oc=5",
    "titre": "Manifestations du 19 décembre : Laurent Nuñez n’a plus le droit à l’erreur",
    "date": "2026-12-15"
   },
   {
-   "n": 34,
+   "n": 35,
    "nom": "Actu.fr",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOR2pCdnZQSVQxbVpUclExUTh2Y1BHVVdDVUROYU9CcUIyRnFBOTBianliNmlXNkhaSFRZSWNybkdjdUVhUGQ5TV9zcDZTRmhrQ2c5bDltN0gxZnp5YkNqTE52NlVWU2VLSGVZYVY0U1hTRUhHLXNiS1U0TERpdEVodkplS1lCblFXWEEwOXNEZ0Rpd1hLaVFrckgtdmktb0RiZlgyQllfbjI3aUlrUGpSVGV4b2NRbktRWERWczF1ZlhXUENwVGNpSHJTWG8zWUo2dHM1bTc5aGg?oc=5",
    "titre": "Manifestations du 19 décembre : à quoi faut-il s'attendre à Toulouse et en Haute-Garonne ?",
    "date": "2026-12-15"
   },
   {
-   "n": 35,
+   "n": 36,
    "nom": "Yahoo Actualités",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVUpBbkJpZHpLWE1OZk9xTTV5MzVadDB5RmtTdkJLR1lfUXdEVWliUE5jN21Ed0hiMWF5QUVYbFNJZnUwVVhUQkdnM1NQa2Rxel93YmhFU1JJNW1nUkxGODRkWWpQcHVaQndGQ3VKRHdleXUxNUNrRG5md3lUaGZxM0wyR0Q1STQ?oc=5",
    "titre": "Blocus des lycées à Paris : La justice suspend l’arrêté interdisant les rassemblements devant les établissements",
    "date": "2026-12-15"
   },
   {
-   "n": 36,
+   "n": 37,
    "nom": "L'Union",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQ3RXdkVlb0hCMGl1ZmpaOEJXZ0o1VE5FU2tTMmNJOUQwaThhVmhkYjNqUFNOMHhjN1hwS19JUzYtUk9TSjhvQ3hHTE96UGxVb1dsbnRHWUtiMmt1OUNWMllRVC1ZT25kOTVodWE3MmltNEhwcmdxTE1nSlJ1V1k4NHpNUzVmQlRHQ2xvSXZCYVVZSjdsMUJJS2VXX0tCaGVQNTJqb1Y1NDVCOHhOQnRxRGtSYkwtRV9zcE54MU1GWUotQQ?oc=5",
    "titre": "Dégradée lors de la manifestation du 17 octobre, la chaussée rapiécée à Reims",
    "date": "2026-12-15"
   },
   {
-   "n": 37,
+   "n": 38,
    "nom": "France 3 Régions",
    "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxNSmJuX2ZQTHNiejZMRWlGa3lDTm5QTlp2QVYzdmtHZElud2ZQTG8teEZmUjFwU3ktVGtyYWdrSXZnRHFtMmlQLUZrb0Y5TkI2cE5xZEwtYnI2MFlGN2QxMTBEaHdHVkhTQlZCWDVNVEFMUWRHdHllejFzZDVWdF94X1VfaDBXTGJsVzJsVmY4X0hJRDVoLUNUQk9yUVZkQlBtN3ViZkZGZklxRU5BbW5VOTlMOW1KaG9Ib1NGR0cyMHliRG8wdWh2SHZaWmI2OXJfT2Y0djNDX3g4WDdJZTh6QnBOVmtDem5KWXNYTU1BNDZzMVRNd2ZfTnY0eWFoWU5EcVpKVUd0VENlblp0bzhyUVpfbVBiOGxSRHdkMF9xS251UjZDMnZvQWRVaDBlSVpRd2VYak02OXBPV05DNnFCWDAydG9MQXlWNkptQ1hnUEFQQ29KOC12NXplbzJ4bW5mWldB?oc=5",
    "titre": "Appel à manifestations, blocages... à quoi faut-il s'attendre ce samedi 19 décembre appelé parfois sur les réseaux sociaux \"un nouveau 17 octobre\"",
    "date": "2026-12-15"
   },
   {
-   "n": 38,
+   "n": 39,
    "nom": "Le Monde",
    "url": "https://www.lemonde.fr/idees/article/2026/12/15/presidentielle-2027-david-lisnard-se-reclame-de-georges-pompidou-mais-c-est-a-pierre-poujade-qu-il-emprunte-son-vocabulaire_6821868_3232.html",
    "titre": "Présidentielle 2027 : « David Lisnard se réclame de Georges Pompidou, mais c’est à Pierre Poujade qu’il emprunte son vocabulaire »",
    "date": "2026-12-15"
   },
   {
-   "n": 39,
+   "n": 40,
    "nom": "RFI",
    "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261215-pr%C3%A9sidentielle-en-france-il-n-y-a-pas-de-droit-%C3%A0-l-erreur-sur-l-antis%C3%A9mitisme-mart%C3%A8le-j%C3%A9r%C3%A9mie-iordanoff-d%C3%A9put%C3%A9-%C3%A9cologiste",
    "titre": "Présidentielle en France: «Il n'y a pas de ''droit à l'erreur'' sur l'antisémitisme», martèle Jérémie Iordanoff, député écologiste",
    "date": "2026-12-15"
   },
   {
-   "n": 40,
+   "n": 41,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/adoptee-en-mars-2007-la-loi-dalo-bute-sur-une-penurie-de-logements-sociaux-alors-que-la-demande-s-envole_8329824.html#xtor=RSS-3-%5Bsociete%5D",
    "titre": "Adoptée en mars 2007, la loi Dalo bute sur une pénurie de logements sociaux, alors que la demande s'envole",
    "date": "2026-12-15"
   },
   {
-   "n": 41,
+   "n": 42,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/l-actu-pour-les-jeunes/est-ce-que-les-partiels-sont-maintenus-avec-les-blocus_8330391.html#xtor=RSS-3-%5Bsociete%5D",
    "titre": "Est-ce que les partiels sont maintenus avec les blocus ?",
    "date": "2026-12-15"
   },
   {
-   "n": 42,
+   "n": 43,
+   "nom": "L'Indépendant",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQM2pkX3VPbDJBMTBKLUpEQnJzMFFEMHJiQUNZa3hJeUNsaHZGZERwZF8zWURSQWxlV3FIYTVQTE1jR1FldlZYZDhTZDZxSDc4SDhmbElVME0td0twU1FUZFdXLXYwaHVlVDA5ZFJYSEN5eVR3ank2N2VZaUs2R1o1UWRVdTgyaV9JVTdkbDJraHRmZVZPSkx6MDdqbUtWZWhQZHFJQl96cF9IRkl0QmdvUTdqS0c4Z3dKMjE5aEZ0anVKdWxaOVFpZ19odjhOVmV1RzlZc1UzYVFZYy01SklqSWFXSzcwdUpKNnc?oc=5",
+   "titre": "\"La mort est dans le pré\" : inquiets pour leur avenir, les lycéens de Charlemagne à Carcassonne manifestent",
+   "date": "2026-12-15"
+  },
+  {
+   "n": 44,
    "nom": "Europe 1",
    "url": "https://www.europe1.fr/politique/dates-de-la-presidentielle-2027-pour-gabrielle-cluzel-cest-lextreme-gauche-qui-decide-1258595?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
    "titre": "Dates de la présidentielle 2027 : pour Gabrielle Cluzel, «c'est l'extrême gauche qui décide»",
    "date": "2026-12-15"
   },
   {
-   "n": 43,
+   "n": 45,
    "nom": "Le Figaro",
    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPaHFOUVJtZFJyU3kySTNrb21RN2pHRWZXTl9LRU1CTkE2bHVNZlFacGxHaUdTYVBHRXA5VFZBM0t5THZxMUxLWVJJRXZVZUp6M3MxM1g1aVplTVp4bXlNb2JxbFJZNWhuOTVUVFdLR25NeE9SLVNyNU1CZGF5S1pkOG9JUFFDNGVOSXdwaUphejVPdmlodXMwRUM1azR6X29HV1A5ZnBwa3BXdURtNjJoS1ozUy1QY1IwUDROY0Q2ZHFvRFBhT0o0N2YxQmY4UlhTM1h2ZVNBbTFEbGZqYU5QMmJ6UUVUa2hHM1V4OXp0T1d5Zw?oc=5",
    "titre": "Crise lycéenne : la justice suspend en urgence l'interdiction de se rassembler devant les établissements à Paris",
    "date": "2026-12-15"
   },
   {
-   "n": 44,
+   "n": 46,
    "nom": "La République du Centre",
    "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNRzh3eElYdFJBWFhSMmVVdHVGQ3MzZDBWdGZac1BXS2ttTURqcW1HUTU3ZVN4bW0xN3NWTWRYeWNVc2owSFpzR0c2cXV5Zm1FXzA1WHVOWTgyU0JqdWxuMGJDLWZVZnpaQl9WV29uekJoMmlVZUdQV0NaR243QW1YN1NOT3FpbzgzU3ZkX0JONzZZQnRtWDAxc3ozT2VvcFFONllkcFJJbVJqeTRDVjU0NmxYenNsS0c1eEVRLTJYWG14ZEVzaWdEOU5Fa0o5SndHaGRjLTVhRU5wRk1VUzV3Yk5ENTBzZ0xyVkRHS1dLcVJxT3dkb005aUZJdUxGOWtYMVZybmhROHRaYWV6?oc=5",
    "titre": "Il y a eu au moins 105 gardes à vue, dont 87 mineurs, en octobre et novembre, lors de la mobilisation lycéenne dans le Loiret",
    "date": "2026-12-15"
-  },
-  {
-   "n": 45,
-   "nom": "La Croix",
-   "url": "https://www.la-croix.com/societe/mouvement-lycee-la-justice-suspend-l-interdiction-de-se-rassembler-devant-les-lycees-a-paris-20261215",
-   "titre": "Mouvement lycée : la justice suspend l’interdiction de se rassembler devant les lycées à Paris",
-   "date": "2026-12-15"
   }
  ],
- "genere": "2026-12-16T09:28:43.938666+00:00"
+ "genere": "2026-12-16T19:36:49.145628+00:00"
 }

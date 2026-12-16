@@ -15,10 +15,10 @@
    "theme": "Répression"
   },
   {
-   "texte": "Selon ladepeche.fr, L'incendie a causé près d'un million d'euros de dégâts dans un lycée près de Toulouse lors de la manifestation : quatre adolescents scolarisés dans l'établissement arrêtés par la Police nationale. Selon Le Parisien, Vitry-sur-Seine : figure de la mobilisation lycéenne et fils d’une élue LFI, Hamet exclu définitivement de son lycée. Selon Libération, Présidentielle 2027 : conserver le 2 mai ou changer les dates, c’est quand qu’on vote ?. Selon ici.fr, À Limoges, des manifestants blessés en tombant sur les bords de Vienne en marge de la mobilisation contre la vie chère.",
+   "texte": "Selon Le Parisien, Vitry-sur-Seine : figure de la mobilisation lycéenne et fils d’une élue LFI, Hamet exclu définitivement de son lycée. Selon ladepeche.fr, L'incendie a causé près d'un million d'euros de dégâts dans un lycée près de Toulouse lors de la manifestation : quatre adolescents scolarisés dans l'établissement arrêtés par la Police nationale. Selon Libération, Présidentielle 2027 : conserver le 2 mai ou changer les dates, c’est quand qu’on vote ?. Selon ici.fr, À Limoges, des manifestants blessés en tombant sur les bords de Vienne en marge de la mobilisation contre la vie chère.",
    "sources": [
     1,
-    7,
+    2,
     11,
     13
    ],
@@ -27,7 +27,7 @@
   {
    "texte": "Selon franceinfo, \"Les boutons d'alarme ne fonctionnent pas\" : la colère des habitants face aux pannes d'ascenseurs. Selon Europe 1, Hausse du prix des péages : «Ceux qui payent, c'est toujours nous», déplore un automobiliste.",
    "sources": [
-    3,
+    4,
     22
    ],
    "theme": "Colère sociale"
@@ -35,7 +35,7 @@
   {
    "texte": "Selon 20 Minutes, Budget 2027 : Lecornu retient la « taxe lapin » qui sanctionne les rendez-vous médicaux non honorés. Selon La Croix, Budget 2027 : à quelques mètres de l’arrivée, tout le monde mis à contribution. Selon RFI, France: Lecornu esquive les motions de censure et enchaîne les 49.3 pour faire passer le budget de l'État.",
    "sources": [
-    4,
+    5,
     23,
     34
    ],
@@ -44,9 +44,9 @@
   {
    "texte": "Selon franceinfo, Présidentielle 2027 : Gabriel Attal acte l'impossibilité d'une primaire de la droite et du centre et assure qu'il maintiendra sa candidature \"jusqu'au bout\". Selon BFMTV, Accord Écolos-LFI : \"Le bal des faux-culs\" (Lecornu) - 14/12. Selon La Dépêche, REPLAY. Présidentielle 2027 : Gabriel Attal prend acte que la primaire de la droite et du centre n'aura \"pas lieu\" et maintient sa candidature. Selon La Croix, Présidentielle 2027 : la primaire « n’aura pas lieu » dit Attal… Le résumé de ce lundi 14 décembre.",
    "sources": [
-    2,
-    5,
+    3,
     6,
+    7,
     8
    ],
    "theme": "Politique"
@@ -61,55 +61,55 @@
  "jour_long": "lundi 14 décembre",
  "acte": "",
  "auteur": "automatique",
- "essais_ia": 2,
+ "essais_ia": 3,
  "sources": [
   {
    "n": 1,
+   "nom": "Le Parisien",
+   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPUnExVk1rZE4tOUg1S3gzUFhpbmRDM0xhSFV1NTRJekZQdkFTSmF4MkJrcV9vNWUzUXV1X0NGbUQ5ai1OalJhUjNCSFVGaGVacm10NDBEVjE3VzVKSWF5aDV2eVJOb0lnclA5NHYwbkpoVUNwdmp0Y2xGZkNSQmRndlBxcUZUSk9nREFsLUZxM2IzeTl3Xy0wZE1ZcHZCcExnMzV1ODJVelJEbUpxYnJBSFFjbWtGbGpIcHlOcE5YNmNEV1ZnWVFpT2hSYTdNUTNqWjdBX0VVQ05uRmoxQU13Ym1oRENIcjBMWFhIcHZ0TzlmUlk0c2lHc19ENHN4YVQ4eV9ZNGw3NzdldEMtVUR6WW5Va1ZUbUUyb09iMXZkS0xVZw?oc=5",
+   "titre": "Vitry-sur-Seine : figure de la mobilisation lycéenne et fils d’une élue LFI, Hamet exclu définitivement de son lycée",
+   "date": "2026-12-14"
+  },
+  {
+   "n": 2,
    "nom": "ladepeche.fr",
    "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQZkN6dFh3V2JIX0lmUTBGMGdrMEVHR2lZaWVnOTk3U3Z2czQxUnhPY0dqY2Jub2lhTWtXZzk5YzJyb2VBMjg1dGRTUGdPX01zWGNQRkJfNk96dHpkLUF5QzBhWU1yUmJka0otV21TQmNya0NSV000Tk5CMHliZFdwMGNJTnk5NE13bWlucXNMY2xxaFBkRmtiZFJWRkhkalkyZFh3Z2dqcUUteXZ6Y3JzcVJTWVpKYVd2QTdxaHhOa0dlVHpZcnZwWUF3a1dvNmxFNWloYTFWalBWLWNRdXNQcEZtejlwdVg0SWF5V1B5XzRMb0tXdUwzUmhFVWFVbDBfZHJZbHFoRlJ6b2pxTk1Vc3ZCNk80MnZ3eDRfSGRuVFpCNkpSbWc?oc=5",
    "titre": "L'incendie a causé près d'un million d'euros de dégâts dans un lycée près de Toulouse lors de la manifestation : quatre adolescents scolarisés dans l'établissement arrêtés par la Police nationale",
    "date": "2026-12-14"
   },
   {
-   "n": 2,
+   "n": 3,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/elections/presidentielle-en-meeting-en-martinique-jean-luc-melenchon-accuse-david-lisnard-de-vouloir-saccager-la-securite-sociale_8328261.html#xtor=RSS-3-[lestitres]",
    "titre": "Présidentielle 2027 : Gabriel Attal acte l'impossibilité d'une primaire de la droite et du centre et assure qu'il maintiendra sa candidature \"jusqu'au bout\"",
    "date": "2026-12-14"
   },
   {
-   "n": 3,
+   "n": 4,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/societe/les-boutons-d-alarme-ne-fonctionnent-pas-la-colere-des-habitants-face-aux-pannes-d-ascenseurs_8329338.html#xtor=RSS-3-%5Bsociete%5D",
    "titre": "\"Les boutons d'alarme ne fonctionnent pas\" : la colère des habitants face aux pannes d'ascenseurs",
    "date": "2026-12-14"
   },
   {
-   "n": 4,
+   "n": 5,
    "nom": "20 Minutes",
    "url": "https://www.20minutes.fr/politique/assemblee_nationale/4270082-20261214-budget-2027-lecornu-retient-taxe-lapin-sanctionne-rendez-medicaux-non-honores?at_medium=display&at_campaign=149",
    "titre": "Budget 2027 : Lecornu retient la « taxe lapin » qui sanctionne les rendez-vous médicaux non honorés",
    "date": "2026-12-14"
   },
   {
-   "n": 5,
+   "n": 6,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-accord-ecolos-lfi-le-bal-des-faux-culs-lecornu-14-12_VN-202612140904.html",
    "titre": "Accord Écolos-LFI : \"Le bal des faux-culs\" (Lecornu) - 14/12",
    "date": "2026-12-14"
   },
   {
-   "n": 6,
+   "n": 7,
    "nom": "La Dépêche",
    "url": "https://www.ladepeche.fr/2026/12/14/direct-presidentielle-2027-traite-de-neofasciste-par-lisnard-melenchon-replique-depuis-la-martinique-et-oppose-notre-collectivisme-a-la-propriete-13702264.php",
    "titre": "REPLAY. Présidentielle 2027 : Gabriel Attal prend acte que la primaire de la droite et du centre n'aura \"pas lieu\" et maintient sa candidature",
-   "date": "2026-12-14"
-  },
-  {
-   "n": 7,
-   "nom": "Le Parisien",
-   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPUnExVk1rZE4tOUg1S3gzUFhpbmRDM0xhSFV1NTRJekZQdkFTSmF4MkJrcV9vNWUzUXV1X0NGbUQ5ai1OalJhUjNCSFVGaGVacm10NDBEVjE3VzVKSWF5aDV2eVJOb0lnclA5NHYwbkpoVUNwdmp0Y2xGZkNSQmRndlBxcUZUSk9nREFsLUZxM2IzeTl3Xy0wZE1ZcHZCcExnMzV1ODJVelJEbUpxYnJBSFFjbWtGbGpIcHlOcE5YNmNEV1ZnWVFpT2hSYTdNUTNqWjdBX0VVQ05uRmoxQU13Ym1oRENIcjBMWFhIcHZ0TzlmUlk0c2lHc19ENHN4YVQ4eV9ZNGw3NzdldEMtVUR6WW5Va1ZUbUUyb09iMXZkS0xVZw?oc=5",
-   "titre": "Vitry-sur-Seine : figure de la mobilisation lycéenne et fils d’une élue LFI, Hamet exclu définitivement de son lycée",
    "date": "2026-12-14"
   },
   {
@@ -379,5 +379,5 @@
    "date": "2026-12-14"
   }
  ],
- "genere": "2026-12-16T09:28:44.020622+00:00"
+ "genere": "2026-12-16T19:36:49.065892+00:00"
 }
