@@ -5,10 +5,9 @@
  "points": [],
  "recit": [
   {
-   "texte": "Selon Le Monde, Un agent de la police aux frontières inculpé pour le meurtre d’Alex Pretti, en janvier, à Minneapolis. Selon Revolution Permanente, Bordeaux : deux lycéennes relaxées après une journée de mobilisation contre la répression.",
+   "texte": "Selon Le Monde, Un agent de la police aux frontières inculpé pour le meurtre d’Alex Pretti, en janvier, à Minneapolis.",
    "sources": [
-    18,
-    45
+    18
    ],
    "theme": "Répression"
   },
@@ -26,7 +25,7 @@
    "texte": "Selon Europe 1, «C'est l'avantage social préféré des Français» : ce que la nouvelle réforme des titres-restaurant va changer pour les salariés selon le directeur général d'Edenred France. Selon Sud Ouest, Budget 2027 : Sébastien Lecornu dénonce un nouveau « bal des faux-culs » face à la colère de la majorité sénatoriale.",
    "sources": [
     24,
-    35
+    36
    ],
    "theme": "Colère sociale"
   },
@@ -60,7 +59,7 @@
  "jour_long": "mercredi 16 décembre",
  "acte": "",
  "auteur": "automatique",
- "essais_ia": 2,
+ "essais_ia": 3,
  "sources": [
   {
    "n": 1,
@@ -246,135 +245,135 @@
   },
   {
    "n": 27,
+   "nom": "Le Courrier des Balkans",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQUVtd1l4Q2xqUExWNGFETUxYTEdUN0RmVVJJZFFzSFRWM0ZXTmpWYUxsLXltbExjNl9wZjk1MHE2YmZsMXNtMU1fNWsxTG1lZnRtYndCby1YWnoyLU95MUwxUE1CaXlHWFVwRlNEOGx4dW1SMjFDVTEzZTVkQkR1dktvckZkSzhlTnRKT19iZl9BZXVhZThZ?oc=5",
+   "titre": "Fil info Albanie | 200e jour de mobilisation à Tirana",
+   "date": "2026-12-16"
+  },
+  {
+   "n": 28,
    "nom": "Sud Ouest",
    "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOTDdSUWN4bWxjb2RMQVBSdVdjcDdJVzBwOFoyamJvTDFVdEpzeUhCNGxwdFNMZmFvUmZXZkFVM1BpZVlkTmxSOU5fLWo5eHdhMFd4cks0dWF1NDE4bEdHYjZucWVmZXk2VDhRZkd0dHVMTXJ6ZEZ2bGY1Qkp5YVJ3QkQxZ3prRHhkaW1QQzVra3cyYllEVlJ3d2w5c18wbVR3U0Q3TXBLYVNyRjN0Y1ZDUV9xMG1MdW5ldzJjb21UY3B5Sm0xbWxlZ3NrUTFybHJQMUVMcXhudXJVWFZ0S0hWZl9mNWRab2I4NDR0U2xWWU5td3RCMjdXajV6SXdmR0Z1YjUwYXFwcXdudW8tNUtNQWl4cl9VSTNpaS10TWgwaw?oc=5",
    "titre": "Dans la métropole bordelaise, à l’approche des vacances, la mobilisation lycéenne laisse place à un climat délétère dans une poignée de lycées",
    "date": "2026-12-16"
   },
   {
-   "n": 28,
+   "n": 29,
    "nom": "Ouest-France",
    "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-ma-candidature-nest-pas-dactualite-bernard-cazeneuve-officialisera-son-soutien-a-raphael-glucksmann-vendredi-9d193990-f96f-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
    "titre": "Présidentielle 2027. « Ma candidature n’est pas d’actualité » : Bernard Cazeneuve officialisera son soutien à Raphaël Glucksmann vendredi",
    "date": "2026-12-16"
   },
   {
-   "n": 29,
+   "n": 30,
    "nom": "La Dépêche",
    "url": "https://www.ladepeche.fr/2026/12/16/presidentielle-2027-sondage-david-lisnard-au-second-tour-face-a-marine-le-pen-sil-est-lunique-candidat-de-la-droite-et-du-centre-mais-talonne-par-jean-13707133.php",
    "titre": "Présidentielle 2027 - Sondage : David Lisnard au second tour face à Marine Le Pen s'il est l'unique candidat de la droite et du centre, mais talonné par Jean-Luc Mélenchon",
    "date": "2026-12-16"
   },
   {
-   "n": 30,
+   "n": 31,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/politique/la-france-insoumise/video-presidentielle-2027-en-deplacement-en-guadeloupe-jean-luc-melenchon-assure-qu-il-est-possible-qu-il-remporte-l-election_VN-202612160759.html",
    "titre": "Présidentielle 2027: en déplacement en Guadeloupe, Jean-Luc Mélenchon assure qu'\"il est possible\" qu'il remporte l'élection",
    "date": "2026-12-16"
   },
   {
-   "n": 31,
+   "n": 32,
    "nom": "20 Minutes",
    "url": "https://www.20minutes.fr/justice/4270554-20261216-toulouse-quatre-collegiens-mis-examen-intrusion-lycee-debut-incendie?at_medium=display&at_campaign=149",
    "titre": "Toulouse : Quatre collégiens mis en examen pour l’intrusion dans un lycée et un début d’incendie",
    "date": "2026-12-16"
   },
   {
-   "n": 32,
+   "n": 33,
    "nom": "Europe 1",
    "url": "https://www.europe1.fr/societe/manifestations-du-19-decembre-la-crainte-dun-nouveau-17-octobre-pres-de-100000-personnes-attendues-1259597?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
    "titre": "Manifestations du 19 décembre : la crainte d'un «nouveau 17 octobre», près de 100.000 personnes attendues",
    "date": "2026-12-16"
   },
   {
-   "n": 33,
+   "n": 34,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/economie/budget/budget-2027-de-nombreux-senateurs-de-la-droite-et-du-centre-quittent-l-hemicycle-pour-denoncer-la-mascarade-budgetaire-du-gouvernement_8332425.html#xtor=RSS-3-[lestitres]",
    "titre": "Budget 2027 : de nombreux sénateurs de la droite et du centre quittent l'hémicycle pour dénoncer la \"mascarade budgétaire\" du gouvernement",
    "date": "2026-12-16"
   },
   {
-   "n": 34,
+   "n": 35,
    "nom": "Le Figaro",
    "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-tiree-par-melenchon-et-glucksmann-la-gauche-se-remobilise-face-a-lisnard-decouvrez-le-sondage-du-figaro-20261216",
    "titre": "Présidentielle 2027 : tirée par Mélenchon et Glucksmann, la gauche se remobilise face à Lisnard… Découvrez le sondage du Figaro",
    "date": "2026-12-16"
   },
   {
-   "n": 35,
+   "n": 36,
    "nom": "Sud Ouest",
    "url": "https://www.sudouest.fr/politique/budget-2027-sebastien-lecornu-denonce-un-nouveau-bal-des-faux-culs-face-a-la-colere-de-la-majorite-senatoriale-31946182.php",
    "titre": "Budget 2027 : Sébastien Lecornu dénonce un nouveau « bal des faux-culs » face à la colère de la majorité sénatoriale",
    "date": "2026-12-16"
   },
   {
-   "n": 36,
+   "n": 37,
    "nom": "ladepeche.fr",
    "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPMHlUR1Z2RlJtUkZRTTNVVjJrSlZDUGlGRHVnbTZJN0phdVhPZUJZOXM0SFlBMWQwaVJMNVUweU12Wmh6T0d1XzdPREY1SW5hM1hCa0RkYUVGUHNyZTI0SjJjNHNiZllXTE54VDBFOTZaLTF3WEdRU0w5NWdRWm9vNDhuOFJvVnJDWmZnS29VbGFyOUZPQVJzLVlGVWlwZ0pXMlpXNWdyMVZkYmFFRkxNTU5FaGp5M294dTN2eTlOOE1nbW9iMTc4UUxXNHZVcjB0OTN1TWIwR19fLWJRSDJDN1RUbHRnU1VrTHJqVThxbnQteTdoam9yRFkyaVBqaFd0V1A3djliUXZ4aDM2WGZaekcxYXJHTGlabHFueg?oc=5",
    "titre": "Blocage des lycées à Toulouse : l'Union syndicale lycéenne appelle à de nouveaux blocus avant les vacances de Noël et à de nouveaux modes d'actions",
    "date": "2026-12-16"
   },
   {
-   "n": 37,
+   "n": 38,
    "nom": "Le Parisien",
    "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOc0VmLUxXa0IzaDVnRnZWYnpRTVNuRFJTVzNIMTRfLXhRTjlHdU9Cc3JTc0thVk5TRVB0RkJOYk1qVjlSdnNlTEVTdksxd2RNWjJ6c21mVFVhcDRCdXdQem9rcVV0WVJxUC1JRVJhdm91Wl82TnFNU09vak9ic3F0RzBKaVQtNkVtWHZGdGpWX1VzaDZJX29oYzBXTDN0Y0FmWmE5TEZWNU5IUzVsM2g3YzNhaDNDNk1VM2RCdjhyU1hlSnVBUkhNczBSLThWc1RCYjFhcU9ldV9LMmJiWE4td2ZfT3dZQjE4OWFLQmZXck5PZExpRGRaVFdUc2dhczlCT2FKVGh1NTRDYUZWanZRS3VlUkZRWHM?oc=5",
    "titre": "« Il y a désormais une jurisprudence 17 octobre » : l’exécutif sur ses gardes avant les manifestations du 19 décembre",
    "date": "2026-12-16"
   },
   {
-   "n": 38,
+   "n": 39,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/societe/education/odeurs-nauseabondes-insectes-des-partiels-reportes-a-l-universite-de-cergy-dans-le-val-d-oise_8332416.html#xtor=RSS-3-%5Bsociete%5D",
    "titre": "Odeurs nauséabondes, insectes… Des partiels reportés à l'université de Cergy dans le Val-d'Oise",
    "date": "2026-12-16"
   },
   {
-   "n": 39,
+   "n": 40,
    "nom": "CNews",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeWI4WERVY1VFZVNXa1Q3VmF1MHdUOERMYnFkRmdFVmloLVl4bHdCaGFFbGlSNXhwbGlPMU4xakI0X0VYeE9Ed0oxOFc5YTlmOUc2ekY3bV90a1hXOElCeGhOaUxqRWNsaGVQa3hvU2RQeEdVSURIVWhkSnQ1YTd5aHRkNlZ3N2FYVmE0c3RGdlhjdEhpaG5EbU8yOXRKUGJnUXFVWlhjQ3BMa2lyNUFDNDgtRQ?oc=5",
    "titre": "Mobilisation du 19 décembre : qui descendra dans les rues de Paris ce samedi ?",
    "date": "2026-12-16"
   },
   {
-   "n": 40,
+   "n": 41,
    "nom": "Le Figaro",
    "url": "https://www.lefigaro.fr/politique/appels-a-manifester-du-19-decembre-laurent-nunez-pointe-un-samedi-a-haut-risque-20261216",
    "titre": "Appels à manifester du 19 décembre : Laurent Nuñez met en garde contre un samedi «à haut risque»",
    "date": "2026-12-16"
   },
   {
-   "n": 41,
+   "n": 42,
    "nom": "Sud Ouest",
    "url": "https://www.sudouest.fr/politique/david-lisnard/presidentielle-2027-du-rn-a-la-gauche-david-lisnard-veut-additionner-pour-gagner-31944885.php",
    "titre": "Présidentielle 2027 : du RN à la gauche, David Lisnard veut « additionner pour gagner »",
    "date": "2026-12-16"
   },
   {
-   "n": 42,
+   "n": 43,
    "nom": "Le Monde",
    "url": "https://www.lemonde.fr/politique/live/2026/12/16/en-direct-presidentielle-2027-les-senateurs-rejettent-le-budget-de-la-secu-le-texte-retourne-a-l-assemblee_6821351_823448.html",
    "titre": "EN DIRECT, présidentielle 2027 : Sébastien Lecornu déclenche les deux derniers 49.3",
    "date": "2026-12-16"
   },
   {
-   "n": 43,
+   "n": 44,
    "nom": "Le Nouvel Obs",
    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQczZOT2dubTVaUjhUUVdSVWFmS2FoS2lneVBaRWEydGl5ZHExTS10VFEtazkza0NvdlRiYzA2eDF2RFBaNHUwSDlmdHVUSzZjVUhHZXFTVWw4V0NqbWtFblhNYWNNN0xwOVl5S0lETkQ2MXVFVFJON1ZuaW90OEN4ZTdsRmZfYnd1aVdzWXlrRG43SklKS0tvenpGY1RCMHlTLW8wTU9tYXhWb3pySjh3U2l5LWp5YWVWUnVMVDU5dzdrRGJJUEtNR2tQV2Q0VWVCX2FOSlh2Z3NQRUtCc0VCVEFSX0IyVGZs?oc=5",
    "titre": "Manifestations du 19 décembre : appels sur les réseaux, syndicats divisés… A quoi faut-il s’attendre ?",
    "date": "2026-12-16"
   },
   {
-   "n": 44,
+   "n": 45,
    "nom": "Oise Hebdo",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdGtuY0lwNDFPdFZBNTJVNWx2MnhfUGZydUgzeU85Q2xZNWEzdUtHVmlpeElQLW9EazBVM09iY1QxblRiV3l2RHkxZk5JM0VJeDNEdXFQR2JBR3R6NUowM3hUM0pYZzhmdlE2cTlVM3RzM1V5ejMtWGk2VHJ5SUd0QkR4VHUtUUVVV3NnZHR6cHdYVUJfaGIwSGtCeEFUdmNCNjBZLVZuQkJlVUJLZHdhQg?oc=5",
    "titre": "Chauffage, sanitaires, accessibilité… Après la mobilisation, la Région part à l’écoute des lycéens de l’Oise",
-   "date": "2026-12-16"
-  },
-  {
-   "n": 45,
-   "nom": "Revolution Permanente",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRy1yTmdXeXhYdXpCVVlGeTBCR2VKZUM1Y0J0WHlHVVJQYUt3eFd6ZjRuQ2ZmSmdBc2E2ODRJQ0xqNm5OUUg0Y0dSVnNCOTNXZG1GdWNCOE1iaEcwajhBUXJSSHRiT2tYVmo4MWFPLVAtRUNqZXBkS1NKS0w2endYM0EwN2ZCR2dEbFpvdG9IaU1ZNkJQcEdRekt6SjczRW55SEZKNXZVczF1ZHBObjBOOUdrMzJxZ3VZcjltMWZYQWfSAcgBQVVfeXFMTml3ZlN2QXY5bGxqZlJHMmFsZ3p0R0hQRzN3RF9URWIzcnNiN3ZkSHI0Q0I3dTlsTzlRbTl3Qno1dWFHbWhTMFR4X1ZNNmczX0lxWnd1QThBTlZWeU5fbFNBeXJLaVprUmRuTVh4dXBCNmhXMnNWT04tYWhqMklzUlNDeDVxdEFqc2UtTHI1dlNYLUJSNHdyTzFubUZhNWVFbFVKczZmLXQ1RVpKaW9Vd1BHV2JwX211RDAwZ25ZS2NPeFhuVmZvLTg?oc=5",
-   "titre": "Bordeaux : deux lycéennes relaxées après une journée de mobilisation contre la répression",
    "date": "2026-12-16"
   },
   {
@@ -392,5 +391,5 @@
    "date": "2026-12-16"
   }
  ],
- "genere": "2026-12-17T15:00:25.130757+00:00"
+ "genere": "2026-12-17T19:41:17.128515+00:00"
 }
