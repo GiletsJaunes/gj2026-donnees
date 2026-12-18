@@ -60,7 +60,7 @@
  "jour_long": "jeudi 17 décembre",
  "acte": "",
  "auteur": "automatique",
- "essais_ia": 2,
+ "essais_ia": 3,
  "sources": [
   {
    "n": 1,
@@ -392,5 +392,5 @@
    "date": "2026-12-17"
   }
  ],
- "genere": "2026-12-18T15:55:22.691822+00:00"
+ "genere": "2026-12-18T20:27:25.035766+00:00"
 }
