@@ -14,17 +14,17 @@
  "points": [],
  "recit": [
   {
-   "texte": "Selon BFMTV, Pas de manifestation dans les centres-villes, 70.000 forces de l'ordre... Laurent Nuñez dévoile un dispositif de sécurité \"extrêmement important\" pour le 19 décembre. Selon Le Monde, Manifestation du 19 décembre : le parcours République-Nation interdit à Paris ; 70 000 policiers et gendarmes mobilisés dans tout le pays. Selon Le Monde, Mobilisations sociales : la Ligue des droits de l’homme tente de faire le difficile recensement des victimes de violences policières. Selon Revolution Permanente, « Il va falloir enlever le soutien-gorge » : une lycéenne dénonce le harcèlement sexiste en garde à vue.",
+   "texte": "Selon BFMTV, Pas de manifestation dans les centres-villes, 70.000 forces de l'ordre... Laurent Nuñez dévoile un dispositif de sécurité \"extrêmement important\" pour le 19 décembre. Selon Le Monde, Manifestation du 19 décembre : le parcours République-Nation interdit à Paris ; 70 000 policiers et gendarmes mobilisés dans tout le pays. Selon Le Monde, Mobilisations sociales : la Ligue des droits de l’homme tente de faire le difficile recensement des victimes de violences policières. Selon Franceinfo, Près de la moitié des violences policières rapportées lors des manifestations implique des mineurs, selon une étude de la LDH.",
    "sources": [
-    7,
-    12,
-    15,
-    43
+    9,
+    14,
+    18,
+    19
    ],
    "theme": "Répression"
   },
   {
-   "texte": "Selon Le Parisien, Manifestation du 19 décembre à Paris : le parcours République-Nation interdit, la préfecture propose un rassemblement statique ailleurs (repris par 9 médias). Selon Yahoo Actualités, Manifestations du 19 décembre : Emmanuel Macron réunit un conseil de défense et de sécurité (repris par 4 médias). Selon CNews, Interdiction du parcours samedi dans Paris : les Gilets jaunes dénoncent «une déclaration de guerre» (repris par 4 médias). Selon Le Télégramme, Mobilisation du 19 décembre : « Aucune manifestation ne sera tolérée dans les centres-villes (repris par 3 médias).",
+   "texte": "Selon Le Parisien, Manifestation du 19 décembre à Paris : le parcours République-Nation interdit, la préfecture propose un rassemblement statique ailleurs (repris par 9 médias). Selon CNews, Interdiction du parcours samedi dans Paris : les Gilets jaunes dénoncent «une déclaration de guerre» (repris par 5 médias). Selon Yahoo Actualités, Manifestations du 19 décembre : Emmanuel Macron réunit un conseil de défense et de sécurité (repris par 4 médias). Selon Le Télégramme, Mobilisation du 19 décembre : « Aucune manifestation ne sera tolérée dans les centres-villes (repris par 3 médias).",
    "sources": [
     1,
     2,
@@ -37,18 +37,16 @@
    "texte": "Selon Ouest-France, Noël : les réservations de TGV en hausse de 5 % malgré la baisse du pouvoir d’achat, indique la SNCF. Selon BFMTV, FORUM BFM - \"On a fait des études, on a galéré. C'était pareil pour tout le monde\", déclare Papy Officiel, streamer. Selon BFMTV, FORUM BFM - \"Est-ce que vous souhaitez que la génération face à nous ait la même retraite que vous?\", lance Gabriel, professeur à l'université. Selon BFMTV, FORUM BFM - \"Est-ce que ça vous dérangerait qu'on se mette ensemble contre les ultra-riches?\", lance Mehdi, étudiant et militant LFI.",
    "sources": [
     6,
-    16,
-    17,
-    19
+    20,
+    21,
+    23
    ],
    "theme": "Colère sociale"
   },
   {
-   "texte": "Selon Sud Ouest, Présidentielle 2027 : les anciens Insoumis de l’Après appellent à voter pour Jean-Luc Mélenchon. Selon Le Monde, Présidentielle 2027 : Raphaël Glucksmann en « activiste de la réindustrialisation » à Florange, avant un ralliement de Bernard Cazeneuve. Selon Le Monde, EN DIRECT, présidentielle 2027 : le point sur l’actualité politique en fin de journée.",
+   "texte": "Selon Sud Ouest, Présidentielle 2027 : les anciens Insoumis de l’Après appellent à voter pour Jean-Luc Mélenchon.",
    "sources": [
-    11,
-    42,
-    44
+    13
    ],
    "theme": "Politique"
   }
@@ -62,7 +60,7 @@
  "jour_long": "jeudi 17 décembre",
  "acte": "",
  "auteur": "automatique",
- "essais_ia": 1,
+ "essais_ia": 2,
  "sources": [
   {
    "n": 1,
@@ -73,16 +71,16 @@
   },
   {
    "n": 2,
-   "nom": "Yahoo Actualités",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbDNiVjZHLWY2YWNGaDFmcXg0ZjF4Q18xaHRBZE1obUVLQUtKVmlQQXVmdjNrbUpPeHRwbnpJeGE4a3BjalhRUG1FZHI4ZFQwbko4OC00MUZxUFJUbXliZlJqNTFWNlJlRjBxZFpxbm5EbkVITnAtUG9aZ0dyTHJtN0wtckRrTTZabm4tUmM1YWllZw?oc=5",
-   "titre": "Manifestations du 19 décembre : Emmanuel Macron réunit un conseil de défense et de sécurité",
+   "nom": "CNews",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObF9sVnFpbE1NOE52VDBRZF8zdzlCWUVvNFJtTTBhSDVFQTBvT2U0M2JxYTQ3aGYzbGpjTVVNMXRIN1V2ajFEdTFUYXU2U2QwT0puckJkTHRUYmpjUGN5d3lNOEV3cWRnVmlyT2ZxRnoyNWhoY0pEWkNhcjB0ZVJVaDlDaVF1UGNneV9SYlVxR2xZVW84NE5IUWRWZ1FpY0I5dmVIalNaZUVtOU03RDFwT3I2TQ?oc=5",
+   "titre": "Interdiction du parcours samedi dans Paris : les Gilets jaunes dénoncent «une déclaration de guerre»",
    "date": "2026-12-17"
   },
   {
    "n": 3,
-   "nom": "CNews",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObF9sVnFpbE1NOE52VDBRZF8zdzlCWUVvNFJtTTBhSDVFQTBvT2U0M2JxYTQ3aGYzbGpjTVVNMXRIN1V2ajFEdTFUYXU2U2QwT0puckJkTHRUYmpjUGN5d3lNOEV3cWRnVmlyT2ZxRnoyNWhoY0pEWkNhcjB0ZVJVaDlDaVF1UGNneV9SYlVxR2xZVW84NE5IUWRWZ1FpY0I5dmVIalNaZUVtOU03RDFwT3I2TQ?oc=5",
-   "titre": "Interdiction du parcours samedi dans Paris : les Gilets jaunes dénoncent «une déclaration de guerre»",
+   "nom": "Yahoo Actualités",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbDNiVjZHLWY2YWNGaDFmcXg0ZjF4Q18xaHRBZE1obUVLQUtKVmlQQXVmdjNrbUpPeHRwbnpJeGE4a3BjalhRUG1FZHI4ZFQwbko4OC00MUZxUFJUbXliZlJqNTFWNlJlRjBxZFpxbm5EbkVITnAtUG9aZ0dyTHJtN0wtckRrTTZabm4tUmM1YWllZw?oc=5",
+   "titre": "Manifestations du 19 décembre : Emmanuel Macron réunit un conseil de défense et de sécurité",
    "date": "2026-12-17"
   },
   {
@@ -108,275 +106,275 @@
   },
   {
    "n": 7,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/17/entretien-manifestations-du-19-decembre-vers-un-17-octobre-bis-le-pillage-profite-du-chaos-ambiant-lexpert-guillaume-farde-analyse-les-risques-a-13706361.php",
+   "titre": "ENTRETIEN. Manifestations du 19 décembre : vers un 17-Octobre bis ? \"Le pillage profite du chaos ambiant !\" L'expert Guillaume Farde analyse les risques à quelques jours de Noël",
+   "date": "2026-12-17"
+  },
+  {
+   "n": 8,
+   "nom": "Le HuffPost",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYm1Eb19EbDdia0Nlb2pLdURMQnBhYnNUakVJVC1wLXkwYmxhMUhISEJaQ3ZoSkRqUms0Q05IM0ZpOXdEUkc3UTBlbTQtQTlETFh2a2hmNjF0S09OVXcwdml5THVVV2hLNmpXdmVLODVldjJLYVVzaVdqcWdXa29tQmpWcm85bnVDZmV4WExZZXEzbFdBQi1hZi1rWC1YNUNnRHZabkc1WFpXQjlmWDFYZEtGa2RFSDl0SXEwLWFhcDhPdzhKa0s3MWpMY09femNBa0xmRkgzRnRCeE9sal9XVUhn?oc=5",
+   "titre": "« Intraitable » : Nuñez détaille le dispositif « extrêmement important » déployé pour le 19 décembre",
+   "date": "2026-12-17"
+  },
+  {
+   "n": 9,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/societe/manifestations/pas-de-manifestation-dans-les-centres-villes-70-000-forces-de-l-ordre-laurent-nunez-devoile-un-dispositif-de-securite-extremement-important-pour-le-19-decembre_AV-202612170598.html",
    "titre": "Pas de manifestation dans les centres-villes, 70.000 forces de l'ordre... Laurent Nuñez dévoile un dispositif de sécurité \"extrêmement important\" pour le 19 décembre",
    "date": "2026-12-17"
   },
   {
-   "n": 8,
+   "n": 10,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/politique/video-manifestations-du-19-decembre-laurent-nunez-ministre-de-l-interieur-annonce-une-experimentation-des-brav-m-a-marseille_VN-202612170589.html",
    "titre": "Manifestations du 19 décembre: Laurent Nuñez, ministre de l'Intérieur, annonce une \"expérimentation des BRAV-M\" à Marseille",
    "date": "2026-12-17"
   },
   {
-   "n": 9,
+   "n": 11,
    "nom": "ladepeche.fr",
    "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNQkJob3p5aFBhMUlQWUNwNnNTTE84YXRvUnhLZExTVzR3RkJGMVN0MmlDN1Fka3Frd3c2NVVRX2xJaXVaQ2NSYVcwbVI1OTZtNjhtOHJKWXlMXzFRVHBTVVZTWnRSaHdvNklWT1BBOUpzRXYtMlJPM2pJdllVRmFSTUVORHBUUXozVkpGNjEzT3RPZXRRWENHbTBZQXdmTTdzQWNOVGluTkFsa1RDdGZWcXFJcTFZRjgwMFowUG0wQkExanhZYy15NnY5UkVVd3NhYXpocTRvNktXX0t0U29VRi12Xzl0aWlneHBscHR1UUJ0dTRZbVRWbzBtaHd1MzRVdFRLTDVZVW1kZEZsSG1VR1F0azMzOTBSVExN?oc=5",
    "titre": "Mobilisation du 19 décembre : \"S'il y a des groupes à risque, on ira les impacter très directement\", Laurent Nuñez promet d'être intraitable ce samedi",
    "date": "2026-12-17"
   },
   {
-   "n": 10,
+   "n": 12,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/politique/video-mobilisation-du-19-decembre-la-prefecture-de-police-a-propose-un-rassemblement-statique-sur-le-cours-de-vincennes_VN-202612170606.html",
    "titre": "Mobilisation du 19 décembre: la Préfecture de police a proposé un rassemblement statique sur le cours de Vincennes",
    "date": "2026-12-17"
   },
   {
-   "n": 11,
+   "n": 13,
    "nom": "Sud Ouest",
    "url": "https://www.sudouest.fr/politique/jean-luc-melenchon/presidentielle-2027-les-anciens-insoumis-de-l-apres-appellent-a-voter-pour-jean-luc-melenchon-31955554.php",
    "titre": "Présidentielle 2027 : les anciens Insoumis de l’Après appellent à voter pour Jean-Luc Mélenchon",
    "date": "2026-12-17"
   },
   {
-   "n": 12,
+   "n": 14,
    "nom": "Le Monde",
    "url": "https://www.lemonde.fr/politique/article/2026/12/17/manifestation-du-19-decembre-a-paris-le-parcours-republique-nation-interdit-la-prefecture-de-police-propose-un-rassemblement-statique_6822543_823449.html",
    "titre": "Manifestation du 19 décembre : le parcours République-Nation interdit à Paris ; 70 000 policiers et gendarmes mobilisés dans tout le pays",
    "date": "2026-12-17"
   },
   {
-   "n": 13,
+   "n": 15,
+   "nom": "Made in Marseille",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1TY0Q4N0RORXVUaXN2OTF0QjVmcUIzdGIydFJJQmpTeGY2X2xfNG9iN0N2Z1BVdjd6WTBmcnNIZWExQkRhVFZVeVpTMVEwUQ?oc=5",
+   "titre": "Manifestations et blocages à Marseille : à quoi s’attendre ce samedi 19 décembre ?",
+   "date": "2026-12-17"
+  },
+  {
+   "n": 16,
    "nom": "ladepeche.fr",
    "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQMDNTVktvQjZaSC1hQk9ZUElVWUN6aWt1UnlJREVwSXJXS2RDX1Vta05aWnJoWDhaOUtwOU5hbzJQRkk3WEJrclBxQ2hPY2dfRWZNcVhaRU9MN1J0UVowVVFPdVhkU2tEcklOejB6ay1Idjh3Z29sZTNuMVRoT1BTRlU1QjV2cFNiNC1rdEpEcXJ6ekM1U0NHM01iVFdnSjhJVTNoZ3g3WFRnSmwxV1hGTHhPaVJXM05lMVo2a1JCN2Z1RFJCVmdPTDJkUVp2blRGTThyb2pITzVRd3hveFFsb0V6NHRIelFLaUlOZ2RZamZXd3dCaTVCZmNpVjJyWVVYNXVlRTdXUXZFSTRxVlJIWmNQVWNCZVhhYTFkWDdGOWVQZw?oc=5",
    "titre": "Manifestations du 19 décembre : \"forte mobilisation\", \"troubles à l'ordre public\", \"pillages\"… l'inquiétude du Renseignement territorial pour la journée d'action prévue samedi dans toute la France",
    "date": "2026-12-17"
   },
   {
-   "n": 14,
+   "n": 17,
    "nom": "Ouest-France",
    "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNT0tLQkFjczBPM1dmOUVOWmRzRWNWSEd5UE53clRsWEtNSDRYcVhmNFFYQXhHMGNSYjZ6TFJNcmZtSC1yYXoxWnVrbVMteTRQSmthOTZkNWE4R1hMSnhyOEdYWHpUeUlHNWVvODlnVkpaQV9wc1VYVFp6ODRDUWlWekY4UUxCa0ZmRENheGdTU0FvemYxUlR3a2VnMWVhbUlZTUxuRjllLXlqbHoxTXFyVkdEVU5FdmsyN09rUEdQUXRPUlJIWjZwaDJUcV9ad0d1dy1kNUF3N2VGdU4wSDd5NjFod1A4TUY0bklGeGtwWXRfSnhnYWJYMUdtOUpSZmpqbWxJX0RRQXhlNkx4OEZRRWRJTkR4M09CUFFkU1o3bTNkUGxPYWx6UVBLaE5IQlNrWE5NWQ?oc=5",
    "titre": "« Je n’ai jamais vu des proviseurs aussi mal à l’aise devant des élèves » : les syndicats reviennent sur la mobilisation lycéenne à Brest",
    "date": "2026-12-17"
   },
   {
-   "n": 15,
+   "n": 18,
    "nom": "Le Monde",
    "url": "https://www.lemonde.fr/societe/article/2026/12/17/violences-policieres-la-ligue-des-droits-de-l-homme-tente-de-faire-le-difficile-recensement-des-blesses-des-mobilisations-sociales_6822507_3224.html",
    "titre": "Mobilisations sociales : la Ligue des droits de l’homme tente de faire le difficile recensement des victimes de violences policières",
    "date": "2026-12-17"
   },
   {
-   "n": 16,
+   "n": 19,
+   "nom": "Franceinfo",
+   "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPM0xfeHJjNF92Q2trRzkxR3NvYlFnb2JoSS1jT1lIWllsdzB2VHVPVU8xVXppNDZvQl82alcyUGRTWVJfMW1TRmNJbTZjYWxWYmVabWZDOWJSYnFhWEJ0SEFIZ2dKUWhTMG11RE85N2doejZCNGg2SHA0V3Nua2s0d0V0UWRpTFhac1NFcGRUZ3BzeGVXLUxWUmxqSzlwUVRNeERtazhKOW1kdzUyT2o0RXNsall1WnhtbnpTUDRDSWM2Yk1uU1ZHbWRiLXdPMUpENkJjYjFvWVBvUDJVOW5CVjVJOHAwRHJRelVxcGdNelVTYTFZMDNMU2hSdXlRX0IzbHpoVGZZbHVfRFI3V2NwRVpWVWtNcHJQaDR1b1U1RWEyZEZnTnQzcXVmTHc?oc=5",
+   "titre": "Près de la moitié des violences policières rapportées lors des manifestations implique des mineurs, selon une étude de la LDH",
+   "date": "2026-12-17"
+  },
+  {
+   "n": 20,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/societe/video-forum-bfm-on-a-fait-des-etudes-on-a-galere-c-etait-pareil-pour-tout-le-monde-declare-papy-officiel-streamer_VN-202612171061.html",
    "titre": "FORUM BFM - \"On a fait des études, on a galéré. C'était pareil pour tout le monde\", déclare Papy Officiel, streamer",
    "date": "2026-12-17"
   },
   {
-   "n": 17,
+   "n": 21,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/societe/video-forum-bfm-est-ce-que-vous-souhaitez-que-la-generation-face-a-nous-ait-la-meme-retraite-que-vous-lance-gabriel-professeur-a-l-universite_VN-202612171059.html",
    "titre": "FORUM BFM - \"Est-ce que vous souhaitez que la génération face à nous ait la même retraite que vous?\", lance Gabriel, professeur à l'université",
    "date": "2026-12-17"
   },
   {
-   "n": 18,
+   "n": 22,
    "nom": "KOHA.net",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUFJfbmhXNzBEYlAxRGFtZURPS2xlazVab0lDY0ZqenBRSkEtTjZOSjg2M0c0RU9nYmJmcGtfN0lqUUtmY0picXZkZE9CaXBwWllHa1UxNG8zb1IyWTdkUFZBME8ydjFvYXFITXhTR2ttaEw0ZWVVbWU5d3FfcXA0eHg5SXMtTFN6eURiMWs2Mld2MjhxV3VZZDA1UFFQbkgtMVNBVDlJMkk4b1ZTYVRBa3pscw?oc=5",
    "titre": "La police a fourni des détails sur la manifestation : cinq policiers ont été blessés et les vitres du bâtiment ont été brisées.",
    "date": "2026-12-17"
   },
   {
-   "n": 19,
+   "n": 23,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/societe/video-forum-bfm-est-ce-que-ca-vous-derangerait-qu-on-se-mette-ensemble-contre-les-ultra-riches-lance-mehdi-etudiant-et-militant-lfi_VN-202612171056.html",
    "titre": "FORUM BFM - \"Est-ce que ça vous dérangerait qu'on se mette ensemble contre les ultra-riches?\", lance Mehdi, étudiant et militant LFI",
    "date": "2026-12-17"
   },
   {
-   "n": 20,
+   "n": 24,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/societe/video-forum-bfm-a-vous-entendre-parler-on-n-a-rien-construit-et-on-coute-cher-a-la-societe-lance-jacky-retraite-a-victor-eyraud-journaliste_VN-202612171055.html",
    "titre": "FORUM BFM - \"À vous entendre parler, on n'a rien construit et on coûte cher à la société\", lance Jacky, retraité, à Victor Eyraud, journaliste",
    "date": "2026-12-17"
   },
   {
-   "n": 21,
+   "n": 25,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/societe/video-forum-bfm-on-est-un-pays-qui-est-vieux-et-qui-pense-comme-des-vieux-declare-gabriel-professeur_VN-202612171046.html",
    "titre": "Forum BFM - \"On est un pays qui est vieux et qui pense comme des vieux\", déclare Gabriel, professeur",
    "date": "2026-12-17"
   },
   {
-   "n": 22,
+   "n": 26,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/societe/video-forum-bfm-il-y-a-de-plus-en-plus-de-femmes-seules-assure-sophie-retraitee-de-la-fonction-publique_VN-202612171047.html",
    "titre": "FORUM BFM - \"Il y a de plus en plus de femmes seules\", assure Sophie, retraitée de la fonction publique",
    "date": "2026-12-17"
   },
   {
-   "n": 23,
+   "n": 27,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/societe/video-forum-bfm-le-programme-du-rn-est-discriminatoire-raciste-et-applique-la-preference-nationale-declare-lamia-el-aaraje-premiere-adjointe-ps-a-la-mairie-de-paris_VN-202612171045.html",
    "titre": "FORUM BFM - \"Le programme du RN est discriminatoire, raciste et applique la préférence nationale\", déclare Lamia El Aaraje, première adjointe PS à la mairie de Paris",
    "date": "2026-12-17"
   },
   {
-   "n": 24,
+   "n": 28,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/societe/video-forum-bfm-a-16-ans-on-a-des-responsabilites-assure-mehdi-etudiant-et-militant-lfi-qui-estime-qu-il-faudrait-donner-le-droit-de-vote-a-16-ans_VN-202612171039.html",
    "titre": "FORUM BFM - \"À 16 ans, on a des responsabilités\", assure Mehdi, étudiant et militant LFI qui estime qu'il faudrait \"donner le droit de vote à 16 ans\"",
    "date": "2026-12-17"
   },
   {
-   "n": 25,
+   "n": 29,
    "nom": "20 Minutes",
    "url": "https://www.20minutes.fr/societe/4270828-20261217-manifestations-19-decembre-declaration-guerre-gilets-jaunes-denoncent-interdiction-defiler?at_medium=display&at_campaign=149",
    "titre": "Manifestations du 19 décembre : « Une déclaration de guerre »… Les gilets jaunes dénoncent l’interdiction de défiler",
    "date": "2026-12-17"
   },
   {
-   "n": 26,
+   "n": 30,
    "nom": "20 Minutes",
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSk9zbnV4SVV1eGN1UnBTeWt4eXNUYzVmbEVoWFVwOWlBWFBoV2tGTGRlV0QzSjZ3dEdmRUpHNGx5S3Q2aGV2R3FuRjdROWpfREx1c2c4ZldfNVBLODFubG5CTEZlRnh2VGpNUTJLcWN1OXBlUFk4T0xwVnVMT3Y5a0ZWTmhBNUpCMU4wRHZRaFZfd1pTMmw5UHg0OXF5ZFh2b2tqVEExTEVXZXJURy1KelhnRzhJWDdwU1Y1V2gtNDZldTYtT1U1bGNaczNHbnRrV1ViSHpIaw?oc=5",
    "titre": "« Déclaration de guerre »… Les gilets jaunes contestent le défilé interdit",
    "date": "2026-12-17"
   },
   {
-   "n": 27,
+   "n": 31,
    "nom": "France 24",
    "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261217-des-milliers-de-personnes-ont-manifest%C3%A9-%C3%A0-tunis-pour-d%C3%A9noncer-la-politique-du-pouvoir",
    "titre": "Des milliers de personnes ont manifesté à Tunis pour dénoncer la politique du pouvoir",
    "date": "2026-12-17"
   },
   {
-   "n": 28,
+   "n": 32,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/politique/parti-socialiste/video-l-echange-sur-le-budget-entre-lamia-el-aaraje-ps-et-gabriel-professeur-agrege_VN-202612171037.html",
    "titre": "L'échange sur le budget entre Lamia El Aaraje (PS) et Gabriel, professeur agrégé",
    "date": "2026-12-17"
   },
   {
-   "n": 29,
+   "n": 33,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/societe/video-retraites-vif-debat-entre-henry-lyceen-et-maxime-proprietaire-de-6-boulangeries_VN-202612171036.html",
    "titre": "Retraites: vif débat entre Henry, lycéen, et Maxime, propriétaire de 6 boulangeries",
    "date": "2026-12-17"
   },
   {
-   "n": 30,
+   "n": 34,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/societe/video-forum-bfm-pour-maxime-proprietaire-de-plusieurs-boulangeries-a-16-ans-on-n-est-pas-en-capacite-de-faire-des-choix-strategiques-parce-qu-on-n-a-pas-le-recul-necessaire_VN-202612171034.html",
    "titre": "FORUM BFM - Pour Maxime, propriétaire de plusieurs boulangeries, à 16 ans on \"n'est pas en capacité de faire des choix stratégiques parce qu'on n'a pas le recul nécessaire\"",
    "date": "2026-12-17"
   },
   {
-   "n": 31,
+   "n": 35,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/societe/video-forum-bfm-je-suis-d-accord-pour-le-droit-de-vote-a-16-ans-a-16-ans-on-a-une-conscience-a-16-ans-on-est-capable-de-faire-des-choix-declare-monica-lyceenne_VN-202612171032.html",
    "titre": "FORUM BFM - \"Je suis d'accord pour le droit de vote à 16 ans. À 16 ans, on a une conscience. À 16 ans, on est capable de faire des choix\", déclare Monica, lycéenne",
    "date": "2026-12-17"
   },
   {
-   "n": 32,
+   "n": 36,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/societe/video-forum-bfm-j-imagine-que-ce-soir-il-y-en-a-un-qui-est-content-de-nous-voir-nous-disputer-c-est-monsieur-macron-lance-illies-etudiant-et-militant-anti-raciste_VN-202612171027.html",
    "titre": "FORUM BFM - \"J'imagine que ce soir, il y en a un qui est content de nous voir nous disputer, c'est monsieur Macron\", lance Iliès, étudiant et militant anti-raciste",
    "date": "2026-12-17"
   },
   {
-   "n": 33,
+   "n": 37,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/societe/video-forum-bfm-retraite-aujourd-hui-c-est-une-preoccupation-majeure-explique-lamia-el-aaraje-premiere-adjointe-ps-a-la-mairie-de-paris_VN-202612171029.html",
    "titre": "FORUM BFM - Retraite: \"Aujourd'hui, c'est une préoccupation majeure\", explique Lamia El Aaraje, première adjointe PS à la mairie de Paris",
    "date": "2026-12-17"
   },
   {
-   "n": 34,
+   "n": 38,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/societe/video-retraites-echange-entre-mehdi-etudiant-et-militant-lfi-et-charles-retraite_VN-202612171019.html",
    "titre": "Retraites: échange entre Mehdi, étudiant et militant LFI et Charles, retraité",
    "date": "2026-12-17"
   },
   {
-   "n": 35,
+   "n": 39,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/societe/video-forum-bfm-la-retraite-par-repartition-est-un-beau-systeme-qu-il-faut-preserver-assure-julie-rechagneux-eurodeputee-et-porte-parole-du-rn_VN-202612171017.html",
    "titre": "FORUM BFM -\"La retraite par répartition est un beau système, qu'il faut préserver\", assure Julie Rechagneux, eurodéputée et porte-parole du RN",
    "date": "2026-12-17"
   },
   {
-   "n": 36,
+   "n": 40,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/societe/video-forum-bfm-il-n-y-a-pas-de-reste-a-vivre-pour-les-jeunes-estime-gabriel-professeur-agrege-a-paris-1_VN-202612171013.html",
    "titre": "FORUM BFM - \"Il n'y a pas de reste à vivre\" pour les jeunes, estime Gabriel, professeur agrégé à Paris 1",
    "date": "2026-12-17"
   },
   {
-   "n": 37,
+   "n": 41,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/societe/video-fourm-bfm-solidarite-generationnelle-des-qu-on-touche-a-son-propre-petit-interet-ca-bloque-assure-maxime-proprietaire-de-plusieurs-boulangeries_VN-202612170999.html",
    "titre": "FOURM BFM - Solidarité générationnelle: \"Dès qu'on touche à son propre petit intérêt, ça bloque\", assure Maxime, propriétaire de plusieurs boulangeries",
    "date": "2026-12-17"
   },
   {
-   "n": 38,
+   "n": 42,
    "nom": "Sud Ouest",
    "url": "https://www.sudouest.fr/international/cuba-denonce-l-intensification-des-vols-de-reconnaissance-militaire-americains-en-2026-31962011.php",
    "titre": "Cuba dénonce l’intensification des vols de reconnaissance militaire américains en 2026",
    "date": "2026-12-17"
   },
   {
-   "n": 39,
+   "n": 43,
    "nom": "Ouest-France",
    "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNcnhjZ1BOWk9mX2hnOWVSY2gxeXRBMWhpclczRE5NS0RiWEJxX0xnX3pwbHJwbi1pSVdpLTBFaTFWR3RKV09QQVkyYmx2UldZZmY0WE82UXpSYjIzd1J1ZGdBRk5qaWlQblJyVXJBRWRPOFlRWHREcEVlZjhBNjRpQVB2THR4N0xNbXI3eHJ4ZjJfTzFHejJSMHdyVk16NjNTbC1oTjdXWEZibjc4MDhSUDV1TDdJQVo0VkljRkdJRmtkTktlQzlVVjg2RTl4Ti15Z2hyT1BQZGhXRVJuOGVQRG5qeGpQdF9pQk5teDNkWFQwcVlNMVN5VV9GTm8tMHVMank0ajRLMmFfM0VuZnZXSVBJcnlZTG9WU0pJam45bkU?oc=5",
    "titre": "Mobilisation du 19 décembre en Vendée : le rendez-vous principal aura lieu à La Roche-sur-Yon avec les lycéens",
    "date": "2026-12-17"
   },
   {
-   "n": 40,
+   "n": 44,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/societe/video-forum-bfm-guerre-des-generations-les-jeunes-ont-besoin-de-nous-et-nous-on-a-besoin-d-eux-estime-isabelle-retraitee_VN-202612170996.html",
    "titre": "FORUM BFM - Guerre des générations: \"Les jeunes ont besoin de nous et nous, on a besoin d'eux\", estime Isabelle, retraitée",
    "date": "2026-12-17"
   },
   {
-   "n": 41,
+   "n": 45,
    "nom": "RFI",
    "url": "https://www.rfi.fr/fr/moyen-orient/20261217-iran-l-%C3%A9conomie-s-effondre-sous-l-effet-de-la-guerre-et-du-blocus-am%C3%A9ricain",
    "titre": "Iran: l'économie s'effondre sous l'effet de la guerre et du blocus américain",
-   "date": "2026-12-17"
-  },
-  {
-   "n": 42,
-   "nom": "Le Monde",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/17/presidentielle-2027-raphael-glucksmann-en-activiste-de-la-reindustrialisation-a-florange-avant-un-ralliement-de-bernard-cazeneuve_6822618_823448.html",
-   "titre": "Présidentielle 2027 : Raphaël Glucksmann en « activiste de la réindustrialisation » à Florange, avant un ralliement de Bernard Cazeneuve",
-   "date": "2026-12-17"
-  },
-  {
-   "n": 43,
-   "nom": "Revolution Permanente",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMDcxcWpJN2ZSVTBraE82Rmc3R0E5QlBuSU90M3EwNHhsZndTTHhvZHhNbzZCdThCOGVJbXdrSmxFUGxHSkxJSFhuX2xGQnlUdEZnejlfaGtfV1dzMkdaVVQyZDFBa3g3VnZhYVFOVXlqRW15RnhWbEtuRjA1V1Y5ZjJCczZQTFNaSlhkcmpRalY5M3U5eTJsc3M4blY1RkpYcUpJU1Z3OU15UzVjbGtWVDZPQ0xmZWpwNm9OamdwUVFiWGVSNXVUcVlSLVlZZ9IB1gFBVV95cUxPN1dyWHQwbWtoWjhrUWJsVGN6R1U5S1Rqek5QeFA4YVVJSHFnQnlMM3B1OThzeHBudHZ4OHZiY0hLazQ0ZU5xWk1mbURVNWNaNmdDUGdqNHJSWXZMQ0FuX0loMS1tbkFkanFMdlkwZEZqMjdLbWpiOWlTc2c5NEJuRTVDNl9ET0R3VFpNaF9wcldBR0IzdmFFSzNMOUw0cmc1SWQyaGtSWXdYMldVdGNqRmV4UHNRckhlQkw0bEpuVUVtOFFRY2Z3aS1kWnhzQmg2bHBMOU9R?oc=5",
-   "titre": "« Il va falloir enlever le soutien-gorge » : une lycéenne dénonce le harcèlement sexiste en garde à vue",
-   "date": "2026-12-17"
-  },
-  {
-   "n": 44,
-   "nom": "Le Monde",
-   "url": "https://www.lemonde.fr/politique/live/2026/12/17/en-direct-presidentielle-2027-le-point-sur-l-actualite-politique-en-fin-de-journee_6821351_823448.html",
-   "titre": "EN DIRECT, présidentielle 2027 : le point sur l’actualité politique en fin de journée",
-   "date": "2026-12-17"
-  },
-  {
-   "n": 45,
-   "nom": "franceinfo",
-   "url": "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/le-congres-americain-contourne-a-la-quasi-unanimite-le-veto-de-donald-trump-qui-s-opposait-a-une-loi-visant-plus-de-transparence-dans-l-affaire-epstein_8334078.html#xtor=RSS-3-[lestitres]",
-   "titre": "Le Congrès américain contourne à la quasi-unanimité le veto de Donald Trump, qui s'opposait à une loi visant plus de transparence dans l'affaire Epstein",
    "date": "2026-12-17"
   },
   {
@@ -394,5 +392,5 @@
    "date": "2026-12-17"
   }
  ],
- "genere": "2026-12-18T09:23:23.502290+00:00"
+ "genere": "2026-12-18T15:55:22.691822+00:00"
 }
