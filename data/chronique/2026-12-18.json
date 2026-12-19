@@ -1,0 +1,389 @@
+{
+ "titre": "Vendredi 18 décembre : ce que dit la presse",
+ "chapeau": "45 articles ont parlé du mouvement ce jour-là ; aucun chiffre n’a pu être recoupé par des médias de bords différents.",
+ "chiffres": [],
+ "points": [],
+ "recit": [
+  {
+   "texte": "Selon franceinfo, Emmanuel Macron convoque un conseil de défense ce matin à 10 heures, en amont de la mobilisation de samedi (repris par 4 médias). Selon Le Monde, Manifestation du 19 décembre : un dispositif policier massif déployé pour un samedi à « haut risque ». Selon BFMTV, Manifestations du 19 décembre: \"Il n'y a pas de magie de Noël quand on ne peut pas acheter de cadeaux\", lance Xavier Chiarelli, secrétaire départemental adjoint Sud PTT Poste 92.",
+   "sources": [
+    4,
+    27,
+    31
+   ],
+   "theme": "Répression"
+  },
+  {
+   "texte": "Selon Yahoo Actualités, Emmanuel Macron convoque un conseil de défense avant les manifestations de samedi (repris par 5 médias). Selon Ouest-France, Manifestation du 19 décembre à Paris : le tribunal administratif confirme l’interdiction du parcours entre République et Nation (repris par 4 médias). Selon Ouest-France, Nouvelle journée de mobilisation ce samedi 19 décembre : à quoi s’attendre en Loire-Atlantique ? (repris par 3 médias). Selon Le Parisien, Mobilisation du 19 décembre : Emmanuel Macron présidera un Conseil de défense ce vendredi avant la journée à « haut risque (repris par 3 médias).",
+   "sources": [
+    1,
+    3,
+    5,
+    7
+   ],
+   "theme": "Le mouvement"
+  },
+  {
+   "texte": "Selon Ouest-France, « Acte X » contre la vie chère : un nouvel appel au rassemblement prévu samedi 19 décembre à Angers, un dispositif de sécurité renforcé.",
+   "sources": [
+    17
+   ],
+   "theme": "Colère sociale"
+  },
+  {
+   "texte": "Selon La Croix, Budget de la Sécurité sociale 2027 : le texte définitivement adopté après le rejet des motions de censure (repris par 3 médias). Selon franceinfo, La dette publique a atteint à 119,6% du PIB à la fin du troisième trimestre, un nouveau record. Selon Europe 1, La dette publique a augmenté à 119,6 % du PIB au troisième trimestre. Selon La Dépêche, Le budget 2027, \"équilibré et ambitieux\", définitivement adopté après le rejet des dernières motions de censure.",
+   "sources": [
+    8,
+    23,
+    24,
+    30
+   ],
+   "theme": "Argent et crise"
+  },
+  {
+   "texte": "Selon Libération, EN DIRECT – Présidentielle 2027 : Marine Le Pen ne voit «aucune raison pour l’instant» de retirer son pourvoi en cassation (repris par 4 médias). Selon Sud Ouest, Présidentielle 2027 : depuis la Guadeloupe, Jean-Luc Mélenchon s’inquiète de la bonne tenue de l’élection, menacée de « chaos » (repris par 3 médias). Selon Sud Ouest, Présidentielle 2027 : Bruno Retailleau invité surprise d’une famille d’origine algérienne dans l’émission « Devine qui vient dîner ». Selon BFMTV, Présidentielle 2027: \"Le fait d'avoir été aux responsabilités ces dernières années rend difficile, à première vue, d'incarner un changement crédible\", reconnaît Gabriel Attal, candidat Renaissance à l'élection présidentielle.",
+   "sources": [
+    2,
+    6,
+    12,
+    34
+   ],
+   "theme": "Politique"
+  }
+ ],
+ "a_suivre": {
+  "texte": "Le prochain rendez-vous du mouvement est le samedi suivant ; les chiffres de chaque journée sont mis à jour au Baromètre.",
+  "sources": []
+ },
+ "date": "2026-12-18",
+ "numero": 78,
+ "jour_long": "vendredi 18 décembre",
+ "acte": "",
+ "auteur": "automatique",
+ "essais_ia": 1,
+ "sources": [
+  {
+   "n": 1,
+   "nom": "Yahoo Actualités",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOU2ZsVkZ0Vm1QWGNfUkZLN1NJendqNU5SdXVTS2I0SGdvcGxQNS1WNVpmTXozRmlVUm9PTld6QVdySTJLRWd5NkdUMFdWQi1LMGljdGFfSzEtZ0tEOVNzUXhRQi1PdXlxWVNPampkYml6NnRIbWRkTHVuekdYOHBDb1F1N3lQY2tMNUYzdzg1RQ?oc=5",
+   "titre": "Emmanuel Macron convoque un conseil de défense avant les manifestations de samedi",
+   "date": "2026-12-18"
+  },
+  {
+   "n": 2,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-sebastien-lecornu-en-passe-de-faire-passer-son-budget-20261218_IZ6ENIKZR5COLN3EPRVRAA6FRE/",
+   "titre": "EN DIRECT – Présidentielle 2027 : Marine Le Pen ne voit «aucune raison pour l’instant» de retirer son pourvoi en cassation",
+   "date": "2026-12-18"
+  },
+  {
+   "n": 3,
+   "nom": "Ouest-France",
+   "url": "https://www.ouest-france.fr/societe/manifestation/manifestation-du-19-decembre-a-paris-le-tribunal-administratif-confirme-linterdiction-du-parcours-entre-republique-et-nation-6f2d23bc-fb17-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+   "titre": "Manifestation du 19 décembre à Paris : le tribunal administratif confirme l’interdiction du parcours entre République et Nation",
+   "date": "2026-12-18"
+  },
+  {
+   "n": 4,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/societe/manifestations/emmanuel-macron-convoque-un-conseil-de-defense-ce-vendredi-a-10-heures-en-amont-de-la-mobilisation-de-samedi_8334576.html#xtor=RSS-3-[lestitres]",
+   "titre": "Emmanuel Macron convoque un conseil de défense ce matin à 10 heures, en amont de la mobilisation de samedi",
+   "date": "2026-12-18"
+  },
+  {
+   "n": 5,
+   "nom": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNRTY2bEJueEowNE5lQVVtZnVtTTl3NkY2ZmtrM3p3ZXZRN0dLODd1OWtuYXdQUWNHWl9HbjdRM1plV2tHTjk2clQtS21makNQazNOUXFxUzA4ODd5Y3BQSDk1X2RfV3UtRDhST0dYY3l1Uko2ODNVZENrSFFKYUJmNTc0OVRVdUVLN3V3akpqVmNWTnRDeXA2TExBQkhlbE5uTDItclpxbDE0Yk9hMHZCc0lwV0ZFdlJMUUh2b041b1ZMMWMxd1hyVDc2ajhwTEFjQURQZ1BlSkxjMHNwcGlhWnZZNUJMWVM1SEtDRHZzT3ktaDk3eFF0VmMtVFdWcVBwVTNOWEVwVmYycmRBVnhYT3Y5c3h2Q1JTUGc?oc=5",
+   "titre": "Nouvelle journée de mobilisation ce samedi 19 décembre : à quoi s’attendre en Loire-Atlantique ?",
+   "date": "2026-12-18"
+  },
+  {
+   "n": 6,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/politique/jean-luc-melenchon/presidentielle-2027-depuis-la-guadeloupe-jean-luc-melenchon-s-inquiete-de-la-bonne-tenue-de-l-election-menacee-de-chaos-31964367.php",
+   "titre": "Présidentielle 2027 : depuis la Guadeloupe, Jean-Luc Mélenchon s’inquiète de la bonne tenue de l’élection, menacée de « chaos »",
+   "date": "2026-12-18"
+  },
+  {
+   "n": 7,
+   "nom": "Le Parisien",
+   "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPQlBFU3c3MVRNdmJuWGpNdWFINmVmRWo4am80OFc5WGxGMXpOSnAzeDA4bzcybUJYMEExQjk4RnctdnptUmJCQUhydjhIU294THJvX0xlTDJXbTRQSUJOZGpXWjB3WnBpQmRXWUVEQ2dLaDd5VDdvZXUtZHl6eVAyY29VaFRMMERQbFVSMkpsMG5JcXI3RzlNSDkxOW1rWW1LallTQmFkRGM1RWJOWDZ5SldFWTJ4RWxWZEVwTFBzUURDZTEtSjFRUldDUHhtbklXSWx3Q2NoNVFheDRNYkN1c1ViaHRFaF9GMm92TkhiSU5JUC0xeHh0bWd5eVlBanVpdTY3dXJtblFmcXY4Z3JWRThQa3RyVF9wY1pVYnM3ZW93V1lXVGdGeDNUVFVMVU12cGlrOUllSG1fSnl1V29MQzFiMA?oc=5",
+   "titre": "Mobilisation du 19 décembre : Emmanuel Macron présidera un Conseil de défense ce vendredi avant la journée à « haut risque",
+   "date": "2026-12-18"
+  },
+  {
+   "n": 8,
+   "nom": "La Croix",
+   "url": "https://www.la-croix.com/politique/budget-de-la-securite-sociale-2027-le-texte-definitivement-adopte-apres-le-rejet-des-motions-de-censure-20261218",
+   "titre": "Budget de la Sécurité sociale 2027 : le texte définitivement adopté après le rejet des motions de censure",
+   "date": "2026-12-18"
+  },
+  {
+   "n": 9,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/18/manifestations-du-19-decembre-la-justice-confirme-l-interdiction-du-defile-entre-republique-et-nation-a-paris_6822887_3224.html",
+   "titre": "Manifestations du 19 décembre : la justice confirme l’interdiction du défilé entre République et Nation, à Paris",
+   "date": "2026-12-18"
+  },
+  {
+   "n": 10,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/mobilisations-du-19-decembre-qui-se-cache-derriere-les-appels-aux-blocages_8335776.html#xtor=RSS-3-%5Bsociete%5D",
+   "titre": "Mobilisations du 19 décembre : qui se cache derrière les appels aux blocages ?",
+   "date": "2026-12-18"
+  },
+  {
+   "n": 11,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/societe/manifestations/noel-du-peuple-70-000-policiers-et-gendarmes-mobilises-a-quoi-faut-il-s-attendre-pour-la-mobilisation-de-ce-samedi-19-decembre_AN-202612180791.html",
+   "titre": "\"Noël du peuple\", 70.000 policiers et gendarmes mobilisés... A quoi faut-il s'attendre pour la mobilisation de ce samedi 19 décembre?",
+   "date": "2026-12-18"
+  },
+  {
+   "n": 12,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/politique/bruno-retailleau/presidentielle-2027-bruno-retailleau-invite-surprise-d-une-famille-d-origine-algerienne-dans-l-emission-devine-qui-vient-diner-31969773.php",
+   "titre": "Présidentielle 2027 : Bruno Retailleau invité surprise d’une famille d’origine algérienne dans l’émission « Devine qui vient dîner »",
+   "date": "2026-12-18"
+  },
+  {
+   "n": 13,
+   "nom": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNR0c0cGw1cW9nZVNFSTRaMjVpcEJ2bDlncTlUQ09TRmZwNTdid250MHVPRWI1cER2bnV2OTJhbVVCYzF5VEx3VFVCeUdaZC14M2J6YTkyU3ZuRjRZc0J0eUkteW9vLTNKd2ttZWZsdnVOb2w4bFBqSUsyVG5FbTJoZDI4dFFCOVZhSmpWM01jeTFjMTktaE5CNWNFcTVvckxBRWlLR1FuVVBfY0R4Z0lxWWZZR0toZnFWNl91bGVPaFBHT1hhb0JvWWtCbGxnVEVnTkVKcjkyZ0loVnAwU2pRWkZZbXdWc3g1bktJRWRzOFBCcmtSLUd2UldDRldCaUt0ZkR5eUwyaHZxWmVWRFMxbDJBZDZmRlhQenZNWDNlQVBtbG5RalljT0VJNXlRU3A4TEJISzhSYlN0cFg0?oc=5",
+   "titre": "Manifestations contre la vie chère : voici pourquoi « il est plus difficile de se mobiliser qu’auparavant », selon cette historienne",
+   "date": "2026-12-18"
+  },
+  {
+   "n": 14,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/18/manifestations-du-19-decembre-etudiants-et-lyceens-denoncent-une-mesure-liberticide-suite-aux-interdictions-de-manifester-dans-les-centres-villes-13710747.php",
+   "titre": "Manifestations du 19 décembre : étudiants et lycéens dénoncent une \"mesure liberticide\" suite aux interdictions de manifester dans les centres-villes",
+   "date": "2026-12-18"
+  },
+  {
+   "n": 15,
+   "nom": "maville.com",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPejV4S2pMUkRyV3cyUUZmbzdtQklIZkRQSFkxU0lrQUk0SXBNYkl2Xy1HZTl5R3pOWjl0YUh6T18tbXhwd0V0YXFPd0hvUGlzbkRVMV9TZklDZUNuc0ZEUnVsYnl6YldFODczSzRZbXg2WDIxcWFfMTNTODctMmFBaW1iRnY5enRMdE5ncld3dk9XWEVpbXJUc3ZuM1BvbUU2ZlBPeGthWVVNcFBTLU9PajVrTnEwVEJTTkxvZlNqMXVJNVloQm51Qi1KRXdXU1dqd0lsWFQxblhUX3ly?oc=5",
+   "titre": "Aucune manifestation anti-vie chère déclarée à Vannes ce dernier samedi avant Noël",
+   "date": "2026-12-18"
+  },
+  {
+   "n": 16,
+   "nom": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPeFdmd1JQejVQNk9FZmhSdjd5LTd6a1haVTN0ZWhTak9QLXpEZ012Q2dtNS1UbEJPaTRFLWtvWkZqOTRNQ3BjMm1Ba2N5NlFPeXFvOGxRU0NMVFNvTFZWTDVfczQxcnNvUzh2MUVHOWVodWRvUnhrcS1zM21uaWtENS1qZkdoZEV3YTFiTXViSzZ4TTFtSW8zbW9WRnVYMWswZExMd2V1a1ZHaVUzZy1fMDlnRWVmWmxLcmdweF9kSFRaTllDM3JMUmV4UFQyUGp6RnJwN04wMGtHdlVIQU5seFc1dzk2bTZ5RG5Cdlo4eXd2WjlTcGRCUGN4MFlOalF3d2xQX1cwdVRDaGJkZjg3RllCcUdzeXUtc3FYSGVB?oc=5",
+   "titre": "Acte X des Gilets jaunes. Comment la colère du 17 octobre a continué de s’exprimer dans la rue, chaque samedi ?",
+   "date": "2026-12-18"
+  },
+  {
+   "n": 17,
+   "nom": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQY1RxMDZMOXBZM3ZGUDNGZTFGaHNLeUpQRFlhOE1PYmktVllGdGhNenRjWmlheFZWSlQta3FYS0prS2JLZWY3S29PYVhYNHlrVmFZOENQdk5VWmdFM0RCT3BDS0liREhTVHFsbzlMYVNnVVY0dlR3NWtCaXN0YksySzY3R184SzdmOURXNUg4ZDUyV012aUE2anN0T3RFclhYWnVhNEtLRnV1VF95ZmFOeEdqN0s2dHJyUDRWYzI3SXNJellRcWxIVmZWLWx6aUdHN1gzYTBCMnV0cG56OXJqcjdPWDNTTl9aSjNtMUpWcVNsbkoyUkYzdjMzeWZxd0RqR3M5aWE5SDBjZzVPandsc2ZVbGV4VTl6U3dSM0V5Wm9lMktyWTJFY1VfTnc4b2VzSUhmVk1tQzlYMDA?oc=5",
+   "titre": "« Acte X » contre la vie chère : un nouvel appel au rassemblement prévu samedi 19 décembre à Angers, un dispositif de sécurité renforcé",
+   "date": "2026-12-18"
+  },
+  {
+   "n": 18,
+   "nom": "ladepeche.fr",
+   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQVldNZmY2SF9HTWdHWElEZzEyemxkc0RXU1dVWnBKcmItWFI0YS1UNTRTd2dVTWdPa011bkRaczBzZTdYNlJQYl90S3hpd3RpYnVJWUd3RWFvRlhLVk56T2FxSl9PMEpFNWpDLXllZExYQzhVMTN1Y3M3UFVETnVhM3gxZGstMGctdXVtT2JFbXlLZVA2MjJ5RDdZLTZQZGstTjZSckZnMmJJYjJMMW1BVkY3bEFqV0syZWRIcG1jOHFVLUhtZ2hHMmdCQ1JmaDhMaEY4Z1RZODMtMWdxVDBVWDlRZktOcThyZl9ybnVXUDB5SWRkUlVxTmtfRjFzMFV5MFN2YV9rZ01fcWJ4Z2hQS1ozZWZ5eVVC?oc=5",
+   "titre": "Manifestation du 19 décembre à Toulouse : dispositif de sécurité renforcé, appels aux rassemblements, à quoi s'attendre ce samedi en centre-ville",
+   "date": "2026-12-18"
+  },
+  {
+   "n": 19,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/manifestations-contre-la-vie-chere-la-crainte-des-debordements_8335146.html#xtor=RSS-3-%5Bsociete%5D",
+   "titre": "Manifestations contre la vie chère : la crainte des débordements",
+   "date": "2026-12-18"
+  },
+  {
+   "n": 20,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/societe/education/ile-de-france-la-justice-suspend-la-privation-des-aides-pour-les-auteurs-de-degradations-dans-les-lycees-20261218_CER7G3JCAFCO7EQXXBPUUE53A4/",
+   "titre": "Ile-de-France : la justice suspend la privation des aides pour les auteurs de dégradations dans les lycées",
+   "date": "2026-12-18"
+  },
+  {
+   "n": 21,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/societe/manifestations/direct-mobilisation-du-19-decembre-l-appel-a-manifester-n-a-pas-grand-chose-a-voir-avec-la-mobilisation-lyceenne-affirme-le-ministre-de-l-education-nationale_8334792.html#xtor=RSS-3-[lestitres]",
+   "titre": "Mobilisation du 19 décembre : \"Ce n'est pas la journée pour créer le désordre\", prévient le ministre de l'Intérieur",
+   "date": "2026-12-18"
+  },
+  {
+   "n": 22,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-vendredi-18-decembre-2026_8304051.html#xtor=RSS-3-%5Bpolitique%5D",
+   "titre": "Élèves exclus en marge du mouvement lycéen : \"Je n'ai décidé à titre personnel de rien du tout, je ne connais même pas leurs noms\", assure Édouard Geffray",
+   "date": "2026-12-18"
+  },
+  {
+   "n": 23,
+   "nom": "franceinfo",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNdWNrNHRqaHllcHp0dVNDdDktR2dYU3p0QWVRNGUyeXdGUkpJejlHZTJfVzVxUDlmOXd0OEhGbnRaUkx2QVkzaUo5WWZKSklsTHRxbmpGeTBveGF3WkpNbE4zYlQ5OFoyY1hBRkp0WEhqMzl2U3F1UWxLSDQ2Um1zNzJxTzhzdmlmaWhLVktDQzlhZ2dVanFlOE5Lc0hJRW5waldEUVFaODJNYTA3TTRIT3E2M0NaQnEzRDdJaVhjc3FOSzhRc1F3RXByUmNMaVJWUHZUVjJQczU0a3RSb0tiU2xsNFItOEdiVjc3c0xoQ19TNHR4bV84?oc=5",
+   "titre": "La dette publique a atteint à 119,6% du PIB à la fin du troisième trimestre, un nouveau record",
+   "date": "2026-12-18"
+  },
+  {
+   "n": 24,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/economie/la-dette-publique-a-augmente-a-1196-du-pib-au-troisieme-trimestre-1260962?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "La dette publique a augmenté à 119,6 % du PIB au troisième trimestre",
+   "date": "2026-12-18"
+  },
+  {
+   "n": 25,
+   "nom": "melty.fr",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQdk9raHlSV3YzYW9seGtZcTYyNXVMX2pQM3dvQXpwYk9hazVfTUVvOWZHN0VYMVo3WGkyQ2xPNm9hdjctYlZySjdmX0E2V1NDc19TWHVkQ096SmZuMElGQnZuX0FfVHJiQ1BtajM0VDlEWnJaUXZ4NGZETUdQQ3NDY1A2OVVqNDlSODFmNDh0NEhTa09fWlNVaGFzOXdxLWZxS080SGtZMzBNMFRZbTB3T1ljcFBqWEFRVFRNODJvSlRtLUgwWHdFSUJIMGVrbDFRUlFhdzBNN29iYzBrWG9OSno1TTk4ejQ1WGlzVnVoUk90UHM3N2pzUWlPSU1TQQ?oc=5",
+   "titre": "Gilets jaunes : près de 1500 actions annoncées ce samedi 19 décembre, voici la carte des villes et les horaires des rassemblements",
+   "date": "2026-12-18"
+  },
+  {
+   "n": 26,
+   "nom": "ladepeche.fr",
+   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQS0s5MWlwa3ZDT3ZxVGlqMWdEOW51SnNZTExFR3J4QlNzR0xHWEROcTJEMkZpY21rczE1dW40S1E3eFFGR3k5UENZLURjMGRwdk1KWTZJZmVwcU83UGZIY2laTXBQV1pNdjg2RUlPdEpGeER5V3NicWh3V3c5RFAwRzdXc3pJcW82M09nZW91S1lZWGZ6QWN2ZlVlU1MzaTYtdGxna3Z0ZFJBV3hqYk1xVlNKTE1BeG9Oa0l1R3BLR0xPdURiR3RhbExUYW9qejFkNjRZbmpWbjFWSURJalBkOTJtVGdiVWJmZEZNSGlnQ1lDRnNYYzhFVEF4bk9KRUFJczBLYlhIX1U2eG5nZTEzZ3A1UU0xSWJ1SjFiYVNTSjA?oc=5",
+   "titre": "Un jeune chômeur de 20 ans interdit de manifester à Toulouse après des dégradations de plus de 10 000 euros lors de la manifestation du 17 octobre",
+   "date": "2026-12-18"
+  },
+  {
+   "n": 27,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/18/mobilisation-du-19-decembre-laurent-nunez-deploie-un-dispositif-policier-massif-pour-un-samedi-a-haut-risque_6822770_3224.html",
+   "titre": "Manifestation du 19 décembre : un dispositif policier massif déployé pour un samedi à « haut risque »",
+   "date": "2026-12-18"
+  },
+  {
+   "n": 28,
+   "nom": "LOR'FM",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10NHFha0FsemdJYmdOVzZYV212WFM1R3Z2cmR1RlNWYlh3bjFQYXJvYUgtTkh4NHVULTZ5RzFFT3pyR3RFSjF1T0pORFN6Yi1hbFhwSHRraWxvR0ZYeTAzbVc2Z1JRUUlwUEZwYU14WlFsQlR2bk1DcjdSV2dWdDQ?oc=5",
+   "titre": "Metz / Nancy : manifestations contre la vie chère samedi",
+   "date": "2026-12-18"
+  },
+  {
+   "n": 29,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/parti-socialiste/video-manifestations-du-19-decembre-il-y-avait-une-voie-entre-l-interdiction-totale-qui-est-decretee-aujourd-hui-et-un-defile-qui-passe-devant-des-vitrines-de-commerces-estime-romain-eskenazi-depute-socialistes-et-apparentes_VN-202612180906.html",
+   "titre": "Manifestations du 19 décembre: \"Il y avait une voie entre l’interdiction totale qui est décrétée aujourd’hui et un défilé qui passe devant des vitrines de commerces\", estime Romain Eskenazi, député Socialistes et apparentés",
+   "date": "2026-12-18"
+  },
+  {
+   "n": 30,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/18/budget-2027-les-budgets-de-letat-et-de-la-securite-sociale-definitivement-adoptes-apres-le-rejet-de-quatre-motions-de-censure-13710989.php",
+   "titre": "Le budget 2027, \"équilibré et ambitieux\", définitivement adopté après le rejet des dernières motions de censure",
+   "date": "2026-12-18"
+  },
+  {
+   "n": 31,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/societe/manifestations/video-manifestations-du-19-decembre-il-n-y-a-pas-de-magie-de-noel-quand-on-ne-peut-pas-acheter-de-cadeaux-lance-xavier-chiarelli-secretaire-departemental-adjoint-sud-ptt-poste-92_VN-202612180876.html",
+   "titre": "Manifestations du 19 décembre: \"Il n'y a pas de magie de Noël quand on ne peut pas acheter de cadeaux\", lance Xavier Chiarelli, secrétaire départemental adjoint Sud PTT Poste 92",
+   "date": "2026-12-18"
+  },
+  {
+   "n": 32,
+   "nom": "La Croix",
+   "url": "https://www.la-croix.com/perou-au-moins-19-morts-dans-une-coulee-de-boue-dans-les-andes-20261218",
+   "titre": "« Une masse de boue et de terre » : au Pérou, au moins 21 morts après un glissement de terrain dans les Andes",
+   "date": "2026-12-18"
+  },
+  {
+   "n": 33,
+   "nom": "Saint Nazaire Infos",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQXzhjbGgwSTdIckU0MHhtSHNHOHJSZk9KTlpxV0NUY1F6X2RVeGM1RHhNSXRvLVN5X2VqNUduZ1FPTkZfTGsydGxSbWJ3N0c2Zk5BR0hvaWFjQzJfNTNDeExtVVVIemN4OFlMdTZnYkZSNS0wMl9hTzh2UUlxUkZaQVI5V2xhRGJ3cFk4ckV2MmZ1UC15TWRscHRpc0UzOFdXeTh4ZEZQVWcwM2RyVDZaLURIcEtsdnlrM0pBcGdGY3BlUFBLeXJUU3kzeE1GOEx1MUp4RA?oc=5",
+   "titre": "Manifestations samedi 19 décembre, le centre de Saint-Nazaire à nouveau interdit par crainte de débordements",
+   "date": "2026-12-18"
+  },
+  {
+   "n": 34,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-le-fait-d-avoir-ete-aux-responsabilites-ces-dernieres-annees-rend-difficile-a-premiere-vue-d-incarner-un-changement-credible-reconnait-gabriel-attal-candidat-renaissance-a-l-election-presidentielle_VN-202612180863.html",
+   "titre": "Présidentielle 2027: \"Le fait d'avoir été aux responsabilités ces dernières années rend difficile, à première vue, d'incarner un changement crédible\", reconnaît Gabriel Attal, candidat Renaissance à l'élection présidentielle",
+   "date": "2026-12-18"
+  },
+  {
+   "n": 35,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/societe/noel-gratuit-des-appels-aux-pillages-et-a-la-violence-se-multiplient-sur-les-reseaux-avant-les-manifestations-de-samedi-1261385?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "« Noël gratuit » : des appels aux pillages et à la violence se multiplient sur les réseaux avant les manifestations de samedi",
+   "date": "2026-12-18"
+  },
+  {
+   "n": 36,
+   "nom": "Le Figaro",
+   "url": "https://www.lefigaro.fr/actualite-france/manifestations-du-19-decembre-la-france-sous-haute-surveillance-les-commercants-sur-le-qui-vive-20261218",
+   "titre": "Manifestations du 19 décembre : la France sous haute surveillance, les commerçants sur le qui-vive",
+   "date": "2026-12-18"
+  },
+  {
+   "n": 37,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/international/moyen-orient/tsahal-voue-a-rester-tres-longtemps-a-gaza-selon-eisenkot-appel-au-calme-apres-les-manifestations-pro-netanyahou-lactu-en-israel-ce-vendredi-18-decembre-20261218_Q3ZILRSXXZGLVMIFHWNZZCXQPI/",
+   "titre": "Tsahal voué à «rester très longtemps» à Gaza selon Eisenkot, appel au calme après les manifestations pro-Nétanyahou… L’actu en Israël ce vendredi 18 décembre",
+   "date": "2026-12-18"
+  },
+  {
+   "n": 38,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/politique/budget-2027-definitivement-adopte-sebastien-lecornu-gagne-son-pari-grace-au-rn-20261218_Y5CKBZHPC5HPNDA33GXAWISROY/",
+   "titre": "Budget 2027 définitivement adopté : Sébastien Lecornu gagne son pari grâce au RN",
+   "date": "2026-12-18"
+  },
+  {
+   "n": 39,
+   "nom": "RFI",
+   "url": "https://www.rfi.fr/fr/france/20261218-france-le-budget-2027-d%C3%A9finitivement-adopt%C3%A9-au-terme-d-un-long-marathon",
+   "titre": "France: le budget 2027 définitivement adopté au terme d'un long marathon",
+   "date": "2026-12-18"
+  },
+  {
+   "n": 40,
+   "nom": "France 24",
+   "url": "https://www.france24.com/fr/france/20261218-manifestation-samedi-paris-recours-contre-interdiction-parcours-r%C3%A9publique-nation-rejet%C3%A9-cours-vincennes-19-d%C3%A9cembre",
+   "titre": "Manifestation à Paris : le recours contre l'interdiction du parcours République-Nation rejeté",
+   "date": "2026-12-18"
+  },
+  {
+   "n": 41,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/live/2026/12/18/en-direct-presidentielle-2027-l-assemblee-adopte-definitivement-les-budgets-de-l-etat-et-de-la-securite-sociale_6822762_823448.html",
+   "titre": "Présidentielle 2027 | L’Assemblée adopte définitivement les budgets de l’Etat et de la Sécurité sociale, retrouvez l’actualité politique du vendredi 18 décembre",
+   "date": "2026-12-18"
+  },
+  {
+   "n": 42,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/direct-sebastien-lecornu-moine-soldat-ou-tonton-flingueur-regardez-le-documentaire-de-franceinfo-consacre-a-la-strategie-de-communication-du-premier-ministre_8333634.html#xtor=RSS-3-[lestitres]",
+   "titre": "\"Sébastien Lecornu, moine-soldat ou tonton flingueur ?\" : regardez le documentaire de franceinfo consacré à la stratégie de communication du Premier ministre",
+   "date": "2026-12-18"
+  },
+  {
+   "n": 43,
+   "nom": "Le HuffPost",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWnd4TTU3TzJCRTd6Z0hDUUV6M2xsWEVOZzVxdGpoUlF2N1ZadUI3SzREMHN6cDEzRjM1V3J5UmJNV01KaHA5ZFlqRUxIa0pEZ1hHQlROVHlnWjFQQllXYU9ieDFObXBMUUlmQlNmMU81Y05IMS1VWHZrZEVWNENiMHBIRWRMVzZxMGZlWGQ5LUJ3SDI3V093S3lMVlBQQnNfZGZNdjlnb1JBS1hjMmYwTWdabllpcnVoZFh3UUFXZktyaHhVZ2hRV1lGQ2dwdHJLN2hwTFh1al9vWUtrbU1UZy0tQWRjZjM4OVpyeVNyY24?oc=5",
+   "titre": "Les révélations accablantes des caméras des policiers lorsque Maël a été éborgné à Tours",
+   "date": "2026-12-18"
+  },
+  {
+   "n": 44,
+   "nom": "Le Figaro",
+   "url": "https://www.lefigaro.fr/flash-actu/manifestation-du-19-decembre-le-recours-des-organisateurs-au-sujet-du-trace-a-ete-rejete-par-la-justice-20261218",
+   "titre": "Manifestation du 19 décembre : le recours des organisateurs au sujet du tracé a été rejeté par la justice",
+   "date": "2026-12-18"
+  },
+  {
+   "n": 45,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/economie/social/manifestation-du-19-decembre-la-prefecture-interdit-le-parcours-propose-par-la-cgt-et-impose-un-rassemblement-statique-20261217_BNJCGSN4F5DE3BGXMMREGX2WFA/",
+   "titre": "Manifestation du 19 décembre à Paris : la justice donne raison à la préfecture et maintient le «rassemblement statique»",
+   "date": "2026-12-18"
+  },
+  {
+   "n": 46,
+   "nom": "lanouvellerepublique.fr",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSXhWTW92Z20xSWg5OTJUSEt1cnFMY2huOXk2LUFKa1ZLV1Z1SFB4ZWNOcEpocDJkWmFOX1dQYXoydlRqTmQ0WUp4aVJKa2xlZFhzV0NUSVlyRFFUSGtjRzlYRDg4NnZYTVFxX1V5QnNvNUQ5RnV2X3VWX0twQnhjVXFQR0ZCejFFNl9OQTg5eFRiSXVrM0JsZkNRbU5TaEFac09FczRlSlVlMUJhRVRfWE5nbVg2R3kzYTBCaUFxcmROcDJjUFNZclFxOUhZa2Z0Z042ZXpOc1JkVWFla3VsZzNMYw?oc=5",
+   "titre": "\"Des propos indignes de policiers\" : les réactions politiques aux vidéos d’un lycéen éborgné à Tours",
+   "date": "2026-12-18"
+  }
+ ],
+ "genere": "2026-12-19T10:37:07.697772+00:00"
+}
