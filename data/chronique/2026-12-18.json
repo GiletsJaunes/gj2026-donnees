@@ -60,7 +60,7 @@
  "jour_long": "vendredi 18 décembre",
  "acte": "",
  "auteur": "automatique",
- "essais_ia": 1,
+ "essais_ia": 2,
  "sources": [
   {
    "n": 1,
@@ -351,30 +351,30 @@
   },
   {
    "n": 42,
+   "nom": "Le Soir",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSS05QU9zRU9WRU1MM2U1RFFPcW0yT19WVWExMm5TMzNzR19lTk9BVEZod2dHZU5XU3FTUnh4S1hQMjJuMmRpVHJ6UkxLWk5sdWJmY0NLOVFCWTlKemJfUG1HZUszZkEtYVJsS21kMVo1SG1PVGsyWndzMUFjYkZfUW1YbE5HV0FQa0N6YW8ybl9RYTE1ckFjQ00xakFKVGpxbGkzT1RHbHROOGt3ci1DOGNtWXFWOU5YNll5bTJ2UElzT000?oc=5",
+   "titre": "France : le tracé de la manifestation parisienne samedi est interdit, les recours rejetés",
+   "date": "2026-12-18"
+  },
+  {
+   "n": 43,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/direct-sebastien-lecornu-moine-soldat-ou-tonton-flingueur-regardez-le-documentaire-de-franceinfo-consacre-a-la-strategie-de-communication-du-premier-ministre_8333634.html#xtor=RSS-3-[lestitres]",
    "titre": "\"Sébastien Lecornu, moine-soldat ou tonton flingueur ?\" : regardez le documentaire de franceinfo consacré à la stratégie de communication du Premier ministre",
    "date": "2026-12-18"
   },
   {
-   "n": 43,
+   "n": 44,
    "nom": "Le HuffPost",
    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWnd4TTU3TzJCRTd6Z0hDUUV6M2xsWEVOZzVxdGpoUlF2N1ZadUI3SzREMHN6cDEzRjM1V3J5UmJNV01KaHA5ZFlqRUxIa0pEZ1hHQlROVHlnWjFQQllXYU9ieDFObXBMUUlmQlNmMU81Y05IMS1VWHZrZEVWNENiMHBIRWRMVzZxMGZlWGQ5LUJ3SDI3V093S3lMVlBQQnNfZGZNdjlnb1JBS1hjMmYwTWdabllpcnVoZFh3UUFXZktyaHhVZ2hRV1lGQ2dwdHJLN2hwTFh1al9vWUtrbU1UZy0tQWRjZjM4OVpyeVNyY24?oc=5",
    "titre": "Les révélations accablantes des caméras des policiers lorsque Maël a été éborgné à Tours",
    "date": "2026-12-18"
   },
   {
-   "n": 44,
+   "n": 45,
    "nom": "Le Figaro",
    "url": "https://www.lefigaro.fr/flash-actu/manifestation-du-19-decembre-le-recours-des-organisateurs-au-sujet-du-trace-a-ete-rejete-par-la-justice-20261218",
    "titre": "Manifestation du 19 décembre : le recours des organisateurs au sujet du tracé a été rejeté par la justice",
-   "date": "2026-12-18"
-  },
-  {
-   "n": 45,
-   "nom": "Libération",
-   "url": "https://www.liberation.fr/economie/social/manifestation-du-19-decembre-la-prefecture-interdit-le-parcours-propose-par-la-cgt-et-impose-un-rassemblement-statique-20261217_BNJCGSN4F5DE3BGXMMREGX2WFA/",
-   "titre": "Manifestation du 19 décembre à Paris : la justice donne raison à la préfecture et maintient le «rassemblement statique»",
    "date": "2026-12-18"
   },
   {
@@ -385,5 +385,5 @@
    "date": "2026-12-18"
   }
  ],
- "genere": "2026-12-19T10:37:07.697772+00:00"
+ "genere": "2026-12-19T15:47:34.873658+00:00"
 }
