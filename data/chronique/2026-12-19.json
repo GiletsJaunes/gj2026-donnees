@@ -1,0 +1,674 @@
+{
+ "titre": "Samedi 19 décembre : Acte X",
+ "chapeau": "Le mouvement continue avec l’Acte X : 73 000 manifestants en France selon le ministère de l'Intérieur, et la presse suit les suites de la journée.",
+ "chiffres": [
+  {
+   "valeur": "73 000",
+   "libelle": "manifestants en France",
+   "detail": "selon le ministère de l'Intérieur",
+   "sources": [
+    46,
+    15,
+    47
+   ]
+  },
+  {
+   "valeur": "662",
+   "libelle": "interpellations",
+   "detail": "selon Laurent Nuñez",
+   "sources": [
+    48,
+    49,
+    47
+   ]
+  },
+  {
+   "valeur": "100 000",
+   "libelle": "manifestants en France",
+   "detail": "selon un syndicat étudiant (non recoupé à ce stade)",
+   "sources": [
+    50
+   ]
+  },
+  {
+   "valeur": "70 000",
+   "libelle": "manifestants en France",
+   "detail": "selon le ministre de l’intérieur (non recoupé à ce stade)",
+   "sources": [
+    56,
+    57
+   ]
+  },
+  {
+   "valeur": "70 000",
+   "libelle": "manifestants en France",
+   "detail": "selon prévenir les débordements (non recoupé à ce stade)",
+   "sources": [
+    58
+   ]
+  },
+  {
+   "valeur": "5 500",
+   "libelle": "manifestants en France",
+   "detail": "selon le ministère de l'Intérieur (non recoupé à ce stade)",
+   "sources": [
+    18,
+    51
+   ]
+  }
+ ],
+ "points": [
+  {
+   "texte": "Selon le ministère de l'Intérieur, 73.000 personnes se sont rassemblées aujourd'hui en France dans le cadre des mobilisations sociales.",
+   "sources": [
+    46,
+    15,
+    47
+   ]
+  },
+  {
+   "texte": "Le ministre de l’Intérieur, Laurent Nuñez annonce 662 interpellations.",
+   "sources": [
+    48,
+    49,
+    47
+   ]
+  }
+ ],
+ "recit": [
+  {
+   "texte": "Selon rts.ch, Vingt-neuf policiers blessés lors d'une manifestation pro-Netanyahu à Tel-Aviv (repris par 6 médias). Selon DHnet, La tension monte en Israël: six policiers blessés lors de la manifestation pro-Netanyahu à Tel-Aviv (VIDÉO) (repris par 3 médias). Selon La Dépêche, 4000 personnes interdites de manifester en centre-ville de Toulouse : un petit tour et puis s'en vont. Selon franceinfo, \"Ça pique hein\" : des vidéos des caméras piétons des policiers montrent le tir de LBD qui a éborgné un lycéen à Tours.",
+   "sources": [
+    1,
+    3,
+    14,
+    23
+   ],
+   "theme": "Répression"
+  },
+  {
+   "texte": "Selon BFMTV, DIRECT. Manifestations du 19 décembre: la CGT \"n'appelle pas\" à rejoindre le rassemblement à Paris (repris par 5 médias). Selon BFMTV, Examens perturbés par des sauterelles dans un contexte de mobilisation étudiante: \"Le mouvement doit exister si les étudiants le jugent légitime\", explique Alexis Corbière, député L'Après (repris par 3 médias). Selon Courrier picard, Une faible mobilisation à Amiens pour la manifestation contre la vie chère (repris par 3 médias). Selon L'Echo, Mobilisation en berne en France pour la manifestation contre la vie chère (repris par 3 médias).",
+   "sources": [
+    2,
+    4,
+    5,
+    6
+   ],
+   "theme": "Le mouvement"
+  },
+  {
+   "texte": "Selon Le Figaro, Présidentielle 2027 : dans le Nord, Édouard Philippe poursuit sa campagne sans «renverser la table». Selon Le Figaro, Présidentielle 2027 : la victoire de David Lisnard satisferait de plus en plus de Français, selon un sondage.",
+   "sources": [
+    13,
+    38
+   ],
+   "theme": "Politique"
+  }
+ ],
+ "a_suivre": {
+  "texte": "Le prochain rendez-vous du mouvement est le samedi suivant ; les chiffres de chaque journée sont mis à jour au Baromètre.",
+  "sources": []
+ },
+ "date": "2026-12-19",
+ "numero": 79,
+ "jour_long": "samedi 19 décembre",
+ "acte": "Acte X",
+ "auteur": "automatique",
+ "essais_ia": 1,
+ "sources": [
+  {
+   "n": 1,
+   "nom": "rts.ch",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMzBkZFdUUHhGdDZDMmtlZUxCTk5oNG1DZHdvT3I2TFNtQkMxdHVQeGhZOG56RXA3aVM3Y01ndzdHU051UnJkdk9sQk9POS1LRkpYVXdBRDlGUW9qQ2tXbV9lN1pxZEIyWjBJYWFxd3h2TFppcGFidXJ0ODNkYThFRWlSTU5xbVl1Qjlsdm5RbWVsMmJlaHp1U3hVQzdCcmtoLW9ITWJQVnpMX3l1UjVrWUVFYzBxWHc?oc=5",
+   "titre": "Vingt-neuf policiers blessés lors d'une manifestation pro-Netanyahu à Tel-Aviv",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 2,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/societe/manifestations/direct-manifestations-du-19-decembre-un-important-dispositif-deploye-pour-l-acte-10-de-la-mobilisation-contre-la-vie-chere-a-quelques-jours-de-noel_LN-202612190100.html",
+   "titre": "DIRECT. Manifestations du 19 décembre: la CGT \"n'appelle pas\" à rejoindre le rassemblement à Paris",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 3,
+   "nom": "DHnet",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPX0dvOE5BdFBoMzRyNGg0am05eEtVRHhEbVgyWWV3TkdheTVfTVJrcUlmTmJxSTJ0NjMwRXROUHhveXFXRUZ4MDBzTm04WU1taFZFWlFRaURIQThCb3YtX0dmRHJCNGlMTzBoS1R3RkQzSzNXRm5EQWhWUUtxcWlET0hNTG1KazJiUk1jNTJnVFJpWnRhTl9qMVlWSjVBRFFhczhlWmQ2dmlyZlNFT2hBcVBBVVdYVFJvQkV5TWNuenU5RFN6TmlhVUQySm5xNS1nNExEUDJQQmZ3eDlOSUJiZkxlY3Q2MVZEUHJDc0hubjQwTjNOSFBSMThRR052Ui1haDdQVEF3?oc=5",
+   "titre": "La tension monte en Israël: six policiers blessés lors de la manifestation pro-Netanyahu à Tel-Aviv (VIDÉO)",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 4,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/video-examens-perturbes-par-des-sauterelles-dans-un-contexte-de-mobilisation-etudiante-le-mouvement-doit-exister-si-les-etudiants-le-jugent-legitime-explique-alexis-corbiere-depute-l-apres_VN-202612190328.html",
+   "titre": "Examens perturbés par des sauterelles dans un contexte de mobilisation étudiante: \"Le mouvement doit exister si les étudiants le jugent légitime\", explique Alexis Corbière, député L'Après",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 5,
+   "nom": "Courrier picard",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZlRNZVV6SnZGM3Z4cTFQRUY5ZnVXU3ltdzJoSlM1TzBiQzRSMklKeS10UGpFOEdjc1lLOEhDOFltOG1EYnI4MDRrcWtpbWFyQy0yanhZVEhWWmlSUWZaei12bVZZRnlXN2FUMGdaOWVjaXVDeXliMUNTZGV3YTUyd1R1Mks1WVgxMy1xSDFsR0N1WGVWOGVsQ25RYi1mWEhUTlZTOGZuR0Rla3EzRXRrSVN6XzFDcHZJUzRzdGtNUWllSGpDbkE?oc=5",
+   "titre": "Une faible mobilisation à Amiens pour la manifestation contre la vie chère",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 6,
+   "nom": "L'Echo",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQNlEwejZMQTlxeUQtV0xSOUVUamt4a1JkR2puejZoRnNWOWV0cTFoSFhIdnhaVnYzaDBIWDFjV1hNekxPaEtmLUxESFljaURBbEZBT2JzUFBIUUdmYWJCRURscjk5TDFHZTFuZnlzY01vNWJtSmRUR2J1Yy1zU05fSDljcnBUQmlrSDRZdDFVclFUeF9JX0NpNWlNbkZwOTY3S2xnTVVlNzVGSTV4RkNZWTFzbUhRRmNyNjJoLXdYb1dKT2tfdENwaWtBYnJTTjREbmwwQmJueG4tdE9OZ0pESktrOA?oc=5",
+   "titre": "Mobilisation en berne en France pour la manifestation contre la vie chère",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 7,
+   "nom": "Rhône FM",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZ0ZCUjM4YzVqeVdDY3gxNmc3ZFJyQ2ZkUm5aOGpJbVBWWjZUVjJQUC03TFFVS0xJTmhucU52TjVmV1hNSDhBYVB1dE1DSW5ubFRsUUVyOFd4enRYcUIzUTZRbk9tZDFZTXFReUgzMGJPOXFDalc2ZlJiamlISGtCTWNJX0VGUFk3VjY0V3JZajJReGZvUWhfV0htbw?oc=5",
+   "titre": "France: faible mobilisation et tensions contre la vie chère",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 8,
+   "nom": "fr.lapresse.it",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYVpnbjR4YS1iS09zS0lETXNyaC04Y2hqS3NGMkFIOVlPazY5OExfbkZyTHRvdllxX1p5RjZrMWdUaHFEeDFWVFB3dEc3TXc0dldFRUlHR2FxUEotTGxkMFRhZzZ1TjROMDVmQU1nelNKTlhXUWF2NFN5SnFzYTJnamdLVEZGM3FKQl90ZVVTYmZmZ3UydFo0T0RLOXVPX1JUdmdpaXB6eFl1dkFGdXhjSjBYajA5dzJlQVNQTnpSaGNOX2xoVHdqNUtn?oc=5",
+   "titre": "France, ministère de l’Intérieur : « 73 000 manifestants dans les rues, dont 5 500 à Paris »",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 9,
+   "nom": "La Télé",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYXBrWkh2elphM1pkblE4bk5PZldKUTc5Wkl3STg0S2pWRzE4NHFSQ1FQemw0RWRkWXVrQ2FQdGctRVdOdzdvcHR1Vkdzb0RQZTRPNHNnVDVyYjNhQmNtMURfUkV3Q0c3UjFCa1Y3S0ljU1BjTm5tUGxadTFwWkZfTmFvdUtIMUZJUklENWRn?oc=5",
+   "titre": "Manifestations contre la vie chère : 3 600 personnes, en net recul",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 10,
+   "nom": "franceinfo",
+   "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQcnk1S1liNFotdkt1dVVqRm5GNEljWWMyYmMtSHA0WE5jMkJTVjA3T3ZScExpbW45MFpZaFQ1WkgyVUNZNnByMEVIRElUUF8tNFdGX1JubEFLU0ZjbkFuaWxlZFhMZmV5REVkWEtKbGk3VTFGa3YwOHFJZE1OSDNnR2ZpSlk3UGZxbkQtcE43MkV6dW5KanI4cUx1aUNHbllKZG9Rek96UTNMekNBZVljRDZyOFBjcVprVmwzZ3pFZENCWWcwSVpxbkMzUXhCLUZTbER4OGZ0eFNBWkd2SzRUVHJfMkhRZ244ZVhVcWE2cl9ObG1vNHo4LXFQbmpUZWNuSktWaU1vcll4YWo5VkRXeGFwbGxiOTNhQi13bU9sd2c5UENxZ2cxSnQtcGFSRTF0blJJaGVBTlFQXzYyZ25NYWg4NmREbzNEazhxWg?oc=5",
+   "titre": "457 enquêtes mettant en cause des policiers ont été ouvertes depuis le début du mouvement lycéen et de la mobilisation sociale, selon le patron de l'IGPN",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 11,
+   "nom": "tv5monde",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZUlMNHB2dGJDaXAyT3lHZ2ltOGZKbTdsZWdMaWxmUUl3NkV3WFFmOWZHd2E4QW96NDI5cWhLT2pGTHRfTlNUby16YzVyNkFlMFJOYTdyWmxQX2dlYUxQQVFxNE5kYW9XektDeXdSN3hKenJuaXYxYnktbmNtN3k4eWtEbzZ5ZWdvVXJldktiejUyeTFZTmYzQW43NDZKdElSYnVIRkFUS2xBVlhLSWQ3aWJ5TDk?oc=5",
+   "titre": "Mobilisation sociale : quelques tensions et une mobilisation limitée",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 12,
+   "nom": "La Provence",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQSDRRU0x0TUFXYXZRR2Vvbi01WXFtWlJJbzRtaDIxOXBFQlJvc0dWSWlUcG1SMHFySFpLRGk2QXlGUVk0V184REd4YXFpSzJzZmxiN0FPQkEtdlE0bGpsNFEzYkh2am1Dd2dkTlFtbl8zVlItRnBfU1piMDhlYkJUX2QtWVVzSEVwbjRFY2Y5VHpaNWJsUXFrZHptNExHbUpiMFI1dlRLejRMdXJYcXR6QVlGQ2JSSjJ6RFVna2tBbHF4bjJLLW9XNDhBN2FwZ1RaVDJ0WmoxczlvN1RHUlNGWGstenplOFZ5VldYVXZPVDczMUVRYXc?oc=5",
+   "titre": "Israël : Netanyahu promet de continuer à se \"battre\", heurts entre manifestants et policiers à Tel-Aviv",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 13,
+   "nom": "Le Figaro",
+   "url": "https://www.lefigaro.fr/elections/presidentielles/candidats/presidentielle-2027-dans-le-nord-edouard-philippe-poursuit-sa-campagne-sans-renverser-la-table-20261219",
+   "titre": "Présidentielle 2027 : dans le Nord, Édouard Philippe poursuit sa campagne sans «renverser la table»",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 14,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/19/4000-personnes-interdites-de-manifester-en-centre-ville-de-toulouse-un-petit-tour-et-puis-sen-vont-13712367.php",
+   "titre": "4000 personnes interdites de manifester en centre-ville de Toulouse : un petit tour et puis s'en vont",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 15,
+   "nom": "Ouest-France",
+   "url": "https://www.ouest-france.fr/societe/manifestation/manifestations-du-19-decembre-73-000-personnes-mobilisees-selon-le-ministere-de-linterieur-loin-du-spectre-du-17-octobre-951ef388-fbb3-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+   "titre": "Manifestations du 19 décembre : 73 000 personnes mobilisées selon le ministère de l’Intérieur, loin du spectre du 17 octobre",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 16,
+   "nom": "Yahoo Actualités",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcXhyNU9VdE9qcE15MG9NVU1sb2tuTW5ab1FpLXBaVThVMWQyR2xpVlhyeEFxMm1fdXVoeFJCbGJqU0M3UXFSRzRWdUEzMlhraklGckh0RGVibWs3RGxfN3lkazhnRGhDWVJlVHBvWkNERGZRcV8xbzVCRFhwcTdtaQ?oc=5",
+   "titre": "Manifestations en France : entre 73 000 et 100 000 personnes mobilisées ce samedi",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 17,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/video-mobilisations-sociales-il-y-aura-de-nouveau-des-interdictions-de-manifestations-dans-les-centres-villes-explique-laurent-nunez-ministre-de-l-interieur_VN-202612190341.html",
+   "titre": "Mobilisations sociales: \"Il y aura de nouveau des interdictions de manifestations dans les centres-villes\", explique Laurent Nuñez, ministre de l’Intérieur",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 18,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/societe/manifestations/colere-sociale-73-000-personnes-ont-manifeste-en-france-dont-5-500-a-paris-selon-le-ministere-de-l-interieur-l-union-etudiante-annonce-plus-100-000-participants-en-france_AD-202612190321.html",
+   "titre": "Colère sociale: 73.000 personnes ont manifesté en France, dont 5.500 à Paris selon le ministère de l'Intérieur, l'Union étudiante annonce plus 100.000 participants en France",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 19,
+   "nom": "L'Echo",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQU4zRUlvUld6U3N1SjhIdm9sXzJNOVAxdTdocmhkejhDWi1meHBPR0FNbnc1Y2dCaHZfbWdfN1pqN0pBOGhlMDZKOUM0UjhmcVByWElQVlFLT1dBTkVRdmlXSGZsdDcxVnUzTkE1S2p0MXdpQU9WNVJKVDMxc3VjSVMyUk1WQ2ZQc19lN0FfUi0wdlpuUmtOTmxCY2hqdjdWU1Z5N2YwdGdFSGQxcGZETlI1TWNHSWZuejJCLUhRWlBsY1ZiMFVUNzAzdG94Zw?oc=5",
+   "titre": "Plus de 70.000 manifestants en France contre la vie chère",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 20,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/replay-radio/l-info-de-l-histoire/les-gilets-jaunes-sont-nes-d-une-contestation-rurale-et-periurbaine_8315580.html#xtor=RSS-3-%5Bsociete%5D",
+   "titre": "Les gilets jaunes sont nés d'une contestation rurale et périurbaine",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 21,
+   "nom": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPT3NWc1N2cXU2bnBnUWx5QVM4cDNHV0dCQ1NERy14WjFGdjViZnJUajc3bmJEOUdEZDdyUFRsaWNCbkxZRHdwX2VOS3lyX0xRWW9PVERYclV4VEJEdW1JdGxMMzZlU1E1M1RCZFlsbGNpTUZGdHM3RkhadmI1bkJfSmZEcWVSWFk2N1cxM1RyM2NsZUdNWTUtWTJZSC01OER6eDlOVTdJM1hQem9zWjJVQ3MtYWhRNG5FSmdvaE5xN1IyWjJfVFlGLTNXX25hZG9ScW1jcFBnbkhPM1FSTEI1eTFvRG9NQlBnM3VKLXBwM2RHOGZXcElxQ1RENHV0cXJpb0s5WWhzZzlhRXlxRHl6dFI5RDJfTkx3TzZtNHBEV09TN3YwaHp0cG8ybm9ZeUgxU1poZlFrU2h0QQ?oc=5",
+   "titre": "Manifestation du 19 septembre. Palestine, « banques complices », vie chère et précarité : à Lannion, 200 personnes étaient sur les quais",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 22,
+   "nom": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQazdRZ2JQb0Y1X3c1ZlpXY3lhZ0xKQUpOQmZ0cnk1dUxvdi1wVmczMnJPTlhsT1BKYWw1Wk5VRHRuNHFaaGxaaXlUdWtkVDFITjRMbGpyelpOZTVLYlpYZTQzdGE1bndRQWJlWVN5UHVoTDRpYzR1V0cwMGxZZFlDR1JHdFgtQ2FEaVpmRkdjQ0FFWGNBbDR2ZnFIN2Nnc01iY0pSLTNaWHhzRnRRTVZJMjJXMVRaSG9aRnowZFpNdHYzQzJuTDl0VzVKaVBmSXIwSmZmTTdRaDI4MXk5YUlKTmFtcGJOTml0dzhfSHMyMVVEXzJpMmdmRFdpMXI4dTJWNXRWN2pldVJBMFBKamlhOEJpQ0RSWWpNNW9VZVctcVREQUIweHNCNVcwWk1rbEFiYWRsYg?oc=5",
+   "titre": "« Le mouvement est indéniablement en recul » : 200 personnes mobilisées à la manifestation contre la vie chère à La Roche-sur-Yon",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 23,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/faits-divers/police/violences-policieres/ca-pique-hein-des-videos-des-cameras-pietons-des-policiers-montrent-le-tir-de-lbd-qui-a-eborgne-un-lyceen-a-tours_8336547.html#xtor=RSS-3-[lestitres]",
+   "titre": "\"Ça pique hein\" : des vidéos des caméras piétons des policiers montrent le tir de LBD qui a éborgné un lycéen à Tours",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 24,
+   "nom": "Actu.fr",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNellZYWJvQ0EtWXhxOVc5b2prNjdDN00wTzdiSzlvMTFoZkZmblFNam1xd3VtNktvTTdUdmZub0Fqaklvc0hSclpfTllGMzF0TzJ6MWltZFotRFZhd01hU3d1UnpvdW9TTWkzYzBZUnpqWEcxQUNRQzhIR3BIbGpxRHJVRWJybmczX0QtbUg0MzAtcmsyZGVTdlh0MDZGaFRjRVhOdllQUTVKZGNfZWpiYWdRUXppaDJMWEtvT0pPSG5TT2x3VGx4U3loVXllYWhMb1NMVHB3SEVDeFFzWU1qZTFrQ1A1ZHN3UF9BVlBvN3ptaThabVVpcHh4NlBlUQ?oc=5",
+   "titre": "Direct Manifestations du 19 décembre à Paris : 600 manifestants dans la capitale à 14 heures, selon le ministère de l'Intérieur",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 25,
+   "nom": "lanouvellerepublique.fr",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZjJrVkpjdmgzeW1CN2VYREhORW9CRmFGMGgySDRUREtlODhwSUo3WmFFUDI0Q29pa3VJZGhRNDVHcUJiblZrX21BaUN1UUVuSkUxQU9xaXU1MWdrcmtQeC1QREtzWWpkalB5cGhEb2luY2I2LUR5WEF0WDg3NDkxdThMc09wbG4yOUV2cGpHNjA2RFZlMHdzcjBVX0M4M2VkTEVZU2VRYVVjbDlxV3hoV0c1QlJidUhRaWwyQU9BM1piVktRNjdZcHJ4b2EtZVpDWjhDN0lHaFc0Y1BBaUlhWQ?oc=5",
+   "titre": "À Poitiers, la porte de Paris investie par des manifestants qui tractent contre la vie chère",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 26,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/societe/en-direct-mobilisation-sociale-la-cgt-nappelle-pas-a-rejoindre-le-rassemblement-parisien-1261715?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "En direct - Mobilisation sociale : la CGT « n'appelle pas » à rejoindre le rassemblement parisien",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 27,
+   "nom": "stephanelarue.com",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRHU1YWppRzFKb2dONmo5X3ZaOHk5RGJNUDR4eGM4d0lMeGQxWEJoZWdnR2kyMThmZ3ExVkVqaV8wcGpIYnBmYk5ta2lTSDE5YmNiT2ZDdXR1cElHS0l4SUxLU1pubGRDQzJ3d2xvUWN0VUpNRVd2VHl2UW1xNzVNSUNYZFItdHFUOG9lYnBRS1JXeVBWZUtXS0FqNmNfU3hqNDJfZVh0MGg?oc=5",
+   "titre": "Mobilisation du 19 décembre : Beauvau déploie 70 000 agents face à 1 500 actions",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 28,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/19/manifestations-du-19-decembre-a-quoi-s-attendre-pour-cette-nouvelle-journee-de-mobilisation_6823390_823448.html",
+   "titre": "Manifestations du 19 décembre : la CGT « n’appelle pas » à rejoindre le rassemblement parisien, des manifestations interdites dans de nombreux centres-villes",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 29,
+   "nom": "ici.fr",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNM3l2endTMzQ0MHgwUVRlZERDREtGMmY0d18zQjJWTUNIb3gyZ2Y0Zk5LSjBDRHd0N0h0dHVGVFk4c3h4VnZUNEVkNzU0b3hDRGdjTDd4MUdjNFlnYkRHYlFmMmp3MjJnLXJETFRrUEdWd0FFd0U1M1NWWmlmWjhucGNpamRmYklWREp1QmZQbEtXREpkaXlDNDIza0dadktoZ0w2MGxKMHc2REhWXzNNRGlHV1o3UDNxS1JvMS13eXBSdThEX0tNMG96U0pQVjdCTTlsb19oTHZtQ29aSEdlRGczRl9BX1JXeWk4?oc=5",
+   "titre": "Mobilisation du 19 décembre : 73.000 manifestants en France selon le gouvernement, des tensions dans quelques villes",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 30,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/societe/manifestations/direct-mobilisation-du-19-decembre-des-appels-a-manifester-dans-de-nombreuses-villes-70-000-policiers-et-gendarmes-deployes-en-france_8334879.html#xtor=RSS-3-[lestitres]",
+   "titre": "Mobilisation du 19 décembre : 3 600 manifestants en France à 14 heures selon la police, des tensions dans plusieurs grandes villes",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 31,
+   "nom": "ladepeche.fr",
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQV1liNVNsRVAwVmtVd3dlWmFEanNlX1BmSU1xb3FBMEliXzlXUXJJZEMxVXoyeGh6OXNzQmpoUkpNby1rT21adEZmX3NMTUw1Sl9QTUxhUFFnRkJSYkJ6aVpqUmkxZDUtNXAteG96OE1SaHpNRWxXajczSEtMbV9fOEVDcG5uQzVXMW1YYWF1eFFJTmFwdjc0YTRzRk9UaFYtYW5rZWw2X0xnS2FsUThrcV9tNnBZOWRFY0tKV0dJOWE1eGRRYTE0b3o4Ti1Ra1ZiSFdnRlI2ZEV3UzhBaGxWN3VrM25xWUo3LUVLU0pCdzd1TUtwdlBQT1c4T3lSRktrZTdKNUxGQWNJcXJNTUJJSWg0dw?oc=5",
+   "titre": "VRAI OU FAUX. Manifestation lycéenne : Maël G., 16 ans, a-t-il perdu son œil après avoir lancé une betterave sur les forces de l'ordre à Tours",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 32,
+   "nom": "franceinfo",
+   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQdzhLSHFFMlRfRVJTSDdFMzBoQTM5eXNsYVcyN1VSZzlJV2ZfUndEdmI0dGxheXduUERLdzVpUXdaM0thZnBUeEg5bkdFYmVoVlBMLWJYTkpTRzFENmFRRHE2UWRmdmtBbEFGSkFIVWZoWjVVeFZ2RTRBT2tFOE1tSGlVU051d0FCWjNKM3VZR3h6ZUw0c3g2WHhJbElpdlhCU2E5MktkX2FYX2twWWxmN3RtLU1XQmp0Z2VHcENTcXdiZUlORHZDTEtGeWlKR0xlTFozZEV5MTdjT1dZbXNZMFVrYkdfaFZ1ZWwxLUtBa01FMlM2anBBMVNOVTNEbkZ6cW9Gbnp6c2QtandYa2RqRmtkMWxtdTJTa09BcjE1dlY?oc=5",
+   "titre": "Mobilisation du 19 décembre : \"Ça a été extrêmement compliqué\" pour les forces de l'ordre, estime Laurent Nuñez, mais \"le dispositif a parfaitement fonctionné\"",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 33,
+   "nom": "ladepeche.fr",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOVUdSY1JNdnBUeVY0MkxGOTZxTE5ldFBqZnAzRlhacXNONU5kU1hJVmZPT25FNi1GVWU3NFNZb3duUTN1Q2FaUl9naU5aX3NYSHdyZFN4UEl6eXlpclI1akktTExnVFBIS0dDV1NGU1ZLSFh4STJvR2FObFBqMXhrM3d3Ym5IN3RUcS1ZdXBFYzhGel9Cb2M3Q0pINEVnQ1FTX0QzRFh4M0ZSbUc4SWhnUWo4RWZwZGUyaEMzNEltd3NpeUJDRldoOFIwa093RXVfTTdHaVhIcXFneExZdzBITkpYdDZKMnRrdHBDSkFvRGRoZ1lsdy1YTjZXd2c4WnNyOWRz?oc=5",
+   "titre": "Manifestation du 19 décembre à Toulouse : périmètre, fumigènes, pétards, carburant et cagoules... tout ce qui est interdit ce samedi",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 34,
+   "nom": "ladepeche.fr",
+   "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPRi11R0VRUTJkbzRDUXlYODhQbmRfYVRmZmlZcW1Pc2RSTnQyWHAtR3QzcDRJaGhkNzh4R2tSTWE4SXR1ZzdhN3lYandxWVdfVjVzaWk1dHkwM2hqSmFGalpBdE81TUcyTEJydFFXOFo5LWY4NDV2aTRUMVd6bFhvbnhGdU1IallWd3NxWTJOaWQ4Y3QtaUc2QUZoWURNbExsbkROYl9RUDU2VHh2R2pDd3ZuTzRmdUFxenlTTGg0YUxtMndMc01DNG50SENwM3ZQZzJkZ29DTUN3RkhYVVRFUklQUlJORnBHRzcyU25Od1Z6UWtBTjBFRktXaFJ4c0Z6M2NGM09HZjhRQkk3RHRtSlNtcU92Z0laaWRfX0E3ZlZ5SFdM?oc=5",
+   "titre": "DECRYPTAGE. Manifestations du 19 décembre : vers un nouveau 17 octobre ? Comment les 70 000 policiers et gendarmes mobilisés comptent empêcher pillages et violences",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 35,
+   "nom": "ici.fr",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQ25Ydkd4TW45WnJYaDJqUFZQa2EweTd6MXlaUzJ2cjBxaVRUQUpSSHE2Y1A4UE55cHc3RkxwcDZGaW55ZHVBazJoaTZNVXdmTHdlX1VwQWNsM1lkSFh4TUxWWlBmb1NMRHBJak9YUFU4cjdXQUx4dkJlZFBIWkllejE1Z3I5aVhsN3F6TWpkU1M0REZCTkhOdDZlajVEZHExT3FYeFRJNlVUSktzYktZVE5rSHdJZllWNmotMEdEczdPNTFpM3g4RzVyV0RGUjZ2MnUxQi13SUMta05Jam00bWZWWGQ?oc=5",
+   "titre": "Mobilisation du 19 décembre : \"Du fric pour Noël\", 200 manifestants contre la vie chère à Amiens",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 36,
+   "nom": "BFMTV",
+   "url": "https://rmcsport.bfmtv.com/football/coupe-de-france/une-minute-de-silence-dans-tous-les-stades-en-coupe-de-france-un-spectateur-est-mort-pendant-le-match-entre-l-us-oberlauterbach-eberbach-et-strasbourg_AV-202612190407.html",
+   "titre": "Une minute de silence dans tous les stades en Coupe de France: un spectateur est mort pendant le match entre l’US Oberlauterbach-Eberbach et Strasbourg",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 37,
+   "nom": "ici.fr",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNT0otRU1nNnNBT2p6cml3aDZuVFBzLW11RXZNTWtPcDE0X2tUeV9xMk8tTER5aTBrYVdvNXZfbkFkelZRYkEydFA5d1hMQ3NpdDZacVNjS0FlTGhsSUxYQzlpSjlSNUJEQWxzLUJqcW1LNzV5TkFIU3ZrSFdvS004OFB5b0ZBa1Z4R2Q5dmpuaGpydmhtSmdkdVJxSk9TQW9INzBfcVdOc1RudUxwTm9lZUhoSjZyOEU5aFdaR2I1UDhvaTAzck5DbFd4WmVMQVJweGJOeFZNZlVuaFVkWi04enlwWm5uMlVTckZWanAzUnhEX1lq?oc=5",
+   "titre": "1.200 personnes ont manifesté à Besançon pour l'acte X de la mobilisation contre la vie chère",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 38,
+   "nom": "Le Figaro",
+   "url": "https://www.lefigaro.fr/elections/presidentielles/sondages/presidentielle-2027-la-victoire-de-david-lisnard-satisferait-de-plus-en-plus-de-francais-selon-un-sondage-20261219",
+   "titre": "Présidentielle 2027 : la victoire de David Lisnard satisferait de plus en plus de Français, selon un sondage",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 39,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/international/moyen-orient/israel/israel-des-milliers-de-manifestants-contre-le-gouvernement-netanyahou-promet-de-se-battre-31985839.php",
+   "titre": "Israël : des milliers de manifestants contre le gouvernement, Netanyahou promet de se « battre »",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 40,
+   "nom": "France 24",
+   "url": "https://www.france24.com/fr/moyen-orient/20261219-isra%C3%ABl-plusieurs-milliers-de-partisans-de-benjamin-netanyahu-manifestent-contre-gadi-eisenkot",
+   "titre": "Israël : plusieurs milliers de partisans de Benjamin Netanyahu manifestent contre Gadi Eisenkot",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 41,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/societe/manifestations/on-ne-veut-pas-etre-casses-on-a-peur-a-bordeaux-des-achats-de-noel-perturbes-par-la-mobilisation_8336862.html#xtor=RSS-3-%5Bsociete%5D",
+   "titre": "\"On ne veut pas être cassés, on a peur\" : à Bordeaux, des achats de Noël perturbés par la mobilisation",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 42,
+   "nom": "TNTV News",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT0NmZEZDMUoyZHRxTnJyakxPVnpmam5IU19NcmxCQWRseDBQRlZzY0Z0NzJNTTh4Q0FQNDhXNXQ4ZkFadEkyZGdIUXl1RnNhRVl4QndxUUZyRFpzc01CMlM3b2x6NHQwWjdyQklscHMwZENRMnhuRVhOb0Rhb2ZDckNCbFVSYzBEUzR6UFpwcHZkMTRxTkNpX0czUm9FLV9IT3NSNnJCMHBIN0k?oc=5",
+   "titre": "Manifestations en France : affluence réduite et tensions dans plusieurs villes",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 43,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/marseille/info-bfmtv-colere-sociale-plus-de-47-cameras-de-videosurveillance-detruites-a-marseille-depuis-le-17-octobre_AN-202612190361.html",
+   "titre": "INFO BFMTV. Colère sociale: plus de 47 caméras de vidéosurveillance détruites à Marseille depuis le 17 octobre",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 44,
+   "nom": "angers-infos.fr",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONHRJeXZ3WXJKLWI5NmhPN2F3R0V4ckxhNlc3SFU3eEh0TnFEbWJXemluakJORUdrUjhJWEpmaTBrVXdCaEgzYm5QcXp0ZlhLRW5fek1kbFdNNU9xSldpa2RYTk1scWNGSFpnMWNsd21LTThtVnJDOEZGdGhuNnhsNGh0MVVLdWlYaV8wNHdXTEIxUWtUQmQyV1lnQVNjc1Bl?oc=5",
+   "titre": "Angers : la manifestation contre la vie chère émaillée de quelques incidents",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 45,
+   "nom": "Le Point",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSi1WVlF1OUVweWxXMEVNSWJzWDE2elNGWF96eEc0MUpGUF84N0lPUEtaQkJXN1BMUndGS3psOElmOGV6clFDWEhpN1g2bW1HNzZmYnFJMGNkV1Jua2pjam4xUW1SbXZHZDdYX1FseU5XeTkxVDlVcEtJVzFJLVNlZ2dsYzExUXFxT1N4cl8wWEtwR1pDNGFmUDFFLTJWb2hJZ01FNS1jREJJTms?oc=5",
+   "titre": "Manifestations contre la vie chère : un acte X moins violent qu’attendu",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 46,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/video-mobilisation-du-19-decembre-c-est-le-jour-et-la-nuit-par-rapport-au-17-octobre-salue-benoit-payan-maire-de-marseille_VN-202612190349.html",
+   "titre": "Mobilisation du 19 décembre: \"C'est le jour et la nuit par rapport au 17 octobre\", salue Benoît Payan, maire de Marseille",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 47,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/societe/en-direct-mobilisation-sociale-73000-personnes-ont-manifeste-a-travers-la-france-662-interpellations-selon-laurent-nunez-1261715?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "En direct - Mobilisation sociale : 73.000 personnes ont manifesté à travers la France, 662 interpellations selon Laurent Nuñez",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 48,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/police-justice/video-mobilisation-du-19-decembre-laurent-nunez-ministre-de-l-interieur-annonce-662-interpellations_VN-202612190347.html",
+   "titre": "Mobilisation du 19 décembre: Laurent Nuñez, ministre de l'Intérieur, annonce \"662 interpellations\"",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 49,
+   "nom": "20 Minutes",
+   "url": "https://www.20minutes.fr/societe/4271093-20261219-direct-mobilisation-19-decembre-avant-manifs-laurent-nunez-pointe-mouvances-ultragauche-extreme-gauche-radicalisee?at_medium=display&at_campaign=149",
+   "titre": "EN DIRECT : Mobilisation du 19 décembre : 662 personnes interpellées dans toute la France annonce Laurent Nuñez…",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 50,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-73-000-manifestants-en-france-selon-la-police-100-000-selon-un-syndicat-etudiant_8336841.html#xtor=RSS-3-[lestitres]",
+   "titre": "Mobilisation du 19 décembre : 73 000 manifestants en France selon la police, 100 000 selon un syndicat étudiant",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 51,
+   "nom": "BFM",
+   "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxNRjRqZUtVbmUwRjBrTksySWdRRnlmQ0gwNXFkNlRGYkI5MkJmN0VpMzY5NDlGdGFVeURQT1RLaEt6TjZUYkVmekI0SGpaOEtObGhjbXNZdlh3NnpTR2E5M3FudGJJVm9zcmVwdFA5OG1rN01lUkFuYVJBM1BsODVqTkRGVzZXVWtLR0k1VzZxejBNWjNITmFDSFZXWnFLVDNCNE1xOGpxQWFuem1iNGd3YkFxM3FSZ2pKdngxd3hpWDJIdTBSRW1ldlRvRFJiVVd0UUk1UE9nUjBzMDg0by1RbU9Ud1BiQ1FmcU5FblAwYW1QVzRMdDFaQnNsS0NWWHZmVWo3QnQ4YWpXUjB3RjhaczJJMmJMaF9Hc0Fxc0J6LXdDVWZtWHBKVU9HMHlIRjhCRldZaUZ2emp0ZUJCcGNKSkRmWVNPWW1OcjBoNWxZelFSY0FvQW9V?oc=5",
+   "titre": "Colère sociale: 73.000 personnes ont manifesté en France, dont 5.500 à Paris selon le ministère de l'Intérieur, l'Union étudiante annonce plus 100.000 participants en France",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 52,
+   "nom": "Le Figaro",
+   "url": "https://www.lefigaro.fr/actualite-france/en-direct-manifestations-du-19-decembre-70-000-policiers-et-gendarmes-mobilises-les-centres-villes-interdits-aux-manifestants-pour-eviter-un-nouveau-17-octobre-20261219",
+   "titre": "EN DIRECT - Mobilisation du 19 décembre : 73.000 manifestants et 662 interpellations dans toute la France, «la situation est maîtrisée», affirme Laurent Nuñez",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 53,
+   "nom": "RFI",
+   "url": "https://www.rfi.fr/fr/france/20261219-ri",
+   "titre": "EN DIRECT - Mobilisation du 19 décembre: 73 000 manifestants en France, une contestation en repli sous haute surveillance",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 54,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/societe/manifestations/le-point-sur-les-rassemblements-a-paris-et-en-regions-pour-la-mobilisation-du-19-decembre_8336592.html#xtor=RSS-3-[lestitres]",
+   "titre": "Le point sur les rassemblements à Paris et en régions pour la mobilisation du 19 décembre",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 55,
+   "nom": "برلمان.كوم",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQVZVR1k3VmxHaGtiMU96dnNZeG1RTkRiMGxBQzBUbjJYdEEwQklNOXRVMklNWGQwQWx4Q251Y3FCelhtaUtFTDdkMTdQdkJ0eXRlaVpZbkJRQkNyVU9ZZ0ZGNEI5dVk3clRwYkZiT3I0RXJENVM0djF5ZUlDTFFqZnRuekFLYXdtTWFFYVNwd1lud3Qwdnk0VDllYkxMNXkyRjB5SlZwNTg5emJXQVBiWFNQY09lZ3FPczFN?oc=5",
+   "titre": "Le «Noël du peuple» rassemble 3 600 manifestants en France face à 70 000 policiers et gendarmes",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 56,
+   "nom": "La Croix",
+   "url": "https://www.la-croix.com/mobilisation-sociale-nunez-monte-un-dispositif-de-securite-extremement-dur-face-a-la-crainte-d-un-nouveau-17-octobre-20261218",
+   "titre": "Mobilisation du 19 décembre : Laurent Nuñez annonce un dispositif de sécurité « extrêmement dur »",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 57,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/societe/en-direct-mobilisation-du-19-decembre-20261219_NWJFK6IINVB7LD3TFDPAMNGRRM/",
+   "titre": "Mobilisation du 19 décembre : 73 000 manifestants face à 70 000 policiers et gendarmes ce samedi, selon le ministère de l’Intérieur",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 58,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/19/direct-manifestations-du-19-decembre-70-rassemblements-annonces-en-france-70-000-policiers-mobilises-pour-prevenir-les-debordements-13711656.php",
+   "titre": "DIRECT. Manifestations du 19 décembre : 70 rassemblements annoncés en France, 70 000 policiers mobilisés pour prévenir les débordements",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 59,
+   "nom": "Europe 1",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQMEZTUWNNVHhXYV84Zm1TSnczeC0tWEFMSnRsQ3VWV1JIV19lR1R2cnpYVEFCRHllRjlHRlBfOTg5UF9pbm9UeUtockpBdHVtQWVLdHFUcjlIUmtLWU02LUZ4UUZrUExiOG5QWlFaWnByMjBXdk41czloMEo3N3NEUFlDT1AxVFFiazd3NnFXWmU1alcxMDZCb0NmZTNVS2I3eEVLUy03TFNiV2J6dFh2Ykp2VEVnRU1rcEtZNk9IRjBkREkyc3BIRjRyQzk5S3F6ZXVjbVFQcEV1ejJvelFMcUlyV1BWUUFXZFdyTWNxOEViOWxzbjg5ZVVidnM3OWtzZjlj?oc=5",
+   "titre": "En direct Mobilisation sociale : 73.000 personnes ont manifesté à travers la France, dont 5.500 à Paris, rapporte le ministère de l'Intérieur",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 60,
+   "nom": "tendanceouest.com",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTDZLX24wcjBOQW1EM2hfZTI2N3J0T3prLVJ0TnRJRzdwQXJEVjdzUWkxZEpLVUpGc0xhNURHMHBYSHNDSXd0T1N0b3VFUzBZR1k2MU01R1NzYUZpSTUxdkZiZ1QxMG1aa09zdHlvUk1TVG80UHpWTVZYN09wN3hMQTVycHMyTkRQcjM2R1lKampNcWZDaW1DX2QwY0xNNEJ6RHBfV0xKdUNUbWt6NnVOd2NFZ3ZydER4eEhkTVRkeTBXMDVIRTF4RV9VWHBrUGxldWM3ckVaNDlhclJGbzA5eUFCbThHLVNMZURrSC1ldUR3dw?oc=5",
+   "titre": "[Actualisé] Calvados. Mobilisation du 19 décembre à Caen : près de 2 200 personnes réunies, cinq personnes interpellées",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 61,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/police-justice/manifestations-du-19-decembre-le-ministre-de-l-interieur-assure-que-dispositif-de-securite-a-parfaitement-fonctionne-662-interpellations-dans-la-journee_AV-202612190350.html",
+   "titre": "Manifestations du 19 décembre: le ministre de l'Intérieur assure que dispositif de sécurité \"a parfaitement fonctionné\", 662 interpellations dans la journée",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 62,
+   "nom": "CNews",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdGpDSTd2c1UySnhHLXJMcm8wZkw0SmF1OHBTazBzR1RvaHhnVHR0RVlVMDZUZDA0STNISHpqTUQtNjlkQklfY0k4UjNxU09GRl9tc3U5X09ZMm1IQjdkYzdLTzVIaWRTckVMMGdsRDdXY2N5UWRoQkptVDNyOHpGU2dLS25NZVgwVk1TWXI0ZzJLYzQ2cUdkZ0Nma2hkZGxXOENyUE1MN2R2UlhCTFRSNmdRMFl4RHlkdzdEMQ?oc=5",
+   "titre": "En direct Mobilisation du 19 décembre : 662 personnes ont été interpellées, annonce le ministre de l'Intérieur",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 63,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/france/mobilisation-sociale-une-mobilisation-en-berne-et-des-tensions-ce-samedi-notamment-a-bordeaux-31982859.php",
+   "titre": "Mobilisation sociale : peu de manifestants et des tensions ce samedi, notamment à Bordeaux",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 64,
+   "nom": "ici.fr",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUkVCYnVkMC14cXRlX0ptZHFSRmRNRXpjcWxVSG5xeHhGYmZlSE1hdkVtLVZXem02N0FlQXFZajBqS1QyeXU2bl8zSGJBWFFJTlV1UzNrckxJazBEVHBxeVNWQWw0YmYxbnl6YVlLWkJaQ1dwVGpMREZxbFZFRVpPeTgxWnhtM1hhY2pNVTNuMEhfNmFsM3VRd3dfajRPSWZnODNkc0JXSWUtX0JKSXNyMW42eUowZEk1ZGJNa0ZDblZoNDVZdVkzUFVtSTBadTdHVzBOVHhWOVl2YzBDdTRXYUdmOVJxbzVZ?oc=5",
+   "titre": "Mobilisation du 19 décembre : 400 manifestants à Valence, dix interpellations et des gaz lacrymogènes utilisés",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 65,
+   "nom": "LaPresse News",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbEZXc0dTYzZWQUU5OGd0bkJfcjJUcjNRU1ZTcTdQY3hHWVh6UFlIV3pJX0FIZFVtTGdGYTBaNnlvUkRwUE9QV09KUy1wR0w4SG91UGVXQVZnbXpuRWFYUDR0Y0s1SlZJQTExV25LTkFJdF9naDBnUVJkT1JmWjdsek83bFBwTDJNalNEVlNvcnpLZUZYMnllRnNJZDNJQXZveTE2Q1lrMmlJR09VWklDbmNOWkhtN1VfOW5vRzRJbjhnWUpTU1lCNFdJZ21lemllRVlz?oc=5",
+   "titre": "France : ministère de l’Intérieur, 370 interpellations lors des manifestations, dont 44 à Paris",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 66,
+   "nom": "ici.fr",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQVd4RU5nQkx0RmZwbWJSZHptd0hZcG5rV2c1dUJvLWJCeFRHcjVBdndnb1FELVI3LVhhdXFtUU1hLWQ2MVQxR2ZWSlhVOUVFNmlRVWlUOWVzNjlTTElzOHB1d0hPbmRLeWQzRldHbWdPR0FsdWVIYVlhb3FsMlRCckhldEV5X0xab3FPdWVxZ0NqZXd3Um55YjFNZlVqdW1EWnNLWjlhcVFDUk11dmdDb2lPMTVUZmo4VWlGR1Rnd0txVlBuQTYyWEkzZUtscHVCUmdPWXlSNlVqUQ?oc=5",
+   "titre": "Mobilisation du 19 décembre : 183 personnes interpellées dans l'agglomération parisienne",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 67,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/police-justice/video-mobilisation-du-19-decembre-a-marseille-les-autorites-annoncent-au-moins-80-interpellations_VN-202612190303.html",
+   "titre": "Mobilisation du 19 décembre à Marseille: au moins 80 interpellations dans la ville, selon les informations de BFMTV",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 68,
+   "nom": "Midi Libre",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNRGxESFJZdk42Mnp0ZVFjajdtWEdDN2R4ejNRdzZPelBuVDM4eF9SU3RrZlJReV90MmstaEtMWTNiTzE4dlVEdFV6blNURkVsQlVGU0NEUUFwalZWTmtBNEU0V25qZk04NEhKN2dsQ2hXWU1kdWFDMHRGUEw1X21hMWhpU1FPU3o4LVp5NVdTTUJlbGVUVXFhUktXYTRhZl96UlpsUFZOUi1IYTJpT3cybEFtbFBVOTJ1OWF4VzVuNmU3SktPbUxNWnhpSUR1S2xGd2FCMzUxRlZnQ0s5NEpTVjl2RF9RWnpL?oc=5",
+   "titre": "Mobilisation du 19 décembre à Montpellier : 76 interpellations, la Comédie sous les lacrymogènes et un policier blessé",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 69,
+   "nom": "Stéphane Larue News",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQckhoSGdfQlE5SUFpdVI5b1ZVTm1kUWFTVDNxT09ZSUdrX1RJbjlYWnpSSm82NUtzb1k4clZGVWp5bU5fQXRHQzlzQU9ZRDR3R05JZWJRMHc2LXRJRWZtaGhuV282dXhzYWp5SnM3UWEzSnpEVkNqbmxJOUVLaXVMMEptYzdkRlpjOXlDV01HcnVJRkhubUVzdGlvV2VEU0RDQlZnWXZaSThiSkdJdlBuWFhYWQ?oc=5",
+   "titre": "Mobilisation du 19 décembre : à Paris, la police compte 44 interpellés et 7 000 contrôles",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 70,
+   "nom": "ici.fr",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZ1JIS0hCMUxmY2ZGbzZfXzd2VzNYQlJNeU96RlU0WnhVc1BMUjVoSlJiR3dKY0FucngwdXdKM2hFZE1NY0x1TC1Wcmp5VmFxTnZndlJlTWdIWkZPbjZnN2lxek9iYkZyQ0RvMFlJd2pqZXE2anhfSU5IRHdRQjBmdmJOa25sSnU4X01qbmJCcDc4bDVIc0Y1cHpUdGl2UGdqRUJxYnB4T0RTQzB5T0JSZkpad1EtUUYwakhWVnR4ZUdsQW16VHlkU2RnVQ?oc=5",
+   "titre": "Mobilisation du 19 décembre à Grenoble : des milliers de personnes ont manifesté, 30 personnes interpellées",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 71,
+   "nom": "Grenoble Mag",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdnFNSEV1T3VCSWpfaDIxWXdSRTRlcVpNbE5mLU9RejdQWS1yaXF5Vzc4OG0yaXJjM2wwWkR2RzNsMHZMRnd5R2p6TnVjR1o4OGUxVERqZEJpZm1LZDhyelVGdjl2QVkyVUYxRjR0ZEVEeFUxSklCdlR2d3VEem41SUxjaHNLdk9FSVZnR1pYNWN0M2Zjemw1NW1UUkVUVG5Pb21VMWc0UWtfaF9CTFdlQ2pyYy1teDFHcWRtTnllR25yNHg5eEE?oc=5",
+   "titre": "Grenoble : 30 interpellations et 11 policiers blessés, la mobilisation du 19 décembre a tourné au chaos",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 72,
+   "nom": "Le Dauphiné Libéré",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQME95M0t4QUhGaXJobGFyb215UloySS1NdDhlUEJ0N1BkOEx2ZkYxS2FpYXlWZE9Nd25MUm00NHZNVTJhbC1NLUx2WlcyZldQbUJ5WHkzZGd6b0NYNnUzdEYxY3VrbjBIM1hqNkxfQ0FxSks0WkdJM2VmUGtHYmdiTG5IQmt5OS1jRTBBMG1HTUg4ai1aRWJkX21IelBsemM?oc=5",
+   "titre": "Grenoble. Bilan de la mobilisation de ce samedi : 30 interpellations et 11 policiers blessés selon la préfecture",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 73,
+   "nom": "France 3 Régions",
+   "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxORVlpZWdKZ0dsd2RSWUg5LXpqejN5eVFxd0tGdENlRDhPOWxUdlpPdzRfTmE0ck5fQmN4UktLNGhsVlNBWWd2aU16cTB0d3piRjExVGRRZ0RfenNHSWw0SzdPdVU0ejIya0pyczBXb2Y3MGRJRGZybGl5ZlJiY1pYbXU4RUNHQ3Z0dWtGMko1MGVycGZqRXMyNGNLYXMyaF9LYzdBS25teGZCWGpkS21TZ2dUQUMxSmM2V2RnUXhhRzIzOElzUVB2STlNYS1rQU90SUU3UnBjRmZSdE9ENjc3OElXZDhURTI1QTRWa3pOa2NOWmtCNTNFNm9MMXFFaEE1WlpLNjRCcHlHYmZwUkZhQkpnMS1yLWFuYjIxXzJzXy1mZmlneERMeGlfXzBvU2c3RURHelFPN1pLaVk0bjh3dENXVW4wcmtCYUQ5WEtrOU8?oc=5",
+   "titre": "Manifestation du 19 décembre à Montpellier : 1 200 manifestants malgré l'interdiction préfectorale, 28 interpellations et 26 gardes à vue",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 74,
+   "nom": "Var Actu",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMlJpTy1RQ0VqbThLdk84V2k3Ujc4Wk9EcXNNa3EtazlrVUNtYUMzU1ZBX2tiaUw2bUpPR0FfQldHMmw1RS1abV8zQm1Wb2g1QWthYWZRY3FjeElGd1VwRzc2WFV4XzZvYVMzUnJpbHN4aF92cHVzZ0czT0E2S0VzYzlRRFVlbkhXTG1nVjQ0eHAxdWd3a2dyME9PR3JGXzlQVG51Y2lWNk5mVGJCLWY2QkRR?oc=5",
+   "titre": "Manifestations interdites à Toulon : plus de 200 contrôles et 28 interpellations ce samedi",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 75,
+   "nom": "InfoNormandie",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMDFXU1VXZ1VtMURwYS1OZzFSM3JyN2txT3J5ZVNYbHo5MmE0RVhRRy1aU2hneWhVbXFIbjBDdlhEc0h4RktST3BGYS1DYTRuSkRxelJwVHdaRTNQOFRlNnZUeV9LSDlzUDhGc0hkU20xV3RxQ0dLTjkwd1Q3Z0J4MVYtMS1MMGZOTXktMUhwM1Nlb0pYMGR3QWp3S1RFNldUWDZJMzhiOEZ5NXo0eUtTbFh4U1NCcGhlSXR2alV3?oc=5",
+   "titre": "Manifestations à Rouen et au Havre : 25 interpellations et deux policiers blessés",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 76,
+   "nom": "ici.fr",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNZ1VQcG5iZDlaSFVfWkdVdjBqbmxkNU9HRk9ULTdJal9tRUViUmdmalF6X3piUnc3Y2Y2VHF6UllnWllpRFFTVTVHMHphTFJkYi1RZmhUSVJ6UFhUbDJ4cW8xeTN3UEhzZXd2NTJ4SGRUTkRIbVpOOEc0eVJMY05xMVE3c2g4OHZYVnpBRGRZYWNsUnlfNW9paTdSNmZESjFXd3NZRTJ4SE5GT0JhX2EtMVpwejJoRjNkcHdSbnMyb3ZrdVB5RlBBd2d1QUkzYTdZdV8tY1JpTXd6VWlnakRZQTRkUzFLbTE0OTdhRFZ2bzAwb0gwdFRhYzhETVJjWV90WE1uZXBwa0FrVDNHQ25B?oc=5",
+   "titre": "Mobilisation du 19 décembre : 400 personnes réunies dans le centre-ville de Nice, 21 interpellations - ICI",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 77,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/live/2026/12/19/en-direct-mobilisations-du-19-decembre-de-nombreuses-interpellations-place-de-la-republique-a-paris-des-corteges-sauvages-a-marseille_6823412_823448.html",
+   "titre": "EN DIRECT, mobilisations du 19 décembre : de nombreuses interpellations place de la République à Paris ; situation tendue à Marseille, Lyon ou encore Nantes",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 78,
+   "nom": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQdVYyMVJDWE9JWkNyRXo0cWZyRXdhSmVWVFVHOExQY0JYeHhmMlNLN01MSDN6cXhya0wxcDdDUmpKOW5zWVdtVW1pTTBmTklMT3pHdlBxZ3kxQjZuVFRvLVhnVlRvRl80Nnc2Ry1PUnkwWHl0NjdHdUlJOUVzNnNrRlRSa2hJLVdxaDZHNnlLQm4tZDhKSlE2Y2hwNGVBaDd5MHJzT3ZGNFk3OG5rVlhJcmYzX1VLaERkSHY1VUJ0eXJFMmUxOFVNZjhSWVJ3c0RFY2dJRFpLRUZhY1FyS3FGVjM1RlM0eHZzQnBSbHU4OXFTUDk5NmhYVC05ZlBiM21Kc20wMUJPMWxtOGdhbjBjRW5EVk9hYlh3TUNCYnAxZmI3cEFfN3NoNXZpZXNqNnNT?oc=5",
+   "titre": "Manifestation du 19 décembre en Normandie : 7 personnes interpellées au Havre et 18 à Rouen, où 2 policiers ont été blessés",
+   "date": "2026-12-19"
+  },
+  {
+   "n": 79,
+   "nom": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOX0EtTlc2U1VOQmFuX1hTcFltVk9UdzNMcWpLRzdDR3BCRloyQmRLZnNDbEl4bDA1UmZQLUdTaFhMdmVwT0FKQ0ZFUHNIVTY4Q29qVGNocHk0bUVYRlItTGM5cklfMHhOUVpxV0NsRGZ2Ti10a0ZYclJtUGp6cWZXQzFlQ1pQc3BXRGVTLUhKWUJSdFRmcmFJTFF1MlBRbmUtdUlhNVg1TWh0b1QwSzQydnN2Y2dYbXFoNy1qaG5Ka3p1NU13MDRDcFJpWEx3WDN1OEVGWnp4el9Iby1NRFhGb1ZvYVMzVlVVUjFRNnVQTS1TdnBJQTdpSHo1NG1zbE9PZ2g2d3UzRWtkMTdiVEhUdzZpZzNXNC1TWjE4clRGb3JFN0ZCRGVzdGZ1RXRoSEZpeEhYWDlpb2NKM0hPLThRTlVMQXhLQQ?oc=5",
+   "titre": "Manifestation du 19 décembre : près de 500 manifestants au Mans, du gaz lacrymogène tiré, 3 personnes interpellées et placées en garde à vue",
+   "date": "2026-12-19"
+  }
+ ],
+ "genere": "2026-12-20T07:53:09.828271+00:00"
+}
