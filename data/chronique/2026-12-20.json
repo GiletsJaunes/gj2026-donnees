@@ -5,38 +5,31 @@
  "points": [],
  "recit": [
   {
-   "texte": "Selon Libération, Manifestations : la CRS-8, spécialisée dans les violences urbaines, déployée ce dimanche dans le quartier des Halles à Paris (repris par 4 médias). Selon Anadolu Ajansı, Israël : 45 interpellations et 43 policiers blessés lors de manifestations antigouvernementales à Tel-Aviv (repris par 4 médias). Selon Ouest-France, Sébastien Lecornu annonce que le projet de loi « casseurs-payeurs » sera présenté en février à l’Assemblée (repris par 4 médias). Selon BFMTV, \"Oh ça pique hein!\": Laurent Nuñez concède que les propos d'un policier enregistrés après qu'un lycéen a été éborgné à Tours sont \"inappropriés\".",
+   "texte": "Selon Libération, Manifestations : la CRS-8, spécialisée dans les violences urbaines, déployée ce dimanche dans le quartier des Halles à Paris (repris par 4 médias). Selon Anadolu Ajansı, Israël : 45 interpellations et 43 policiers blessés lors de manifestations antigouvernementales à Tel-Aviv (repris par 4 médias). Selon Ouest-France, Sébastien Lecornu annonce que le projet de loi « casseurs-payeurs » sera présenté en février à l’Assemblée (repris par 4 médias). Selon Le Dauphiné Libéré, Grenoble. Interpellations lors de la mobilisation du 19 décembre : deux personnes seront jugées en comparution immédiate ce lundi.",
    "sources": [
     2,
     3,
     4,
-    7
+    8
    ],
    "theme": "Répression"
   },
   {
-   "texte": "Selon BFMTV, Magasins cassés à Marseille, fermetures très tôt à Bordeaux: les commerçants ont perdu 40% de chiffre d'affaires pour le dernier samedi avant Noël par rapport à l'an dernier selon CCI France. Selon Sud Ouest, Mobilisation sociale : les commerçants ont perdu 40 % de chiffre d’affaires samedi par rapport à l’an dernier. Selon The Times of Israël, La manifestation pro-Netanyahu dégénère : des dizaines de blessés, 45 arrestations. Selon France 24, À Beyrouth, le Hezbollah organise une démonstration de force.",
+   "texte": "Selon franceinfo, L'écrivain Pierre Lemaitre appelle les boomers à ne pas voter \"contre\" les jeunes à la présidentielle 2027. Selon BFMTV, Magasins cassés à Marseille, fermetures très tôt à Bordeaux: les commerçants ont perdu 40% de chiffre d'affaires pour le dernier samedi avant Noël par rapport à l'an dernier selon CCI France. Selon Sud Ouest, Mobilisation sociale : les commerçants ont perdu 40 % de chiffre d’affaires samedi par rapport à l’an dernier. Selon The Times of Israël, La manifestation pro-Netanyahu dégénère : des dizaines de blessés, 45 arrestations.",
    "sources": [
-    9,
-    11,
+    7,
     12,
-    13
+    14,
+    15
    ],
    "theme": "Le mouvement"
   },
   {
    "texte": "Selon BFMTV, Le pouvoir d'achat, première priorité des Français - 20/12.",
    "sources": [
-    18
+    21
    ],
    "theme": "Colère sociale"
-  },
-  {
-   "texte": "Selon BFMTV, Même Sébastien Lecornu semble avoir des doutes: la fiscalisation rétroactive des indemnités de rupture conventionnelle a de fortes chances d'être retoquée par le Conseil constitutionnel.",
-   "sources": [
-    44
-   ],
-   "theme": "Argent et crise"
   },
   {
    "texte": "Selon BFMTV, Laurent Nuñez annonce que la décision sur les dates de la présidentielle \"sera prise dans les jours qui viennent\" (repris par 6 médias). Selon Sud Ouest, Présidentielle 2027 : Matthieu Pigasse renonce à se présenter et prône une coalition autour de Jean-Luc Mélenchon (repris par 3 médias). Selon 20 Minutes, EN DIRECT Présidentielle 2027 : La décision sur les dates de l’élection présidentielle « sera prise dans les jours qui viennent »… (repris par 3 médias). Selon 20 Minutes, Présidentielle 2027 : Philippe tacle LFI et le RN, Mélenchon et Lisnard toujours au coude à coude.",
@@ -44,7 +37,7 @@
     1,
     5,
     6,
-    20
+    23
    ],
    "theme": "Politique"
   }
@@ -58,7 +51,7 @@
  "jour_long": "dimanche 20 décembre",
  "acte": "",
  "auteur": "automatique",
- "essais_ia": 1,
+ "essais_ia": 2,
  "sources": [
   {
    "n": 1,
@@ -104,275 +97,275 @@
   },
   {
    "n": 7,
-   "nom": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/gouvernement/oh-ca-pique-hein-laurent-nunez-concede-que-les-propos-d-un-policier-enregistres-apres-qu-un-lyceen-a-ete-eborgne-a-tours-sont-inappropries_AD-202612200290.html",
-   "titre": "\"Oh ça pique hein!\": Laurent Nuñez concède que les propos d'un policier enregistrés après qu'un lycéen a été éborgné à Tours sont \"inappropriés\"",
-   "date": "2026-12-20"
-  },
-  {
-   "n": 8,
-   "nom": "وكالة الأنباء الجزائرية",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSjc2MUJ2akk2SDRJaDdiTWlIZ1pZaWFJZzY1M0ExbWRYNVdZZmZNN21SNG9mLWU1NEJMOGhwbU5sZVZtUWRRam1HRUF0dEpGMkE4WXVvS2tDZnhMbUVmdzM1emlmQnZBWUYyRnNaajk0alZIUl84QUttVmMzQzBfb3ZEanItTDFwcTNzYXdENHhZbFlLUVBrcVRwUEhYeHpVZllXRGI3cVU3ci1pdDQtRFRJU3dQNGZxN3dYOFB5RnNnbEo2VXgzeUNmbVZIZm5iT0lF?oc=5",
-   "titre": "France: la répression des manifestations du 10e samedi contre la vie chère unanimement dénoncée",
-   "date": "2026-12-20"
-  },
-  {
-   "n": 9,
-   "nom": "BFMTV",
-   "url": "https://www.bfmtv.com/economie/consommation/magasins-casses-a-marseille-fermetures-tres-tot-a-bordeaux-les-commercants-ont-perdu-40-de-chiffre-d-affaires-pour-le-dernier-samedi-avant-noel-par-rapport-a-l-an-dernier-selon-cci-france_AD-202612200211.html",
-   "titre": "Magasins cassés à Marseille, fermetures très tôt à Bordeaux: les commerçants ont perdu 40% de chiffre d'affaires pour le dernier samedi avant Noël par rapport à l'an dernier selon CCI France",
-   "date": "2026-12-20"
-  },
-  {
-   "n": 10,
-   "nom": "franceinfo",
-   "url": "https://www.franceinfo.fr/societe/manifestations/la-crs-8-specialisee-dans-les-violences-urbaines-deployee-a-paris-au-lendemain-de-la-mobilisation-sociale_8337522.html#xtor=RSS-3-[lestitres]",
-   "titre": "La CRS 8, spécialisée dans les violences urbaines, déployée à Paris au lendemain de la mobilisation sociale",
-   "date": "2026-12-20"
-  },
-  {
-   "n": 11,
-   "nom": "Sud Ouest",
-   "url": "https://www.sudouest.fr/economie/mobilisation-sociale-les-commercants-ont-perdu-40-de-chiffre-d-affaires-samedi-par-rapport-a-l-an-dernier-31989893.php",
-   "titre": "Mobilisation sociale : les commerçants ont perdu 40 % de chiffre d’affaires samedi par rapport à l’an dernier",
-   "date": "2026-12-20"
-  },
-  {
-   "n": 12,
-   "nom": "The Times of Israël",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZWxFWnF6WG80S3ZuVk83NzRnQ1hidUc0cmV0bUNNWHA0Y2ViUDhtODNxTnJBX3VPeGdyWU9jWmlpZ2JSNDJFdjdRN2hHa2h1d3kwZlJnUW1FaTVlaVphQ0l5VTNDZ3dXWjVWenluRk1MTDVNNzdVX2lSSWN6S25xZWt4dXdjbVFhYUZoeUNrVjZqX1dLNVN4VXVNZDJBSkp3WW1lbzVHbk5hbWdoRnfSAbMBQVVfeXFMTzdGak9nSE5MRXlXY0FSRDJsVlJ2WnFPLTBLMW1zSXJxeWxTcExYVm1NLWtlcGs4bk04X0l3SEFwOGlPTWVLT1RuN1JKekppZExaMHFSa0VYdW93S0VQdUh0eHBkRE03RUEydGRyaWVmVzQ0NnNBX25lbzFmaTUxWHEtbk14MFY1NW1sQVUySWNxZ3lPU3ZjMi1tTVJVdEZoM216Sm5sMnNGZEo5Q3JraFgtcUU?oc=5",
-   "titre": "La manifestation pro-Netanyahu dégénère : des dizaines de blessés, 45 arrestations",
-   "date": "2026-12-20"
-  },
-  {
-   "n": 13,
-   "nom": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261220-%C3%A0-beyrouth-le-hezbollah-affiche-sa-force-face-au-projet-de-d%C3%A9sarmement",
-   "titre": "À Beyrouth, le Hezbollah organise une démonstration de force",
-   "date": "2026-12-20"
-  },
-  {
-   "n": 14,
-   "nom": "Yahoo Actualités",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeUppRVJyeUxVNFNLZ2pCMTNkSjQ3cUcwX19zLUFLZDhLeWtiaXdsWTdwdF9PdVUyRVpodkQ5NksyRGVLclQ4RzRkRlFvand1alhENHVVSW53aUxIQ2J2UTQ1ZDNoUHBCeWE3aTgtRUtTYTdhcXV5NGtMYVk3d0V1T3JLLVZTRnhORW01N3daaU1xbHp1YkE?oc=5",
-   "titre": "\"J'espère maintenir un niveau correct\": des lycéens inquiets après un premier trimestre perturbé, plusieurs syndicats demandent un aménagement des épreuves du bac",
-   "date": "2026-12-20"
-  },
-  {
-   "n": 15,
-   "nom": "ladepeche.fr",
-   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxObk96SFNjdEtuSG5SeDlxVEYtQzZja09SbkNTTUlYRkFrWDMxcU5xaU9fRmV6YWZRbjFmUU9DbmNwdkZhSktFb2FxSjlvWXVxVEppYlBxLWpadGhOOVpIa3hvTnBBRXRkNzBEVFhhOGt6X0hMQUVwWUY0UmlrS09iQzVWbHBTNy1TTmNuZHE2QWpJUmFSN01IajNZQVBhTGRsZ21ncFdvdi1QODdTQ1JZR3UydGVQMnJrLTRFQURkNFU5Q0pVV0Q5ZTAyek5QLWwwX09HQkpHSnRIaFhGUFJyLWktTUgzelZVeUxZVzFyYjVoOF8zMHp4ZXgxcVBDcGNJRk5HaUozeHZRM2VzV0ZSVk5NeXo4Tl9sb2l3Vw?oc=5",
-   "titre": "Manifestations lycéennes : l'IGPN affirme que 457 enquêtes ouvertes mettent en cause des policiers, 39 pour des \"blessures avec infirmité permanente\"",
-   "date": "2026-12-20"
-  },
-  {
-   "n": 16,
-   "nom": "Le Monde",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/20/mobilisations-du-19-decembre-partout-en-france-des-manifestations-empechees-et-eclatees-en-corteges-spontanes_6823480_823448.html",
-   "titre": "Mobilisations du 19 décembre : partout en France, des manifestations empêchées et éclatées en cortèges spontanés",
-   "date": "2026-12-20"
-  },
-  {
-   "n": 17,
-   "nom": "La Semaine des Pyrénées",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOb21KN2ltcnotZ0tvN24tUXZsVHFIdzBiNmZOWnhnRWdDLUF4SEpOTl9pQ1U2RThaczh3cWY3Z1pJeEVyZndVd1J5a2V0RHVmY3JxSkM0enlQQk9LUS1NeXo3NWJjRmtoNXJna0NmSHg5eE1kUHhMZThDa1JjNTZhdDN3ZVFNN0EteEJIMmFVQ2htOUlvUVhOZWU3dTN2dzdLWndLYlUzdVYzcnc2RW1WWGJZSkFxZkFEUUpKTXJwRkE0V3BfVEpacGZqRk1mc3dTdHVoUQ?oc=5",
-   "titre": "Manifestation contre la vie chère à Bordeaux : un important dispositif de sécurité déployé ce jeudi",
-   "date": "2026-12-20"
-  },
-  {
-   "n": 18,
-   "nom": "BFMTV",
-   "url": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-le-pouvoir-d-achat-premiere-priorite-des-francais-20-12_VN-202612200368.html",
-   "titre": "Le pouvoir d'achat, première priorité des Français - 20/12",
-   "date": "2026-12-20"
-  },
-  {
-   "n": 19,
-   "nom": "Europe 1",
-   "url": "https://www.europe1.fr/politique/responsabilite-financiere-saisie-des-prestations-sociales-que-contient-le-projet-de-loi-casseurs-payeurs-qui-sera-debattu-en-fevrier-a-lassemblee-1262126?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
-   "titre": "Responsabilité financière, saisie des prestations sociales... Que contient le projet de loi «casseurs-payeurs» qui sera débattu en février à l'Assemblée ?",
-   "date": "2026-12-20"
-  },
-  {
-   "n": 20,
-   "nom": "20 Minutes",
-   "url": "https://www.20minutes.fr/politique/4271182-20261220-presidentielle-2027-philippe-tacle-lfi-rn-melenchon-lisnard-toujours-coude-coude?at_medium=display&at_campaign=149",
-   "titre": "Présidentielle 2027 : Philippe tacle LFI et le RN, Mélenchon et Lisnard toujours au coude à coude",
-   "date": "2026-12-20"
-  },
-  {
-   "n": 21,
-   "nom": "Le Figaro",
-   "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-hostile-a-la-radicalite-du-maire-de-cannes-jean-philippe-tanguy-ne-veut-pas-revivre-un-deuxieme-macron-20261220",
-   "titre": "Présidentielle 2027 : hostile à la « radicalité » du maire de Cannes, Jean-Philippe Tanguy « ne veut pas revivre un deuxième Macron »",
-   "date": "2026-12-20"
-  },
-  {
-   "n": 22,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/elections/l-ecrivain-pierre-lemaitre-appelle-les-boomers-a-ne-pas-voter-contre-les-jeunes-a-la-presidentielle-2027_8337825.html#xtor=RSS-3-[lestitres]",
    "titre": "L'écrivain Pierre Lemaitre appelle les boomers à ne pas voter \"contre\" les jeunes à la présidentielle 2027",
    "date": "2026-12-20"
   },
   {
-   "n": 23,
+   "n": 8,
+   "nom": "Le Dauphiné Libéré",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOcmVIOTlUUjlCY1BWaDNFelRiaGU3LVpNekZrWmd0amR6SUY3R1RGSml5czlaR01tcHkzRnRMZmFFNFdQVVUzRDBqUEJCN2dTMjJLMjRGNXdPMGRDcXVWUGZJaUtPWGROOWVfT0lmUTNGZmxfb1dmQzlzTXk3cV9JcUlkekM2UzVFZW5YMVNtTUNjOTJLeEVFclIxMjIxVXFQaGRjMWpzQ0c2Q2taVkY1aEZaYzZHdjluYUgzTi1KVUpHbnFHcXlQNVVFWjhiRlBiemY1OHhERGRFS2xEdlVWSFdqQW1pUHBGTkZzeFlINlJudzFPTVg4Y3FSd1JLc1F1UnNxYXE5aWM?oc=5",
+   "titre": "Grenoble. Interpellations lors de la mobilisation du 19 décembre : deux personnes seront jugées en comparution immédiate ce lundi",
+   "date": "2026-12-20"
+  },
+  {
+   "n": 9,
    "nom": "BFMTV",
-   "url": "https://www.bfmtv.com/replay-emissions/le-grand-oral-2027/video-presidentielle-manifestations-attaque-dejouee-le-grand-oral-de-jean-philippe-tanguy-depute-rn_VN-202612200333.html",
-   "titre": "Présidentielle, manifestations, attaque déjouée : le grand oral de Jean-Philippe Tanguy, député RN",
+   "url": "https://www.bfmtv.com/politique/gouvernement/oh-ca-pique-hein-laurent-nunez-concede-que-les-propos-d-un-policier-enregistres-apres-qu-un-lyceen-a-ete-eborgne-a-tours-sont-inappropries_AD-202612200290.html",
+   "titre": "\"Oh ça pique hein!\": Laurent Nuñez concède que les propos d'un policier enregistrés après qu'un lycéen a été éborgné à Tours sont \"inappropriés\"",
    "date": "2026-12-20"
   },
   {
-   "n": 24,
-   "nom": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2026/12/20/nous-n-avons-plus-confiance-en-l-etat-a-beyrouth-les-partisans-du-hezbollah-defient-les-autorites-libanaises_6823779_3210.html",
-   "titre": "A Beyrouth, les partisans du Hezbollah défient les autorités libanaises : « Nous n’avons plus confiance en l’Etat »",
-   "date": "2026-12-20"
-  },
-  {
-   "n": 25,
-   "nom": "Midi Libre",
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQRF9zZUE4NWFWNk9XcUpGWWx1RlNYcFplNDFpbmw5eWExV01VY0dJUWR6YTNTUWd4RFk1bEg5eTRRbmhYZWt3a2p6SlNLZHg2am0wUENUSHRrZWZCdDBXQTBwZHlxLWxjajdyNmxwYmtVRjFWa2hwcmJYajdocHBlZFpBdHUwLTJtQzFHVzVHMU5HUGNTMHQ0SVlUeFBNSFlyclJTQVJvc1ZkOWJST3pnS21qb2RSdjhJT00yR0M3cmoyZmZiUmtFR0Nxc0NYdHdWZmhkWml5dVFxaE1ZQVg0NWVOaF92b29ZQTNWcDBkZHRsQnRuc3dicnYtYzBuY0ViNXc?oc=5",
-   "titre": "Manifestations : Hamza \"La Douane\" transporté à l’hôpital après une charge policière lors de la mobilisation contre la vie chère",
-   "date": "2026-12-20"
-  },
-  {
-   "n": 26,
-   "nom": "Europe 1",
-   "url": "https://www.europe1.fr/societe/pour-le-moment-on-ny-est-pas-a-paris-le-desarroi-des-commercants-desertes-a-cause-des-mouvements-sociaux-1262135?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
-   "titre": "«Pour le moment, on n'y est pas» : à Paris, le désarroi des commerçants désertés à cause des mouvements sociaux",
-   "date": "2026-12-20"
-  },
-  {
-   "n": 27,
-   "nom": "Sud Ouest",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNS19oS3FyRy1hMkVmTnU5VTlDbVVoX3lwQW5DN2FuUURDZzNEYkgtSFRuZjVGclJoemVYb05qT0RjaGZCRE1zZ1B2R2tBLW1fZlk3NkVfZjFhMWVOcHRqN0tlQktiYnVMNDMwVW5mNTdjWi1EaHJVaXdqdFotalFPNWZfSWVMckZPeTNNMng4aVY1aFdNMlFpeWdvOE83VW56N3ZmazhvRFNZakFPclM0NUsxbmp2c0swM2h5OW4xME9sZFF3QnMwbW5BRHpTdlRwMUl5WWd5SndpYmst?oc=5",
-   "titre": "Bordeaux : un homme suspecté d’avoir aveuglé des policiers avec un laser pendant les manifestations",
-   "date": "2026-12-20"
-  },
-  {
-   "n": 28,
-   "nom": "Informat.ro",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZ2NqUTB0ZHoyc0hxQ05FLVVtZlYyOWVUSUlCQ3NvZk5UZ1I0WE82WXBWeTVWQjVIaVhyMnVqT2pUWk9zQTRiX201bW03cGpoQ0ZvMWMzeVhxejdNdFBWaDQ4U25nVEdOQndKbVZPVGxTMkxIQjdJZE1fbVZET2R1R08za3B0SmxRbXJ5T1pqdzlwc2JrbUE2eTdSZGVIMGFMeWNsaF9rMGotRld2QkY1WHBfaDkxRlJmNldrRk05UTVOU3l0VTdhaUNzYnI0SU0?oc=5",
-   "titre": "Plus de 60 policiers et manifestants ont été blessés à Tel-Aviv, après que la manifestation contre le nouveau gouvernement a dégénéré en affrontements",
-   "date": "2026-12-20"
-  },
-  {
-   "n": 29,
-   "nom": "Libération",
-   "url": "https://www.liberation.fr/international/moyen-orient/a-beyrouth-un-hezbollah-aussi-puissant-que-solitaire-20261220_N72MSZONARH7JBWF57QNEYKKXU/",
-   "titre": "A Beyrouth, un rassemblement d’un Hezbollah aussi puissant que solitaire",
-   "date": "2026-12-20"
-  },
-  {
-   "n": 30,
-   "nom": "BFMTV",
-   "url": "https://www.bfmtv.com/replay-emissions/le-grand-oral-2027/video-laurent-nunez-aurait-du-demissionner-apres-le-17-octobre-declare-jean-philippe-tanguy-depute-rn_VN-202612200315.html",
-   "titre": "“Laurent Nuñez aurait dû démissionner” après le 17 octobre, déclare Jean-Philippe Tanguy, député RN",
-   "date": "2026-12-20"
-  },
-  {
-   "n": 31,
-   "nom": "BFMTV",
-   "url": "https://www.bfmtv.com/replay-emissions/le-grand-oral-2027/video-manifestations-du-19-decembre-jean-philippe-tanguy-president-delegue-du-groupe-rn-a-l-assemblee-nationale-estime-que-ce-n-est-pas-du-tout-liberticide-d-interdire-les-manifestations-en-centre-ville_VN-202612200312.html",
-   "titre": "Manifestations du 19 décembre: Jean-Philippe Tanguy, président délégué du groupe RN à l’Assemblée nationale, estime que “ce n’est pas du tout liberticide” d'interdire les manifestations en centre-ville",
-   "date": "2026-12-20"
-  },
-  {
-   "n": 32,
-   "nom": "Midi Libre",
-   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQZ19pUEIyeUJ5ZUR2ZWtlaVJfb19SU1k2RFFDLWlwaTBuTUM1SWY2dHhLVWpSRktxUlpweUdVY0pJM0RFMG5rcVFOVXFyQ3lyXzdsaWNIQ1dxYWpoTXhTMHcyUTU2eWE3aUx1dE9oMU5ZMTBNMElYeFF0M3Q0SXJuWVBXSlJBTmN0YXdMbXcxTDE4OFFFVTlzM05rcXEtSWQ5RE9VM2xic3NUSDI2SGRwZndlVVgwSkpZMWs4WEJIbGk2VTJaeWNmZUJYOU1UTWJrX281Rm5sZURPZnZNOUQ2UnBPQnhpOWhRU2tfYXo0SFNHRUE3M0dKcEwwa2xHbVAzNkc4QldfTlN0c1RFNldEWWdmVDhwTUk?oc=5",
-   "titre": "Manifestations : \"Bien joué\"… Après la diffusion des vidéos du tir de LBD qui a éborgné Maël, lycéen de 16 ans, Laurent Nuñez défend les policiers",
-   "date": "2026-12-20"
-  },
-  {
-   "n": 33,
-   "nom": "obel.press",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRTZNUkRNdXRETnp5ZHhxb2l6UUNINXZ4LTVvM2tINkNHUGpkcWlOcm5xVUcwTnlscUFGTllaOXhtRnZXUVdhOXA0OHpZbnNTOENVNWFZSElpaEVwN0M4OGVYTHFMajZ5YXVZRFFEMVY2aFhxUVlvSnl3enJMcHViRG1ra2ZraERzckRMSExZVnZJMWdCQkdzVEV2Qmd2RDdmYXp5TkZibjRxMXQya3Zn?oc=5",
-   "titre": "Manifestation vie chère à Mulhouse : un acte X statique au pied du marché de Noël",
-   "date": "2026-12-20"
-  },
-  {
-   "n": 34,
-   "nom": "Libération",
-   "url": "https://www.liberation.fr/societe/en-images-la-mobilisation-du-19-decembre-a-paris-entre-rassemblement-statique-et-defiles-spontanes-20261220_4MUE5CD2SVEWZKTEABBS72HCM4/",
-   "titre": "EN IMAGES - La mobilisation du 19 décembre à Paris, entre rassemblement statique et défilés spontanés",
-   "date": "2026-12-20"
-  },
-  {
-   "n": 35,
-   "nom": "Sud Ouest",
-   "url": "https://www.sudouest.fr/elections/presidentielle/presidentielle-2027-lutte-contre-les-deserts-medicaux-et-l-acces-aux-soins-que-proposent-les-candidats-31967876.php",
-   "titre": "Présidentielle 2027. Lutte contre les déserts médicaux et l’accès aux soins : que proposent les candidats",
-   "date": "2026-12-20"
-  },
-  {
-   "n": 36,
-   "nom": "Le Figaro",
-   "url": "https://www.lefigaro.fr/actualite-france/culte-de-l-ultraviolence-sevices-sexuels-tueries-de-masse-ce-neo-terrorisme-qui-inquiete-les-autorites-20261013",
-   "titre": "« L’extrémisme violent nihiliste », ce néoterrorisme qui inquiète les autorités",
-   "date": "2026-12-20"
-  },
-  {
-   "n": 37,
+   "n": 10,
    "nom": "RFI",
    "url": "https://www.rfi.fr/fr/france/20261220-lyc%C3%A9en-%C3%A9borgn%C3%A9-%C3%A0-tours-des-images-accablent-les-policiers-laurent-nu%C3%B1ez-d%C3%A9nonce-des-propos-inappropri%C3%A9s",
    "titre": "Lycéen éborgné à Tours: des images accablent les policiers, Laurent Nuñez dénonce des propos «inappropriés»",
    "date": "2026-12-20"
   },
   {
+   "n": 11,
+   "nom": "وكالة الأنباء الجزائرية",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSjc2MUJ2akk2SDRJaDdiTWlIZ1pZaWFJZzY1M0ExbWRYNVdZZmZNN21SNG9mLWU1NEJMOGhwbU5sZVZtUWRRam1HRUF0dEpGMkE4WXVvS2tDZnhMbUVmdzM1emlmQnZBWUYyRnNaajk0alZIUl84QUttVmMzQzBfb3ZEanItTDFwcTNzYXdENHhZbFlLUVBrcVRwUEhYeHpVZllXRGI3cVU3ci1pdDQtRFRJU3dQNGZxN3dYOFB5RnNnbEo2VXgzeUNmbVZIZm5iT0lF?oc=5",
+   "titre": "France: la répression des manifestations du 10e samedi contre la vie chère unanimement dénoncée",
+   "date": "2026-12-20"
+  },
+  {
+   "n": 12,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/economie/consommation/magasins-casses-a-marseille-fermetures-tres-tot-a-bordeaux-les-commercants-ont-perdu-40-de-chiffre-d-affaires-pour-le-dernier-samedi-avant-noel-par-rapport-a-l-an-dernier-selon-cci-france_AD-202612200211.html",
+   "titre": "Magasins cassés à Marseille, fermetures très tôt à Bordeaux: les commerçants ont perdu 40% de chiffre d'affaires pour le dernier samedi avant Noël par rapport à l'an dernier selon CCI France",
+   "date": "2026-12-20"
+  },
+  {
+   "n": 13,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/societe/manifestations/la-crs-8-specialisee-dans-les-violences-urbaines-deployee-a-paris-au-lendemain-de-la-mobilisation-sociale_8337522.html#xtor=RSS-3-[lestitres]",
+   "titre": "La CRS 8, spécialisée dans les violences urbaines, déployée à Paris au lendemain de la mobilisation sociale",
+   "date": "2026-12-20"
+  },
+  {
+   "n": 14,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/economie/mobilisation-sociale-les-commercants-ont-perdu-40-de-chiffre-d-affaires-samedi-par-rapport-a-l-an-dernier-31989893.php",
+   "titre": "Mobilisation sociale : les commerçants ont perdu 40 % de chiffre d’affaires samedi par rapport à l’an dernier",
+   "date": "2026-12-20"
+  },
+  {
+   "n": 15,
+   "nom": "The Times of Israël",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZWxFWnF6WG80S3ZuVk83NzRnQ1hidUc0cmV0bUNNWHA0Y2ViUDhtODNxTnJBX3VPeGdyWU9jWmlpZ2JSNDJFdjdRN2hHa2h1d3kwZlJnUW1FaTVlaVphQ0l5VTNDZ3dXWjVWenluRk1MTDVNNzdVX2lSSWN6S25xZWt4dXdjbVFhYUZoeUNrVjZqX1dLNVN4VXVNZDJBSkp3WW1lbzVHbk5hbWdoRnfSAbMBQVVfeXFMTzdGak9nSE5MRXlXY0FSRDJsVlJ2WnFPLTBLMW1zSXJxeWxTcExYVm1NLWtlcGs4bk04X0l3SEFwOGlPTWVLT1RuN1JKekppZExaMHFSa0VYdW93S0VQdUh0eHBkRE03RUEydGRyaWVmVzQ0NnNBX25lbzFmaTUxWHEtbk14MFY1NW1sQVUySWNxZ3lPU3ZjMi1tTVJVdEZoM216Sm5sMnNGZEo5Q3JraFgtcUU?oc=5",
+   "titre": "La manifestation pro-Netanyahu dégénère : des dizaines de blessés, 45 arrestations",
+   "date": "2026-12-20"
+  },
+  {
+   "n": 16,
+   "nom": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261220-%C3%A0-beyrouth-le-hezbollah-affiche-sa-force-face-au-projet-de-d%C3%A9sarmement",
+   "titre": "À Beyrouth, le Hezbollah organise une démonstration de force",
+   "date": "2026-12-20"
+  },
+  {
+   "n": 17,
+   "nom": "Yahoo Actualités",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeUppRVJyeUxVNFNLZ2pCMTNkSjQ3cUcwX19zLUFLZDhLeWtiaXdsWTdwdF9PdVUyRVpodkQ5NksyRGVLclQ4RzRkRlFvand1alhENHVVSW53aUxIQ2J2UTQ1ZDNoUHBCeWE3aTgtRUtTYTdhcXV5NGtMYVk3d0V1T3JLLVZTRnhORW01N3daaU1xbHp1YkE?oc=5",
+   "titre": "\"J'espère maintenir un niveau correct\": des lycéens inquiets après un premier trimestre perturbé, plusieurs syndicats demandent un aménagement des épreuves du bac",
+   "date": "2026-12-20"
+  },
+  {
+   "n": 18,
+   "nom": "ladepeche.fr",
+   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxObk96SFNjdEtuSG5SeDlxVEYtQzZja09SbkNTTUlYRkFrWDMxcU5xaU9fRmV6YWZRbjFmUU9DbmNwdkZhSktFb2FxSjlvWXVxVEppYlBxLWpadGhOOVpIa3hvTnBBRXRkNzBEVFhhOGt6X0hMQUVwWUY0UmlrS09iQzVWbHBTNy1TTmNuZHE2QWpJUmFSN01IajNZQVBhTGRsZ21ncFdvdi1QODdTQ1JZR3UydGVQMnJrLTRFQURkNFU5Q0pVV0Q5ZTAyek5QLWwwX09HQkpHSnRIaFhGUFJyLWktTUgzelZVeUxZVzFyYjVoOF8zMHp4ZXgxcVBDcGNJRk5HaUozeHZRM2VzV0ZSVk5NeXo4Tl9sb2l3Vw?oc=5",
+   "titre": "Manifestations lycéennes : l'IGPN affirme que 457 enquêtes ouvertes mettent en cause des policiers, 39 pour des \"blessures avec infirmité permanente\"",
+   "date": "2026-12-20"
+  },
+  {
+   "n": 19,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/20/mobilisations-du-19-decembre-partout-en-france-des-manifestations-empechees-et-eclatees-en-corteges-spontanes_6823480_823448.html",
+   "titre": "Mobilisations du 19 décembre : partout en France, des manifestations empêchées et éclatées en cortèges spontanés",
+   "date": "2026-12-20"
+  },
+  {
+   "n": 20,
+   "nom": "La Semaine des Pyrénées",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOb21KN2ltcnotZ0tvN24tUXZsVHFIdzBiNmZOWnhnRWdDLUF4SEpOTl9pQ1U2RThaczh3cWY3Z1pJeEVyZndVd1J5a2V0RHVmY3JxSkM0enlQQk9LUS1NeXo3NWJjRmtoNXJna0NmSHg5eE1kUHhMZThDa1JjNTZhdDN3ZVFNN0EteEJIMmFVQ2htOUlvUVhOZWU3dTN2dzdLWndLYlUzdVYzcnc2RW1WWGJZSkFxZkFEUUpKTXJwRkE0V3BfVEpacGZqRk1mc3dTdHVoUQ?oc=5",
+   "titre": "Manifestation contre la vie chère à Bordeaux : un important dispositif de sécurité déployé ce jeudi",
+   "date": "2026-12-20"
+  },
+  {
+   "n": 21,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-le-pouvoir-d-achat-premiere-priorite-des-francais-20-12_VN-202612200368.html",
+   "titre": "Le pouvoir d'achat, première priorité des Français - 20/12",
+   "date": "2026-12-20"
+  },
+  {
+   "n": 22,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/politique/responsabilite-financiere-saisie-des-prestations-sociales-que-contient-le-projet-de-loi-casseurs-payeurs-qui-sera-debattu-en-fevrier-a-lassemblee-1262126?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "Responsabilité financière, saisie des prestations sociales... Que contient le projet de loi «casseurs-payeurs» qui sera débattu en février à l'Assemblée ?",
+   "date": "2026-12-20"
+  },
+  {
+   "n": 23,
+   "nom": "20 Minutes",
+   "url": "https://www.20minutes.fr/politique/4271182-20261220-presidentielle-2027-philippe-tacle-lfi-rn-melenchon-lisnard-toujours-coude-coude?at_medium=display&at_campaign=149",
+   "titre": "Présidentielle 2027 : Philippe tacle LFI et le RN, Mélenchon et Lisnard toujours au coude à coude",
+   "date": "2026-12-20"
+  },
+  {
+   "n": 24,
+   "nom": "Le Figaro",
+   "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-hostile-a-la-radicalite-du-maire-de-cannes-jean-philippe-tanguy-ne-veut-pas-revivre-un-deuxieme-macron-20261220",
+   "titre": "Présidentielle 2027 : hostile à la « radicalité » du maire de Cannes, Jean-Philippe Tanguy « ne veut pas revivre un deuxième Macron »",
+   "date": "2026-12-20"
+  },
+  {
+   "n": 25,
+   "nom": "Actu17",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQmRiNFduT1Rwckg5N0JOWmxSZV85WkQ4MWViUW1yeERmUTc0SjhmM01XRlhodXhIbHZUVGJTbXpiSVlWOUVtcm4yYnl2UTF5bjRhVnhuVzU2WXM1QXNsdnVMLXM4YWlFc2FmVUpJb3M1bEx4VTdFSERkcW5VVF9BSkJxeUZwRFpFaFJvRnI0d1pNblZiWkVkUUdqbmxXWnRRemdYR3RLVF83dmNIQTY1SGppSkppbnMzc3JDaURvNVN5WVBORE8tZWw4UlFZdndLczc4?oc=5",
+   "titre": "Images du tir de LBD à Tours : l'avocate du policier assure qu'il «n'a prononcé aucun mot», Nuñez réagit aussi",
+   "date": "2026-12-20"
+  },
+  {
+   "n": 26,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/replay-emissions/le-grand-oral-2027/video-presidentielle-manifestations-attaque-dejouee-le-grand-oral-de-jean-philippe-tanguy-depute-rn_VN-202612200333.html",
+   "titre": "Présidentielle, manifestations, attaque déjouée : le grand oral de Jean-Philippe Tanguy, député RN",
+   "date": "2026-12-20"
+  },
+  {
+   "n": 27,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/20/nous-n-avons-plus-confiance-en-l-etat-a-beyrouth-les-partisans-du-hezbollah-defient-les-autorites-libanaises_6823779_3210.html",
+   "titre": "A Beyrouth, les partisans du Hezbollah défient les autorités libanaises : « Nous n’avons plus confiance en l’Etat »",
+   "date": "2026-12-20"
+  },
+  {
+   "n": 28,
+   "nom": "Place Gre'net",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQZF9WRTc3R1Q5YUd2cGNnYkJvUlBINnBTakNRWXRaM2oxT0F2ZjgxYkloMFZUWTgxaUF5QnRyWEVUNGNld1pGUDVkZWJmaGhhc1NNRHB2eHhTVGxrRld3bzZwR3VPOWk2MnJTa3RpODVwSkMtbzNXd3dfUXdEYnVpMnRlT3c5aV9PbENfdjJpS09FYS1XZHV4WnRKUjBYakN3Tlh6QWYyWnhEQUxKVjUxRTZ1RDhYa0NQTWVSbDlfM1NuMjJ0LVpRYnllY1VSYTJIMjU4M3BSaTB5QmlkVl9ONGZIRG1iajc3b09BRU9ybTBKZw?oc=5",
+   "titre": "Grenoble : l'acte X de la manifestation interluttes marqué par un regain de participation et de nombreux affrontements",
+   "date": "2026-12-20"
+  },
+  {
+   "n": 29,
+   "nom": "Midi Libre",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQRF9zZUE4NWFWNk9XcUpGWWx1RlNYcFplNDFpbmw5eWExV01VY0dJUWR6YTNTUWd4RFk1bEg5eTRRbmhYZWt3a2p6SlNLZHg2am0wUENUSHRrZWZCdDBXQTBwZHlxLWxjajdyNmxwYmtVRjFWa2hwcmJYajdocHBlZFpBdHUwLTJtQzFHVzVHMU5HUGNTMHQ0SVlUeFBNSFlyclJTQVJvc1ZkOWJST3pnS21qb2RSdjhJT00yR0M3cmoyZmZiUmtFR0Nxc0NYdHdWZmhkWml5dVFxaE1ZQVg0NWVOaF92b29ZQTNWcDBkZHRsQnRuc3dicnYtYzBuY0ViNXc?oc=5",
+   "titre": "Manifestations : Hamza \"La Douane\" transporté à l’hôpital après une charge policière lors de la mobilisation contre la vie chère",
+   "date": "2026-12-20"
+  },
+  {
+   "n": 30,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/societe/pour-le-moment-on-ny-est-pas-a-paris-le-desarroi-des-commercants-desertes-a-cause-des-mouvements-sociaux-1262135?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "«Pour le moment, on n'y est pas» : à Paris, le désarroi des commerçants désertés à cause des mouvements sociaux",
+   "date": "2026-12-20"
+  },
+  {
+   "n": 31,
+   "nom": "Sud Ouest",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNS19oS3FyRy1hMkVmTnU5VTlDbVVoX3lwQW5DN2FuUURDZzNEYkgtSFRuZjVGclJoemVYb05qT0RjaGZCRE1zZ1B2R2tBLW1fZlk3NkVfZjFhMWVOcHRqN0tlQktiYnVMNDMwVW5mNTdjWi1EaHJVaXdqdFotalFPNWZfSWVMckZPeTNNMng4aVY1aFdNMlFpeWdvOE83VW56N3ZmazhvRFNZakFPclM0NUsxbmp2c0swM2h5OW4xME9sZFF3QnMwbW5BRHpTdlRwMUl5WWd5SndpYmst?oc=5",
+   "titre": "Bordeaux : un homme suspecté d’avoir aveuglé des policiers avec un laser pendant les manifestations",
+   "date": "2026-12-20"
+  },
+  {
+   "n": 32,
+   "nom": "Informat.ro",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZ2NqUTB0ZHoyc0hxQ05FLVVtZlYyOWVUSUlCQ3NvZk5UZ1I0WE82WXBWeTVWQjVIaVhyMnVqT2pUWk9zQTRiX201bW03cGpoQ0ZvMWMzeVhxejdNdFBWaDQ4U25nVEdOQndKbVZPVGxTMkxIQjdJZE1fbVZET2R1R08za3B0SmxRbXJ5T1pqdzlwc2JrbUE2eTdSZGVIMGFMeWNsaF9rMGotRld2QkY1WHBfaDkxRlJmNldrRk05UTVOU3l0VTdhaUNzYnI0SU0?oc=5",
+   "titre": "Plus de 60 policiers et manifestants ont été blessés à Tel-Aviv, après que la manifestation contre le nouveau gouvernement a dégénéré en affrontements",
+   "date": "2026-12-20"
+  },
+  {
+   "n": 33,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/international/moyen-orient/a-beyrouth-un-hezbollah-aussi-puissant-que-solitaire-20261220_N72MSZONARH7JBWF57QNEYKKXU/",
+   "titre": "A Beyrouth, un rassemblement d’un Hezbollah aussi puissant que solitaire",
+   "date": "2026-12-20"
+  },
+  {
+   "n": 34,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/replay-emissions/le-grand-oral-2027/video-laurent-nunez-aurait-du-demissionner-apres-le-17-octobre-declare-jean-philippe-tanguy-depute-rn_VN-202612200315.html",
+   "titre": "“Laurent Nuñez aurait dû démissionner” après le 17 octobre, déclare Jean-Philippe Tanguy, député RN",
+   "date": "2026-12-20"
+  },
+  {
+   "n": 35,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/replay-emissions/le-grand-oral-2027/video-manifestations-du-19-decembre-jean-philippe-tanguy-president-delegue-du-groupe-rn-a-l-assemblee-nationale-estime-que-ce-n-est-pas-du-tout-liberticide-d-interdire-les-manifestations-en-centre-ville_VN-202612200312.html",
+   "titre": "Manifestations du 19 décembre: Jean-Philippe Tanguy, président délégué du groupe RN à l’Assemblée nationale, estime que “ce n’est pas du tout liberticide” d'interdire les manifestations en centre-ville",
+   "date": "2026-12-20"
+  },
+  {
+   "n": 36,
+   "nom": "Midi Libre",
+   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQZ19pUEIyeUJ5ZUR2ZWtlaVJfb19SU1k2RFFDLWlwaTBuTUM1SWY2dHhLVWpSRktxUlpweUdVY0pJM0RFMG5rcVFOVXFyQ3lyXzdsaWNIQ1dxYWpoTXhTMHcyUTU2eWE3aUx1dE9oMU5ZMTBNMElYeFF0M3Q0SXJuWVBXSlJBTmN0YXdMbXcxTDE4OFFFVTlzM05rcXEtSWQ5RE9VM2xic3NUSDI2SGRwZndlVVgwSkpZMWs4WEJIbGk2VTJaeWNmZUJYOU1UTWJrX281Rm5sZURPZnZNOUQ2UnBPQnhpOWhRU2tfYXo0SFNHRUE3M0dKcEwwa2xHbVAzNkc4QldfTlN0c1RFNldEWWdmVDhwTUk?oc=5",
+   "titre": "Manifestations : \"Bien joué\"… Après la diffusion des vidéos du tir de LBD qui a éborgné Maël, lycéen de 16 ans, Laurent Nuñez défend les policiers",
+   "date": "2026-12-20"
+  },
+  {
+   "n": 37,
+   "nom": "obel.press",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRTZNUkRNdXRETnp5ZHhxb2l6UUNINXZ4LTVvM2tINkNHUGpkcWlOcm5xVUcwTnlscUFGTllaOXhtRnZXUVdhOXA0OHpZbnNTOENVNWFZSElpaEVwN0M4OGVYTHFMajZ5YXVZRFFEMVY2aFhxUVlvSnl3enJMcHViRG1ra2ZraERzckRMSExZVnZJMWdCQkdzVEV2Qmd2RDdmYXp5TkZibjRxMXQya3Zn?oc=5",
+   "titre": "Manifestation vie chère à Mulhouse : un acte X statique au pied du marché de Noël",
+   "date": "2026-12-20"
+  },
+  {
    "n": 38,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/societe/en-images-la-mobilisation-du-19-decembre-a-paris-entre-rassemblement-statique-et-defiles-spontanes-20261220_4MUE5CD2SVEWZKTEABBS72HCM4/",
+   "titre": "EN IMAGES - La mobilisation du 19 décembre à Paris, entre rassemblement statique et défilés spontanés",
+   "date": "2026-12-20"
+  },
+  {
+   "n": 39,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/elections/presidentielle/presidentielle-2027-lutte-contre-les-deserts-medicaux-et-l-acces-aux-soins-que-proposent-les-candidats-31967876.php",
+   "titre": "Présidentielle 2027. Lutte contre les déserts médicaux et l’accès aux soins : que proposent les candidats",
+   "date": "2026-12-20"
+  },
+  {
+   "n": 40,
+   "nom": "Le Figaro",
+   "url": "https://www.lefigaro.fr/actualite-france/culte-de-l-ultraviolence-sevices-sexuels-tueries-de-masse-ce-neo-terrorisme-qui-inquiete-les-autorites-20261013",
+   "titre": "« L’extrémisme violent nihiliste », ce néoterrorisme qui inquiète les autorités",
+   "date": "2026-12-20"
+  },
+  {
+   "n": 41,
    "nom": "Libération",
    "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQbWQzbHhoMy1YRENGY1VNR2RnRVBJYWFPd3NuNWtweHROR0xVUWwya21JcjZSMS1nYmFBVUFMd1ZQSDlvejc5RkFBU1ExQ19FRGsxM0RydU9qRUFDNTlpN2REM1lvM3NGVlEwelZwNmZaemU4VWd6bWRpQUlaYVY3a1h4alM4ZlpBREkteHY1X2JDY19DVW5HcUIwTXdQT2xINGc3bG1nbFhvVDhnaWF0UmhqTGhfWkNpRDdGRTB4dGdLYnhCRk5VdzF6bnpmcVRJMV91T1Nod3BIWDhzRjhua3lJRUFuZURnMlQ2dmlBa3NjSEFyV0JOZFFJTEllMmJLOWZQYVhpQW5JR1J2T2lsbXIyanFDX2Y0R0l6Yzh3T3NyVFlqRnBWNVR0YzNIRGRRNmdUcQ?oc=5",
    "titre": "Mobilisation contre la vie chère, heurts en Israël, projet d’attentat déjoué en France… L’actu de ce week-end des 19 et 20 décembre",
    "date": "2026-12-20"
   },
   {
-   "n": 39,
+   "n": 42,
    "nom": "Le Monde",
    "url": "https://www.lemonde.fr/idees/article/2026/12/20/election-presidentielle-2027-le-systeme-de-parrainages-ne-saurait-etre-reduit-a-une-menace-pour-la-democratie-tous-les-cinq-ans_6823772_3232.html",
    "titre": "Election présidentielle 2027 : « Le système de parrainages ne saurait être réduit à une menace pour la démocratie tous les cinq ans »",
    "date": "2026-12-20"
   },
   {
-   "n": 40,
+   "n": 43,
    "nom": "Sud Ouest",
    "url": "https://www.sudouest.fr/ile-de-france/paris/lyceen-eborgne-a-tours-je-regrette-cette-blessure-qui-est-mutilante-le-ministre-de-l-interieur-laurent-nunez-reagit-aux-propos-inappropries-d-un-policier-31992638.php",
    "titre": "Lycéen éborgné à Tours : « je regrette cette blessure qui est mutilante », le ministre de l’Intérieur Laurent Nuñez réagit aux propos « inappropriés » d’un policier",
    "date": "2026-12-20"
   },
   {
-   "n": 41,
+   "n": 44,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/monde/proche-orient/liban/plus-de-150-000-partisans-du-hezbollah-manifestent-au-liban_8337654.html#xtor=RSS-3-[lestitres]",
    "titre": "Plus de 150 000 partisans du Hezbollah ont manifesté au Liban, une personne tuée par balle en marge du cortège",
    "date": "2026-12-20"
   },
   {
-   "n": 42,
+   "n": 45,
    "nom": "RFI",
    "url": "https://www.rfi.fr/fr/moyen-orient/20261220-isra%C3%ABl-apr%C3%A8s-les-manifestations-pro-netanyahu-gadi-eisenkot-appelle-l-opposition-%C3%A0-la-responsabilit%C3%A9",
    "titre": "Israël: après les manifestations pro-Netanyahu, Gadi Eisenkot appelle l'opposition à la responsabilité",
-   "date": "2026-12-20"
-  },
-  {
-   "n": 43,
-   "nom": "La Croix",
-   "url": "https://www.la-croix.com/societe/lycees-prives-une-enquete-ouverte-sur-la-presence-d-eleves-francais-sur-des-bases-militaires-israeliennes-20261220",
-   "titre": "Lycées privés : une enquête ouverte sur la présence d’élèves français sur des bases militaires israéliennes",
-   "date": "2026-12-20"
-  },
-  {
-   "n": 44,
-   "nom": "BFMTV",
-   "url": "https://www.bfmtv.com/economie/economie-social/meme-sebastien-lecornu-semble-avoir-des-doutes-la-fiscalisation-retroactive-des-indemnites-de-rupture-connventionnelle-a-de-fortes-chances-d-etre-retoquee-par-le-conseil-constitutionnel_AV-202612200277.html",
-   "titre": "Même Sébastien Lecornu semble avoir des doutes: la fiscalisation rétroactive des indemnités de rupture conventionnelle a de fortes chances d'être retoquée par le Conseil constitutionnel",
-   "date": "2026-12-20"
-  },
-  {
-   "n": 45,
-   "nom": "Mediapart",
-   "url": "https://www.mediapart.fr/journal/france/201226/mobilisations-lyceennes-montpellier-un-collectif-de-parents-denonce-un-chantage-parcoursup",
-   "titre": "Mobilisations lycéennes: à Montpellier, un collectif de parents dénonce un chantage à Parcoursup",
    "date": "2026-12-20"
   },
   {
@@ -426,46 +419,53 @@
   },
   {
    "n": 53,
+   "nom": "www.nicemag.fr",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNX1dTNVJzTWVUbUxKSHdfN3VURzF5X1BUWWtBVWRCNTBxSTFoT2ZMUThtRXBGUGNsa1FveGtjeXpmbDJhcmEzVnk3NFdmQTF4MnBNbGt1b1NOR0xMOEkxSGNUU2MxaTZadnBXX1dNVEE0eTd0TUFOai16a1o4N0JzaEFZbG5OaVFJX0FkVHFWSWZDMUVOSnlnMjlHay1INWRQVzRZejBzNm15YmZEdU82ZEhSV0Y2a19B?oc=5",
+   "titre": "Nice : 400 manifestants bloqués devant la gare Thiers, 21 interpellations et aucun pillage",
+   "date": "2026-12-20"
+  },
+  {
+   "n": 54,
    "nom": "La Télé",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSHNqOXF0bHBUeDVNZFdyRnZNT0hSejNpWDdGYlpGZW12SzRScFhTd2NvMHl2cHRkejU2M0tIaGpualliaXo3QXBNWS04R2ZBQk9TUUI0bUc4bGd1a2hWQldGOUxWRWU4Mkt2dlNlblk3SDVDX3NlMGgwMDI2VTZaQlBKRGdGM3dSVjhoY20zdGJNQ1pUekE4?oc=5",
    "titre": "Tel-Aviv : plus de 20 manifestants interpellés, 29 policiers blessés",
    "date": "2026-12-20"
   },
   {
-   "n": 54,
+   "n": 55,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/international/moyen-orient/israel/une-manifestation-pro-netanyahu-degenere-en-israel-29-policiers-blesses-et-plus-de-20-personnes-interpellees_AD-202612200094.html",
    "titre": "Une manifestation pro-Netanyahu dégénère en Israël, 29 policiers blessés et plus de 20 personnes interpellées",
    "date": "2026-12-20"
   },
   {
-   "n": 55,
+   "n": 56,
    "nom": "TRT Français",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQMHl0d3VEVkFXS3BYcUU2ZEFwaDNSZWpOMTZqeHJfSXQwNF92SjJ4MlNCbXZxZFphMUxTODVPZUpqNFoxV1oyR29FQ01uM1hEcjVWLXRIRlF4bXlZ?oc=5",
    "titre": "Tel Aviv: 45 arrestations et 43 policiers blessés lors de manifestations antigouvernementales",
    "date": "2026-12-20"
   },
   {
-   "n": 56,
+   "n": 57,
    "nom": "fr.lapresse.it",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVDFfem1SSGJsaGF4Q3pud2d1d0Z3YU54MjlBSUw1eU1jV3BHaV9VT3JhVGhyeFBjY3hUUFI4X1pXR2RZZlctR25pUVdlNkVGYW1IaUt3SVhpYVpwT2hSbFpVdjMwUW0ycmIwaGgtWEhkb1JRQ2Z4TU5Zd3RPaDF0RnVaSmxzaDFXZDFzeHFCRmtxcHIydzhXYlZZZ3llX0tPQzQxMnhhM2hxZU9hSzdLdEczQUVqN3JXcXBueERKWjlpcDBwNnc?oc=5",
    "titre": "Israël : manifestations à Tel-Aviv, 45 manifestants arrêtés et 43 policiers blessés",
    "date": "2026-12-20"
   },
   {
-   "n": 57,
+   "n": 58,
    "nom": "La Presse",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOGU4anprVnZPcS0tNGx0TUw5QUN1N2hQa2F1YWZSLTB1bERXLVFtZS1wSUtkVmM3bG42RHU5VmlmMlIzYTRERlZfeEdYV3BsbXVlWUxqVk1HcTFYbFFvQW1tNlZHazdXR3F5d1hUMEJjbTJuMVdNaXpLUlNoVldPMFRJNGpobHk3b09BcXR6SWRrM0tSb3EzN2NHYkRjSWp4c1hUUU5JUG5yNEROT0thMzk4UHFRNzV6ZC1zbW1KZGRxQTZ0dFpZVzhGclZySjJf?oc=5",
    "titre": "Israël | Une manifestation pro-Nétanyahou dégénère, 29 policiers blessés",
    "date": "2026-12-20"
   },
   {
-   "n": 58,
+   "n": 59,
    "nom": "Radio-Canada",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOVdIcGJ1TjVEd3ZwUXZoYjNoUDQ0bEctS1RnZ2RrV3ZKMFU4XzA4OEh3MnVTa3dSSktnOUFTbzdLQ0NqUmVMc3VEMk1pZ3dvdHpJRU9IWU14VUJjc3JmNTIxV25IcVFWSEQ0RC0zdVhaU2R3MzljRThYaUt0UjZseldhUFQyV3FUMUJYeG5XaWtYM1V5TXBhX0ZRTlhhVjQ?oc=5",
    "titre": "Israël : une manifestation pro-Nétanyahou dégénère, 29 policiers blessés",
    "date": "2026-12-20"
   }
  ],
- "genere": "2026-12-21T08:43:32.771143+00:00"
+ "genere": "2026-12-21T18:49:59.680804+00:00"
 }
