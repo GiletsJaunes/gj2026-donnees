@@ -10,7 +10,7 @@
     1,
     3,
     13,
-    22
+    23
    ],
    "theme": "Répression"
   },
@@ -27,15 +27,15 @@
   {
    "texte": "Selon franceinfo, Enfant placé dans le Morbihan : la colère des parents ne retombe pas.",
    "sources": [
-    31
+    35
    ],
    "theme": "Colère sociale"
   },
   {
    "texte": "Selon Le Monde, Budget 2027 : neuf recours constitutionnels déposés pour vérifier que l’Etat ne renie pas sa parole. Selon Sud Ouest, France Travail : « on s’attendait à un coup de rabot, on a pris un coup de massue », 900 suppressions de postes annoncées pour 2027, les syndicats s’inquiètent.",
    "sources": [
-    18,
-    25
+    19,
+    27
    ],
    "theme": "Argent et crise"
   },
@@ -59,7 +59,7 @@
  "jour_long": "lundi 21 décembre",
  "acte": "",
  "auteur": "automatique",
- "essais_ia": 1,
+ "essais_ia": 2,
  "sources": [
   {
    "n": 1,
@@ -175,205 +175,205 @@
   },
   {
    "n": 17,
+   "nom": "Actu.fr",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdHdYekZJYkhfRWJfa3llYk9EQzZUSXhGVmlNdzJxMmdic1hGdllSSFpMWjBNWDVjUVctODRMX0hWcjRlZFZGU2t0MU1qdThuLThyNWJkcVdHX1k5VXhEeURBdFRWVWdfajJMM2kyRExDQjhsNnZLRjR0RGZMaEl3NDQxUjI5bVVtbWJKZUEzMDFyN25DODRoQVc0NFFCSm5fX21hdDhPR1JTSW9NZUIzZ0tXakNkbDE5NWNjcVh3bHhrOGw0Q0dCV2V4cVE0M0g3UzIxQXdZQnVNQQ?oc=5",
+   "titre": "« Un acharnement » : des lycéens du Havre manifestent à Caen contre l’exclusion de leur camarade",
+   "date": "2026-12-21"
+  },
+  {
+   "n": 18,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/economie/consommation/sebastien-lecornu-annonce-que-les-soldes-d-hiver-seront-prolongees-d-une-semaine-afin-de-soutenir-les-commercants-apres-un-automne-difficile_AV-202612210595.html",
    "titre": "Sébastien Lecornu annonce que les soldes d'hiver seront prolongés d'une semaine afin de \"soutenir les commerçants après un automne difficile\"",
    "date": "2026-12-21"
   },
   {
-   "n": 18,
+   "n": 19,
    "nom": "Le Monde",
    "url": "https://www.lemonde.fr/politique/article/2026/12/21/budget-2027-neuf-recours-constitutionnels-deposes-pour-verifier-que-l-etat-ne-renie-pas-sa-parole_6824124_823448.html",
    "titre": "Budget 2027 : neuf recours constitutionnels déposés pour vérifier que l’Etat ne renie pas sa parole",
    "date": "2026-12-21"
   },
   {
-   "n": 19,
+   "n": 20,
    "nom": "France 24",
    "url": "https://www.france24.com/fr/france/20261221-projet-d-attentat-le-ministre-de-l-int%C3%A9rieur-nu%C3%B1ez-accus%C3%A9-par-lfi-de-minimiser-les-menaces",
    "titre": "Projet d'attentat : LFI déplore un manque de communication, le parquet antiterroriste temporise",
    "date": "2026-12-21"
   },
   {
-   "n": 20,
+   "n": 21,
    "nom": "La Montagne",
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMFRjVVAxcjBFb2VYWEplVkRGS0MxX3cwX3hyaG9WaldrMGZpRUsyMVVVcmdyTjhaSDVoUkNyWmU4S0tEcnFsa2lVZEVlcGxwWXBTRFJqSzJiNHF0dHY3N0ZkSTBVRzNYenFQUmN0QXk5UjlpelItMllWLVAyNUxNOUdLakNqdTRKVGlWcGJibUFvX05mY2V6aFQ0cUdMOF80Z3gybXBEQ1ExNmdhUG12TTRHd2VsWlQwZDR4bFVGU3JwRXlwR2lRMFZYYllwcGcxczdWS19fWVkyQQ?oc=5",
    "titre": "Mobilisations à Cahors et trafic de drogue saisi : les faits marquants de la semaine",
    "date": "2026-12-21"
   },
   {
-   "n": 21,
+   "n": 22,
    "nom": "Libération",
    "url": "https://www.liberation.fr/societe/police-justice/on-en-a-marre-de-noel-des-elus-rn-bouscules-par-une-chanson-humoristique-daldebert-20261221_LNRYOIDN35AH5MSE2ECBZQ3Z6I/",
    "titre": "«On en a marre de Noël» : des élus RN bousculés par une chanson humoristique d’Aldebert",
    "date": "2026-12-21"
   },
   {
-   "n": 22,
+   "n": 23,
    "nom": "France 3 Régions",
    "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQdC1EcTZ3SHY1SlpnN2RaTW43OVpZMnFCdWhET3BoUGhXczRLc3dWSlY1TldjUnZnNUhoU25tcVNDd0xmb1lwbjN6R2dkU1k0aS1WNXBsLUREM1I1c3REalRlT3ZSblVvVzF1VkNfdVo2cEoyRjNnZmxXcHQ5N2p1N0d3WDE4Nk5XR3Jwa1VaM01ETmt4Q192Nm5QTktDNHhmWmo4RnhDUjdKMGdsZDVFTlFGbjkwVDhHaEdzOHBwQk5oa2NNak5vTThpODR1VERZTmE4OXI1ZlRZaHV0dExidGpjbjdBeU1pN1l2RDhRSHhoNW5FMVQ2a3RPNGhMcnZ0M2ZXRWxNZmEzVUlJcnZodDQ1azhNb3NCSXVJZW1SVnhIbmsyWHdzSmhWTlFwTlUzUERBcg?oc=5",
    "titre": "“C’est une répression politique” : expulsé de son établissement après une manifestation, Abel, lycéen au Havre, récuse les accusations de violences",
    "date": "2026-12-21"
   },
   {
-   "n": 23,
+   "n": 24,
+   "nom": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPVFlVelV1dDA5YTgyVFlpLWRkUllPR2wtSjAxMzJRSEZLUDVoV1pQNEplY24yM25ZWk40WDg1U0drekhiSC1oZ20zYjFIbHoxSzRrbXdmZzFwN0pPeWF6R0pFU1pQWkdySktHRmQ4NUNhakhENG5TQmhWc2hLbndiY0hocVlkNVJQMUhxc0RaM1BGamtRMU94TlRQSDdKUFh6RkZyVmJqVG1aREJLckU2eXZrT0VEbEFhencwOHBwajlwNDBWRm1PekZwZjNqeW5oa3VhU3pWR091QjZlc2YxQTdUdzNmd2FVV0VvM01mZU90WjhpS2tBUFdsaXVSRXgzR0tTY3Znb05UNmFDU3hDVlo3cDVZRFZKd25jUlRCdEdxdWlkVWwyM1RpY2thMVMyZkRZNmtxWUk?oc=5",
+   "titre": "Lycéen éborgné à Tours : tir de LBD, propos « inappropriés » de policiers, enquête de l’IGPN… Ce que l’on sait de cette affaire polémique",
+   "date": "2026-12-21"
+  },
+  {
+   "n": 25,
    "nom": "20 Minutes",
    "url": "https://www.20minutes.fr/politique/4271505-20261221-presidentielle-2027-amine-kessaci-quitte-fonctions-porte-parole-ecologistes-apres-accord-lfi?at_medium=display&at_campaign=149",
    "titre": "Présidentielle 2027 : Amine Kessaci quitte ses fonctions de porte-parole des Écologistes, après l’accord avec LFI",
    "date": "2026-12-21"
   },
   {
-   "n": 24,
+   "n": 26,
    "nom": "Le Monde",
    "url": "https://www.lemonde.fr/campus/article/2026/12/21/cuisine-politique-et-deconnade-les-occupations-etudiantes-fragile-laboratoire-d-une-jeunesse-qui-ne-veut-pas-plier_6824116_4401467.html",
    "titre": "Cuisine, politique et déconnade… Les « occupations » étudiantes, fragile laboratoire d’une jeunesse qui ne veut pas plier",
    "date": "2026-12-21"
   },
   {
-   "n": 25,
+   "n": 27,
    "nom": "Sud Ouest",
    "url": "https://www.sudouest.fr/ile-de-france/paris/france-travail-on-s-attendait-a-un-coup-de-rabot-on-a-pris-un-coup-de-massue-900-suppressions-de-postes-annoncees-pour-2027-les-syndicats-s-inquietent-32001874.php",
    "titre": "France Travail : « on s’attendait à un coup de rabot, on a pris un coup de massue », 900 suppressions de postes annoncées pour 2027, les syndicats s’inquiètent",
    "date": "2026-12-21"
   },
   {
-   "n": 26,
+   "n": 28,
    "nom": "Le Dauphiné Libéré",
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdW0wVlVhN3gtbElFWHVMSUxfUVdfUDZHYkNhRTFKa1daZ0dISkN5NFVlVkV1eTZydDFRaXZZTTJWT0RjWHZ6Y3lKb0l2dDMtNkJFblA0MEtSZlhZQXY5WGdCTXY4UU43REw1MFNHQXY5VDVYOHYwNzNnOGo5NTdmVEpScjBUSV9PQzBHYmJSNlA5UlJSdW1YVGZiUERaemRwVmxaRmpEV1BOZnpyVEZYZkdSbnFGQk1jUUFXajRickx0SWxHQ2ZrR3J0ZC1oRkhFLWc?oc=5",
    "titre": "Drôme. Manifestation de l’acte X à Valence : un avocat irrité par des interpellations de jeunes gens",
    "date": "2026-12-21"
   },
   {
-   "n": 27,
+   "n": 29,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/faits-divers/je-veux-la-verite-pour-mon-fils-ce-que-l-on-sait-de-la-mort-de-swann-15-ans-aux-urgences-de-mont-de-marsan_8338374.html#xtor=RSS-3-[lestitres]",
    "titre": "\"Je veux la vérité pour mon fils\" : ce que l'on sait de la mort de Swann, 15 ans, aux urgences de Mont-de-Marsan",
    "date": "2026-12-21"
   },
   {
-   "n": 28,
+   "n": 30,
    "nom": "Europe 1",
    "url": "https://www.europe1.fr/politique/presidentielle-2027-amine-kessaci-claque-la-porte-des-ecologistes-apres-leur-rapprochement-avec-lfi-1262465?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
    "titre": "Présidentielle 2027 : Amine Kessaci claque la porte des Écologistes après leur rapprochement avec LFI",
    "date": "2026-12-21"
   },
   {
-   "n": 29,
+   "n": 31,
    "nom": "La Croix",
    "url": "https://www.la-croix.com/politique/presidentielle-2027-jour-118-candidats-programmes-propositions-election-aujourdhui-20261221",
    "titre": "Présidentielle 2027 : Lisnard talonne Mélenchon ; Kessaci dénonce l’accord des Écologistes avec LFI",
    "date": "2026-12-21"
   },
   {
-   "n": 30,
+   "n": 32,
+   "nom": "BruxellesToday",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOR0Y2czRpWmZfRXh2SXZSak1GNm8xbjJER1U3SFhaMm1SUzloSW1uNGdQeVgtZWVnd3RwSVdFZWJSbGVlS284TzIwNDM5TzM5TXRHa0tBWHBiaERuRDM3ZjF2RUVKZ1NnUDlhbjF6YVdfQzBYNHpOUkJ3bE9HclEtQmtTQWtaZG9BMXlTMzl0dVBkdjg?oc=5",
+   "titre": "Une manifestation dégénère devant l’ambassade du Cameroun ce lundi et fait deux blessés (VIDÉO)",
+   "date": "2026-12-21"
+  },
+  {
+   "n": 33,
+   "nom": "Mag'Centre",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcm5PS1NOY1R6TUswNFhNWThNZ01NNW9ZSlprUm51WFZXTVB5dXFGVkJXRERQUXlHdVp0RFU0M3BlWk1saEFqS3J4RmJvZVZ6emxkb21vbDZEOWZ6ZmstT2hnU1UxSEFOME44T3JESVY1VWFDemlQQ0xjSTZfOFRfMF9sV2tnRWR1U0tlMTJNUFRFTC0wUkNMRTBONXdyWFoxdnJqMXhfQXZwV2RxZG1mV0Vyam1JTU0?oc=5",
+   "titre": "Mobilisation à Tours : le dialogue complètement rompu entre manifestants et policiers",
+   "date": "2026-12-21"
+  },
+  {
+   "n": 34,
    "nom": "Le Figaro",
    "url": "https://www.lefigaro.fr/politique/ceux-qui-s-attendent-a-un-premier-ministre-d-affaires-courantes-vont-etre-decus-a-matignon-la-derniere-ligne-droite-de-lecornu-20261221",
    "titre": "« Ceux qui s’attendent à un premier ministre d’affaires courantes vont être déçus » : à Matignon, la dernière ligne droite de Sébastien Lecornu",
    "date": "2026-12-21"
   },
   {
-   "n": 31,
+   "n": 35,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/societe/justice/enfant-place-dans-le-morbihan-la-colere-des-parents-ne-retombe-pas_8338820.html#xtor=RSS-3-%5Bsociete%5D",
    "titre": "Enfant placé dans le Morbihan : la colère des parents ne retombe pas",
    "date": "2026-12-21"
   },
   {
-   "n": 32,
+   "n": 36,
    "nom": "La Dépêche",
    "url": "https://www.ladepeche.fr/2026/12/21/lances-sur-un-velo-electrique-debride-deux-ados-anglais-percutent-un-pieton-de-66-ans-et-senfuient-lhomme-succombe-a-ses-blessures-les-deux-suspects-13714553.php",
    "titre": "Lancés sur un vélo électrique débridé, deux ados anglais percutent un piéton de 66 ans et s'enfuient : l'homme succombe à ses blessures, les deux suspects remis en liberté",
    "date": "2026-12-21"
   },
   {
-   "n": 33,
+   "n": 37,
    "nom": "France 24",
    "url": "https://www.france24.com/fr/vid%C3%A9o/20261221-pr%C3%A9sidentielle-2027-le-point-sur-les-sondages-%C3%A0-quatre-mois-du-premier-tour-des-%C3%A9lections",
    "titre": "Présidentielle 2027 : le point sur les sondages à quatre mois du premier tour des élections",
    "date": "2026-12-21"
   },
   {
-   "n": 34,
+   "n": 38,
    "nom": "Ouest-France",
    "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOWi03cENBQklSbjgxZjMwUGdQdXpBZ0NtdGp2MmNGUmJ5bkh5NGEzaG5LUVNrbkExQ3phM2txcWMxZW1BSGhkbDM5a3JtSzRzRUU4ektac0p1MjlWekNqamdMa3AwSm84eVRsN1c4OFNMZkluaVNHU0ZOQ0pyamo0VTFMUHFRbEd0cjNDc1pnSUFiVWgxSmxfdjVoWHM1bW5fZndDU29aSVVQMmZOVWJNcXlOQ1NwUVdXZC15amF1RGxhWXdwT0VOQkNBMmFkNGpENVF2LVloS2VnMzMyUjI2OFRDTnY4eE03QXpqakZKUHlndEI4SHpQUXZaLURibjFrc3N3c3VGLW9lVXVFQlRDN29OV29IU29qdzJxaU5kc2RGb2hXTkpqMlk0VTE1cy1nVkRnVHFB?oc=5",
    "titre": "Manifestation du 19 décembre. « Il faut assumer mon grand garçon » : trois hommes condamnés pour des violences sur policiers au Mans",
    "date": "2026-12-21"
   },
   {
-   "n": 35,
+   "n": 39,
    "nom": "BX1",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcVVMOHlMMkJmLXZNaWV4dEl1QnM3UTIyT1oxcUxfd1VuLVQyVXI5SVlscDF6elpnV3RtMVJ0MV9NWlpieU1lWDdnVmRhU0YyczNwRU4tazFnczVCNFhjLUtwRzVlUWs0VmNkVWExd0xtd21ydHFLWUJhT2h0R1JsWmk4ZVUxbnV0clNBelQxTXNlbzhqcEdET2ZZUFRvV2ZZWnJWcnVCLW5hejAxZ183b09wd1NsUzZsbEN1V2YzaU1YSWl4Qnc?oc=5",
    "titre": "Des manifestants pénètrent de force dans l'ambassade du Cameroun à Forest : deux policiers blessés",
    "date": "2026-12-21"
   },
   {
-   "n": 36,
+   "n": 40,
    "nom": "France 24",
    "url": "https://www.france24.com/fr/vid%C3%A9o/20261221-france-que-sait-on-du-projet-d-attentat-d%C3%A9jou%C3%A9-et-des-deux-adolescents-mis-en-examen",
    "titre": "France : que sait-on du projet d'attentat déjoué et des deux adolescents mis en examen ?",
    "date": "2026-12-21"
   },
   {
-   "n": 37,
+   "n": 41,
    "nom": "Ouest-France",
    "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNbmc1ZWt6MlU1dkJhbGZxUUh3N0hCdTJmM0Q1TWxNQUhJZXFtNFFwdVJNOUlJYVdPNUJtYkJuSzFacVJtdW1ybkxsNlVKX2MxeTRyYldoTGFxQnRUUDgxekI2c0djdlBZWWpPX0dlREJWdzdXWGFGOFZQc1lBanRPdUZ1M2o4VFZkaXhRejdvc182QnRwMG9VOU10MkdOdkR1dTJtWF83dWhCdlZ4OHNPMnBOT210YzhEZlI1TU05c0daeDhfaUtJSXVvYW5kT1ZndUk4YXJheWpNREhHMlVYaU1kYkRTRmVkR1pMeklsUkwxcklyOHNCZHlrWVFhdnZCUVR0eVhQU3c3Y29GTFBzVWhHRWtaNVBESXU1Y0xEODc?oc=5",
    "titre": "Deux jours après la manifestation contre la vie chère, trois participants condamnés pour violences contre la police",
    "date": "2026-12-21"
   },
   {
-   "n": 38,
+   "n": 42,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/economie/apres-les-manifestations-la-course-contre-la-montre-des-commercants-pour-faire-revenir-les-clients-a-quelques-jours-de-noel_8338661.html#xtor=RSS-3-%5Bsociete%5D",
    "titre": "Après les manifestations, la course contre la montre des commerçants pour faire revenir les clients à quelques jours de Noël",
    "date": "2026-12-21"
   },
   {
-   "n": 39,
+   "n": 43,
    "nom": "La Dépêche",
    "url": "https://www.ladepeche.fr/2026/12/21/recit-rendez-lenfant-a-ses-parents-comment-le-placement-judiciaire-dun-garcon-de-9-ans-issu-de-la-communaute-des-gens-du-voyage-a-declenche-une-serie-13714119.php",
    "titre": "RÉCIT. \"Rendez l'enfant à ses parents\" : comment le placement judiciaire d'un garçon de 9 ans issu de la communauté des gens du voyage a déclenché une série de violences dans le Morbihan",
    "date": "2026-12-21"
   },
   {
-   "n": 40,
+   "n": 44,
    "nom": "Le Monde",
    "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/21/presidentielle-2027-amine-kessaci-se-rapproche-de-raphael-glucksmann_6824095_6205049.html",
    "titre": "Présidentielle 2027 : Amine Kessaci se rapproche de Raphaël Glucksmann",
    "date": "2026-12-21"
   },
   {
-   "n": 41,
+   "n": 45,
    "nom": "Europe 1",
    "url": "https://www.europe1.fr/police-justice/incendie-dun-lycee-a-salon-de-provence-trois-ans-de-prison-dont-18-mois-ferme-1262444?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
    "titre": "Incendie d'un lycée à Salon-de-Provence : trois ans de prison dont 18 mois ferme",
-   "date": "2026-12-21"
-  },
-  {
-   "n": 42,
-   "nom": "Mediapart",
-   "url": "https://www.mediapart.fr/journal/france/211226/face-la-loi-permis-de-tuer-l-autoprotection-comme-strategie-de-survie",
-   "titre": "Face à la loi «permis de tuer», l’autoprotection comme stratégie de survie",
-   "date": "2026-12-21"
-  },
-  {
-   "n": 43,
-   "nom": "maCommune.info",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOX2RNU1hIaVdmLVQyeUQyVjFfN1Ayb2VWUHBid1pXWHphZ1htZEd1Qks0c25neHdjODFYcVprYmptcVZEQ3lITHpydWoxSHZDQ1dWVUtqV0JjVGYyTXZ0ckVOcFdjX1BWZFl2b0NmT04zSkFNV3ZWSmMxLUFVUG44RUJpa25aaHNsTnBCOU1OSXdINGZYaDNrZ2ItVllHZmlMQno5M1lIZlFpQXZ1ZHROTGFLdkRqaXc1bWdXaFdhUTZuVFo4VTByWmN3Ym9Nc3VYeFhlRTh3?oc=5",
-   "titre": "À Besançon, les élus communistes demandent l'amnistie des lycéens et étudiants interpellés lors des mobilisations",
-   "date": "2026-12-21"
-  },
-  {
-   "n": 44,
-   "nom": "La Dépêche",
-   "url": "https://www.ladepeche.fr/2026/12/21/projet-dattentat-dejoue-contre-lfi-il-patauge-dans-la-barbouzerie-furieux-de-ne-pas-avoir-ete-informes-de-la-menace-les-insoumis-fustigent-laurent-13714301.php",
-   "titre": "Projet d'attentat déjoué contre LFI : \"Il patauge dans la barbouzerie\", furieux de ne pas avoir été informés de la menace, les Insoumis fustigent Laurent Nuñez",
-   "date": "2026-12-21"
-  },
-  {
-   "n": 45,
-   "nom": "AEF info",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMkhRLXVhTnRoWTliMndHSmI2dF94eWxXZWxBU0NJcVVKTWg0bGRYWFFWSmJKVHR2VkVwWjEwQzEwUFBnWUJFYWdUZnRhZjMtc0FsYzM2RVpVMzdFV2ZITURhZ2pKVEt6b1dEQVJWWlk2MU9OV3RPQU1CZGhOZGl6VmoxZERLOVgwOFJoamdGR1Q3NWxzamY2LW1oTEVLdDlJX2l3MTZJQXl3UkRCSi12eFJZSUc0NnF3TjUyMjJmZEIzSXdUaENvRl9QRmNqOWk2bFRiUnlNYnNYNlktSDRhZVNBLUpSWWsw?oc=5",
-   "titre": "Pays-de-la-Loire : démographie, canicule et mouvement lycéen impactent les investissements dans les lycées (budget 2027)",
    "date": "2026-12-21"
   },
   {
@@ -391,5 +391,5 @@
    "date": "2026-12-21"
   }
  ],
- "genere": "2026-12-22T07:53:52.944424+00:00"
+ "genere": "2026-12-22T15:44:47.280388+00:00"
 }
