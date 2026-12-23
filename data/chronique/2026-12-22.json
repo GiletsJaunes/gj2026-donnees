@@ -1,0 +1,389 @@
+{
+ "titre": "Mardi 22 décembre : ce que dit la presse",
+ "chapeau": "45 articles ont parlé du mouvement ce jour-là ; aucun chiffre n’a pu être recoupé par des médias de bords différents.",
+ "chiffres": [],
+ "points": [],
+ "recit": [
+  {
+   "texte": "Selon Sud Ouest, Mobilisation lycéenne : le Conseil d’État rejette un recours contre les « placements en garde à vue massifs » de lycéens (repris par 5 médias). Selon Mediapart, «C’est ça, un pays des droits de l’homme?» Le procès de trois manifestants du 17 octobre se conclut par une relaxe générale. Selon ICI-C-NANCY.FR, LFI 54 dénonce des \"violences policières\" contre un militant lors de la manifestation de samedi 19 décembre. Selon Charente Libre, Interpellé lors de la manifestation de samedi près de Girac, il porte plainte contre les policiers.",
+   "sources": [
+    1,
+    11,
+    17,
+    24
+   ],
+   "theme": "Répression"
+  },
+  {
+   "texte": "Selon 20 Minutes, Présidentielle 2027 : Mélenchon a « déclaré la guerre aux médias », selon le directeur de RSF. Selon BFMTV, INFO BFMTV. \"Niveau particulièrement élevé de la menace terroriste\": Laurent Nuñez demande aux préfets un \"renforcement des mesures de vigilance\" pour les fêtes de fin d'année. Selon RFI, Mobilisation populaire, désinformation et désespoir: sous la menace d'une attaque américaine, Cuba s'organise. Selon Ouest-France, Rugby. Un entraîneur est mort lors d’une compétition d’Hyrox, il récoltait des fonds avec sa fille au profit des victimes du cancer.",
+   "sources": [
+    3,
+    4,
+    6,
+    7
+   ],
+   "theme": "Le mouvement"
+  },
+  {
+   "texte": "Selon La Croix, Comment parler aux enfants des problèmes d’argent sans les inquiéter.",
+   "sources": [
+    41
+   ],
+   "theme": "Colère sociale"
+  },
+  {
+   "texte": "Selon Europe 1, Dette : la France devrait emprunter 340 milliards d'euros en 2027, un nouveau record. Selon Sud Ouest, Politique : après le budget adopté, encore quelques chantiers pour Sébastien Lecornu. Selon Libération, Doublement de la TVA de Canal + : Macron et Lecornu accusés de «foutre en l’air» le cinéma français.",
+   "sources": [
+    5,
+    31,
+    43
+   ],
+   "theme": "Argent et crise"
+  },
+  {
+   "texte": "Selon Europe 1, Présidentielle 2027 : Amine Kessaci quitte Les Écologistes et annonce son soutien à Raphaël Glucksmann (repris par 4 médias). Selon Le Monde, Présidentielle 2027 : à Marseille, Raphaël Glucksmann acte le ralliement d’Amine Kessaci pour lutter contre le narcotrafic. Selon Le Monde, Présidentielle 2027 : Bruno Le Maire flatte David Lisnard, mais se garde de le soutenir. Selon BFMTV, Parrainages du RN, David Lisnard...Charles Alloncle, porte-parole de la campagne du RN, s'exprime.",
+   "sources": [
+    2,
+    9,
+    12,
+    13
+   ],
+   "theme": "Politique"
+  },
+  {
+   "texte": "Selon Le Figaro, Stellantis, les raisons d’un krach boursier.",
+   "sources": [
+    14
+   ],
+   "theme": "Marchés"
+  }
+ ],
+ "a_suivre": {
+  "texte": "Le prochain rendez-vous du mouvement est le samedi suivant ; les chiffres de chaque journée sont mis à jour au Baromètre.",
+  "sources": []
+ },
+ "date": "2026-12-22",
+ "numero": 82,
+ "jour_long": "mardi 22 décembre",
+ "acte": "",
+ "auteur": "automatique",
+ "essais_ia": 1,
+ "sources": [
+  {
+   "n": 1,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/societe/greves-et-manifestations/mobilisation-lyceenne-le-conseil-d-etat-rejette-un-recours-contre-les-placements-en-garde-a-vue-massifs-de-lyceens-32011994.php",
+   "titre": "Mobilisation lycéenne : le Conseil d’État rejette un recours contre les « placements en garde à vue massifs » de lycéens",
+   "date": "2026-12-22"
+  },
+  {
+   "n": 2,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/politique/presidentielle-2027-amine-kessaci-quitte-les-ecologistes-et-annonce-son-soutien-a-raphael-glucksmann-1262810?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "Présidentielle 2027 : Amine Kessaci quitte Les Écologistes et annonce son soutien à Raphaël Glucksmann",
+   "date": "2026-12-22"
+  },
+  {
+   "n": 3,
+   "nom": "20 Minutes",
+   "url": "https://www.20minutes.fr/politique/4271754-20261222-presidentielle-2027-melenchon-declare-guerre-medias-selon-directeur-rsf?at_medium=display&at_campaign=149",
+   "titre": "Présidentielle 2027 : Mélenchon a « déclaré la guerre aux médias », selon le directeur de RSF",
+   "date": "2026-12-22"
+  },
+  {
+   "n": 4,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/police-justice/info-bfmtv-niveau-particulierement-eleve-de-la-menace-terroriste-laurent-nunez-demande-aux-prefets-un-renforcement-des-mesures-de-vigilance-pour-les-fetes-de-fin-d-annee_AN-202612220589.html",
+   "titre": "INFO BFMTV. \"Niveau particulièrement élevé de la menace terroriste\": Laurent Nuñez demande aux préfets un \"renforcement des mesures de vigilance\" pour les fêtes de fin d'année",
+   "date": "2026-12-22"
+  },
+  {
+   "n": 5,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/economie/dette-la-france-devrait-emprunter-340-milliards-deuros-en-2027-un-nouveau-record-1262873?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "Dette : la France devrait emprunter 340 milliards d'euros en 2027, un nouveau record",
+   "date": "2026-12-22"
+  },
+  {
+   "n": 6,
+   "nom": "RFI",
+   "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261222-mobilisation-populaire-d%C3%A9sinformation-et-d%C3%A9sespoir-sous-la-menace-d-une-attaque-am%C3%A9ricaine-cuba-s-organise",
+   "titre": "Mobilisation populaire, désinformation et désespoir: sous la menace d'une attaque américaine, Cuba s'organise",
+   "date": "2026-12-22"
+  },
+  {
+   "n": 7,
+   "nom": "Ouest-France",
+   "url": "https://www.ouest-france.fr/sport/rugby/rugby-un-entraineur-est-mort-lors-dune-competition-dhyrox-il-recoltait-des-fonds-avec-sa-fille-au-profit-des-victimes-du-cancer-8bfcc2e2-fe4e-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+   "titre": "Rugby. Un entraîneur est mort lors d’une compétition d’Hyrox, il récoltait des fonds avec sa fille au profit des victimes du cancer",
+   "date": "2026-12-22"
+  },
+  {
+   "n": 8,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/economie/commerce/je-n-avais-jamais-vu-un-week-end-aussi-pourri-noel-peut-il-aider-les-commerces-vandalises-a-se-relever_8340731.html#xtor=RSS-3-%5Bsociete%5D",
+   "titre": "\"Je n'avais jamais vu un week-end aussi pourri\" : Noël peut-il aider les commerces vandalisés à se relever ?",
+   "date": "2026-12-22"
+  },
+  {
+   "n": 9,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/22/a-marseille-raphael-glucksmann-acte-le-ralliement-d-amine-kessaci-pour-lutter-contre-le-narcotrafic_6824570_823448.html",
+   "titre": "Présidentielle 2027 : à Marseille, Raphaël Glucksmann acte le ralliement d’Amine Kessaci pour lutter contre le narcotrafic",
+   "date": "2026-12-22"
+  },
+  {
+   "n": 10,
+   "nom": "Le Figaro",
+   "url": "https://www.lefigaro.fr/flash-actu/laurent-nunez-demande-un-renforcement-de-la-securite-a-l-occasion-des-fetes-de-fin-d-annee-20261222",
+   "titre": "Laurent Nuñez demande un renforcement de la sécurité à l’occasion des fêtes de fin d'année",
+   "date": "2026-12-22"
+  },
+  {
+   "n": 11,
+   "nom": "Mediapart",
+   "url": "https://www.mediapart.fr/journal/france/221226/c-est-ca-un-pays-des-droits-de-l-homme-le-proces-de-trois-manifestants-du-17-octobre-se-conclut-par-une-re",
+   "titre": "«C’est ça, un pays des droits de l’homme?» Le procès de trois manifestants du 17 octobre se conclut par une relaxe générale",
+   "date": "2026-12-22"
+  },
+  {
+   "n": 12,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/22/presidentielle-2027-bruno-le-maire-flatte-david-lisnard-mais-se-garde-de-le-soutenir_6824567_823448.html",
+   "titre": "Présidentielle 2027 : Bruno Le Maire flatte David Lisnard, mais se garde de le soutenir",
+   "date": "2026-12-22"
+  },
+  {
+   "n": 13,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/video-parrainages-du-rn-david-lisnard-charles-alloncle-porte-parole-de-la-campagne-du-rn-s-exprime_VN-202612220654.html",
+   "titre": "Parrainages du RN, David Lisnard...Charles Alloncle, porte-parole de la campagne du RN, s'exprime",
+   "date": "2026-12-22"
+  },
+  {
+   "n": 14,
+   "nom": "Le Figaro",
+   "url": "https://www.lefigaro.fr/economie/stellantis-les-raisons-d-un-krach-boursier-20261222",
+   "titre": "Stellantis, les raisons d’un krach boursier",
+   "date": "2026-12-22"
+  },
+  {
+   "n": 15,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/politique/un-niveau-particulierement-eleve-et-actuel-de-la-menace-terroriste-le-ministre-de-l-interieur-annonce-des-mesures-de-securite-renforcees-pour-les-fetes-de-fin-d-annee-32012180.php",
+   "titre": "Un « niveau particulièrement élevé et actuel de la menace terroriste » : le ministre de l’Intérieur annonce des mesures de sécurité renforcées pour les fêtes de fin d’année",
+   "date": "2026-12-22"
+  },
+  {
+   "n": 16,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/video-presidentielle-il-y-a-un-flou-manifeste-reagit-charles-alloncle-porte-parole-de-la-campagne-de-marine-le-pen-a-propos-de-la-candidature-de-david-lisnard_VN-202612220632.html",
+   "titre": "Présidentielle: “Il y a un flou manifeste”, réagit Charles Alloncle, porte-parole de la campagne de Marine Le Pen, à propos de la candidature de David Lisnard",
+   "date": "2026-12-22"
+  },
+  {
+   "n": 17,
+   "nom": "ICI-C-NANCY.FR",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeEdSdklzR3Y2WWRuVzBXQW9GQUVLVmUxOGVwN190ZkpkbWlTU1FMTGxGYkZ5bFdBelJVb05JZzJwYkhnQUZHczRBcTRiNHFqU2dwRUNpV0tLSHpKem92alpFSUZSR1FXUVR6YVZxUUNQeENLWGNmSjVTQjh1SXltMmlDdF9udXBJOG0xYl9hYkFmeXdsSEJnU0gyWHd6eFdtMXdOTTJjMnRLS21EMC1HRVgzMVNmSHRhSVJmMVdWZHdNN1NyeGpmLVJsUmkxcGs3VEV4Q2dLYm96NDQxNUxrUDFreGkzeUlKYko2RQ?oc=5",
+   "titre": "LFI 54 dénonce des \"violences policières\" contre un militant lors de la manifestation de samedi 19 décembre",
+   "date": "2026-12-22"
+  },
+  {
+   "n": 18,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html#xtor=RSS-3-%5Bpolitique%5D",
+   "titre": "DIRECT. Présidentielle 2027 : \"Aucun déplacement\" ni \"aucune réunion politique\" ne doivent être empêchés, demande le ministre de l'Intérieur aux préfets",
+   "date": "2026-12-22"
+  },
+  {
+   "n": 19,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/international/washington-annonce-mener-des-exercices-militaires-pres-de-cuba-sur-fond-de-tensions-accrues-1262939?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "Washington annonce mener des exercices militaires près de Cuba sur fond de tensions accrues",
+   "date": "2026-12-22"
+  },
+  {
+   "n": 20,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/video-les-soldes-d-hiver-prolongees-c-est-un-symbole-qui-ne-resout-pas-tout-declare-guillaume-lacroix-president-du-parti-radical-de-gauche_VN-202612220602.html",
+   "titre": "Les soldes d'hiver prolongées: \"C'est un symbole qui ne résout pas tout\", déclare Guillaume Lacroix, président du Parti radical de gauche",
+   "date": "2026-12-22"
+  },
+  {
+   "n": 21,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/politique/elections/projet-dattentat-dejoue-visant-notamment-lfi-jean-luc-melenchon-met-laurent-nunez-sous-pression-20261222_AUOTJ6KWYZFV3BSDCZTZMPCFYY/",
+   "titre": "Projet d’attentat déjoué visant notamment LFI : Jean-Luc Mélenchon met Laurent Nuñez sous pression",
+   "date": "2026-12-22"
+  },
+  {
+   "n": 22,
+   "nom": "Revolution Permanente",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMVZuRVRqdWc2ZnB2aGpuMDhvaUxsdUt6LTlQc0NWY2wzemdHeEhCSmJRYTI2aHREejIwVWZ6UnVzTV9JQnFVMTZxZFJuc3ZnQzJGSkRfMGpfaTJWYkxhNFMzekxDVGFYcTNkeWdOTll1UHhka2l1bndXLWtteXgwWkdmTll3VWFZOFUwTFZWWmdVWkd3VGM1NjE4TUtHT1lRSlpIdnZiY3JOdHg5WGEyRE9KQ205T2tIUVZCOXBiVUJKV3phTVlNYS1RONIB0wFBVV95cUxQbDJ4UHRVX1o3OV9pZVl1Vy1sSHZJUEV2ZHRscXI3Wkl2LUhHMUZGNm8yZmlDS09EM0kzZGtPTG1sVmxlXy1UMGRFQXJ2Nlh6Z3ExVWpyNTVqa1ZHOXJRRG5GcFZoRFBuQVN1YkZnX1ZoalBwVHMxMUd6OFpycEw3MkdqcFA0aVRlSVRhR05mV2haemtYX3dXWTgxa3huMndkLXlvLXl1OGktVUw0ZzU5Slc3VXRMNVVJSWtGT0h4a3lfc3NuREdlQWliNFp2Szl5Znpv?oc=5",
+   "titre": "Fac populaire, interpro, action contre Bolloré : retour sur deux mois de mobilisation à Saint-Cloud",
+   "date": "2026-12-22"
+  },
+  {
+   "n": 23,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/22/presidentielle-2027-nous-lui-demanderons-de-sen-aller-jean-luc-melenchon-veut-pousser-le-gouverneur-de-la-banque-de-france-vers-la-sortie-sil-est-elu-13716272.php",
+   "titre": "Présidentielle 2027 : \"Nous lui demanderons de s'en aller\", Jean-Luc Mélenchon veut pousser le gouverneur de la Banque de France vers la sortie s'il est élu",
+   "date": "2026-12-22"
+  },
+  {
+   "n": 24,
+   "nom": "Charente Libre",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWUVHdzBza3JxUDZqWkdjMmx1SEoxM2x4UWZSNVRDU2wtME51WGtNTVR0VUg5bWpqS19ZenNPaVFvV3lLQjRYYTB3eTVGN3B1NXdmbk9NdXdlUm5NVUtrSVJWNGVxSXNlNEtBOUNkLU81THBHbUhObXpCWXJsVm9URnFoUmhUZWZiTmcyT1lkb0RSNVEwdmhvSHdBYm81ZXpKVTNsZHBJSmhSS203UkplS09uVVpRcTRaenJEZ1F0Szk2TVZCb2ZxRk5YamVDRlVJNFRzZ2htRGhTQ1pmV0Ribw?oc=5",
+   "titre": "Interpellé lors de la manifestation de samedi près de Girac, il porte plainte contre les policiers",
+   "date": "2026-12-22"
+  },
+  {
+   "n": 25,
+   "nom": "France 3 Régions",
+   "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOSjRFYUNIMHZ5b2lnc01yaEplZ0czZVBMdl9Ud0xubkZ0dmQ1NEU3UWlUWnRmQkttZ2pULXZELVBXa09TbDFLdHZrS0hCUFIxNy1NazRkcHA2M045LTY5aC1seUVmdnlfUndDRzcxNHBvNENVc1RjUGZtQ3JlaWR0S01Uc255SGtaMEtOLUtpU0lnejZFRGgzUXFrWnFzbmF1SzVlcjdCNGJuSG85QVJPT1RuSXJGQ2N2R0Y4VzhXRE1tcWQ2WmtjaXAzZ2dkaUkxQUJqSElEb1NnUDY2eng1dkllb2RPNnZFQlcyVlhpUlI0alFPN3hqVXJRZFJGbmd3SEthLW1UN2EzdVV3dnBIaGhhU1I4TjEwRmZRWWhpRGx2Y1V2S3ZaMlQ1RGd6Q1dCWnYxNTF4RVBKQVg3Sk9McEZTTG5xUQ?oc=5",
+   "titre": "\"Nous sommes sous le choc\" : les parents de Maël, jeune lycéen éborgné à Tours par un tir de LBD, réagissent après les dernières révélations",
+   "date": "2026-12-22"
+  },
+  {
+   "n": 26,
+   "nom": "La Croix",
+   "url": "https://www.la-croix.com/economie/banques-faut-il-s-inquieter-de-la-multiplication-des-cyberattaques-20261222",
+   "titre": "Banques : faut-il s’inquiéter de la multiplication des cyberattaques ?",
+   "date": "2026-12-22"
+  },
+  {
+   "n": 27,
+   "nom": "20 Minutes",
+   "url": "https://www.20minutes.fr/politique/4271604-20261222-presidentielle-2027-million-euros-candidats-obtiennent-tous-parrainages-hanouna-melange-tout?at_medium=display&at_campaign=149",
+   "titre": "Présidentielle 2027 : Un million d’euros pour les candidats qui obtiennent tous leurs parrainages ? Hanouna mélange tout",
+   "date": "2026-12-22"
+  },
+  {
+   "n": 28,
+   "nom": "La Croix",
+   "url": "https://www.la-croix.com/politique/presidentielle-2027-edouard-philippe-revoit-sa-copie-pour-tenter-de-remonter-la-pente-20261222",
+   "titre": "Présidentielle 2027 : Édouard Philippe revoit sa copie pour tenter de remonter la pente",
+   "date": "2026-12-22"
+  },
+  {
+   "n": 29,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/faits-divers/police/violences-policieres/la-famille-de-mael-lyceen-eborgne-a-tours-denonce-l-attitude-inhumaine-des-policiers-presents-lors-des-faits_8340413.html#xtor=RSS-3-[lestitres]",
+   "titre": "La famille de Maël, lycéen éborgné à Tours, dénonce l'attitude \"inhumaine\" des policiers présents lors des faits",
+   "date": "2026-12-22"
+  },
+  {
+   "n": 30,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/economie/commerce/la-prolongation-des-soldes-d-hivers-est-elle-vraiment-utile_8340158.html#xtor=RSS-3-[lestitres]",
+   "titre": "La prolongation des soldes d'hiver est-elle vraiment utile ?",
+   "date": "2026-12-22"
+  },
+  {
+   "n": 31,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/economie/finances/politique-apres-le-budget-adopte-encore-quelques-chantiers-pour-sebastien-lecornu-32009016.php",
+   "titre": "Politique : après le budget adopté, encore quelques chantiers pour Sébastien Lecornu",
+   "date": "2026-12-22"
+  },
+  {
+   "n": 32,
+   "nom": "Ouest-France",
+   "url": "https://www.ouest-france.fr/economie/commerce/on-ne-sattend-pas-au-miracle-mais-ca-peut-aider-en-soutien-aux-commercants-les-soldes-dhiver-vont-etre-prolonges-dune-semaine-74f83bcc-fdda-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+   "titre": "« On ne s’attend pas au miracle, mais ça peut aider » : en soutien aux commerçants, les soldes d’hiver vont être prolongés d’une semaine",
+   "date": "2026-12-22"
+  },
+  {
+   "n": 33,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/politique/info-europe-1-campagne-presidentielle-laurent-nunez-exige-quaucun-deplacement-aucune-reunion-politique-ne-soient-empeches-1262876?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "INFO EUROPE 1 – Campagne présidentielle : Laurent Nuñez exige qu’«aucun déplacement, aucune réunion politique», ne soient empêchés",
+   "date": "2026-12-22"
+  },
+  {
+   "n": 34,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/economie/consommation/recuperer-un-petit-peu-du-chiffre-d-affaires-perdu-les-commercants-divises-sur-la-prolongation-des-soldes_AD-202612220467.html",
+   "titre": "\"Récupérer un petit peu du chiffre d'affaires perdu\": les commerçants divisés sur la prolongation des soldes",
+   "date": "2026-12-22"
+  },
+  {
+   "n": 35,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html#xtor=RSS-3-[lestitres]",
+   "titre": "Présidentielle 2027 : en déplacement dans le Bas-Rhin, Edouard Philippe soutient \"le vignoble alsacien\", \"qui investit et fait rayonner nos territoires\"",
+   "date": "2026-12-22"
+  },
+  {
+   "n": 36,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/economie/soldes-dhiver-allonges-pourquoi-les-professionnels-du-commerce-sont-divises-1262804?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "Soldes d'hiver allongés : pourquoi les professionnels du commerce sont divisés",
+   "date": "2026-12-22"
+  },
+  {
+   "n": 37,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/22/presidentielle-2027-david-lisnard-a-t-il-des-airs-de-james-bond-le-maire-de-cannes-partage-des-ancetres-avec-lepouse-de-sean-connery-13715990.php",
+   "titre": "Présidentielle 2027 : David Lisnard a-t-il des airs de James Bond ? Le maire de Cannes partage des ancêtres avec l'épouse de Sean Connery",
+   "date": "2026-12-22"
+  },
+  {
+   "n": 38,
+   "nom": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-pr%C3%A9sidentielle-2027-les-candidats-veulent-s-inviter-aux-discussions-des-repas-de-famille-%C3%A0-no%C3%ABl",
+   "titre": "Présidentielle 2027 : les candidats veulent s'inviter aux discussions des repas de famille à Noël",
+   "date": "2026-12-22"
+  },
+  {
+   "n": 39,
+   "nom": "Le Figaro",
+   "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-raphael-glucksmann-decroche-le-soutien-de-bernard-cazeneuve-et-ferme-encore-un-peu-plus-l-angle-a-francois-hollande-20261218",
+   "titre": "Présidentielle 2027 : soutenu par Cazeneuve, Glucksmann résiste à Mélenchon et ferme l'angle à Hollande",
+   "date": "2026-12-22"
+  },
+  {
+   "n": 40,
+   "nom": "RFI",
+   "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261222-pr%C3%A9sidentielle-2027-lisnard-est-la-bou%C3%A9e-de-sauvetage-du-macronisme-d%C3%A9nonce-edwige-diaz-pr%C3%A9sidente-du-groupe-rn-au-s%C3%A9nat",
+   "titre": "Présidentielle 2027: «Lisnard est la bouée de sauvetage du macronisme», dénonce Edwige Diaz, présidente du groupe RN au Sénat",
+   "date": "2026-12-22"
+  },
+  {
+   "n": 41,
+   "nom": "La Croix",
+   "url": "https://www.la-croix.com/societe/comment-parler-aux-enfants-des-problemes-d-argent-sans-les-inquieter-20261222",
+   "titre": "Comment parler aux enfants des problèmes d’argent sans les inquiéter",
+   "date": "2026-12-22"
+  },
+  {
+   "n": 42,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/22/mes-jours-sont-comptes-atteinte-dun-cancer-du-pancreas-elle-porte-plainte-contre-sebastien-lecornu-pour-acceder-a-un-medicament-13715839.php",
+   "titre": "\"Mes jours sont comptés\" : atteinte d'un cancer du pancréas, elle porte plainte contre Sébastien Lecornu pour accéder à un médicament",
+   "date": "2026-12-22"
+  },
+  {
+   "n": 43,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/culture/doublement-de-la-tva-de-canal-macron-et-lecornu-accuses-de-foutre-en-lair-le-cinema-francais-20261222_KS4W4BCFGFFANBFOCJWAD4VLEY/",
+   "titre": "Doublement de la TVA de Canal + : Macron et Lecornu accusés de «foutre en l’air» le cinéma français",
+   "date": "2026-12-22"
+  },
+  {
+   "n": 44,
+   "nom": "La Croix",
+   "url": "https://www.la-croix.com/politique/presidentielle-2027-jour-117-candidats-programmes-propositions-election-aujourdhui-20261222",
+   "titre": "Présidentielle 2027 : Amine Kessaci soutient Raphaël Glucksmann ; Bruno Le Maire « pas candidat »",
+   "date": "2026-12-22"
+  },
+  {
+   "n": 45,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/elections/presidentielle/reportage-la-france-qui-doute-ce-que-les-francais-du-sud-ouest-disent-de-la-presidentielle-2027-32008364.php",
+   "titre": "Reportage. « La France qui doute » : ce que les Français du Sud-Ouest disent de la présidentielle 2027",
+   "date": "2026-12-22"
+  }
+ ],
+ "genere": "2026-12-23T08:38:32.214046+00:00"
+}
