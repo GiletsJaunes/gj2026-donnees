@@ -25,17 +25,10 @@
    "theme": "Le mouvement"
   },
   {
-   "texte": "Selon La Croix, Comment parler aux enfants des problèmes d’argent sans les inquiéter.",
-   "sources": [
-    44
-   ],
-   "theme": "Colère sociale"
-  },
-  {
    "texte": "Selon Europe 1, Dette : la France devrait emprunter 340 milliards d'euros en 2027, un nouveau record. Selon Sud Ouest, Politique : après le budget adopté, encore quelques chantiers pour Sébastien Lecornu.",
    "sources": [
     5,
-    34
+    35
    ],
    "theme": "Argent et crise"
   },
@@ -66,7 +59,7 @@
  "jour_long": "mardi 22 décembre",
  "acte": "",
  "auteur": "automatique",
- "essais_ia": 2,
+ "essais_ia": 3,
  "sources": [
   {
    "n": 1,
@@ -273,114 +266,114 @@
   },
   {
    "n": 30,
+   "nom": "France 3 Régions",
+   "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxOZW5vczVyWTY1RmxoVFh1dFZVeFBIcUVNNUhEZFRsQ0ZMbTVSd3JTN0NkN0o0cThlNEFObzU2UF94Zjc2TktNTzYyZkxJdFYyb1N0R0JKb2w1Sy05czh2VVVsejQ0aWF1cDVjMUFLU3RVQ2VBdV9tWkh6Yk9FLVVNdnk4aUN1LUVabkl6VnduT2dCR1BGcVVlbHE1Z1J6cXQ2bHVFbnIyZXcyaF93clBZUTdoYlg0c3JPcUo4SGFDSUhqalhicnFlVmtKMnk5SHZONlNjODc4N0JuYWxQM2lKc2ZXTjFHRGxZYXl4TEpNa0RrbHdDSnRPYUxyUXpPVTFYRFBGZldKS1hoNkJ0WnEzSnVYcmhqYWJ5T1EzeDhPSDNoVUwtWU90bWQ1Yml6eDNYOV8xMTU3QjJ1VEkzZlJQS1Bpc2xZc1lzaGoycFNnZUVRR3pTMFE?oc=5",
+   "titre": "\"Je vais perdre mon œil ?\", un journaliste visé par un projectile de la police en manifestation le 19 décembre, à Marseille, porte plainte",
+   "date": "2026-12-22"
+  },
+  {
+   "n": 31,
    "nom": "20 Minutes",
    "url": "https://www.20minutes.fr/politique/4271604-20261222-presidentielle-2027-million-euros-candidats-obtiennent-tous-parrainages-hanouna-melange-tout?at_medium=display&at_campaign=149",
    "titre": "Présidentielle 2027 : Un million d’euros pour les candidats qui obtiennent tous leurs parrainages ? Hanouna mélange tout",
    "date": "2026-12-22"
   },
   {
-   "n": 31,
+   "n": 32,
    "nom": "La Croix",
    "url": "https://www.la-croix.com/politique/presidentielle-2027-edouard-philippe-revoit-sa-copie-pour-tenter-de-remonter-la-pente-20261222",
    "titre": "Présidentielle 2027 : Édouard Philippe revoit sa copie pour tenter de remonter la pente",
    "date": "2026-12-22"
   },
   {
-   "n": 32,
+   "n": 33,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/faits-divers/police/violences-policieres/la-famille-de-mael-lyceen-eborgne-a-tours-denonce-l-attitude-inhumaine-des-policiers-presents-lors-des-faits_8340413.html#xtor=RSS-3-[lestitres]",
    "titre": "La famille de Maël, lycéen éborgné à Tours, dénonce l'attitude \"inhumaine\" des policiers présents lors des faits",
    "date": "2026-12-22"
   },
   {
-   "n": 33,
+   "n": 34,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/economie/commerce/la-prolongation-des-soldes-d-hivers-est-elle-vraiment-utile_8340158.html#xtor=RSS-3-[lestitres]",
    "titre": "La prolongation des soldes d'hiver est-elle vraiment utile ?",
    "date": "2026-12-22"
   },
   {
-   "n": 34,
+   "n": 35,
    "nom": "Sud Ouest",
    "url": "https://www.sudouest.fr/economie/finances/politique-apres-le-budget-adopte-encore-quelques-chantiers-pour-sebastien-lecornu-32009016.php",
    "titre": "Politique : après le budget adopté, encore quelques chantiers pour Sébastien Lecornu",
    "date": "2026-12-22"
   },
   {
-   "n": 35,
+   "n": 36,
    "nom": "Ouest-France",
    "url": "https://www.ouest-france.fr/economie/commerce/on-ne-sattend-pas-au-miracle-mais-ca-peut-aider-en-soutien-aux-commercants-les-soldes-dhiver-vont-etre-prolonges-dune-semaine-74f83bcc-fdda-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
    "titre": "« On ne s’attend pas au miracle, mais ça peut aider » : en soutien aux commerçants, les soldes d’hiver vont être prolongés d’une semaine",
    "date": "2026-12-22"
   },
   {
-   "n": 36,
+   "n": 37,
    "nom": "Europe 1",
    "url": "https://www.europe1.fr/politique/info-europe-1-campagne-presidentielle-laurent-nunez-exige-quaucun-deplacement-aucune-reunion-politique-ne-soient-empeches-1262876?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
    "titre": "INFO EUROPE 1 – Campagne présidentielle : Laurent Nuñez exige qu’«aucun déplacement, aucune réunion politique», ne soient empêchés",
    "date": "2026-12-22"
   },
   {
-   "n": 37,
+   "n": 38,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/economie/consommation/recuperer-un-petit-peu-du-chiffre-d-affaires-perdu-les-commercants-divises-sur-la-prolongation-des-soldes_AD-202612220467.html",
    "titre": "\"Récupérer un petit peu du chiffre d'affaires perdu\": les commerçants divisés sur la prolongation des soldes",
    "date": "2026-12-22"
   },
   {
-   "n": 38,
+   "n": 39,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html#xtor=RSS-3-[lestitres]",
    "titre": "Présidentielle 2027 : en déplacement dans le Bas-Rhin, Edouard Philippe soutient \"le vignoble alsacien\", \"qui investit et fait rayonner nos territoires\"",
    "date": "2026-12-22"
   },
   {
-   "n": 39,
+   "n": 40,
    "nom": "Europe 1",
    "url": "https://www.europe1.fr/economie/soldes-dhiver-allonges-pourquoi-les-professionnels-du-commerce-sont-divises-1262804?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
    "titre": "Soldes d'hiver allongés : pourquoi les professionnels du commerce sont divisés",
    "date": "2026-12-22"
   },
   {
-   "n": 40,
+   "n": 41,
    "nom": "La Dépêche",
    "url": "https://www.ladepeche.fr/2026/12/22/presidentielle-2027-david-lisnard-a-t-il-des-airs-de-james-bond-le-maire-de-cannes-partage-des-ancetres-avec-lepouse-de-sean-connery-13715990.php",
    "titre": "Présidentielle 2027 : David Lisnard a-t-il des airs de James Bond ? Le maire de Cannes partage des ancêtres avec l'épouse de Sean Connery",
    "date": "2026-12-22"
   },
   {
-   "n": 41,
+   "n": 42,
+   "nom": "Radio-Canada",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPT2xkdXEyMmwxSDRFUEljTURoRVhndGdPbEg3SE95ZWo4WllBOHZiUHU4b1VBcVVsS0NZV1ZVcHE4MXRzVzZONFVIT251NmRILTNFZ3lUT0tUbi1oakUzOHJpUV9meHNBQUk1MHZseHBINDR5M0h5QXR1RGZlMTVIdXM0T3RId2d2NGhKNzlZTG1sRGJIX1U5dGIwdU9ObjE2dG90cDJn?oc=5",
+   "titre": "Israël : des manifestations tournent au vinaigre",
+   "date": "2026-12-22"
+  },
+  {
+   "n": 43,
    "nom": "France 24",
    "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-pr%C3%A9sidentielle-2027-les-candidats-veulent-s-inviter-aux-discussions-des-repas-de-famille-%C3%A0-no%C3%ABl",
    "titre": "Présidentielle 2027 : les candidats veulent s'inviter aux discussions des repas de famille à Noël",
    "date": "2026-12-22"
   },
   {
-   "n": 42,
+   "n": 44,
    "nom": "Le Figaro",
    "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-raphael-glucksmann-decroche-le-soutien-de-bernard-cazeneuve-et-ferme-encore-un-peu-plus-l-angle-a-francois-hollande-20261218",
    "titre": "Présidentielle 2027 : soutenu par Cazeneuve, Glucksmann résiste à Mélenchon et ferme l'angle à Hollande",
    "date": "2026-12-22"
   },
   {
-   "n": 43,
+   "n": 45,
    "nom": "RFI",
    "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261222-pr%C3%A9sidentielle-2027-lisnard-est-la-bou%C3%A9e-de-sauvetage-du-macronisme-d%C3%A9nonce-edwige-diaz-pr%C3%A9sidente-du-groupe-rn-au-s%C3%A9nat",
    "titre": "Présidentielle 2027: «Lisnard est la bouée de sauvetage du macronisme», dénonce Edwige Diaz, présidente du groupe RN au Sénat",
-   "date": "2026-12-22"
-  },
-  {
-   "n": 44,
-   "nom": "La Croix",
-   "url": "https://www.la-croix.com/societe/comment-parler-aux-enfants-des-problemes-d-argent-sans-les-inquieter-20261222",
-   "titre": "Comment parler aux enfants des problèmes d’argent sans les inquiéter",
-   "date": "2026-12-22"
-  },
-  {
-   "n": 45,
-   "nom": "La Dépêche",
-   "url": "https://www.ladepeche.fr/2026/12/22/mes-jours-sont-comptes-atteinte-dun-cancer-du-pancreas-elle-porte-plainte-contre-sebastien-lecornu-pour-acceder-a-un-medicament-13715839.php",
-   "titre": "\"Mes jours sont comptés\" : atteinte d'un cancer du pancréas, elle porte plainte contre Sébastien Lecornu pour accéder à un médicament",
    "date": "2026-12-22"
   },
   {
@@ -391,5 +384,5 @@
    "date": "2026-12-22"
   }
  ],
- "genere": "2026-12-23T16:28:18.167238+00:00"
+ "genere": "2026-12-23T21:29:48.366112+00:00"
 }
