@@ -5,12 +5,11 @@
  "points": [],
  "recit": [
   {
-   "texte": "Selon Midi Libre, Interpellé lors d’une manifestation contre la vie chère, un sans domicile fixe montpelliérain écope de trois mois de prison ferme. Selon Mediapart, Devoir de réserve: l’enseignante Manel Ben Boubaker sommée de s’expliquer sur ses prises de position. Selon La Gazette de Montpellier, Manifestations à Montpellier : près de 400 interpellations depuis le 17 octobre. Selon Frontières, Plus de 660 interpellations lors des mobilisations d’extrême-gauche à travers la France ce 19 décembre.",
+   "texte": "Selon Midi Libre, Interpellé lors d’une manifestation contre la vie chère, un sans domicile fixe montpelliérain écope de trois mois de prison ferme. Selon Mediapart, Devoir de réserve: l’enseignante Manel Ben Boubaker sommée de s’expliquer sur ses prises de position. Selon La Gazette de Montpellier, Manifestations à Montpellier : près de 400 interpellations depuis le 17 octobre.",
    "sources": [
-    8,
-    20,
-    34,
-    45
+    9,
+    21,
+    35
    ],
    "theme": "Répression"
   },
@@ -18,17 +17,18 @@
    "texte": "Selon BFMTV, Pantin: deux bébés de trois mois entre la vie et la mort après avoir été jetés du troisième étage d’un immeuble. Selon 20 Minutes, « Pendant les blocus, on s’est senti abandonné… » Ces parents de lycéens finissent par quitter le public pour le privé. Selon Le Monde, Mouvement lycéen : des fuites d’élèves dans le privé « pour l’heure pas quantifiables », mais constatées. Selon Le Monde, « On l’a changée de lycée à contrecœur, mais les blocus ne finissaient jamais » : ces familles qui font le choix du privé pour leur enfant à la suite du mouvement lycéen.",
    "sources": [
     4,
-    6,
     7,
-    9
+    8,
+    10
    ],
    "theme": "Le mouvement"
   },
   {
-   "texte": "Selon franceinfo, Dans le Morbihan, l'enfant placé de la communauté des gens du voyage sera hébergé chez sa tante à partir de jeudi. Selon BFMTV, Les points de vos cartes de fidélité commencent à expirer fin décembre: voici les dates pour chaque enseigne.",
+   "texte": "Selon 20 Minutes, EN DIRECT Présidentielle 2027 : Les deux tours auront lieu les 11 et 25 avril, grosse colère de LFI et des Ecologistes…. Selon franceinfo, Dans le Morbihan, l'enfant placé de la communauté des gens du voyage sera hébergé chez sa tante à partir de jeudi. Selon BFMTV, Les points de vos cartes de fidélité commencent à expirer fin décembre: voici les dates pour chaque enseigne.",
    "sources": [
-    15,
-    38
+    5,
+    16,
+    39
    ],
    "theme": "Colère sociale"
   },
@@ -38,7 +38,7 @@
     1,
     2,
     3,
-    5
+    6
    ],
    "theme": "Politique"
   }
@@ -52,7 +52,7 @@
  "jour_long": "mercredi 23 décembre",
  "acte": "",
  "auteur": "automatique",
- "essais_ia": 1,
+ "essais_ia": 2,
  "sources": [
   {
    "n": 1,
@@ -84,291 +84,291 @@
   },
   {
    "n": 5,
+   "nom": "20 Minutes",
+   "url": "https://www.20minutes.fr/politique/4271934-20261224-direct-presidentielle-2027-deux-tours-lieu-11-25-avril-grosse-colere-lfi-ecologistes?at_medium=display&at_campaign=149",
+   "titre": "EN DIRECT Présidentielle 2027 : Les deux tours auront lieu les 11 et 25 avril, grosse colère de LFI et des Ecologistes…",
+   "date": "2026-12-23"
+  },
+  {
+   "n": 6,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-pourquoi-les-dates-du-scrutin-ont-ete-avancees_VN-202612230456.html",
    "titre": "Présidentielle 2027: pourquoi les dates du scrutin ont été avancées?",
    "date": "2026-12-23"
   },
   {
-   "n": 6,
+   "n": 7,
    "nom": "20 Minutes",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNa001MHdJOGoxRFNnZGdEMlNFRWNaVFg5VWlPdDVJazB3V1J3NWJicy1wM0p4UnNLM1BfVDhTS2pTVDlWdHZ3QnV0X0U4SzRRSDZQZ0FpVWs1d0tyYjRnNWxydHNmUk1PQlUtQ1lWN1pfN1BTUV9JN1RiN296dVBmYjlwcTBKdEJtdjlidmxmUWJKUndUR2VqVlVnNlJwc0dtb3czSDFqbzhJekdFNk9HZ3BDN0dfTDBMb0E4Q1A3ckpvWG1CNGc?oc=5",
    "titre": "« Pendant les blocus, on s’est senti abandonné… » Ces parents de lycéens finissent par quitter le public pour le privé",
    "date": "2026-12-23"
   },
   {
-   "n": 7,
+   "n": 8,
    "nom": "Le Monde",
    "url": "https://www.lemonde.fr/societe/article/2026/12/23/mouvement-lyceen-des-fuites-d-eleves-dans-le-prive-pour-l-heure-pas-quantifiables-mais-constatees_6824854_3224.html",
    "titre": "Mouvement lycéen : des fuites d’élèves dans le privé « pour l’heure pas quantifiables », mais constatées",
    "date": "2026-12-23"
   },
   {
-   "n": 8,
+   "n": 9,
    "nom": "Midi Libre",
    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNci1lSWRfVWliN2QweEQ3bENaS1I2d2dTVHl5cUhUeGRHbnhVSGVZR2NlWVRVaHpjMFVTa2M0SGpwb2Z3TUZMY0ZrOE9ySG1LaHVXU3NzUG5tT0tQcUpXYVBwaXUyMmVYUmVTdWtzSmduMGFoRGJjY3FhQ0pPM0NSWWo1Xy1YY2RPVkVqaF8xUi1XSlh3Vkt0YTY2MGNQNDVmRVFhU1BVYjRxVGhrYWY4TURlMkdSWGpBYWk4VGsyaUM2VTAyOFpYT0hQNDBTTnFsR2tld0swWXJXYmRHMDV2TEZzNE5xUVpzRk5wOWZmeXZQbzViZ29jU05odjZZdDB2V1Q5eFFVcw?oc=5",
    "titre": "Interpellé lors d’une manifestation contre la vie chère, un sans domicile fixe montpelliérain écope de trois mois de prison ferme",
    "date": "2026-12-23"
   },
   {
-   "n": 9,
+   "n": 10,
    "nom": "Le Monde",
    "url": "https://www.lemonde.fr/societe/article/2026/12/23/on-l-a-changee-de-lycee-a-contrec-ur-mais-les-blocus-ne-finissaient-jamais-ces-familles-qui-font-le-choix-du-prive-pour-leur-enfant-a-la-suite-du-mouvement-lyceen_6824836_3224.html",
    "titre": "« On l’a changée de lycée à contrecœur, mais les blocus ne finissaient jamais » : ces familles qui font le choix du privé pour leur enfant à la suite du mouvement lycéen",
    "date": "2026-12-23"
   },
   {
-   "n": 10,
+   "n": 11,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/lyceen-eborgne-a-tours-ses-parents-sous-le-choc-face-a-l-attitude-des-policiers_8342078.html#xtor=RSS-3-%5Bsociete%5D",
    "titre": "Lycéen éborgné à Tours : ses parents \"sous le choc\" face à l'attitude des policiers",
    "date": "2026-12-23"
   },
   {
-   "n": 11,
+   "n": 12,
    "nom": "Europe 1",
    "url": "https://www.europe1.fr/sport/presidentielle-2027-avancee-prevue-le-meme-jour-paris-roubaix-sinterroge-sur-son-calendrier-1263320?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
    "titre": "Présidentielle 2027 avancée : prévue le même jour, Paris-Roubaix s'interroge sur son calendrier",
    "date": "2026-12-23"
   },
   {
-   "n": 12,
+   "n": 13,
    "nom": "Le Figaro",
    "url": "https://www.lefigaro.fr/international/ici-j-ai-trouve-un-cadre-et-des-camarades-en-ukraine-le-225e-regiment-tente-de-remettre-les-deserteurs-dans-le-droit-chemin-20261223",
    "titre": "« Ici, j’ai trouvé un cadre et des camarades » : en Ukraine, le 225e régiment tente de remettre les déserteurs dans le droit chemin",
    "date": "2026-12-23"
   },
   {
-   "n": 13,
+   "n": 14,
    "nom": "Le Figaro",
    "url": "https://www.lefigaro.fr/sports/cyclisme/presidentielle-2027-avancee-prevue-le-meme-jour-paris-roubaix-cherche-la-meilleure-solution-possible-20261223",
    "titre": "Présidentielle 2027 avancée : prévue le même jour, Paris-Roubaix cherche «la meilleure solution possible»",
    "date": "2026-12-23"
   },
   {
-   "n": 14,
+   "n": 15,
    "nom": "Ouest-France",
    "url": "https://www.ouest-france.fr/societe/faits-divers/enfant-des-gens-du-voyage-place-dans-le-morbihan-il-va-retrouver-sa-famille-pour-noel-e4dd9ad6-fefc-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
    "titre": "Enfant des gens du voyage placé dans le Morbihan : le garçon « va retrouver sa famille pour Noël », une audience prévue fin décembre",
    "date": "2026-12-23"
   },
   {
-   "n": 15,
+   "n": 16,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/faits-divers/l-enfant-place-de-la-communaute-des-gens-du-voyage-sera-heberge-chez-sa-tante-a-partir-de-jeudi-dans-le-morbihan_8341982.html#xtor=RSS-3-[lestitres]",
    "titre": "Dans le Morbihan, l'enfant placé de la communauté des gens du voyage sera hébergé chez sa tante à partir de jeudi",
    "date": "2026-12-23"
   },
   {
-   "n": 16,
+   "n": 17,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-du-rn-a-la-gauche-les-oppositions-reagissent-a-la-decision-d-emmanuel-macron_8341976.html#xtor=RSS-3-%5Bpolitique%5D",
    "titre": "Les dates de l'élection présidentielle avancées : du RN à la gauche, les oppositions réagissent à la décision d'Emmanuel Macron",
    "date": "2026-12-23"
   },
   {
-   "n": 17,
+   "n": 18,
    "nom": "BruxellesToday",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ0pSUENxTVN3ckwzTXA1blBxZlowTmZBUHNkMkU4ZnVkclJ6Z2t6RnZ0UHd0cHA2bEw3RTA2NU5tZHp6WHUzS29ZU0lBUEg2V1FYV2tPajFsWDFGZ1QyQXc1a1dxdXB6SXljRm8tc3JzZHBNSlI0M3ZiS29EVk5JM0J4R0xXWDVJUV9LN3NSLW0wY1pzLVRZbUtUZm9rWTJadUs4MnFJZw?oc=5",
    "titre": "La justice saisie après l’irruption de manifestants dans l’ambassade du Cameroun à Forest",
    "date": "2026-12-23"
   },
   {
-   "n": 18,
+   "n": 19,
    "nom": "The Times of Israël",
    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNUXlOYjNxeVhvbS1iTnVqOUxYdi0xeUZSN0ZtNWlqcWxUb2I5R3lYYWN1ekFQTW9taGNyLWg0Nm04ZWV0Q1N1WE1TRDMzX1ZyclY5NHZCSHB4UE5idG9KZFlQR1RTRkRwYWtFYVJ1VlFPM090R2pVNG5OZkZrWW05aDkyaGpOQ0V3UGRjaDdIQkc2OUk5ZWhfN29WVldZaHEya1NFOFlNbnpWM19XY2NYbkNfbUxnNWsxTThFUjNEVUptU1ZyR3lzN3pRdmM3c2tMNE1IR2IybGppQ2ZoYmgwclQyV0ZZck9MVU9GLVIwbGZqTDl5?oc=5",
    "titre": "La police va déployer 2 000 agents sur l'autoroute, une \"zone de guerre\", en prévision d’une manifestation de droite - médias",
    "date": "2026-12-23"
   },
   {
-   "n": 19,
+   "n": 20,
    "nom": "La Dépêche",
    "url": "https://www.ladepeche.fr/2026/12/23/deux-bebes-de-trois-mois-jetes-du-troisieme-etage-par-lancien-compagnon-de-leur-mere-leur-pronostic-vital-engage-13717954.php",
    "titre": "Deux bébés de trois mois jetés du troisième étage par l'ancien compagnon de leur mère : leur pronostic vital engagé",
    "date": "2026-12-23"
   },
   {
-   "n": 20,
+   "n": 21,
    "nom": "Mediapart",
    "url": "https://www.mediapart.fr/journal/france/231226/devoir-de-reserve-l-enseignante-manel-ben-boubaker-sommee-de-s-expliquer-sur-ses-prises-de-position",
    "titre": "Devoir de réserve: l’enseignante Manel Ben Boubaker sommée de s’expliquer sur ses prises de position",
    "date": "2026-12-23"
   },
   {
-   "n": 21,
+   "n": 22,
    "nom": "20 Minutes",
    "url": "https://www.20minutes.fr/politique/4271907-20261223-presidentielle-2027-vacances-tout-faut-savoir-voter-procuration-nouvelles-dates?at_medium=display&at_campaign=149",
    "titre": "Présidentielle 2027 : Vous serez en vacances ? Tout ce qu’il faut savoir pour voter par procuration aux nouvelles dates",
    "date": "2026-12-23"
   },
   {
-   "n": 22,
+   "n": 23,
    "nom": "La Dépêche",
    "url": "https://www.ladepeche.fr/2026/12/23/decryptage-presidentielle-2027-vacances-complot-contre-lfi-1er-mai-quel-impact-va-vraiment-avoir-le-changement-de-dates-du-scrutin-13717785.php",
    "titre": "DÉCRYPTAGE. Présidentielle 2027 : vacances, \"complot contre LFI\", 1er mai... Quel impact va vraiment avoir le changement de dates du scrutin ?",
    "date": "2026-12-23"
   },
   {
-   "n": 23,
+   "n": 24,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/politique/elections/presidentielle/modification-des-dates-de-la-presidentielle-la-plupart-des-candidats-saluent-le-changement-jean-luc-melenchon-denonce-une-situation-insupportable_AV-202612230567.html",
    "titre": "Modification des dates de la présidentielle: la plupart des candidats saluent le changement, Jean-Luc Mélenchon dénonce une situation \"insupportable\"",
    "date": "2026-12-23"
   },
   {
-   "n": 24,
+   "n": 25,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-dates-de-l-election-avancees-d-une-semaine-suivez-les-reactions-politiques_8341616.html#xtor=RSS-3-[lestitres]",
    "titre": "Election présidentielle avancée d'une semaine : \"Quelle plaisanterie\", réagit Marine Tondelier",
    "date": "2026-12-23"
   },
   {
-   "n": 25,
+   "n": 26,
    "nom": "Europe 1",
    "url": "https://www.europe1.fr/police-justice/niveau-eleve-de-menace-terroriste-laurent-nunez-demande-le-renforcement-de-la-securite-dans-plusieurs-lieux-a-risque-1263248?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
    "titre": "« Niveau élevé de menace terroriste » : Laurent Nuñez demande le renforcement de la sécurité dans plusieurs lieux à risque",
    "date": "2026-12-23"
   },
   {
-   "n": 26,
+   "n": 27,
    "nom": "La Croix",
    "url": "https://www.la-croix.com/international/liban-a-beyrouth-la-mobilisation-du-hezbollah-va-crescendo-a-la-veille-de-noel-20261223",
    "titre": "Liban : à Beyrouth, la mobilisation du Hezbollah va crescendo à la veille de Noël",
    "date": "2026-12-23"
   },
   {
-   "n": 27,
+   "n": 28,
    "nom": "Libération",
    "url": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-agnes-pannier-runacher-se-mefie-de-david-lisnard-et-de-ses-ambiguites-avec-lextreme-droite-20261223_UXMURVOTVZGBFHLTT2ALNXH5ZE/",
    "titre": "EN DIRECT – Présidentielle 2027 : l’élection avancée d’une semaine, Raphaël Glucksmann «prend acte», Jean-Luc Mélenchon furieux",
    "date": "2026-12-23"
   },
   {
-   "n": 28,
+   "n": 29,
    "nom": "La Croix",
    "url": "https://www.la-croix.com/politique/dates-de-la-presidentielle-2027-comment-les-candidats-reagissent-au-changement-du-calendrier-20261223",
    "titre": "Dates de la présidentielle 2027 : comment les candidats réagissent au changement du calendrier",
    "date": "2026-12-23"
   },
   {
-   "n": 29,
+   "n": 30,
    "nom": "Libération",
    "url": "https://www.liberation.fr/politique/clermont-ferrand-le-maire-julien-bony-porte-plainte-pour-menaces-de-mort-apres-la-diffusion-dune-affiche-le-grimant-en-mussolini-20261223_AU55LDQNW5BZ5LAC7UPXZSMFY4/",
    "titre": "Clermont-Ferrand : le maire Julien Bony porte plainte pour menaces de mort après la diffusion d’une affiche le grimant en Mussolini",
    "date": "2026-12-23"
   },
   {
-   "n": 30,
+   "n": 31,
    "nom": "RFI",
    "url": "https://www.rfi.fr/fr/france/20261223-pr%C3%A9sidentielle-en-france-chez-les-%C3%A9cologistes-le-ralliement-%C3%A0-jean-luc-m%C3%A9lenchon-laisse-des-traces",
    "titre": "Présidentielle en France: chez les Écologistes, le ralliement à Jean-Luc Mélenchon laisse des traces",
    "date": "2026-12-23"
   },
   {
-   "n": 31,
+   "n": 32,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-mieux-vaut-tard-que-jamais-bruno-retailleau-candidat-lr-salue-le-changement-des-dates-de-la-presidentielle-2027_VN-202612230485.html",
    "titre": "\"Mieux vaut tard que jamais\": Bruno Retailleau, candidat LR, salue le changement des dates de la présidentielle 2027",
    "date": "2026-12-23"
   },
   {
-   "n": 32,
+   "n": 33,
    "nom": "revolutionmagazine.com",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZkZBaXFPcGY2S09VYWFlNnhQZndxSnluYlFnM1RTWi01RWNFNnJYMDRjeHVRRm9aMEMzU1VkSGFHTXRFRDRCU1NZRkY0RE1HcFlaZ291UmpjQ240WjN1Y1pld2J0TjdVUHNwVy1FaWpFNjZ1dUpJWWE3ajRLM1VUU1Y4QQ?oc=5",
    "titre": "Présidentielle 2027 : les dates des 11 et 25 avril avancées, pourquoi Macron change le calendrier",
    "date": "2026-12-23"
   },
   {
-   "n": 33,
+   "n": 34,
    "nom": "Libération",
    "url": "https://www.liberation.fr/politique/elections/presidentielle-2027-les-dates-de-lelection-avancees-dune-semaine-les-11-et-25-avril-20261223_KSCHZGF7MRFFDBFLM2L7FQF2AQ/",
    "titre": "Présidentielle 2027 : les dates du vote avancées, une décision encore contestée",
    "date": "2026-12-23"
   },
   {
-   "n": 34,
+   "n": 35,
    "nom": "La Gazette de Montpellier",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNjRlN045SUZ3UFBGS2J6ZkdZODJYVDNHV2NZVWc0ZmpHNFFYWXM0MUR1R2Q5RTUzeUdReFN0Wjg4b0JwYzZvcTFnWFdBbnlrQzNPMkR6b1NnaUpoakdjTUYwQ2RuQlVSSEhndHZ4OTAydlkzelYtQnBJZEtJQTFzejRFTDVBa1hxZUxNWHl2UHdEMlNvMy1SV05IYjE3X1FLMUVKUjlhSG40d05hUUpPMk5tanJ6MUE4NER1NDNaWkFybUZVdEYtRUh2emtJN3p5?oc=5",
    "titre": "Manifestations à Montpellier : près de 400 interpellations depuis le 17 octobre",
    "date": "2026-12-23"
   },
   {
-   "n": 35,
+   "n": 36,
    "nom": "Libération",
    "url": "https://www.liberation.fr/checknews/mouvement-lyceen-pourquoi-manel-ben-boubaker-prof-decoloniale-de-seine-saint-denis-a-t-elle-ete-convoquee-par-le-rectorat-20261223_UHXT5DCSXBFMHA6C6XGTYKAZRI/",
    "titre": "Mouvement lycéen : Pourquoi Manel Ben Boubaker, «prof décoloniale» de Seine-Saint-Denis, a-t-elle été convoquée par le rectorat ?",
    "date": "2026-12-23"
   },
   {
-   "n": 36,
+   "n": 37,
    "nom": "Le Figaro",
    "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-l-election-avancee-d-une-semaine-aux-11-et-25-avril-prochains-20261223",
    "titre": "Présidentielle 2027 : l’élection avancée d’une semaine, aux 11 et 25 avril prochains",
    "date": "2026-12-23"
   },
   {
-   "n": 37,
+   "n": 38,
    "nom": "La Dépêche",
    "url": "https://www.ladepeche.fr/2026/12/23/presidentielle-2027-plus-de-40-attaques-contre-la-presse-en-deux-mois-jean-luc-melenchon-accuse-par-reporters-sans-frontieres-davoir-declare-la-guerre-13717611.php",
    "titre": "Présidentielle 2027 : plus de 40 attaques contre la presse en deux mois, Jean-Luc Mélenchon accusé par Reporters sans frontières d'avoir \"déclaré la guerre aux médias\"",
    "date": "2026-12-23"
   },
   {
-   "n": 38,
+   "n": 39,
    "nom": "BFMTV",
    "url": "https://rmc.bfmtv.com/conso/alimentation/grande-distribution/les-points-de-vos-cartes-de-fidelite-commencent-a-expirer-fin-decembre-voici-les-dates-pour-chaque-enseigne_AN-202612230464.html",
    "titre": "Les points de vos cartes de fidélité commencent à expirer fin décembre: voici les dates pour chaque enseigne",
    "date": "2026-12-23"
   },
   {
-   "n": 39,
+   "n": 40,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/elections/presidentielle-2027-les-equipes-des-candidats-ont-elles-mise-sur-le-made-in-france-pour-leurs-produits-derives_8341625.html#xtor=RSS-3-%5Bpolitique%5D",
    "titre": "Présidentielle 2027 : les équipes des candidats ont-elles misé sur le made in France pour leurs produits dérivés ?",
    "date": "2026-12-23"
   },
   {
-   "n": 40,
+   "n": 41,
    "nom": "Sud Ouest",
    "url": "https://www.sudouest.fr/elections/presidentielle/dates-de-la-presidentielle-2027-l-elysee-avance-officiellement-le-scrutin-aux-dimanches-11-et-25-avril-32018260.php",
    "titre": "Présidentielle 2027 : l’Élysée avance officiellement les dates aux dimanches 11 et 25 avril, Mélenchon dénonce «une situation insupportable»",
    "date": "2026-12-23"
   },
   {
-   "n": 41,
+   "n": 42,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-d-une-semaine-le-scrutin-aura-lieu-les-11-et-25-avril-annonce-l-elysee_8341496.html#xtor=RSS-3-%5Bpolitique%5D",
    "titre": "Les dates de l'élection présidentielle avancées d'une semaine, le scrutin aura lieu les 11 et 25 avril, annonce l'Elysée",
    "date": "2026-12-23"
   },
   {
-   "n": 42,
+   "n": 43,
    "nom": "La Dépêche",
    "url": "https://www.ladepeche.fr/2026/12/23/porte-disparu-daniel-12-ans-retrouve-sain-et-sauf-dans-un-parc-grace-au-temoignage-dun-jeune-garcon-13717663.php",
    "titre": "Porté disparu, Daniel, 12 ans, retrouvé sain et sauf dans un parc grâce au témoignage d'un jeune garçon",
    "date": "2026-12-23"
   },
   {
-   "n": 43,
+   "n": 44,
    "nom": "RFI",
    "url": "https://www.rfi.fr/fr/france/20261223-france-laurent-nu%C3%B1ez-demande-aux-pr%C3%A9fets-de-renforcer-la-s%C3%A9curit%C3%A9-pendant-les-f%C3%AAtes",
    "titre": "France: Laurent Nuñez demande aux préfets de renforcer la sécurité pendant les fêtes",
    "date": "2026-12-23"
   },
   {
-   "n": 44,
+   "n": 45,
    "nom": "Europe 1",
    "url": "https://www.europe1.fr/economie/assurance-la-garantie-emeutes-entrera-en-vigueur-le-1er-janvier-2027-1263203?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
    "titre": "Assurance : la garantie émeutes entrera en vigueur le 1er janvier 2027",
    "date": "2026-12-23"
-  },
-  {
-   "n": 45,
-   "nom": "Frontières",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeDIzLTFpTDV4T2dQV1Jiak1JRDBxbHNXWkJBMzR0NGw4V3M2RGFob1EtcFB2VkZUM0EwR0J3RDhUeDRQMkdIWGhsRlRzdVdzYnhNc0JLSWZodUtKMTdOUlpYNE9kV3kzcGFsdVpyZ2NNWEtIdXlZY195SF9hTFM5akxVYUtnZ0RkbG9hMi1uRHlGdXJvTG4zT2Y4U0hSQVNKSmc?oc=5",
-   "titre": "Plus de 660 interpellations lors des mobilisations d’extrême-gauche à travers la France ce 19 décembre",
-   "date": "2026-12-23"
   }
  ],
- "genere": "2026-12-24T08:39:29.402595+00:00"
+ "genere": "2026-12-24T16:19:17.379584+00:00"
 }
