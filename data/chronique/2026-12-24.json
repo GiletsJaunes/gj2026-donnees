@@ -1,0 +1,382 @@
+{
+ "titre": "Jeudi 24 décembre : ce que dit la presse",
+ "chapeau": "45 articles ont parlé du mouvement ce jour-là ; aucun chiffre n’a pu être recoupé par des médias de bords différents.",
+ "chiffres": [],
+ "points": [],
+ "recit": [
+  {
+   "texte": "Selon ladepeche.fr, \"Pas de fêtes pour les CRS\" : à Toulouse, un appel à manifester cet après-midi 24 décembre et le 26 décembre, la préfecture redoute des débordements et prépare des sanctions. Selon KoSSev, PIK a constaté des irrégularités dans l'utilisation des gaz lacrymogènes lors de la manifestation d'octobre des partisans de l'UCK à Pristina. Selon La Dépêche, DÉCRYPTAGE. Un incendie criminel vise un géant des feux d'artifice près de Toulouse : des militants d'ultragauche revendiquent les faits, \"pour dénoncer les violences policières\".",
+   "sources": [
+    3,
+    16,
+    22
+   ],
+   "theme": "Répression"
+  },
+  {
+   "texte": "Selon franceinfo, Au Liban, le Hezbollah annonce la suspension des manifestations pour Noël (repris par 5 médias). Selon Midi Libre, Un beau chèque pour soutenir la mobilisation d’Octobre rose. Selon IsraJ, Manifestations contre le gouvernement: un automobiliste bloqué sort son pistolet. Selon RFI, Israël: après les manifestations pro-Netanyahu, le gouvernement veut contenir les violences racistes.",
+   "sources": [
+    1,
+    4,
+    6,
+    7
+   ],
+   "theme": "Le mouvement"
+  },
+  {
+   "texte": "Selon Ouest-France, « Les gens ont besoin de se changer les idées » : malgré la baisse du pouvoir d’achat, les restaurants feront-ils le plein pour les fêtes ?. Selon franceinfo, \"Une gifle au pied du sapin pour les familles\" : colère des parents après l'annonce d'une remise en liberté d'un animateur du périscolaire. Selon 20 Minutes, Violences sexuelles en périscolaire : La colère des familles après la libération d’un animateur parisien. Selon Sud Ouest, Publicité : le loup “mal-aimé” d’Intermarché suscite la colère des éleveurs ovins d’Auvergne-Rhône-Alpes.",
+   "sources": [
+    5,
+    10,
+    18,
+    24
+   ],
+   "theme": "Colère sociale"
+  },
+  {
+   "texte": "Selon Le Monde, La dette française désormais détenue à 60 % par des investisseurs étrangers.",
+   "sources": [
+    25
+   ],
+   "theme": "Argent et crise"
+  },
+  {
+   "texte": "Selon Sud Ouest, Présidentielle 2027 : Teddy Riner organise son premier meeting de campagne en Guadeloupe samedi (repris par 3 médias). Selon RFI, Présidentielle 2027: pour s'inviter dans les repas des fêtes, les candidat lancent leurs jeux de société. Selon La Croix, Présidentielle 2027 : parrainages, candidatures… Le nouveau calendrier de l’élection. Selon La Dépêche, Présidentielle 2027 : David Lisnard en tête d'un classement politique, Jean-Luc Mélenchon parmi les personnalités les plus rejetées.",
+   "sources": [
+    2,
+    8,
+    11,
+    13
+   ],
+   "theme": "Politique"
+  }
+ ],
+ "a_suivre": {
+  "texte": "Le prochain rendez-vous du mouvement est le samedi suivant ; les chiffres de chaque journée sont mis à jour au Baromètre.",
+  "sources": []
+ },
+ "date": "2026-12-24",
+ "numero": 84,
+ "jour_long": "jeudi 24 décembre",
+ "acte": "",
+ "auteur": "automatique",
+ "essais_ia": 1,
+ "sources": [
+  {
+   "n": 1,
+   "nom": "franceinfo",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbkhHZkR6MXRadGhTZWtidUJnS1RobmZMODJjY0dHRFl2M01BUS1fNHBsLXYyNnlqYldySWZwQXdVZkN2VnZvX080R3JFNXdzUDdvVG05Vm1qRWtKVXQwa3BUN1VHY0VCSjgzZmVET01oZHVBbGpGMTYyemZNbHNoZllCQjJ1WGVnRTZkaExfNWVWOFUyN3ZwdGd3aTUzQWE4dElWNWt2dnMwRW95NnRaV3JhUEhqaUNfM1FUc0U5MjRvSHhmN2J0Njh4a3RUXzFEcTN3?oc=5",
+   "titre": "Au Liban, le Hezbollah annonce la suspension des manifestations pour Noël",
+   "date": "2026-12-24"
+  },
+  {
+   "n": 2,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/sport/judo/teddy-riner/presidentielle-2027-teddy-riner-organise-son-premier-meeting-de-campagne-en-guadeloupe-samedi-32024183.php",
+   "titre": "Présidentielle 2027 : Teddy Riner organise son premier meeting de campagne en Guadeloupe samedi",
+   "date": "2026-12-24"
+  },
+  {
+   "n": 3,
+   "nom": "ladepeche.fr",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOSGhhckVkZTlRckhWYi04c1JndWFBMGRFMndZUm5wS1NGZkNFWDVVSC13Wk9UcGdSZGZnVnNaMXI0TzUxdjNzQU5pWWk0bEhsRnUtOXZrR0FSTWlYYWVwTFNxMnNucGRnd1Q4d3NOZHd6TXZBRHVTT3RPVmVEdHNnNkh1dUVFQk9iX1pibjB4STZYdERhdFpLUWlKX0VvRGw3QlU5M1dWejNLVUJIWU5oZUloLVdXUUVBelBVVGdpRkJUTlJVVnJYN1JCQktsaWpvT0RJUmRPV09SSTFPMjVqa205QWlyVDJabXBiM2xOZnhiSUVCSF9WUndPNzhmZ2VWMlBRLVlR?oc=5",
+   "titre": "\"Pas de fêtes pour les CRS\" : à Toulouse, un appel à manifester cet après-midi 24 décembre et le 26 décembre, la préfecture redoute des débordements et prépare des sanctions",
+   "date": "2026-12-24"
+  },
+  {
+   "n": 4,
+   "nom": "Midi Libre",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWVpLRUs0YnJjVXgxel9JT1VnM1R1aVoyNWpjMzBTN0tsdDNJV0UzaUxGTHVUMGVXSGIxbVhIcGZUdlRPdktJVnhtaTBkNGxWb1BzUWdBOTNNN0c0Z3drNGxXMUQ0WU40XzBKTnpKMUZGOEpMWFFYM3NtU3FjTE8tV0JjOWNuWm96ZUZhZlMyMlU5QS1NY1FmMmVod1A3Uk1MSGJ1SE9iMU9CUG8?oc=5",
+   "titre": "Un beau chèque pour soutenir la mobilisation d’Octobre rose",
+   "date": "2026-12-24"
+  },
+  {
+   "n": 5,
+   "nom": "Ouest-France",
+   "url": "https://www.ouest-france.fr/leditiondusoir/2026-12-24/les-gens-ont-besoin-de-se-changer-les-idees-malgre-la-baisse-du-pouvoir-d-achat-les-restaurants-feront-ils-le-plein-pour-les-fetes-e3ffbf8c-081f-4a6d-a339-7b78e08bf6cf?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+   "titre": "« Les gens ont besoin de se changer les idées » : malgré la baisse du pouvoir d’achat, les restaurants feront-ils le plein pour les fêtes ?",
+   "date": "2026-12-24"
+  },
+  {
+   "n": 6,
+   "nom": "IsraJ",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQN3YyWWxaQzdwSWxMODhzdVB2bTN5Qzhoc0J2dFR1bVRzQkQ2dFlQbEZraU1WVHVmcGxBQlRZS2d0WUw2S0xyOU9JUlpwejk4dS1STVdCdUtYUTZMOHEzY1FoMFdoX0hfVDVuSFZjWmZJeWRSbV9iT1pfYTVPaXB3dGZYNWpjX3otbHcxczNCbHhQbWY0eFk5TktiLVlzMkhKLVhaeG1fWXdRV0M2MU5UQ1VVNWZkQkFDWmdN?oc=5",
+   "titre": "Manifestations contre le gouvernement: un automobiliste bloqué sort son pistolet",
+   "date": "2026-12-24"
+  },
+  {
+   "n": 7,
+   "nom": "RFI",
+   "url": "https://www.rfi.fr/fr/moyen-orient/20261224-isra%C3%ABl-apr%C3%A8s-les-manifestations-pro-netanyahu-le-gouvernement-veut-contenir-les-violences-racistes",
+   "titre": "Israël: après les manifestations pro-Netanyahu, le gouvernement veut contenir les violences racistes",
+   "date": "2026-12-24"
+  },
+  {
+   "n": 8,
+   "nom": "RFI",
+   "url": "https://www.rfi.fr/fr/europe/20261224-pr%C3%A9sidentielle-2027-pour-s-inviter-dans-les-repas-des-f%C3%AAtes-les-candidat-lancent-leurs-jeux-de-soci%C3%A9t%C3%A9",
+   "titre": "Présidentielle 2027: pour s'inviter dans les repas des fêtes, les candidat lancent leurs jeux de société",
+   "date": "2026-12-24"
+  },
+  {
+   "n": 9,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/24/tout-le-monde-a-droit-a-un-cadeau-a-noel-occitalien-distribue-1-500-boites-solidaires-aupres-de-sans-abris-a-travers-le-tarn-et-garonne-13718534.php",
+   "titre": "\"Tout le monde a droit à un cadeau à Noël\" : Occitalien distribue 1 500 boîtes solidaires auprès de sans-abris à travers le Tarn-et-Garonne",
+   "date": "2026-12-24"
+  },
+  {
+   "n": 10,
+   "nom": "franceinfo",
+   "url": "https://france3-regions.franceinfo.fr/paris-ile-de-france/paris/une-gifle-au-pied-du-sapin-pour-les-familles-colere-des-parents-apres-l-annonce-d-une-remise-en-liberte-d-un-animateur-du-periscolaire-3471356.html#xtor=RSS-3-[lestitres]",
+   "titre": "\"Une gifle au pied du sapin pour les familles\" : colère des parents après l'annonce d'une remise en liberté d'un animateur du périscolaire",
+   "date": "2026-12-24"
+  },
+  {
+   "n": 11,
+   "nom": "La Croix",
+   "url": "https://www.la-croix.com/politique/presidentielle-2027-parrainages-candidatures-le-nouveau-calendrier-de-l-election-20261224",
+   "titre": "Présidentielle 2027 : parrainages, candidatures… Le nouveau calendrier de l’élection",
+   "date": "2026-12-24"
+  },
+  {
+   "n": 12,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/international/europe/en-allemagne-un-ancien-criminel-devient-chef-de-cabinet-au-ministere-de-la-justice-du-land-de-saxe-anhalt-20261224_UDCN6HGU2BEQ5JOXXOJ5A6YD3M/",
+   "titre": "En Allemagne, un ancien criminel devient chef de cabinet au ministère de la Justice du Land de Saxe-Anhalt",
+   "date": "2026-12-24"
+  },
+  {
+   "n": 13,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/24/presidentielle-2027-david-lisnard-en-tete-dun-classement-politique-jean-luc-melenchon-parmi-les-personnalites-les-plus-rejetees-13719055.php",
+   "titre": "Présidentielle 2027 : David Lisnard en tête d'un classement politique, Jean-Luc Mélenchon parmi les personnalités les plus rejetées",
+   "date": "2026-12-24"
+  },
+  {
+   "n": 14,
+   "nom": "La Croix",
+   "url": "https://www.la-croix.com/politique/inscrire-les-racines-judeo-chretiennes-de-la-france-dans-la-constitution-la-proposition-de-bruno-retailleau-decryptee-20261224",
+   "titre": "Inscrire les racines judéo-chrétiennes de la France dans la Constitution, la proposition de Bruno Retailleau décryptée",
+   "date": "2026-12-24"
+  },
+  {
+   "n": 15,
+   "nom": "Revolution Permanente",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcUNlcTlsbWFlanJZQUprYUNFdmNLdmdkY1I2UXJSeGJxcnBGeTJrY2NJa3NFemZtQUFWN0Z6Y01KVU5Jc04tQldUWncwUmhPaGZYU2lOTmJQNG1mcFBuVkVfNmpJVlFTd1hxUnVoM05sclNtbW95ZTNRUGdocDRkd1QxbnNrTFJieXpQU3V1TUZfNy1sR2pEWWJ4RmtRSTNaNUNBT0VWU2F0RDMyNVg4cmJQT0x0MGhHZG9TQXlsTDctc2x0ZGdYVdIB0AFBVV95cUxNNDBJUVh1dkV5c2gteGdIYkx2bVhHTzRKaWdNUGFUdVplZmpqMnBxa3IyZDhNWF8tcEwxLV80TGo4OGVINTRwTWRqbmNsY0xkamNSemR5Y3hnQTVEX1hMY1o3Q01OQkxNTXNqYWdYWi14cTYyUU1yNXB0bHMxdGYxTTlTc3lvLW9Za3NBcm5ZdFJ6M1o2Q05RQWNLVmV1UVd2NHRWVVpiUDlSY0p5TC1fVmp4YlJyVWtPR3VSaHJOaXRfbW9ybG5jM29ZMm1kOElp?oc=5",
+   "titre": "Le Mans : quatre militants condamnés à 700 euros d'amende pour avoir manifesté contre l'extrême droite",
+   "date": "2026-12-24"
+  },
+  {
+   "n": 16,
+   "nom": "KoSSev",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVVNoOXpBdHRITW9kcDBFOWdFS1lPdDdoejN0VXN5R0VIVHRFcnVMdFJXanhhZlhkMHh1bHMxSGVTdVhrbm5nM0RYSnZuQjdqS1QtVTF3MzBuNVVYTFcyd1RHZ3YzR3pMWXloQ016czdESkFzSEFrNEFNc1lIMmpzYkYzbEliR0NvbUlXd0pic2U1a0hvYW1QZFlXTG5BRUtKemNvbGM1bG9uY2ZITlZpUVlPeHV0MFZaaWc?oc=5",
+   "titre": "PIK a constaté des irrégularités dans l'utilisation des gaz lacrymogènes lors de la manifestation d'octobre des partisans de l'UCK à Pristina",
+   "date": "2026-12-24"
+  },
+  {
+   "n": 17,
+   "nom": "| MapNews",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQYk1NVDQ3R3g0dF95WldoTExrUVptMmFUWDd6U2FUdDRDNndxb3NjMDBySjYtcHhpOXhISmQ3RnQ2c1E5OFhOSjR6NG5LZHl6MktRTGFGcmJMSXFTQWQ1X2tPcGxnbFNvY0ZJXzIyQVdVMmlZUlAyS0FnVkJKZ3duSG16NkQ0cHpESUtoUW0xS0o3dENxZEF4ak9iMm5oYU9TTENGZ2xTTHdwejB0M1Zja01Rb2lXakpjSUduX3ZMNF9odW1NSGxDZ2lXMFduczBRT19iQmdNc0FwSTNKMEhfVnJmcF83R2M?oc=5",
+   "titre": "A Madrid, l’expulsion d’une octogénaire ravive la mobilisation contre la crise du logement | Page 1256",
+   "date": "2026-12-24"
+  },
+  {
+   "n": 18,
+   "nom": "20 Minutes",
+   "url": "https://www.20minutes.fr/justice/4272043-20261224-violences-sexuelles-periscolaire-colere-familles-apres-liberation-animateur-parisien?at_medium=display&at_campaign=149",
+   "titre": "Violences sexuelles en périscolaire : La colère des familles après la libération d’un animateur parisien",
+   "date": "2026-12-24"
+  },
+  {
+   "n": 19,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/24/presidentielle-2027-pourquoi-le-changement-des-dates-du-scrutin-pourrait-couter-des-milliers-de-voix-a-jean-luc-melenchon-13718959.php",
+   "titre": "Présidentielle 2027 : pourquoi le changement des dates du scrutin pourrait coûter des milliers de voix à Jean-Luc Mélenchon",
+   "date": "2026-12-24"
+  },
+  {
+   "n": 20,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-le-gouvernement-pronostique-un-taux-record-de-participation-malgre-les-vacances-20261224_LMQC5HBRDVCI7JRH5PT7KEATPA/",
+   "titre": "EN DIRECT – Présidentielle 2027 : après l’attaque raciste de Lisieux, la gauche pointe les dangers de l’extrême droite",
+   "date": "2026-12-24"
+  },
+  {
+   "n": 21,
+   "nom": "L'Est éclair",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQejJPRGxoRVAzbVB0enVzcHNVTmdMT2Q0UVJGc1U4ZnFZZFJFVjlYWGZtVnctT0w4Vm5wN2h3b1dKN0VZVXFiN2hsRnBHYURTci14bEZlOE94WHN1R0M1WnRNMGQ2dTd5YmQ5bC0tU1RhRzRSQXFTVERMb3RRalZjLUhMc0RDMzZOMDlOb3JSQm95X0hTdUVDaDRZYkU1aTFKV1dUUTM1dUVZSTZRZllfNXZKeXBCdGdzWFE3NmlVUzBSanRkZk14UVdBR0NTOXRiUXVaanN0WURjUGltZFpjZm1yOE9LS0I2T2ctNUFZU0tLMlJZRXNLUmRGQzJ0NjZBZ1V0LUV3c0M?oc=5",
+   "titre": "\"On n'est pas passés loin d'un drame\" : notre journaliste a suivi les manifestations lycéennes",
+   "date": "2026-12-24"
+  },
+  {
+   "n": 22,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/24/decryptage-un-incendie-criminel-vise-un-geant-des-feux-dartifice-pres-de-toulouse-des-militants-dultragauche-revendiquent-les-faits-pour-denoncer-les-13718994.php",
+   "titre": "DÉCRYPTAGE. Un incendie criminel vise un géant des feux d'artifice près de Toulouse : des militants d'ultragauche revendiquent les faits, \"pour dénoncer les violences policières\"",
+   "date": "2026-12-24"
+  },
+  {
+   "n": 23,
+   "nom": "RFI",
+   "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261224-dates-de-la-pr%C3%A9sidentielle-le-pr%C3%A9sident-a-c%C3%A9d%C3%A9-%C3%A0-la-pression-de-la-droite-et-de-l-extr%C3%AAme-droite-d%C3%A9nonce-gabrielle-cathala-d%C3%A9put%C3%A9e-lfi",
+   "titre": "Dates de la présidentielle: «Le président a cédé à la pression de la droite et de l’extrême droite », dénonce Gabrielle Cathala, députée LFI",
+   "date": "2026-12-24"
+  },
+  {
+   "n": 24,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/economie/conso-distribution/publicite-le-loup-mal-aime-d-intermarche-suscite-la-colere-des-eleveurs-ovins-d-auvergne-rhone-alpes-32025434.php",
+   "titre": "Publicité : le loup “mal-aimé” d’Intermarché suscite la colère des éleveurs ovins d’Auvergne-Rhône-Alpes",
+   "date": "2026-12-24"
+  },
+  {
+   "n": 25,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/24/la-dette-francaise-desormais-detenue-a-60-par-des-investisseurs-etrangers_6825101_823448.html",
+   "titre": "La dette française désormais détenue à 60 % par des investisseurs étrangers",
+   "date": "2026-12-24"
+  },
+  {
+   "n": 26,
+   "nom": "20 Minutes",
+   "url": "https://www.20minutes.fr/politique/4271976-20261224-presidentielle-2027-changement-dates-pres-16-000-jeunes-prives-vote-verifie?at_medium=display&at_campaign=149",
+   "titre": "Présidentielle 2027 : Avec le changement de dates, près de 16.000 jeunes privés de vote ? On vérifie",
+   "date": "2026-12-24"
+  },
+  {
+   "n": 27,
+   "nom": "Frontières",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaUJFbzdfeU12aXhtRlNEaUs0YnlfZmxzQjMwdk5rSU1NcTdhcmpfa29PYi1ESUQ0UnRYcWlzSmxicG5jYTFWSVRGaVBJV3E1bU9JVWJSRTBvNTU1YkVYTDliajdCOGpDRlYwNGN5THZKT0dCQUJyVWFPMS1EbVpCMWZIRkt3SWNnRnF5eXdhb2xJTDEwOGhpR1p3TVpPZ2VTbV9oV0xrY2xiNEFiXzdoVzMtRjByR2NVTFk4bW9qWWdtbXdOMHNEVl9wNnlzRmQ4bnBYNkdjdmtMaF84STVsRA?oc=5",
+   "titre": "Des boule de pétanques et un couteau saisis à Orléans avant la manifestation contre le congrès du RN",
+   "date": "2026-12-24"
+  },
+  {
+   "n": 28,
+   "nom": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-joj-dakar-2026-des-employ%C3%A9s-du-cojoj-manifestent-pour-r%C3%A9clamer-leurs-salaires",
+   "titre": "JOJ Dakar 2026 : des employés du COJOJ manifestent pour réclamer leurs salaires",
+   "date": "2026-12-24"
+  },
+  {
+   "n": 29,
+   "nom": "Le Figaro",
+   "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-seule-candidate-ecologiste-delphine-batho-assure-que-ses-parrainages-avancent-pas-mal-20261224",
+   "titre": "Présidentielle 2027 : «Seule candidate» écologiste, Delphine Batho assure que ses parrainages «avancent pas mal»",
+   "date": "2026-12-24"
+  },
+  {
+   "n": 30,
+   "nom": "La République des Pyrénées",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTklOX2dnOGZIY2NHS0NUX1RBZzJoQUdxNFRacTlWLTZmZ3dBMGd3YUNLVDNJUDNuLVV3NTBzNEl6aWlrS3VJM3NIRzE1TnpscV9qNzFvMEVlZFdpeHhYeHNNUHpvbDVMU3lUaDBkb3doQ3R0S043MzRKa3ZnSHV6REg3SjRrSXZqcVlRcVp1aVNpWHBjY0ZKSDhkWjFaTGkyOU9IRldmV21XdDJ5VHhjZDJidkZwM1pZNXRfVFRmeENqQnEyZFVPZlF1M3FhcHpX?oc=5",
+   "titre": "Montaner : une belle mobilisation au profit du Téléthon",
+   "date": "2026-12-24"
+  },
+  {
+   "n": 31,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/societe/gens-du-voyage-apres-la-mobilisation-dans-le-morbihan-le-jeune-denzel-passera-bien-noel-en-famille-20261224_ORZP7GK6RRAOVPA653LJTEALN4/",
+   "titre": "Gens du voyage : après la mobilisation dans le Morbihan, le jeune Denzel passera bien Noël en famille",
+   "date": "2026-12-24"
+  },
+  {
+   "n": 32,
+   "nom": "20 Minutes",
+   "url": "https://www.20minutes.fr/politique/4271991-20261224-presidentielle-2027-david-lisnard-confirme-veut-expulser-hlm-familles-delinquants?at_medium=display&at_campaign=149",
+   "titre": "Présidentielle 2027 : David Lisnard confirme qu’il veut expulser des HLM les familles de « délinquants »",
+   "date": "2026-12-24"
+  },
+  {
+   "n": 33,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/24/temoignages-ils-se-serrent-la-ceinture-toute-lannee-pour-preserver-le-menu-du-reveillon-je-mautorise-des-produits-nobles-pour-les-fetes-mais-le-reste-13718732.php",
+   "titre": "TÉMOIGNAGES. Ils se serrent la ceinture toute l'année pour préserver le menu du réveillon : \"Je m'autorise des produits nobles pour les fêtes mais le reste du temps, j'ai arrêté de manger de la viande qui coûte trop cher\"",
+   "date": "2026-12-24"
+  },
+  {
+   "n": 34,
+   "nom": "RFI",
+   "url": "https://www.rfi.fr/fr/podcasts/aujourd-hui-l-%C3%A9conomie/20261224-economie-francaise-pourquoi-annee-2026-difficile",
+   "titre": "Économie française: pourquoi l'année 2026 a été si difficile",
+   "date": "2026-12-24"
+  },
+  {
+   "n": 35,
+   "nom": "Lyon Mag",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQektqT3JqVk9TSlJVR0xqVElzSXBDSG81U0RURW9rakVEUWY2S3BpUFZKbmwxeTE3ejlFSy15R2x6eDRXb1JIeldhUlRlWmFwNHJocjFORnl4ajBvMUlyeXltWmxyRERaOWlCRE1femxGT1lTemNVMGhJaE05QXZpQlhUUlE0WmRBd0FMWEV6ZHFoMEpXRmh5WmliSW4wUjBIdW5WbGZ5T1U?oc=5",
+   "titre": "Lyon : une nouvelle mobilisation \"pour le climat et la justice sociale\" annoncée le 20 mars",
+   "date": "2026-12-24"
+  },
+  {
+   "n": 36,
+   "nom": "Grenoble Mag",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM1RRcDJVME5OMS1YdUtFUENVSEtPXzdJZVc4aVZCNlpIeDc0dDFhVHo5S0JGaFhobzBSbl85WjlsU0VUcTVFdHBzUEhRZVMwZXZTX3BMRnY1UmRBaFpmRVhONFVWOEY2N0F0TU5GMHpETGVTaTNpRmtEdk5STGE5Zm9vaVRpY0hCN0pROElTR3BlWm9yNFNJcmVzOUNoZ0FfOXBmVA?oc=5",
+   "titre": "Grenoble : on connaît la date de reprise des manifestations contre la vie chère",
+   "date": "2026-12-24"
+  },
+  {
+   "n": 37,
+   "nom": "L'Express",
+   "url": "https://www.lexpress.fr/monde/proche-moyen-orient/manifestations-au-liban-le-hezbollah-intensifie-la-pression-sur-le-gouvernement-6YVVKYRR5ZB3BJX6VQUK76BN7M/",
+   "titre": "Manifestations au Liban : le Hezbollah intensifie la pression sur le gouvernement",
+   "date": "2026-12-24"
+  },
+  {
+   "n": 38,
+   "nom": "Actu.fr",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPYTFURkFMX0E1dUt2eVRaS3M2R1pHZ1E3WnFwaWFldFhzdzZOZmU3Ykx1a1JKV3ZHM0M1NlpGakRfT254dE9hclFwb0tqOVM2OEd0RFlMX1otZDFoUTcyLXVXcC1Vdy1kamFtUmRJWlBSaDBlNXBqWkpQSFpsZ0ZVVU9SU3QtV2FVdHYwdElLd0c2eXVYYi1ZcXRVQ2cxYUFSUEhwejZJVW9yc2wtMlpoZ0dZajliUlAxRXNHRjVEc09VaTF4S3ZOdGdmejlTaXprLUlaUWdlVFB5UXpyT0JrdDFMUFhRYTRDcHVvaXhfMA?oc=5",
+   "titre": "Éric, 70 ans et militant LFI, blessé par un policier en manifestation à Nancy : « Il ne présentait aucune menace »",
+   "date": "2026-12-24"
+  },
+  {
+   "n": 39,
+   "nom": "20 Minutes",
+   "url": "https://www.20minutes.fr/sport/cyclisme/4271966-20261224-presidentielle-2027-decalee-paris-roubaix-piege-rugby-embete-consequences-calendrier-sportif?at_medium=display&at_campaign=149",
+   "titre": "Présidentielle 2027 décalée : Paris-Roubaix piégé, Le rugby embêté… Les conséquences sur le calendrier sportif",
+   "date": "2026-12-24"
+  },
+  {
+   "n": 40,
+   "nom": "France 24",
+   "url": "https://www.france24.com/fr/asie-pacifique/20261224-mont%C3%A9e-de-tensions-au-bangladesh-soudain-il-a-sorti-une-machette",
+   "titre": "Montée de tensions au Bangladesh : “Soudain, il a sorti une machette”",
+   "date": "2026-12-24"
+  },
+  {
+   "n": 41,
+   "nom": "France 3 Régions",
+   "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPUUpnZk1sOEhoeWlwclRheDZTMWZ3cWdPbEktdkJZaUZMVWttakJNbnNGVlRHT211My1VcERCX2phWTdzQmFiUlpvY3AzX0pDejhVWHVTQm5JMXdKa3FGWVJ3dkFleFBxYkotRXZFem1pOFgxd0hrQ1BZZW5Gd2NkejZMWURTOXFIbEpURFFmczFqV0pPZjdjVUtuc3pwZ2hQTU5VdlMwcEladVk3OUFraEw5akI2OHgwdlJCQ29FR19CMUluUkxnTjBMOHFVd2ktRk1MdWZJTklPc25xd1ZnbFVESUhCTFc1Ti1iUXE2Q04tTE16ZkhzdWQxbWNSWUlqVldWRHNkaVU2SWN3MXJfYjl0eFVYTi1qekl0ZmZvQkZQdHZqYUdLUkpYVF9YVGk5SmtScHpnQlBTMVBGbVE?oc=5",
+   "titre": "\"Célébrons les fêtes dans la rue\" : la préfecture craint de nouveaux débordements suite aux appels à manifester pendant les fêtes de Noël",
+   "date": "2026-12-24"
+  },
+  {
+   "n": 42,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/24/avant-la-presidentielle-2027-les-catholiques-s-appretent-a-traverser-un-noel-tumultueux-entre-frictions-et-desir-de-communion_6825067_3224.html",
+   "titre": "Avant la présidentielle 2027, les catholiques s’apprêtent à traverser un Noël tumultueux, entre frictions et désir de communion",
+   "date": "2026-12-24"
+  },
+  {
+   "n": 43,
+   "nom": "Le Dauphiné Libéré",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVzYyZzNkN21VNUNSd1l1Sm5mSWRDWElXTi1Nakdud21ySWljM05adDFSN0I0Z3ZBSzY0a3N2alhJbWdKTUl4UVdYdWZBTjRCTmZBSU1PUEJJZTlva3BhQmpRUFFtc1E4NDA2TmJSamliNUVTUEJfb1NweWVWR09hUTlQYUxTdy0yQ1ViNlM3VkdEbE5PM1lhUnNieU1BbnM3OU1WZWJwU0F0Y0hlWnc?oc=5",
+   "titre": "Isère. À Grenoble, les manifestations du samedi reprendront le 9 janvier",
+   "date": "2026-12-24"
+  },
+  {
+   "n": 44,
+   "nom": "actu-locale.fr",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTjJzWE16Ulk0Q3paUl8zby1WLVZKWlF3MDRpTEtCb3d1Qk04WnJyUHlhbWppaFVvc3BBRUNNUUF6NzI0dEpNMTJJcEVNbndJUWdjTFdlcndxbnd2SWVmdmZMMnY4MjlPaElWdUluS1BKem9wQzlTS0J4OWptWGVxeVBvWXRtcFhoZ0pMNGhBckdrWjQ?oc=5",
+   "titre": "Toulouse : Mobilisation et tensions en ce réveillon de Noël",
+   "date": "2026-12-24"
+  },
+  {
+   "n": 45,
+   "nom": "KOHA.net",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTGV1eXpsVlNOejlOVlp0aDY5ZG1LaDRsUDVMNmxRYWx6M0NZRDlNTExRdkw0X3ViVy1qRmF3RzByV29vTVZTVTRDLUJWRkJyRk5zMVBfSDJYaDRtMHYzbWNWT3ZOcjdic25JUVpWSXlHeFgzOGRpS1ZOV1FtaU1TbldQUGF3cFVVUnFDUEQ4bDA4MFJ3eE05WnJQLVhaUHRLTlZVZ280ZktNVnhrS0l5aXhvZl9fSTBqS013WWFCTmtHUQ?oc=5",
+   "titre": "Haradinaj : La police invite les manifestants à des entretiens, pas le voleur d’électricité.",
+   "date": "2026-12-24"
+  }
+ ],
+ "genere": "2026-12-25T08:52:20.048802+00:00"
+}
