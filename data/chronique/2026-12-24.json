@@ -7,18 +7,18 @@
   {
    "texte": "Selon ladepeche.fr, \"Pas de fêtes pour les CRS\" : à Toulouse, un appel à manifester cet après-midi 24 décembre et le 26 décembre, la préfecture redoute des débordements et prépare des sanctions. Selon KoSSev, PIK a constaté des irrégularités dans l'utilisation des gaz lacrymogènes lors de la manifestation d'octobre des partisans de l'UCK à Pristina. Selon La Dépêche, DÉCRYPTAGE. Un incendie criminel vise un géant des feux d'artifice près de Toulouse : des militants d'ultragauche revendiquent les faits, \"pour dénoncer les violences policières\".",
    "sources": [
-    3,
+    4,
     16,
     22
    ],
    "theme": "Répression"
   },
   {
-   "texte": "Selon franceinfo, Au Liban, le Hezbollah annonce la suspension des manifestations pour Noël (repris par 5 médias). Selon Midi Libre, Un beau chèque pour soutenir la mobilisation d’Octobre rose. Selon IsraJ, Manifestations contre le gouvernement: un automobiliste bloqué sort son pistolet. Selon RFI, Israël: après les manifestations pro-Netanyahu, le gouvernement veut contenir les violences racistes.",
+   "texte": "Selon franceinfo, Au Liban, le Hezbollah annonce la suspension des manifestations pour Noël (repris par 5 médias). Selon RFI, Israël: après les manifestations pro-Netanyahu, le gouvernement veut contenir les violences racistes. Selon Midi Libre, Un beau chèque pour soutenir la mobilisation d’Octobre rose. Selon IsraJ, Manifestations contre le gouvernement: un automobiliste bloqué sort son pistolet.",
    "sources": [
     1,
-    4,
-    6,
+    3,
+    5,
     7
    ],
    "theme": "Le mouvement"
@@ -26,7 +26,7 @@
   {
    "texte": "Selon Ouest-France, « Les gens ont besoin de se changer les idées » : malgré la baisse du pouvoir d’achat, les restaurants feront-ils le plein pour les fêtes ?. Selon franceinfo, \"Une gifle au pied du sapin pour les familles\" : colère des parents après l'annonce d'une remise en liberté d'un animateur du périscolaire. Selon 20 Minutes, Violences sexuelles en périscolaire : La colère des familles après la libération d’un animateur parisien. Selon Sud Ouest, Publicité : le loup “mal-aimé” d’Intermarché suscite la colère des éleveurs ovins d’Auvergne-Rhône-Alpes.",
    "sources": [
-    5,
+    6,
     10,
     18,
     24
@@ -60,7 +60,7 @@
  "jour_long": "jeudi 24 décembre",
  "acte": "",
  "auteur": "automatique",
- "essais_ia": 2,
+ "essais_ia": 3,
  "sources": [
   {
    "n": 1,
@@ -78,37 +78,37 @@
   },
   {
    "n": 3,
+   "nom": "RFI",
+   "url": "https://www.rfi.fr/fr/moyen-orient/20261224-isra%C3%ABl-apr%C3%A8s-les-manifestations-pro-netanyahu-le-gouvernement-veut-contenir-les-violences-racistes",
+   "titre": "Israël: après les manifestations pro-Netanyahu, le gouvernement veut contenir les violences racistes",
+   "date": "2026-12-24"
+  },
+  {
+   "n": 4,
    "nom": "ladepeche.fr",
    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOSGhhckVkZTlRckhWYi04c1JndWFBMGRFMndZUm5wS1NGZkNFWDVVSC13Wk9UcGdSZGZnVnNaMXI0TzUxdjNzQU5pWWk0bEhsRnUtOXZrR0FSTWlYYWVwTFNxMnNucGRnd1Q4d3NOZHd6TXZBRHVTT3RPVmVEdHNnNkh1dUVFQk9iX1pibjB4STZYdERhdFpLUWlKX0VvRGw3QlU5M1dWejNLVUJIWU5oZUloLVdXUUVBelBVVGdpRkJUTlJVVnJYN1JCQktsaWpvT0RJUmRPV09SSTFPMjVqa205QWlyVDJabXBiM2xOZnhiSUVCSF9WUndPNzhmZ2VWMlBRLVlR?oc=5",
    "titre": "\"Pas de fêtes pour les CRS\" : à Toulouse, un appel à manifester cet après-midi 24 décembre et le 26 décembre, la préfecture redoute des débordements et prépare des sanctions",
    "date": "2026-12-24"
   },
   {
-   "n": 4,
+   "n": 5,
    "nom": "Midi Libre",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWVpLRUs0YnJjVXgxel9JT1VnM1R1aVoyNWpjMzBTN0tsdDNJV0UzaUxGTHVUMGVXSGIxbVhIcGZUdlRPdktJVnhtaTBkNGxWb1BzUWdBOTNNN0c0Z3drNGxXMUQ0WU40XzBKTnpKMUZGOEpMWFFYM3NtU3FjTE8tV0JjOWNuWm96ZUZhZlMyMlU5QS1NY1FmMmVod1A3Uk1MSGJ1SE9iMU9CUG8?oc=5",
    "titre": "Un beau chèque pour soutenir la mobilisation d’Octobre rose",
    "date": "2026-12-24"
   },
   {
-   "n": 5,
+   "n": 6,
    "nom": "Ouest-France",
    "url": "https://www.ouest-france.fr/leditiondusoir/2026-12-24/les-gens-ont-besoin-de-se-changer-les-idees-malgre-la-baisse-du-pouvoir-d-achat-les-restaurants-feront-ils-le-plein-pour-les-fetes-e3ffbf8c-081f-4a6d-a339-7b78e08bf6cf?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
    "titre": "« Les gens ont besoin de se changer les idées » : malgré la baisse du pouvoir d’achat, les restaurants feront-ils le plein pour les fêtes ?",
    "date": "2026-12-24"
   },
   {
-   "n": 6,
+   "n": 7,
    "nom": "IsraJ",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQN3YyWWxaQzdwSWxMODhzdVB2bTN5Qzhoc0J2dFR1bVRzQkQ2dFlQbEZraU1WVHVmcGxBQlRZS2d0WUw2S0xyOU9JUlpwejk4dS1STVdCdUtYUTZMOHEzY1FoMFdoX0hfVDVuSFZjWmZJeWRSbV9iT1pfYTVPaXB3dGZYNWpjX3otbHcxczNCbHhQbWY0eFk5TktiLVlzMkhKLVhaeG1fWXdRV0M2MU5UQ1VVNWZkQkFDWmdN?oc=5",
    "titre": "Manifestations contre le gouvernement: un automobiliste bloqué sort son pistolet",
-   "date": "2026-12-24"
-  },
-  {
-   "n": 7,
-   "nom": "RFI",
-   "url": "https://www.rfi.fr/fr/moyen-orient/20261224-isra%C3%ABl-apr%C3%A8s-les-manifestations-pro-netanyahu-le-gouvernement-veut-contenir-les-violences-racistes",
-   "titre": "Israël: après les manifestations pro-Netanyahu, le gouvernement veut contenir les violences racistes",
    "date": "2026-12-24"
   },
   {
@@ -378,5 +378,5 @@
    "date": "2026-12-24"
   }
  ],
- "genere": "2026-12-25T16:26:19.203153+00:00"
+ "genere": "2026-12-25T21:30:15.524249+00:00"
 }
