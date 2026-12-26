@@ -1,0 +1,380 @@
+{
+ "titre": "Vendredi 25 décembre : ce que dit la presse",
+ "chapeau": "45 articles ont parlé du mouvement ce jour-là ; aucun chiffre n’a pu être recoupé par des médias de bords différents.",
+ "chiffres": [],
+ "points": [],
+ "recit": [
+  {
+   "texte": "Selon RFI, Israël: la stratégie de la tension de Netanyahu face au nouveau gouvernement d'Eisenkot.",
+   "sources": [
+    21
+   ],
+   "theme": "Répression"
+  },
+  {
+   "texte": "Selon La Croix, RD-Congo : au moins 115 morts après des pluies diluviennes à Kinshasa (repris par 3 médias). Selon franceinfo, En Israël, Gadi Eisenkot veut rétablir la pratique des réunions régulières avec le chef de l'opposition, Benyamin Nétanyahou. Selon BFMTV, \"Des mesures spéciales\": l'Iran a autorisé le passage de navires chinois par le détroit d'Ormuz malgré le blocus américain. Selon Ouest-France, Manifestation. Après dix semaines de mobilisation ininterrompue à Angers, une trêve des confiseurs qui ne dit pas son nom.",
+   "sources": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "theme": "Le mouvement"
+  },
+  {
+   "texte": "Selon Le Monde, Le succès des lotos de Noël dans le Nord, un « loisir à peu de frais » au cours duquel on espère gagner pour améliorer le quotidien. Selon Libération, Cadeaux de Noël : la revente démarre, sur fond de pouvoir d’achat en berne. Selon Europe 1, Lego, parfums, jouets… Les cadeaux de Noël envahissent les plateformes de revente. Selon 20 Minutes, À peine déballés, les cadeaux de Noël se revendent déjà en ligne.",
+   "sources": [
+    22,
+    26,
+    28,
+    29
+   ],
+   "theme": "Colère sociale"
+  },
+  {
+   "texte": "Selon Le Monde, Présidentielle 2027 : Bercy missionne quatre économistes pour faire des propositions concrètes afin de réduire le déficit.",
+   "sources": [
+    14
+   ],
+   "theme": "Argent et crise"
+  },
+  {
+   "texte": "Selon Libération, Présidentielle 2027 : François Hollande publie une vidéo de vœux aux allures de clip de campagne. Selon Europe 1, Présidentielle 2027 : à moins de quatre mois du scrutin, les candidats ont misé sur Noël. Selon La Dépêche, Présidentielle 2027 : après avoir affolé les compteurs sur les réseaux sociaux, David Lisnard voit sa dynamique retomber. Selon L'Express, Présidentielle 2027 : ce que disaient les sondages à Noël il y a cinq ans.",
+   "sources": [
+    5,
+    11,
+    15,
+    16
+   ],
+   "theme": "Politique"
+  }
+ ],
+ "a_suivre": {
+  "texte": "Le prochain rendez-vous du mouvement est le samedi suivant ; les chiffres de chaque journée sont mis à jour au Baromètre.",
+  "sources": []
+ },
+ "date": "2026-12-25",
+ "numero": 85,
+ "jour_long": "vendredi 25 décembre",
+ "acte": "",
+ "auteur": "automatique",
+ "essais_ia": 1,
+ "sources": [
+  {
+   "n": 1,
+   "nom": "La Croix",
+   "url": "https://www.la-croix.com/international/rd-congo-au-moins-115-morts-apres-des-pluies-diluviennes-a-kinshasa-20261225",
+   "titre": "RD-Congo : au moins 115 morts après des pluies diluviennes à Kinshasa",
+   "date": "2026-12-25"
+  },
+  {
+   "n": 2,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/monde/israel/en-israel-gadi-eisenkot-veut-retablir-la-pratique-des-reunions-regulieres-avec-le-chef-de-l-opposition-benyamin-netanyahou_8344619.html#xtor=RSS-3-[lestitres]",
+   "titre": "En Israël, Gadi Eisenkot veut rétablir la pratique des réunions régulières avec le chef de l'opposition, Benyamin Nétanyahou",
+   "date": "2026-12-25"
+  },
+  {
+   "n": 3,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/international/moyen-orient/iran/des-mesures-speciales-l-iran-a-autorise-le-passage-de-navires-chinois-par-le-detroit-d-ormuz-malgre-le-blocus-americain_AD-202612250227.html",
+   "titre": "\"Des mesures spéciales\": l'Iran a autorisé le passage de navires chinois par le détroit d'Ormuz malgré le blocus américain",
+   "date": "2026-12-25"
+  },
+  {
+   "n": 4,
+   "nom": "Ouest-France",
+   "url": "https://www.ouest-france.fr/societe/manifestation/manifestation-apres-dix-semaines-de-mobilisation-ininterrompue-a-angers-une-treve-des-confiseurs-qui-ne-dit-pas-son-nom-f7868526-0069-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+   "titre": "Manifestation. Après dix semaines de mobilisation ininterrompue à Angers, une trêve des confiseurs qui ne dit pas son nom",
+   "date": "2026-12-25"
+  },
+  {
+   "n": 5,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/politique/presidentielle-2027-francois-hollande-publie-une-video-de-voeux-aux-allures-de-clip-de-campagne-20261225_E3NSIVMDC5HOVAQ5VEEKOYGC54/",
+   "titre": "Présidentielle 2027 : François Hollande publie une vidéo de vœux aux allures de clip de campagne",
+   "date": "2026-12-25"
+  },
+  {
+   "n": 6,
+   "nom": "ladepeche.fr",
+   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPUUMycGs2b21uczA5WFZ0NXU3ZXIxbno1ODZ3Z0tKb05vS1hTekFaY19MWXUteTEtRGk2OEdBSnpNSE1tS05KWEhIWE9OeFVrQWNzLUExMVdWQUlNVi00RVM0b1EwelpQMHEyZ29VMXBpTkVoX0QyZ1lSQ0JSUlhJbGp3dm5jajZZUndPcVdySFlqUTZCLXV1ZnRGVkwzdDh5THRqRC1PS1pNWkJoSzBNWHZqQWhuOGZSU3lqc1lNMDhlbUFrMWFVWHZsOXl2QUZuWG1QRTMycTQ0dmQtajY2TjJyUHF0bXhZU1JBVFZyR1UtT0Vlb01JalZoSUk3ZHRaZk9hUlFKcXVjb2l3cUpsWDE4c3hDMWxSRUhxVi1FQQ?oc=5",
+   "titre": "\"Vous pensiez nous décourager le 19 ? Raté ! On revient le 26\" : de nouveaux appels à manifester à Toulouse, la préfecture interdit les rassemblements non déclarés",
+   "date": "2026-12-25"
+  },
+  {
+   "n": 7,
+   "nom": "ICI-C-NANCY.FR",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOEEzSV94ODBYRHUtc251WFJnenZ4Y0UxMVJzVG15TmlZMXNiWFRCMzA4eDNXSXRzYVE2MHd0Xy02YjRnOW1vUGdCaDFXZlI4TkRfNFVwOC1hM0pxeFhJdldKLXFYd1JldGlPSFBUamZhZGFQb3JWZ29na2hJaGc5bEk5YmRjOGNHS3ZxUGd1ZWkwdTBkMUt1TU56X3Y1YlRZcmxYUHFyU2U5N3JzTHVidFJYclc3MFppUlFDN3A5d3pjbHI4MDRHODYwY2p4SktoZ3VIMFREUkdVUk16RVB6Vw?oc=5",
+   "titre": "Appel à manifester samedi à Nancy : la préfecture de Meurthe-et-Moselle prend des mesures administratives",
+   "date": "2026-12-25"
+  },
+  {
+   "n": 8,
+   "nom": "L'Expression",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa1poUDRFVGJSOWJUam9kbzlfY2t2N3dLRkYyMWdpWkJBb3FNRndHMUNHV1htd0VBM01yQ0NPRjZmRmY2UjFldWpBbHdLR2h6LTUxTGNhQVJBcXAwczYzS20tLXNhSUdvZkFzdHVzNVc1REhaZ0NSeTQ0Uzg2bjJpb2NOVnZONEVyY0hVUUdQcGNiOVI1WTZxZEgxeWJ6dzJwRHRjSGZn?oc=5",
+   "titre": "La mobilisation s’intensifie et les routes bloquées",
+   "date": "2026-12-25"
+  },
+  {
+   "n": 9,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/police-justice/cela-nous-porte-et-nous-pousse-a-y-croire-la-mere-de-luka-porte-disparu-depuis-deux-semaines-salue-la-mobilisation-citoyenne_AV-202612250278.html",
+   "titre": "\"Cela nous porte et nous pousse à y croire\": la mère de Luka, porté disparu depuis deux semaines, salue la mobilisation citoyenne",
+   "date": "2026-12-25"
+  },
+  {
+   "n": 10,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/police-justice/video-disparition-de-luka-la-mobilisation-citoyenne-s-est-organisee-de-maniere-spontanee-raconte-arieh-adida-adjoint-a-la-mairie-de-strasbourg_VN-202612250269.html",
+   "titre": "Disparition de Luka: \"La mobilisation citoyenne s'est organisée de manière spontanée\", raconte Arieh Adida, adjoint à la mairie de Strasbourg",
+   "date": "2026-12-25"
+  },
+  {
+   "n": 11,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/politique/presidentielle-2027-a-moins-de-quatre-mois-du-scrutin-les-candidats-ont-mise-sur-noel-1263835?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "Présidentielle 2027 : à moins de quatre mois du scrutin, les candidats ont misé sur Noël",
+   "date": "2026-12-25"
+  },
+  {
+   "n": 12,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-election-presidentielle-colere-sociale-la-vie-democratique-passe-aussi-par-les-mobilisations-explique-guillaume-roubaud-quashie-porte-parole-du-pcf_VN-202612250265.html",
+   "titre": "Élection présidentielle, colère sociale: \"La vie démocratique passe aussi par les mobilisations\", explique Guillaume Roubaud-Quashie, porte-parole du PCF",
+   "date": "2026-12-25"
+  },
+  {
+   "n": 13,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/societe/sante/cancer-du-pancreas-lacces-au-rasonque-cest-le-plus-cadeau-de-noel-que-jai-pu-recevoir-se-rejouit-valerie-paecht-20261225_JN6NAU3BAJBQDB4LYKIXDIJDYQ/",
+   "titre": "Cancer du pancréas : «Je suis la plus heureuse du monde», le combat victorieux de Valérie Paecht pour l’accès au Rasonque",
+   "date": "2026-12-25"
+  },
+  {
+   "n": 14,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/25/jean-luc-tavernier-xavier-jaravel-natacha-valla-xavier-ragot-bercy-missionne-quatre-economistes-pour-faire-des-propositions-concretes-afin-de-reduire-le-deficit_6825301_823448.html",
+   "titre": "Présidentielle 2027 : Bercy missionne quatre économistes pour faire des propositions concrètes afin de réduire le déficit",
+   "date": "2026-12-25"
+  },
+  {
+   "n": 15,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/25/presidentielle-2027-apres-avoir-affole-les-compteurs-sur-les-reseaux-sociaux-david-lisnard-voit-sa-dynamique-retomber-13719865.php",
+   "titre": "Présidentielle 2027 : après avoir affolé les compteurs sur les réseaux sociaux, David Lisnard voit sa dynamique retomber",
+   "date": "2026-12-25"
+  },
+  {
+   "n": 16,
+   "nom": "L'Express",
+   "url": "https://www.lexpress.fr/politique/presidentielle-2027-ce-que-disaient-les-sondages-a-noel-il-y-a-cinq-ans-6QEHILG5BZAX5NQFHPZN33K5KU/",
+   "titre": "Présidentielle 2027 : ce que disaient les sondages à Noël il y a cinq ans",
+   "date": "2026-12-25"
+  },
+  {
+   "n": 17,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/25/pourquoi-les-grandes-lettres-rouges-toulouse-ont-elles-disparu-du-parvis-de-la-gare-matabiau-13719857.php",
+   "titre": "Pourquoi les grandes lettres rouges \"Toulouse\" ont-elles disparu du parvis de la gare Matabiau ?",
+   "date": "2026-12-25"
+  },
+  {
+   "n": 18,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/25/presidentielle-2027-teddy-riner-sinterpose-dans-une-bagarre-en-pleine-rue-une-video-de-son-intervention-fait-le-tour-des-reseaux-sociaux-13719874.php",
+   "titre": "Présidentielle 2027 : Teddy Riner s'interpose dans une bagarre en pleine rue, une vidéo de son intervention fait le tour des réseaux sociaux",
+   "date": "2026-12-25"
+  },
+  {
+   "n": 19,
+   "nom": "RFI",
+   "url": "https://www.rfi.fr/fr/podcasts/l-asie-en-mouvement/20261225-inde-comment-le-mouvement-des-cafards-a-r%C3%A9ussi-%C3%A0-affaiblir-narendra-modi",
+   "titre": "Inde: comment le mouvement des «cafards» a réussi à affaiblir Narendra Modi",
+   "date": "2026-12-25"
+  },
+  {
+   "n": 20,
+   "nom": "Actu.fr",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNZmg1c0dudnFWdl9ob3N1MzYzN21xcmJYWUZxcEY4TFQ1RHB4Um1CMTM5TkVGMnd0cDI0c0lRaXBGWlRXcGkxV2tQcWpEVTloc0tzTXZJTXpJV1BueW9wckFpdXpwcTZaRmJRekUycDlwTHZod0ZQaHhOTnRwQVp1MW5vd3Vxa3c4RDctVGNKNnVqcWhramNWbFRCTHBnQWlROGRQMTJqS0tRZ21seEFpZlY4MXUwbzhwMnhYc2dqVDFRY0NXbUZtNmhMZGo2MVRmNUppSkFSQXpueWxwOWtXaTVUVGxvZk0tUlF5WndVQU5VZlU?oc=5",
+   "titre": "\"Même pendant les vacances on est là\" : nouvel appel à mobilisation à Toulouse, la préfecture prend des mesures",
+   "date": "2026-12-25"
+  },
+  {
+   "n": 21,
+   "nom": "RFI",
+   "url": "https://www.rfi.fr/fr/moyen-orient/20261225-isra%C3%ABl-la-strat%C3%A9gie-de-la-tension-de-netanyahu-face-au-nouveau-gouvernement-d-eisenkot",
+   "titre": "Israël: la stratégie de la tension de Netanyahu face au nouveau gouvernement d'Eisenkot",
+   "date": "2026-12-25"
+  },
+  {
+   "n": 22,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/25/le-succes-des-lotos-de-noel-dans-le-nord-un-loisir-a-peu-de-frais-au-cours-duquel-on-espere-gagner-pour-ameliorer-le-quotidien_6825278_823448.html",
+   "titre": "Le succès des lotos de Noël dans le Nord, un « loisir à peu de frais » au cours duquel on espère gagner pour améliorer le quotidien",
+   "date": "2026-12-25"
+  },
+  {
+   "n": 23,
+   "nom": "Tekiano",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOXdGcEsyN0ZOYjlMTVdtSHJKM0hXRjFlUVUtZ3g5aVRNcWZtb0hjekJGLVZwc2VxUHhlenFtb0JJalZCSFFmaFpyX2k5bmtkdHVJOU1LTUNKZGpCVWpJT1RkMUNNNHlFcHhEMk5Xc2RRVjF5N3hkWGtTbVBha1pTT1luc2JPZGM1Y3NxekVCdVkzN01Ra3FyYTRaUVhucVdvcHQtQWdEN1NhSFRyWFZFMHVIQVlOeGw2XzB6b0YxTS03ZnUxUk9XTW1R0gHSAUFVX3lxTE1mMXB2Y2pmSjE2bmdJMEpMRXdjVms1OUNOa2xWemRXdURuUTN0bXUxSTFwMllCbmZ0M1dCdGQyYlM4R1ZMdkpwZHV1M25sN3Y2Nm5lenl4TkhaOFRLOUhyX3p3b0hBY1Bsdm5CLWJIZVYzUG5XMUIybC1NcFRZOXdIak1CSDlWQ095ZHdNZFhhUHFQSWdrejdjb1VpS2JTWnB4cHlfb1lmWEdtenp6UTRVRlU0eFVEVkwxU0hQTlFmU1d5U05CVWQ1cDJweXZlaUVxQQ?oc=5",
+   "titre": "Cinq plages tunisiennes abritent la 14e édition de la manifestation Plongeon du Nouvel An 2027",
+   "date": "2026-12-25"
+  },
+  {
+   "n": 24,
+   "nom": "France 24",
+   "url": "https://www.france24.com/fr/france/20261225-pr%C3%A9sidentielle-2027-l-%C3%A9lection-avanc%C3%A9e-d-une-semaine-projet-d-attentat-contre-lfi-le-r%C3%A9cap-hebdo",
+   "titre": "Présidentielle 2027 : l'élection avancée d'une semaine, projet d'attentat contre LFI, le récap hebdo",
+   "date": "2026-12-25"
+  },
+  {
+   "n": 25,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/25/en-coree-du-sud-le-parti-democrate-au-pouvoir-fragilise-par-une-forte-mobilisation-etudiante_6825272_3210.html",
+   "titre": "En Corée du Sud, le Parti démocrate au pouvoir fragilisé par une forte mobilisation étudiante",
+   "date": "2026-12-25"
+  },
+  {
+   "n": 26,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/economie/cadeaux-de-noel-la-revente-demarre-sur-fond-de-pouvoir-dachat-en-berne-20261225_EB22QX6BJNDEHBO5TQZEB6BIGM/",
+   "titre": "Cadeaux de Noël : la revente démarre, sur fond de pouvoir d’achat en berne",
+   "date": "2026-12-25"
+  },
+  {
+   "n": 27,
+   "nom": "Actu.fr",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNUmdMVkY3ck1weXBiMWoyeFVGT2NtRXl6OFdRNkNHX3hYZWRyb3FPb1R4a2d4R3lpd0RIalpyMWlzUVZtc1VpcG1GWDdZcU8yalRraFRBWHRwWmVGOGp4bEY4X09PUGNBOTJMcHJYSl9IZjNBNHVDMU5yX3Q1a2NJVG0zelBoSVBRN3Y0emx5RXRDclFqOHlFMzRQWXhhWmZ0d1pRa1U3THVIY2ZlQ0tDT3BHU2pxeWZnS2NCcjhubU5rbzEyN0oyWS1uTm9pNUVFZmVGLXVuSGFmMldzLWZCN3hHRmVRTGc?oc=5",
+   "titre": "Nancy : le préfet interdit les manifestations, mais autorise un rassemblement au centre-ville ce samedi",
+   "date": "2026-12-25"
+  },
+  {
+   "n": 28,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/societe/lego-parfums-jouets-les-cadeaux-de-noel-envahissent-les-plateformes-de-revente-1263796?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "Lego, parfums, jouets… Les cadeaux de Noël envahissent les plateformes de revente",
+   "date": "2026-12-25"
+  },
+  {
+   "n": 29,
+   "nom": "20 Minutes",
+   "url": "https://www.20minutes.fr/economie/4272097-20261225-peine-deballes-cadeaux-noel-revendent-deja-ligne?at_medium=display&at_campaign=149",
+   "titre": "À peine déballés, les cadeaux de Noël se revendent déjà en ligne",
+   "date": "2026-12-25"
+  },
+  {
+   "n": 30,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/economie/cadeaux-de-noel-la-revente-demarre-deja-sur-internet-portee-par-la-baisse-du-pouvoir-d-achat-32030526.php",
+   "titre": "Cadeaux de Noël : la revente démarre déjà sur internet, portée par la baisse du pouvoir d’achat",
+   "date": "2026-12-25"
+  },
+  {
+   "n": 31,
+   "nom": "Centre Presse Aveyron",
+   "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQYnF5UnEzeGpDTHpObktRWlRyTFNhQ0xESFRHVDNvR3VQZUh6U0N4Z2JXX3FyeldkWExrblVtS2EzX2VIVXZNcUZ5V0dPWXRTVFUxcTlERlh2MTA0SkVFLWxQc3ZJT0pyMDVBeVFyNUkydWJ4NURDS0o0bS05VFJUU2hkUVJFQW02QnlYdDNOZGhDU3BXRTFXYUVfUXR2RHhRdFVKOVNuRnJiV1kxendZLTJVRGZ4WEpKY0psTU9WZnA0Um5fWjJQWll2dGZjR1NlUkl1cFVkYTZyZmxpeTJuME5xVTNuZTdvY1gzcDJtSjZKWlVqc1B5Q1lsX2V3Umo0ZmRRM0VLNjdLc0NXY1V3aTZUbzA5U0szUjEwZjVGQXE0Ylk2QlN5eHY1cXZJMk5uanc?oc=5",
+   "titre": "2026 dans le rétro : manifestations, renaissance de l'ancien site de Sam, lutte contre la hausse des carburants... Une année économique et sociale chargée en Aveyron",
+   "date": "2026-12-25"
+  },
+  {
+   "n": 32,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/politique/presidentielle-2027-lfi-denonce-un-amateurisme-apres-lavancement-des-dates-du-scrutin-1263682?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "Présidentielle 2027 : LFI dénonce un « amateurisme » après l'avancement des dates du scrutin",
+   "date": "2026-12-25"
+  },
+  {
+   "n": 33,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/25/decryptage-presidentielle-2027-quels-candidats-pourraient-etre-avantages-par-le-changement-de-dates-13718652.php",
+   "titre": "DÉCRYPTAGE. Présidentielle 2027 : quels candidats pourraient être avantagés par le changement de dates ?",
+   "date": "2026-12-25"
+  },
+  {
+   "n": 34,
+   "nom": "Plein Air",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdnZYd1NSdE5UeGhHd1Z5ZVRpZlhPZEEzNmpKLWpZTkNnTFpJVG1tY0puSmYzbmRVTTE3WDBLOUhkdFZoVmoxWTlvYWh0ZHNOV0MyNUhLcUxmRXBMSi11RDdjNUVJQmxXMVR2WVJIbFFGZFZOZktIS1lpdGpkOV9Nd1dkZDUwekFCdmIxaTl6TkY0bkgtTXFndV9nUjlfNjZLTDFMZmZmVExvWVdodHZpMVYzSVZiUDg5V1dkaA?oc=5",
+   "titre": "Contre la vie chère, la Franche-Comté au rythme d'une contestation durable",
+   "date": "2026-12-25"
+  },
+  {
+   "n": 35,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/societe/education/on-est-obliges-de-trouver-des-palliatifs-apres-les-blocages-des-lycees-des-eleves-se-tournent-vers-le-soutien-scolaire-pour-combler-le-retard-20261225_VA6VGE5XWNGYTOBX5T7NCBBS5I/",
+   "titre": "«On est obligés de trouver des palliatifs» : après les blocages des lycées, des élèves se tournent vers le soutien scolaire pour combler le retard",
+   "date": "2026-12-25"
+  },
+  {
+   "n": 36,
+   "nom": "L'Humanité",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQT2Fnay0zb3lmUjh5WXdhclJCdnA3aDFRd3g2TUZpWTJscXRPN1hqaURqSkp5NEhmcVdTUDhMYXpHZkJxSTBOajh1OXBPR3NXSHpnSE5aNWNveUFKTXJRelBvbVB3UnRLYnJDVGh6MjREOUxVSDUzWmFMTW5DSFl0MXRjQWFzQzY2TFZpWGhPbnFZWC01V0FaLWM1UU1fa1BHWW41SHZmdlh2U1owY21GRzNkcGI0Z0F6QXF1MEdJTng4VkcxTDV3dm9XSU94T1FnVjF2a0wteW92TFkxWmZnTDhaWmRCUjBMN3c4cGpQbXUtTjRDN3U0bF9qN0FQT0E?oc=5",
+   "titre": "« Le mouvement lycéen montre que l’avenir se conjugue au présent » : le philosophe Michaël Fœssel décrypte la mobilisation de la Gen Z",
+   "date": "2026-12-25"
+  },
+  {
+   "n": 37,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/economie/video-il-y-a-une-banalisation-des-pratiques-de-la-seconde-main-note-maurane-nait-mazi-juriste-et-experte-seconde-main_VN-202612250131.html",
+   "titre": "\"Il y a une banalisation des pratiques de la seconde main\", note Maurane Nait Mazi, juriste et experte seconde main",
+   "date": "2026-12-25"
+  },
+  {
+   "n": 38,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/politique/colere-des-maires-plusieurs-elus-refusent-la-prime-versee-par-l-etat_8344061.html#xtor=RSS-3-%5Bpolitique%5D",
+   "titre": "Colère des maires : plusieurs élus refusent la prime versée par l’État",
+   "date": "2026-12-25"
+  },
+  {
+   "n": 39,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/economie/consommation/les-francais-sont-plus-decomplexes-que-leurs-voisins-europeens-la-seconde-main-s-impose-desormais-parmi-les-cadeaux-de-noel-meme-si-certains-ont-encore-peur-d-etre-percus-comme-radins_AD-202612250128.html",
+   "titre": "Les Français sont plus décomplexés que leurs voisins européens: la seconde main s'impose désormais parmi les cadeaux de Noël (même si certains ont encore peur d'être perçus comme radins)",
+   "date": "2026-12-25"
+  },
+  {
+   "n": 40,
+   "nom": "France 24",
+   "url": "https://www.france24.com/fr/am%C3%A9riques/20261225-cuba-la-chine-met-en-garde-washington-contre-toute-intervention-militaire",
+   "titre": "Cuba : la Chine met en garde Washington contre toute intervention militaire",
+   "date": "2026-12-25"
+  },
+  {
+   "n": 41,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/25/presidentielle-2027-suppression-des-droits-de-succession-taxation-des-grandes-fortunes-ce-que-proposent-les-candidats-sur-les-heritages-13710661.php",
+   "titre": "Présidentielle 2027 : suppression des droits de succession, taxation des grandes fortunes... ce que proposent les candidats sur les héritages",
+   "date": "2026-12-25"
+  },
+  {
+   "n": 42,
+   "nom": "Linternaute.com",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWUtNY3pfOTBmMWtCM0hfRkhETXQ2SDA4Y3dqeGU4ZklOeHlwRXhfUkhhbnlvYld6M295Q2FqTVdtVVoyRGY4SDNNUWNVemdUQW9jNlNGc2l6TFJUSk5yNXB4TF9DaWNHSFctQ0Q4cm1yYVgzSGZEOXpRcXJqVWkyQ1hRcEt3UEVIdjRxMTVENmVrbFoxdU9MUndaTHdENlpzaVdOY0JIQzQ2UnE2TlVXMnJTcExVb2R5ZFR2VG9Yc05KeUtiM2Fzcy1ITWVRMl9PV2k3c05NYTlMQ0IzVGJDVjdtaV8?oc=5",
+   "titre": "Candidats à la présidentielle 2027 : la liste des candidats déclarés à jour (décembre 2026)",
+   "date": "2026-12-25"
+  },
+  {
+   "n": 43,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-david-lisnard-decroche-de-notre-barometre-des-reseaux-et-retrouve-la-troisieme-place-derriere-jean-luc-melenchon-et-marine-le-pen_AN-202612250016.html",
+   "titre": "Présidentielle 2027: David Lisnard décroche de notre baromètre des réseaux et retrouve la troisième place derrière Jean-Luc Mélenchon et Marine Le Pen",
+   "date": "2026-12-25"
+  },
+  {
+   "n": 44,
+   "nom": "20 Minutes",
+   "url": "https://www.20minutes.fr/politique/4271800-20261225-presidentielle-2027-faire-chantage-affectif-noel-strategie-risquee?at_medium=display&at_campaign=149",
+   "titre": "Présidentielle 2027 : Faire du chantage affectif à Noël « est une stratégie risquée »",
+   "date": "2026-12-25"
+  },
+  {
+   "n": 45,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/25/comment-les-tradeurs-de-petrole-ont-transforme-le-blocus-d-ormuz-en-bonus-record_6825237_3234.html",
+   "titre": "Comment les tradeurs de pétrole ont transformé le blocus d’Ormuz en bonus record",
+   "date": "2026-12-25"
+  }
+ ],
+ "genere": "2026-12-26T08:30:10.875233+00:00"
+}
