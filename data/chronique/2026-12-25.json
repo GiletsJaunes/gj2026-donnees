@@ -58,7 +58,7 @@
  "jour_long": "vendredi 25 décembre",
  "acte": "",
  "auteur": "automatique",
- "essais_ia": 2,
+ "essais_ia": 3,
  "sources": [
   {
    "n": 1,
@@ -307,74 +307,74 @@
   },
   {
    "n": 36,
+   "nom": "actu-locale.fr",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNTFtMXRNZk03ejB2czh0cDhHcUNlX285Y1ZFekJib0VEU0x4TTZIMVJ4enVhR2RfR2pNTEdLLURndWc3OWZKMU53cHAzWmRpWW9WMWlsT3RjRWJ6S29TT0daUXhxOEtoZFYyUTVndTlnRngxekg0MjFsUmVCeUlESDFOZFY0R3JKVkR6N0pOX2pKcTlnSUFPSkpR?oc=5",
+   "titre": "Les manifestations à Toulouse : un coup dur pour les commerçants",
+   "date": "2026-12-25"
+  },
+  {
+   "n": 37,
    "nom": "L'Humanité",
    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQT2Fnay0zb3lmUjh5WXdhclJCdnA3aDFRd3g2TUZpWTJscXRPN1hqaURqSkp5NEhmcVdTUDhMYXpHZkJxSTBOajh1OXBPR3NXSHpnSE5aNWNveUFKTXJRelBvbVB3UnRLYnJDVGh6MjREOUxVSDUzWmFMTW5DSFl0MXRjQWFzQzY2TFZpWGhPbnFZWC01V0FaLWM1UU1fa1BHWW41SHZmdlh2U1owY21GRzNkcGI0Z0F6QXF1MEdJTng4VkcxTDV3dm9XSU94T1FnVjF2a0wteW92TFkxWmZnTDhaWmRCUjBMN3c4cGpQbXUtTjRDN3U0bF9qN0FQT0E?oc=5",
    "titre": "« Le mouvement lycéen montre que l’avenir se conjugue au présent » : le philosophe Michaël Fœssel décrypte la mobilisation de la Gen Z",
    "date": "2026-12-25"
   },
   {
-   "n": 37,
+   "n": 38,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/economie/video-il-y-a-une-banalisation-des-pratiques-de-la-seconde-main-note-maurane-nait-mazi-juriste-et-experte-seconde-main_VN-202612250131.html",
    "titre": "\"Il y a une banalisation des pratiques de la seconde main\", note Maurane Nait Mazi, juriste et experte seconde main",
    "date": "2026-12-25"
   },
   {
-   "n": 38,
+   "n": 39,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/politique/colere-des-maires-plusieurs-elus-refusent-la-prime-versee-par-l-etat_8344061.html#xtor=RSS-3-%5Bpolitique%5D",
    "titre": "Colère des maires : plusieurs élus refusent la prime versée par l’État",
    "date": "2026-12-25"
   },
   {
-   "n": 39,
+   "n": 40,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/economie/consommation/les-francais-sont-plus-decomplexes-que-leurs-voisins-europeens-la-seconde-main-s-impose-desormais-parmi-les-cadeaux-de-noel-meme-si-certains-ont-encore-peur-d-etre-percus-comme-radins_AD-202612250128.html",
    "titre": "Les Français sont plus décomplexés que leurs voisins européens: la seconde main s'impose désormais parmi les cadeaux de Noël (même si certains ont encore peur d'être perçus comme radins)",
    "date": "2026-12-25"
   },
   {
-   "n": 40,
+   "n": 41,
    "nom": "France 24",
    "url": "https://www.france24.com/fr/am%C3%A9riques/20261225-cuba-la-chine-met-en-garde-washington-contre-toute-intervention-militaire",
    "titre": "Cuba : la Chine met en garde Washington contre toute intervention militaire",
    "date": "2026-12-25"
   },
   {
-   "n": 41,
+   "n": 42,
    "nom": "La Dépêche",
    "url": "https://www.ladepeche.fr/2026/12/25/presidentielle-2027-suppression-des-droits-de-succession-taxation-des-grandes-fortunes-ce-que-proposent-les-candidats-sur-les-heritages-13710661.php",
    "titre": "Présidentielle 2027 : suppression des droits de succession, taxation des grandes fortunes... ce que proposent les candidats sur les héritages",
    "date": "2026-12-25"
   },
   {
-   "n": 42,
+   "n": 43,
    "nom": "Linternaute.com",
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWUtNY3pfOTBmMWtCM0hfRkhETXQ2SDA4Y3dqeGU4ZklOeHlwRXhfUkhhbnlvYld6M295Q2FqTVdtVVoyRGY4SDNNUWNVemdUQW9jNlNGc2l6TFJUSk5yNXB4TF9DaWNHSFctQ0Q4cm1yYVgzSGZEOXpRcXJqVWkyQ1hRcEt3UEVIdjRxMTVENmVrbFoxdU9MUndaTHdENlpzaVdOY0JIQzQ2UnE2TlVXMnJTcExVb2R5ZFR2VG9Yc05KeUtiM2Fzcy1ITWVRMl9PV2k3c05NYTlMQ0IzVGJDVjdtaV8?oc=5",
    "titre": "Candidats à la présidentielle 2027 : la liste des candidats déclarés à jour (décembre 2026)",
    "date": "2026-12-25"
   },
   {
-   "n": 43,
+   "n": 44,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-david-lisnard-decroche-de-notre-barometre-des-reseaux-et-retrouve-la-troisieme-place-derriere-jean-luc-melenchon-et-marine-le-pen_AN-202612250016.html",
    "titre": "Présidentielle 2027: David Lisnard décroche de notre baromètre des réseaux et retrouve la troisième place derrière Jean-Luc Mélenchon et Marine Le Pen",
    "date": "2026-12-25"
   },
   {
-   "n": 44,
+   "n": 45,
    "nom": "20 Minutes",
    "url": "https://www.20minutes.fr/politique/4271800-20261225-presidentielle-2027-faire-chantage-affectif-noel-strategie-risquee?at_medium=display&at_campaign=149",
    "titre": "Présidentielle 2027 : Faire du chantage affectif à Noël « est une stratégie risquée »",
    "date": "2026-12-25"
-  },
-  {
-   "n": 45,
-   "nom": "Le Monde",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/25/comment-les-tradeurs-de-petrole-ont-transforme-le-blocus-d-ormuz-en-bonus-record_6825237_3234.html",
-   "titre": "Comment les tradeurs de pétrole ont transformé le blocus d’Ormuz en bonus record",
-   "date": "2026-12-25"
   }
  ],
- "genere": "2026-12-26T15:14:10.150674+00:00"
+ "genere": "2026-12-26T19:38:49.508867+00:00"
 }
