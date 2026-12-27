@@ -1,0 +1,386 @@
+{
+ "titre": "Samedi 26 décembre : Acte XI",
+ "chapeau": "45 articles ont parlé du mouvement ce jour-là ; aucun chiffre n’a pu être recoupé par des médias de bords différents.",
+ "chiffres": [],
+ "points": [],
+ "recit": [
+  {
+   "texte": "Selon BFMTV, Manifestation à Tel-Aviv à l'appel de Benjamin Netanyahu: 13 policiers blessés, sept évacués pour soins médicaux. Selon lanouvellerepublique.fr, Israël : des milliers de manifestants à Tel-Aviv contre le gouvernement, des policiers blessés. Selon Ouest-France, Des milliers de personnes manifestent à Tel-Aviv contre le gouvernement à l’appel de Benyamin Netanyahou, 31 policiers blessés. Selon BFMTV, \"Venez nombreux\": en Israël, Benjamin Netanyahu appelle à une nouvelle manifestation antigouvernement.",
+   "sources": [
+    4,
+    5,
+    6,
+    8
+   ],
+   "theme": "Répression"
+  },
+  {
+   "texte": "Selon France 24, Des milliers de manifestants à Tel-Aviv contre le gouvernement, nouveaux heurts avec la police (repris par 4 médias). Selon franceinfo, Plusieurs milliers de manifestants à Tel-Aviv pour une nouvelle mobilisation antigouvernementale à l'appel de Benyamin Nétanyahou (repris par 3 médias). Selon Yahoo Actualités, Une autre manifestation antigouvernementale tourne à la violence à Tel-Aviv. Selon Sud Ouest, Israël : « Embraser les rues et attiser les querelles », plusieurs milliers de manifestants à Tel-Aviv pour une nouvelle mobilisation antigouvernementale.",
+   "sources": [
+    1,
+    2,
+    3,
+    7
+   ],
+   "theme": "Le mouvement"
+  },
+  {
+   "texte": "Selon Pressafrik, Vie chère : le collectif Citoyens engagés pour le juste prix alerte sur les risques d'une hausse des hydrocarbures. Selon APS - Agence de Presse Sénégalaise, Vie chère : un collectif prévient contre les répercussions d’une hausse des prix. Selon franceinfo, Vie chère, eau, insécurité... au programme de la visite de Teddy Riner en Guadeloupe ce week-end.",
+   "sources": [
+    25,
+    37,
+    38
+   ],
+   "theme": "Colère sociale"
+  }
+ ],
+ "a_suivre": {
+  "texte": "Le prochain rendez-vous du mouvement est le samedi suivant ; les chiffres de chaque journée sont mis à jour au Baromètre.",
+  "sources": []
+ },
+ "date": "2026-12-26",
+ "numero": 86,
+ "jour_long": "samedi 26 décembre",
+ "acte": "Acte XI",
+ "auteur": "automatique",
+ "essais_ia": 1,
+ "sources": [
+  {
+   "n": 1,
+   "nom": "France 24",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRGdmUTdZUkV4OUdaMEplVUlhVk1tWXZUQzExbGtDUmNQOEJRRkg0SHNQZUZBM1lxWjZwbUgzR1YxZGVTMF80VVFqUUxNZ2ttQTRtTXNoYmV0U1MtQjBuSU9aMnVubElBdUpDZFFCc2tzOWJFeDd0dWJRanNVcUR3VXRKOHI0ZEdqRXhXMEpWWkNUZlpmejVWRDlINU5tUy04WXAzRnA3cFJqRW9kUTE1a3RVLTZmMTkwM0FZeFJhMUs1c2RhRTNfUUR5OEVleEhyeVE?oc=5",
+   "titre": "Des milliers de manifestants à Tel-Aviv contre le gouvernement, nouveaux heurts avec la police",
+   "date": "2026-12-26"
+  },
+  {
+   "n": 2,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/monde/israel/plusieurs-milliers-de-manifestants-a-tel-aviv-pour-une-nouvelle-mobilisation-antigouvernementale-a-l-appel-de-benyamin-netanyahou_8345474.html#xtor=RSS-3-[lestitres]",
+   "titre": "Plusieurs milliers de manifestants à Tel-Aviv pour une nouvelle mobilisation antigouvernementale à l'appel de Benyamin Nétanyahou",
+   "date": "2026-12-26"
+  },
+  {
+   "n": 3,
+   "nom": "Yahoo Actualités",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNLUxhamtrblVMV3Q1cHVYVU5mTUJ4QzVVcmFPZGQ1RzBEYnhtcWhGMnBKcGhxSTdwZHpfX1VHR01IS2cySkNORFZUT3ZkM2Fkd3Q1WDZUbnlENzN5eHJra05kLXVnNjRFOGt5TXJESS1PWENXekp3am1MTXF6SVNzR1lNcjJ3VWJFcHNVa05pcmc1czh4dmpOSFVKalBwVnRPSkE?oc=5",
+   "titre": "Une autre manifestation antigouvernementale tourne à la violence à Tel-Aviv",
+   "date": "2026-12-26"
+  },
+  {
+   "n": 4,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/international/moyen-orient/israel/manifestation-a-tel-aviv-a-l-appel-de-benjamin-netanyahu-13-policiers-blesses-sept-evacues-pour-soins-medicaux_AD-202612260255.html",
+   "titre": "Manifestation à Tel-Aviv à l'appel de Benjamin Netanyahu: 13 policiers blessés, sept évacués pour soins médicaux",
+   "date": "2026-12-26"
+  },
+  {
+   "n": 5,
+   "nom": "lanouvellerepublique.fr",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPM3ZZanQwQ1BZY3N6Vl81cVlJSGJ0anBzRkEzUzZmb0g1NWFVR0Y4ZDZHYTJqMjlrOTNKM0hENVo2TVNyRnBBRmpLVk83QVg5QjRxZ1hMVXNxbkxLWEZGcm5UWkpuSWtWTXlvSno1cW5HSURXbWlWRDJfMFhlbTVVcnBzeDMyNVZtX2dxSlFrakdWTlF5Nkt5ekdDMTNaQzdUclQtVW96bTl2RV9ObWk3UWg5Vm1MZE1jdnN6Y0IyY0ttNzdDQllZd3VDQjQwckgydTdXUXg2VlRQZHEyTTc1RQ?oc=5",
+   "titre": "Israël : des milliers de manifestants à Tel-Aviv contre le gouvernement, des policiers blessés",
+   "date": "2026-12-26"
+  },
+  {
+   "n": 6,
+   "nom": "Ouest-France",
+   "url": "https://www.ouest-france.fr/monde/israel/des-milliers-de-personnes-manifestent-a-tel-aviv-contre-le-gouvernement-13-policiers-blesses-6793c7a6-0179-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+   "titre": "Des milliers de personnes manifestent à Tel-Aviv contre le gouvernement à l’appel de Benyamin Netanyahou, 31 policiers blessés",
+   "date": "2026-12-26"
+  },
+  {
+   "n": 7,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/international/moyen-orient/israel/israel-embraser-les-rues-et-attiser-les-querelles-plusieurs-milliers-de-manifestants-a-tel-aviv-pour-une-nouvelle-mobilisation-antigouvernementale-32037533.php",
+   "titre": "Israël : « Embraser les rues et attiser les querelles », plusieurs milliers de manifestants à Tel-Aviv pour une nouvelle mobilisation antigouvernementale",
+   "date": "2026-12-26"
+  },
+  {
+   "n": 8,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/international/moyen-orient/israel/venez-nombreux-en-israel-benjamin-netanyahu-appelle-a-une-nouvelle-manifestation-antigouvernement_AD-202612260166.html",
+   "titre": "\"Venez nombreux\": en Israël, Benjamin Netanyahu appelle à une nouvelle manifestation antigouvernement",
+   "date": "2026-12-26"
+  },
+  {
+   "n": 9,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/26/israel-benyamin-netanyahou-appelle-a-une-nouvelle-manifestation-a-tel-aviv-contre-son-successeur-gadi-eisenkot_6825498_3210.html",
+   "titre": "Israël : Benyamin Nétanyahou appelle à une nouvelle manifestation à Tel-Aviv contre son successeur, Gadi Eisenkot",
+   "date": "2026-12-26"
+  },
+  {
+   "n": 10,
+   "nom": "La Croix",
+   "url": "https://www.la-croix.com/societe/meurthe-et-moselle-mobilisation-pour-retrouver-une-adolescente-disparue-20261226",
+   "titre": "Meurthe-et-Moselle : mobilisation pour retrouver une adolescente disparue",
+   "date": "2026-12-26"
+  },
+  {
+   "n": 11,
+   "nom": "France 24",
+   "url": "https://www.france24.com/fr/asie-pacifique/20261226-violences-au-bangladesh-avant-l-hypoth%C3%A9tique-retour-de-hasina",
+   "titre": "Violences au Bangladesh avant l'hypothétique retour de Hasina",
+   "date": "2026-12-26"
+  },
+  {
+   "n": 12,
+   "nom": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPWVNzZlZhUWtvV2lNUzU0bUdJRnVaaDFuQWV0cHJzRTF1cmV3MnJ1czRRdjBrTE5aT0FhcVdBelA2RVZrS21CMGF0RXpRWk9xQzkyOFF1akkzS0JSd1hua2JFdWg1VklQR3gzZXVCR1lFN2U2bTBIZmc2RDd2NW1fLVdFZ3hrT0JGR2lIU2dqc3BVZ1JsWWJZTWVLWjRiMGcyajdxV05OYkVVR0R3a0dQN19iVUtJSlNDeGFUX1lVMG56eUVzYTdwbmthYWJNb2J2cHNqVi1fWkxBOExDLVBJbFp1RnAzUzRjRTZmNUp1Z3dKS3NxbE1pM1hhZ2RPMEp6MFhpSXkxUi1NZkoyU3FReGFjTEdkMUxxU3FkM3BRLTJpa2lvMTk3MUt3d1A0b1laZGx1MlNCY2ZWM3NhMGJ3?oc=5",
+   "titre": "« Ça a politisé des jeunes » : deux mois après le blocus des lycées à Saint-Brieuc, Joseph, 16 ans, raconte le mouvement de l’intérieur",
+   "date": "2026-12-26"
+  },
+  {
+   "n": 13,
+   "nom": "Le Parisien",
+   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOM2wyTzZXMTRnZElUMnVYbWl6YUkxbnFHVU1mNGF2N1ZadHNyVGR2Q0l0V0N6S3JCek0zYkRiQzJiQUNuVXh4VHdodmNTQklxcGtMRGxKZzRBNkFhbV94YWs3VHRQdFlZVUUxT3hpV2N5MnpmVXktVjhfZlhsa3BrdUg4N3FOWWFTdWZUaExLeTd3cERxYXBoZy1sdkQ3OVdRQWRuVTVyLTJRNXZxYmFEUWpxSlo2V1B4bFBid3FfSmlRbzlJM1E4eUdQMHRpUmE5WGNONXM5dXpDaHR6anUzSlpSb1dHRGlQaENEbDlPX3dDeVdmTm13SDRGdGFZcGdlaXBCVThSeGVEZE05clAyMlZKRk81ZDJXTmdJ?oc=5",
+   "titre": "Israël : nouvelles scènes de violence à Tel Aviv lors d’une manifestation à l’appel de Benyamin Netanyahou",
+   "date": "2026-12-26"
+  },
+  {
+   "n": 14,
+   "nom": "Le Télégramme",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMnN0ZFhpVlJGYktaX1RXdXhlNGVRWlJuOGdZMWVJRW1BWnpLTUVKRDdnOWdtQk0zMDRKVHdZOFVxamdtUGltdTNaSjh2NWJRS3JSYWVGcDNud3NzQXhSV3lJeW9ud0JPWmx4X183ajVFZ3RNQnJNZ0FtSU4zaTh3UGdUd3R3b0I2Ynlfd1dNRk1MQzZUWUZRSGkxTjBIMzlnamlqUXRzRHg2a0JQdWc5SWRRZDVCeFJxSjh4UTVEVFd1UXd6SW9USHdmMjNub0xTQzdSUTZjT2xMelRCaDNKQQ?oc=5",
+   "titre": "Treize policiers blessés et trois interpellations lors d’une mobilisation antigouvernementale à Tel-Aviv",
+   "date": "2026-12-26"
+  },
+  {
+   "n": 15,
+   "nom": "RFI",
+   "url": "https://www.rfi.fr/fr/moyen-orient/20261226-isra%C3%ABl-des-milliers-de-manifestants-%C3%A0-tel-aviv-lors-d-une-nouvelle-mobilisation-antigouvernementale",
+   "titre": "Israël: la manifestation antigouvernementale à Tel-Aviv dégénère en violents heurts, sous fond de slogans racistes",
+   "date": "2026-12-26"
+  },
+  {
+   "n": 16,
+   "nom": "Yahoo Actualités",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRUZ3OUVBeXVVRGpLT0hsRm5XYWdxVXhZMXVqaGVIZlVpc210RTk3WDJRbFZJVVFkeVhyak1SaDdxWDU2OXk2S3NVNFhlMXZvVlpSVkp4TW51b00xa1k0azdpdEtaMUg4dmFmUUtHTk5hQ0hwQXl3Uy1OU204dlQxQ2g4Y1p3Zw?oc=5",
+   "titre": "Manifestation en Israël, Ebola en RDC et El Niño en Bolivie : les informations de la nuit",
+   "date": "2026-12-26"
+  },
+  {
+   "n": 17,
+   "nom": "Libnanews",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeDJodjNET0I5dkNLQTM0YjZvbDZ5OUIzb2J6cVloc2xLTXJOWXYtS2M0QnRsSnVxSmtpbGZOME5aY3l4dWNLVlRkWHpPZHI3X2h1NFFRZmtlc0JVekRGNDhnN2hXUFp2aUF3cjRMcFpGYWJoejMtQ0Q4WXZqUEd5ZHZoZVQwV2xJaW9vZi1iX09lcHdwTTlhOHpRaW1kOUNFTW1Hb3pJenI?oc=5",
+   "titre": "Israël : nouvelles manifestations contre Eisenkot, qui dénonce l’incitation à la haine",
+   "date": "2026-12-26"
+  },
+  {
+   "n": 18,
+   "nom": "TF1 Info",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPbllodlh3S0FXVnFMX0Z3SWc0YlpPZm1vV0oteUhFWERzbnJtRE5GTG1zV1R5NV96QkxuX2x0MkNNQjZqeXZ4MnNXZTVMNXVXYXVFS3NlQ19wQWVkNkVWcjY1NE5OSU1YVTRTdk1FOXoyLUIydDRIOWNMSHRMUjFJYlJxYVoxbFFvOXhacDA5NXRIaktrcUxqT25xMmR1WF9JNF8tbVl3WUZ0YTJoSVZyZXlJa1I5TE1ZaGczb2JmemgwUVlhYTlnX2t3MjJvMTFWVlhUb0taMjBfZGw5ckZfT0h2eTFvZzRGcXAzeE1NUWhrMEh5?oc=5",
+   "titre": "Israël : plusieurs milliers de personnes manifestent contre le gouvernement, 13 policiers blessés",
+   "date": "2026-12-26"
+  },
+  {
+   "n": 19,
+   "nom": "Rhône FM",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR05pa1hVM05WX0owNmFkV0VUT3k2VzNQRW5zaVNld0JEVTR0dlAxV0c1VGxTWXk2a3EyWUcwZlViMmk3WHpEaDUyOVpNemJwbHUwOW9pMGF3dXZQR193TEsyRVNGUGR4ZVh1MnA0UjEyZHVwVWVkaHZsQ3BqQzJqUkxNQ0xhYWN6RTNXT2YzdmZyVE5Rb19jc0ZoOTFjMy1mX3doaDhB?oc=5",
+   "titre": "Plusieurs milliers de manifestants anti-gouvernementaux à Tel-Aviv",
+   "date": "2026-12-26"
+  },
+  {
+   "n": 20,
+   "nom": "Ici Beyrouth",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOM1VXbDg2eW1fVFpZdjFHRUFKYktHSnV3WUpYRTd0S1FQakp6U183eERCTXJKQlRJaGZJVU93SnJfMVM2SXZ0OTRFWkYwNUJxTFJHa093czMtVW41a0ZjQUNmT05uOUVodi16YlE0QUVnZEozV3hSN3REZHlyaUVhNUxGOXlFTkpSeGdpal9oaFJOdnpKYmY1QkhjZ0dlY1l2UkV2ZXBkWWdHXzJPeEd1bTdud050R2JNLTBoaTd1MkdqbjJrR3JtUHQ5VzJMS2RoT08tbENGMXZqZw?oc=5",
+   "titre": "Le Hezbollah bloque les accès à l’aéroport de Beyrouth et promet de poursuivre la mobilisation",
+   "date": "2026-12-26"
+  },
+  {
+   "n": 21,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/international/israel-dispositif-policier-denvergure-a-tel-aviv-pour-eviter-des-debordements-lors-dune-nouvelle-manifestation-contre-le-gouvernement-de-gadi-eizenkot-1264120?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "Israël : dispositif policier d'envergure à Tel Aviv pour éviter des débordements lors d'une nouvelle manifestation contre le gouvernement de Gadi Eizenkot",
+   "date": "2026-12-26"
+  },
+  {
+   "n": 22,
+   "nom": "Periskopi",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSk44R1hRamtQa3ZpZllDY1lod0ZuZGRsWDUwWEZENzVSOHF6eDBKcW5lU09rZ3hidjFGaVVrTDNEd1hIZGNvOVNoRzdMUGhkZk1MTlZtQThxR1cxTDZUX0xqVENQQnNIaktpaWVGQTNhTm1ZMkV6X1I2VlA0eUJEMkh0TlVMekx4UnlMdzlHOWpvWEE0YTdvQlc2TWpxX1Z3akFDLWZNUQ?oc=5",
+   "titre": "Factures d’électricité élevées : une manifestation annoncée le 9 janvier à Pristina",
+   "date": "2026-12-26"
+  },
+  {
+   "n": 23,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/26/a-paris-28-personnes-interpellees-apres-des-degradations-lors-de-manifestations-sauvages-annonce-la-prefecture-de-police_6825520_3224.html",
+   "titre": "A Paris, 28 personnes interpellées après des dégradations lors de « manifestations sauvages », annonce la Préfecture de police",
+   "date": "2026-12-26"
+  },
+  {
+   "n": 24,
+   "nom": "franceinfo",
+   "url": "https://france3-regions.franceinfo.fr/grand-est/bas-rhin/strasbourg-0/luka-toujours-introuvable-on-est-convaincus-qu-il-est-vivant-les-recherches-se-poursuivent-deux-semaines-apres-sa-disparition-3471830.html#xtor=RSS-3-[lestitres]",
+   "titre": "Luka toujours introuvable : \"on est convaincus qu'il est vivant\", les recherches se poursuivent deux semaines après sa disparition",
+   "date": "2026-12-26"
+  },
+  {
+   "n": 25,
+   "nom": "Pressafrik",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQX0NYUHVreUZGbW1neVhSVEpVcHZNZ0VMYXR2VWVDOHJKYWRwZk16U2xqYllFV044YWt3dmFHaEwwc3V6Q3JocjVhdk54WmREUlVtUUM5UWZ4eUZjUWhiVWVqak9lM1BKZVR3OWZncG9xd0tSSDhZUjZjWXZrVmRoMWZxUWlFeC1odVZqc1hJc3VHb0pIMHdsT2dPU3lqWVJ3d2hKNGY5X3BuTTlVRGdaeTFhUnViNmZBZ2dPdnUxS1hyakRUT3EycURjV1FXX2h1Q05hdklON1FYd19oN0J4aG9McGtSR3c?oc=5",
+   "titre": "Vie chère : le collectif Citoyens engagés pour le juste prix alerte sur les risques d'une hausse des hydrocarbures",
+   "date": "2026-12-26"
+  },
+  {
+   "n": 26,
+   "nom": "IsraJ",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeVluRWlDWmdzeXU0YU1oOVpXWXU1X0prTGthNm9qRnRFYndkcm9QUHZXMUlzRjExYWMwOW1BTHZQSEJMd19mb1Q0NmFHOXJNVUhVcloybEduczZZa2dhdW9TQjhuLUtTaDU1cnVoc0hPRjZsVUJvajNzNk9qaVBUc0xfY2pBWk5IVnFIcWt6TFhlVkJsWEN1VVEwWDQwdUpseTN1SmNmQ1dyMmpYWlZHYkVoLXdvRHRBelZzQzNqeWx4dFNEbFE?oc=5",
+   "titre": "Retrait israélien de Syrie : les dirigeants druzes appellent à manifester, Eisenkot dément",
+   "date": "2026-12-26"
+  },
+  {
+   "n": 27,
+   "nom": "Le Parisien",
+   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOdmxaaFMxZXNHb0RJTmk2ZFFrSlhudGxUdVVfaUpTeDhzSmVveUJta1dmeEpaNjdBNlZDelhOaGlodE01NDlHRVRwSXhKcEtaOWFyTFdTZFpEQU5zbTNjMFdGc3gtRVhldlNMbzc0cS11MFdUUjBVVGV3UVo3TDNSc0dNbGJzSFZkMDFXRmtIVm1kT0V1aTdORTNhd3NaMWdjdkhTWHpJb3NNZ3RyVUVuM0hiUnItU3dzb0JxOVNrbjluMC1ObDQ5UVlHdXZoNTFkY1hZbFMxNWJ2NTlEN3dNMFg1cXpoNWdyeE1Ib3V5QzVJdjRuZmZUU3o4Nmk1MkxrQzJVY05DOEFwSlZRMDd2YUVBaVA4QWozdVE?oc=5",
+   "titre": "Paris : 28 interpellations ce samedi après des « manifestations sauvages » relayées sur les réseaux sociaux",
+   "date": "2026-12-26"
+  },
+  {
+   "n": 28,
+   "nom": "Revolution Permanente",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcVJ5MFI3bmhrV2tCamY2QUV5OC1lVVBGclN1VEl4UHZEX0JmUFlFUlV5blloQXlMV3pQOHBzUmZndzFDbTVROU40TWFrRUZwTGhnQkp1Z2tXTVYwMHlCSmFweGctSTk4NWo0akxoa04yaS0xd1ZROE54OTROTVJOWmFYclY0UktFV1o4blAzeDM0bTJpbHRKa19IbExpaUFiRVZWbTFMU3ExSXZvLUpMWnItNjFwUdIBvgFBVV95cUxOM2ZaM0VZZzM3dkN4dnVYVjhxMGNXSXJ5Uy0yY182bllaQk1VV3ZrREdGUi1zM3dzY2c0TWZnVmhyNUU4OFZzNjFiekZXZkdiQjY1MlJLTXZuNms5UW04U2dzUUdNbmd3WmhhRVVPaVpwRlpESWZ1OFhUZUIwc3RWeXJSa3JlWlBnazdZR0FEUDRyYkJ3aTNyeW94aXNCeFlfSTdYZ3lnX25iYzUya2EwYW1jQ2lZOVpPMERNMmJR?oc=5",
+   "titre": "Toulouse. Un lycéen raconte la répression policière et administrative aux Arènes",
+   "date": "2026-12-26"
+  },
+  {
+   "n": 29,
+   "nom": "IsraJ",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOb2t4MkEyMTMwNHRudG5GWU0yYVpTWHR4VkFha2FrNElFZUZlSUJRY1JLRS1URHhZWWZPSGwwLUQ1MlFkbmNDVl9MeVNBMnp5c0hzdUs2cXg4clU1dHNSajM3VHRzWXdaOG15TU1VUUFjVzhDYTBuQ0xrVEx2alBTQ3YyOWRFSUdHcG9HR29zNVV2UWZJaUV5SllmN2ZaQjVET0ktRW1YSHJ4STM5TFhfd1BQT2JET1ZyNURkXy1FZ0dyRXVrVHpfV2hBdWFtTjRQVzBOM3ZYVGc5OWRpcmc?oc=5",
+   "titre": "La police prévoit des dispositifs renforcés pour encadre la manifestation anti-gouvernementale à Tel Aviv",
+   "date": "2026-12-26"
+  },
+  {
+   "n": 30,
+   "nom": "Revolution Permanente",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOU3JuRWRCQWI1VktDYnNJbnF2N083NnUtXzBLQ3hjS0JyNzBHWG1DTHk1a1NhSE00QkpCM2F2QkJBRFl5TmJqM1hXLWxGRzdGcDUwVlRyQUVTd2J1MjZtc1p0SThrbm1EcEVwVXNLV09fbXkzN3d5MTFSM2MtWk03UFlRblo4dTRFaUQzYU8td1V0ZHBrSFUxUGZscTJNYVlDOVhsV1NrZ0FyNnBvRm1SSjMyZHFUU1NBWS1sNkdn?oc=5",
+   "titre": "Liban : une mobilisation massive contre le gouvernement et la normalisation avec Israël",
+   "date": "2026-12-26"
+  },
+  {
+   "n": 31,
+   "nom": "Le Journal du Centre",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeHlxcHZ3MTMwR2E4RzN4R3lWS3FBTzdUdm1hcHlHYUF6UU5ybFN2T0M1WFRnMndFVGhDdTZ0eG9NM1RuVWlvaVpRY0hWSkhKbGE4R0U0S3BsNjhadXBGSWpFb0puWjEzTHJkcVA0bFZlZGZWUW9nYTl5U0pST0ItUjJTcDNGNm1yTE05UjlGMXJ5eVBtbVZYNlMtVTVOalNYbE5pNWctNE5pcXNJTENlSHBsa3N5M2xOOHdlUEx3Z0VLQkhFbl9jSjl4STZDVVBiZVFr?oc=5",
+   "titre": "Une manifestation festive et revendicative à Nevers sur des airs de musique techno",
+   "date": "2026-12-26"
+  },
+  {
+   "n": 32,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/international/moyen-orient/liban/liban-ce-qui-se-passe-dans-les-rues-est-inacceptable-le-hezbollah-bloque-l-aeroport-de-beyrouth-apres-une-treve-a-noel-32035704.php",
+   "titre": "Liban : « Ce qui se passe dans les rues est inacceptable », le Hezbollah bloque l’aéroport de Beyrouth après une trêve à Noël",
+   "date": "2026-12-26"
+  },
+  {
+   "n": 33,
+   "nom": "Dosya Haber",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNazNLcUU2S3laNXZmTWd1aG00QUR0WXVSM3dGeDNONUExTF9obnVlbVNjbmc4SGJNRU1OcV9zLXZxVWVHV0N0NS0yUHhRTXg0SkhQYjZtMHRzSWhSZUdBZVFxUC1ETVRtdTNoM0I3dHo0Q2FrZ3YzVFVEZVh1S0EzejhwejRxNzZuUWlIVzlsY0c0Y1BQd2tqd0RHcW5KYmVtTXVmMFVNSXJoS2dqTVdqLQ?oc=5",
+   "titre": "Israël : Netanyahou appelle à une mobilisation anti-Eisenkot ce samedi",
+   "date": "2026-12-26"
+  },
+  {
+   "n": 34,
+   "nom": "RFI",
+   "url": "https://www.rfi.fr/fr/moyen-orient/20261226-liban-le-hezbollah-bloque-%C3%A0-nouveau-les-acc%C3%A8s-menant-%C3%A0-l-a%C3%A9roport-de-beyrouth-apr%C3%A8s-une-tr%C3%AAve-%C3%A0-no%C3%ABl",
+   "titre": "Liban: le Hezbollah bloque à nouveau les accès menant à l'aéroport de Beyrouth après une trêve à Noël",
+   "date": "2026-12-26"
+  },
+  {
+   "n": 35,
+   "nom": "l'Opinion",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObWVQTDBzNU44OWpTTFMzbWhKUndRRmhxX3FsZ3pCMXlhLS1ZMjJmaExWbjQxdm1wTnpzNzBFVXFja1pta29mVnpHVDNjM2ZVSmRXbjk3UWsyYlhfOENyWjFibUxxSDhoMkRZTTByZlJ0ZDBxZXQtdkxLemd0UnBIaGV0SGtzSm81Tmo1Nl9ZQ1pLR25tT0R4R0tQRjJIOUlFR2dsYzd4b21NaGk2T2U2dWVhY2c0eTcwTW83S05xZU93emtlRDJiZlIxWkk?oc=5",
+   "titre": "Israël : Netanyahu fait monter la pression sur Eisenkot en appelant à une nouvelle manifestation",
+   "date": "2026-12-26"
+  },
+  {
+   "n": 36,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/societe/police-justice/a-toulouse-lincendie-qui-a-vise-le-principal-fournisseur-de-materiel-de-maintien-de-lordre-revendique-par-des-militants-anti-violences-policieres-20261226_QCJEOGS6WVBOLNXD35NMZXCJMI/",
+   "titre": "A Toulouse, l’incendie qui a visé le principal fournisseur de matériel de maintien de l’ordre revendiqué par des militants anti-violences policières",
+   "date": "2026-12-26"
+  },
+  {
+   "n": 37,
+   "nom": "APS - Agence de Presse Sénégalaise",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSS03UUdISGtfckZXU3ExcVpLaFJSck14QklYYXh1WWxHT1pLYXZKczVQZ2ZOZE9MRnB6SU5EVWMwNkxUVW4zdEhjc21QNXRjUmJXNFF5eGFhZTNKWjRjVVZHVEdCQWl3QUtRcTdXWnkzU3RFdVRQTlhYU1VMbER6bWtHbVdCaDNUQk5rZy1td1hpZkNwRzlYQw?oc=5",
+   "titre": "Vie chère : un collectif prévient contre les répercussions d’une hausse des prix",
+   "date": "2026-12-26"
+  },
+  {
+   "n": 38,
+   "nom": "franceinfo",
+   "url": "https://la1ere.franceinfo.fr/guadeloupe/vie-chere-eau-insecurite-au-programme-de-la-visite-de-teddy-riner-en-guadeloupe-ce-week-end-1770848.html#xtor=RSS-3-[lestitres]",
+   "titre": "Vie chère, eau, insécurité... au programme de la visite de Teddy Riner en Guadeloupe ce week-end",
+   "date": "2026-12-26"
+  },
+  {
+   "n": 39,
+   "nom": "Rhône FM",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZlFGMWI0YjJyd3NTYm5LcDZTLWtWRGUtWW9lTzRwb0cxWm81eDYzLS1Oc2w3Z2xxdzFuZjdpWTd1OVdLMGxiSjJlR0ZZUEREd005dndSVkE4cmp5RXp4TkxJQWQ4aFhmQlh4R0hDWUpiZ2NISENkY0ljY1M0anpweXpUSE14Z0E3TWgxU0tqYmVyVFEwQ0tlSVYyUk1YOHBmdGVWWmF3?oc=5",
+   "titre": "Manifestation anti-gouvernementale à Tel-Aviv: encore des violences",
+   "date": "2026-12-26"
+  },
+  {
+   "n": 40,
+   "nom": "RADIO TELEVISION SENEGALAISE",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQVEdtdVJydGxVWFdyUEE4dlZfbUxzWUMzS0pDRms0U2ZDSVJQVzE3MHUwLUlPS3ZXY1l3Tm5nNnpOYTdOVHc4T1daLWhVWnVXbjYyVHZWR0NOZkFkbDNOdnpiOWNHOFJXQTEwc0ZTWUpMNnkxUnhZSTIxSnFfQ3Q2bll1NV9wUFNtTnBSanVyLXFwaWlHakV6WGlHRC1mRWhhUUtjZ192M3YzRWEwNl83VS1YcEJUbGJWM0dMcjhXdUZDWE84alNRdUlNSy12MUN0WG5MbVAtQ0FVUDZXVlNfYlVValpxN010MlQ4?oc=5",
+   "titre": "FESCULD 2026 : À THILOGNE, CHEIKHOU OUMAR BA APPELLE À UNE MOBILISATION COLLECTIVE POUR LE DÉVELOPPEMENT DU FOUTA",
+   "date": "2026-12-26"
+  },
+  {
+   "n": 41,
+   "nom": "RFI",
+   "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-international/20261226-le-liban-est-dans-le-sc%C3%A9nario-du-pourrissement-selon-le-politicologue-joseph-bahout",
+   "titre": "Le Liban est «dans le scénario du pourrissement», selon le politicologue Joseph Bahout",
+   "date": "2026-12-26"
+  },
+  {
+   "n": 42,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/international/liban-les-tensions-entre-le-hezbollah-et-le-gouvernement-sintensifient-les-acces-a-laeroport-de-beyrouth-bloques-1264066?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "Liban : les tensions entre le Hezbollah et le gouvernement s'intensifient, les accès à l'aéroport de Beyrouth bloqués",
+   "date": "2026-12-26"
+  },
+  {
+   "n": 43,
+   "nom": "Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSzR2Q1cwMm45RGRtOFNPYW5IU1pWOUh3cnB2aXV6X0gxVDM5MUNSazNFY1FtalFGLWxueEw2ZC05eDJrb05OYUhrOHZ4b3hyTlhvN2w0VC1zUjN1aFJ5dlJtRFNuY3A3Z2pDSE1GWVIxd3FiNXkyR1E4Yjc3SUh0UFRJWG0?oc=5",
+   "titre": "La police israélienne a renforcé la sécurité en réponse aux manifestations.",
+   "date": "2026-12-26"
+  },
+  {
+   "n": 44,
+   "nom": "RFI",
+   "url": "https://www.rfi.fr/fr/podcasts/menaces-sur-l-information/20261226-en-g%C3%A9orgie-l-%C3%A9tau-se-resserre-autour-des-m%C3%A9dias-ind%C3%A9pendants",
+   "titre": "En Géorgie, l'étau se resserre autour des médias indépendants",
+   "date": "2026-12-26"
+  },
+  {
+   "n": 45,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/auto/nous-sommes-conscients-du-desagrement-en-cette-periode-de-fetes-renault-immobilise-plus-de-1-100-voitures-alpine-pour-risque-d-incendie_AD-202612260140.html",
+   "titre": "\"Nous sommes conscients du désagrément en cette période de fêtes\": Renault immobilise plus de 1.100 voitures Alpine pour risque d'incendie",
+   "date": "2026-12-26"
+  },
+  {
+   "n": 46,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/27/israel-heurts-entre-policiers-et-manifestants-lors-d-un-nouveau-rassemblement-a-tel-aviv-contre-le-gouvernement-eisenkot_6825498_3211.html",
+   "titre": "Israël : heurts entre policiers et manifestants lors d’un nouveau rassemblement à Tel-Aviv, contre le gouvernement Eisenkot",
+   "date": "2026-12-26"
+  },
+  {
+   "n": 47,
+   "nom": "The Times of Israël",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNellxYWp0emNHT2Nqb1VZejVhdzRDZFRBeFVlT1dLZDVhazQ0WUstSTktTmtmYzZBcWJyMGNQYjJDWnNjbHlNb2FZOVEyZy1ETHQ5ZllJS3FkblVBT05hZElWbk1qakVwamNfMC1Rd3RmbHl6N0dWdXFXTy0xSFVrUEpXb3BQcTlWamRpLXNEVU5rdnNSek9HclpmYlhpRnQwcUxXQl9oT0Q5UndVU3g1SF84MnFkM0E1SlpGUmt6OTdMT016LWxZZFRSaFRnSHFsU2NkYm1R?oc=5",
+   "titre": "Manifestation antigouvernementale à Tel-Aviv : 5 policiers blessés et 3 manifestants interpellés",
+   "date": "2026-12-26"
+  },
+  {
+   "n": 48,
+   "nom": "BFM",
+   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQSzU1c0VVRDhHZXNhb0RZRGZBSFVQSnZUYVpHajJrZUlkWUZ4eXNCUUhiX2tzLTJEVF9kVXFUWHQxY2NTUHpwaEZ0WnVVNGljSFYwdExSRnMxMU1KblZiTE0zWDA1dEE2RG9uVE1zbi0tVjVBUllqbG1WTFc5Q0Qxc09oWDBfclZJYlJsdjBuaWFWQXotVEl3OF9oNE9fazl6clRXaWpJdXFMZ3BBTDN3U3FyR0FRVlVPRHQtMUlQTHRZU2poanR6N1l1YVNYY0VCdjl2UmZYdFgtSWppdnRMdEJrUzlnZEI1M1Z0ZXBwZWxjRXlFX0tlRXBNOUV3RUJXeUExZ0JWQk1zSDVXNzlLc1dKbWE3dw?oc=5",
+   "titre": "Manifestation à Tel-Aviv à l'appel de Benjamin Netanyahu: 13 policiers blessés, sept évacués pour soins médicaux",
+   "date": "2026-12-26"
+  }
+ ],
+ "genere": "2026-12-27T05:27:26.739612+00:00"
+}
