@@ -1,0 +1,437 @@
+{
+ "titre": "Dimanche 27 décembre : ce que dit la presse",
+ "chapeau": "45 articles ont parlé du mouvement ce jour-là ; aucun chiffre n’a pu être recoupé par des médias de bords différents.",
+ "chiffres": [],
+ "points": [],
+ "recit": [
+  {
+   "texte": "Selon BFMTV, Manifestation antigouvernementale à Tel-Aviv à l'appel de Benjamin Netanyahu: une centaine de personnes interpellées, 31 policiers blessés (repris par 3 médias). Selon BFMTV, Israël : une nouvelle manifestation à l'appel de Benjamin Netanyahu dégénère. Selon Frontières, La participation en forte baisse aux manifestations ce samedi 7 novembre et au moins 360 interpellations après des violences. Selon RFI, RDC: à Beni, les attaques contre les structures de santé fragilisent la riposte contre Ebola.",
+   "sources": [
+    4,
+    10,
+    17,
+    28
+   ],
+   "theme": "Répression"
+  },
+  {
+   "texte": "Selon RTL, Israël : une nouvelle manifestation à l'appel de Netanyahu dégénère à Tel-Aviv, au moins 74 blessés dont 31 policiers (repris par 4 médias). Selon Le Monde, Israël : une centaine de personnes arrêtées après de nouvelles émeutes lors d’un nouveau rassemblement contre le gouvernement de Gadi Eisenkot (repris par 3 médias). Selon ladepeche.fr, Blocage de l'autoroute par les agriculteurs, retour des Gilets jaunes sur les ronds-points, révolte lycéenne... retour sur une année 2026 riche en mobilisations dans le Lot. Selon RTL, Manifestations en Israël : Gadi Eisenkot promet \"d'agir avec fermeté contre ceux qui recourent à la violence\", Netanyahu maintient son appel à la mobilisation.",
+   "sources": [
+    3,
+    5,
+    6,
+    7
+   ],
+   "theme": "Le mouvement"
+  },
+  {
+   "texte": "Selon Sud Ouest, « Vol du patrimoine français », « en colère et tristes » : le BHV, emblématique grand magasin parisien, a fermé ses portes après 170 ans d’existence. Selon Maghreb Émergent, Vie chère et précarité, le Maghreb a grondé toute l’année.",
+   "sources": [
+    19,
+    21
+   ],
+   "theme": "Colère sociale"
+  },
+  {
+   "texte": "Selon Daily Beirut, Zone euro : dette publique record depuis 2012.",
+   "sources": [
+    14
+   ],
+   "theme": "Argent et crise"
+  },
+  {
+   "texte": "Selon Le Figaro, Sébastien Lecornu se rendra en Guyane le 31 décembre auprès des militaires qui luttent contre l'orpaillage illégal (repris par 5 médias). Selon Sud Ouest, Sébastien Lecornu passera le réveillon du Nouvel An en Guyane, auprès des militaires luttant contre l’orpaillage illégal (repris par 4 médias). Selon RFI, Présidentielle 2027: Teddy Riner tente de relancer sa candidature avec un premier meeting en Guadeloupe. Selon 20 Minutes, Présidentielle 2027 : « Dois-je m’excuser d’être noir, sportif et d’avoir réussi ? », interroge Riner en Guadeloupe.",
+   "sources": [
+    1,
+    2,
+    8,
+    9
+   ],
+   "theme": "Politique"
+  }
+ ],
+ "a_suivre": {
+  "texte": "Le prochain rendez-vous du mouvement est le samedi suivant ; les chiffres de chaque journée sont mis à jour au Baromètre.",
+  "sources": []
+ },
+ "date": "2026-12-27",
+ "numero": 87,
+ "jour_long": "dimanche 27 décembre",
+ "acte": "",
+ "auteur": "automatique",
+ "essais_ia": 1,
+ "sources": [
+  {
+   "n": 1,
+   "nom": "Le Figaro",
+   "url": "https://www.lefigaro.fr/politique/sebastien-lecornu-se-rendra-en-guyane-le-31-decembre-aupres-des-militaires-qui-luttent-contre-l-orpaillage-illegal-20261227",
+   "titre": "Sébastien Lecornu se rendra en Guyane le 31 décembre auprès des militaires qui luttent contre l'orpaillage illégal",
+   "date": "2026-12-27"
+  },
+  {
+   "n": 2,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/politique/sebastien-lecornu/sebastien-lecornu-passera-le-reveillon-du-nouvel-an-en-guyane-aupres-des-militaires-luttant-contre-l-orpaillage-illegal-32041404.php",
+   "titre": "Sébastien Lecornu passera le réveillon du Nouvel An en Guyane, auprès des militaires luttant contre l’orpaillage illégal",
+   "date": "2026-12-27"
+  },
+  {
+   "n": 3,
+   "nom": "RTL",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQSUhJMW9YVUtkMHFaY1VwSTBBWVFWMzJ0Mk1NUVQ2aWJzSlM2UWNWeDFrSG5tYXpucFhzeGg1TkR2NER4WXk1NlN2bmNVY0c5RXY2aUI4TEwwZmdFRDNqYTBZb0RRUFhGSjU2dGdvREhDVHZFNWhVMFY0Q2E0ZGQzM1hPczhERHRzNUVkYU9sZGg2WVhmRnp3end1YUJSMzg1Q2VEd1NaT2g5dXM1TlV3Ty1vM29PamFZdXRVaFJJM01UVW1MQzRxaWxHaVVPLU5wUDNqbFJsTmFGQU91YTNxSTZMTTlhd1U4RzgzSlppR05XU3RvN0E?oc=5",
+   "titre": "Israël : une nouvelle manifestation à l'appel de Netanyahu dégénère à Tel-Aviv, au moins 74 blessés dont 31 policiers",
+   "date": "2026-12-27"
+  },
+  {
+   "n": 4,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/international/moyen-orient/israel/manifestation-antigouvernementale-a-tel-aviv-a-l-appel-de-benjamin-netanyahu-une-centaine-de-personnes-interpellees-31-policiers-blesses_AD-202612270167.html",
+   "titre": "Manifestation antigouvernementale à Tel-Aviv à l'appel de Benjamin Netanyahu: une centaine de personnes interpellées, 31 policiers blessés",
+   "date": "2026-12-27"
+  },
+  {
+   "n": 5,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/27/israel-une-centaine-de-personnes-arretees-apres-de-nouvelles-emeutes-lors-d-un-nouveau-rassemblement-contre-le-gouvernement-de-gadi-eisenkot_6825877_3210.html",
+   "titre": "Israël : une centaine de personnes arrêtées après de nouvelles émeutes lors d’un nouveau rassemblement contre le gouvernement de Gadi Eisenkot",
+   "date": "2026-12-27"
+  },
+  {
+   "n": 6,
+   "nom": "ladepeche.fr",
+   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOU3dWcmRTb2RJT0tZeDRzT1cxbVdkU1dJdGFDeERSNTliSl9lQ1B6cjdtUHB6MXVLcmsyaTdmODh6U1VWVldpbVh1aWNfMzgxU1FjbEdoWnJfWDBWMktiTy03dE90VXdEbDJjR2dHT2pIWjVhODdXOHhEQmFVbmRodERVMzZ3bmxyZjEwWnE2ZExUd2NaaE1vTUVneDRCdjhCdzIzdmcxOEw0SDM0WUt0WlpIaVZwRkRhTm1Lc09ueXh2SkJvOTExSnJtLXhTYkotX25hcVNaUG5nODlmQmN1V2dKczIteGpENjR1QmpSWjhKY1dfelp4X1BBc0VsMkdkRGxlVEUtdk1BRjBIaFFXQmZmc183U1Ex?oc=5",
+   "titre": "Blocage de l'autoroute par les agriculteurs, retour des Gilets jaunes sur les ronds-points, révolte lycéenne... retour sur une année 2026 riche en mobilisations dans le Lot",
+   "date": "2026-12-27"
+  },
+  {
+   "n": 7,
+   "nom": "RTL",
+   "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPNmtkejJoYm9iS1dIVGJvMDN0WHExREZuRno2aldCYTRxTVBzQXhqcHlsaE9tSVVTUUxVSVdRc281ei05VktRNWZxZU9aVHBmcnhLX0JaNG81dXVHa2JFUlVHR0hnYkJMaDJoM1U5bkIwNXVhdlR2cnJXNFJiVEdTMVd4T0pBUjhNNjhtekU2dHRDWUJWY01PLXNkdlpjbUEwUjRmVFhzZHNFZWx5N1RJMWF6NFhjVjJzaUN6enVuTms5aTd5UXBmWjNRbGhUcERnZ0xMTkRNTTRVa0ZRMGszcDk2emxRN3I1bndraVpFM0J4S25qaVR1dHZfWWo5UFhkRlJ1a1JRcWFEVDh2OGlyMldxN0h5eTVLS1o3RTNrbFVCUEpQY2dWUEZB?oc=5",
+   "titre": "Manifestations en Israël : Gadi Eisenkot promet \"d'agir avec fermeté contre ceux qui recourent à la violence\", Netanyahu maintient son appel à la mobilisation",
+   "date": "2026-12-27"
+  },
+  {
+   "n": 8,
+   "nom": "RFI",
+   "url": "https://www.rfi.fr/fr/france/20261227-pr%C3%A9sidentielle-2027-teddy-riner-tente-de-relancer-sa-candidature-avec-un-premier-meeting-en-guadeloupe",
+   "titre": "Présidentielle 2027: Teddy Riner tente de relancer sa candidature avec un premier meeting en Guadeloupe",
+   "date": "2026-12-27"
+  },
+  {
+   "n": 9,
+   "nom": "20 Minutes",
+   "url": "https://www.20minutes.fr/politique/4272189-20261227-presidentielle-2027-dois-excuser-etre-noir-sportif-avoir-reussi-interroge-riner-guadeloupe?at_medium=display&at_campaign=149",
+   "titre": "Présidentielle 2027 : « Dois-je m’excuser d’être noir, sportif et d’avoir réussi ? », interroge Riner en Guadeloupe",
+   "date": "2026-12-27"
+  },
+  {
+   "n": 10,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/international/moyen-orient/israel/video-israel-une-nouvelle-manifestation-a-l-appel-de-benjamin-netanyahu-degenere_VN-202612270247.html",
+   "titre": "Israël : une nouvelle manifestation à l'appel de Benjamin Netanyahu dégénère",
+   "date": "2026-12-27"
+  },
+  {
+   "n": 11,
+   "nom": "Le Figaro",
+   "url": "https://www.lefigaro.fr/international/liban-le-hezbollah-jure-de-poursuivre-le-combat-apres-la-mort-de-son-chef-militaire-20261227",
+   "titre": "Liban : le Hezbollah jure de poursuivre le combat après la mort de son chef militaire",
+   "date": "2026-12-27"
+  },
+  {
+   "n": 12,
+   "nom": "Le Figaro",
+   "url": "https://www.lefigaro.fr/international/ici-sans-la-russie-nous-ne-sommes-rien-kaliningrad-redoute-l-extension-du-conflit-ukrainien-a-la-baltique-20261227",
+   "titre": "« Ici, sans la Russie, nous ne sommes rien » : Kaliningrad redoute l’extension du conflit ukrainien à la Baltique",
+   "date": "2026-12-27"
+  },
+  {
+   "n": 13,
+   "nom": "Head Topics",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYVZCN1RKRzd0TVBfUVp3d2NuQVRiWklMZ2gwV1FaRjhsbTNqZEZoSkRodjh1dkZib1hjN1pPOGR1RXgzeHcwVU5RazF1b3gtN2lnVUxNWkIybjRFbEoxX2wwWFMyaUp6Rk5xcTZkejdYNVU2UEk1MDFVNkJfa2VyaWRDM0RTcUFpRVdJOE44Yw?oc=5",
+   "titre": "Israël : une nouvelle vague de manifestations et d'violences à Tel Aviv",
+   "date": "2026-12-27"
+  },
+  {
+   "n": 14,
+   "nom": "Daily Beirut",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWGZXY09WY1dZczBKdWotYUE3OURyZnFuTkF2RVNfQ2dfa3FnMUpJbWJqMWlRanhVdkdBQnBGMW14SVplZGR2X3NncEN4LVFPZnVsSk1ZRE1zOU81bk5DVjN6eGpBcy1hNTlMV2RwVGhJMXlBZXEyZnhYUW1RX0hEMXZEUjZXWWRCbGxYT2NCaUtQemc?oc=5",
+   "titre": "Zone euro : dette publique record depuis 2012",
+   "date": "2026-12-27"
+  },
+  {
+   "n": 15,
+   "nom": "RFI",
+   "url": "https://www.rfi.fr/fr/france/20261227-racisme-en-france-de-marseille-%C3%A0-trappes-la-marche-contre-les-discriminations-prend-fin",
+   "titre": "Racisme en France: de Marseille à Trappes, la marche contre les discriminations prend fin",
+   "date": "2026-12-27"
+  },
+  {
+   "n": 16,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/international/israel-malgre-un-dispositif-policier-sans-precedent-des-heurts-ont-eclate-en-marge-dune-manifestation-contre-le-gouvernement-eizenkot-1264315?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "Israël : malgré un dispositif policier sans précédent, des heurts ont éclaté en marge d'une manifestation contre le gouvernement Eizenkot",
+   "date": "2026-12-27"
+  },
+  {
+   "n": 17,
+   "nom": "Frontières",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMTBpX0I5bXpfUU1JV2RVU0ZEQjhkOXRSVmczZTBBZWVtaTF0Y0pkTm5lYTR0ZTNzSkw2M0tiODZTbEhHTUNQdGNpTGhNR2tvVlh5b1J2WjUwcmF6SmNCQWpkWEpPMlhIUEN0V1ZaRjlFeFBCOFpvaTBRZ21vV1RtdUhXOTZGQjVJa1dlWUt5ZlJqSDNlWUk3M2h4c1ktTE5sblphRDdwWDlPSUxNWFg2akthdjB5dDNudDNIX2FRM2FxNFpucXc1TmVuVk54YWZFcGl3LTg2OUhHRFd5YUN0ZA?oc=5",
+   "titre": "La participation en forte baisse aux manifestations ce samedi 7 novembre et au moins 360 interpellations après des violences",
+   "date": "2026-12-27"
+  },
+  {
+   "n": 18,
+   "nom": "20 Minutes",
+   "url": "https://www.20minutes.fr/politique/4272217-20261227-presidentielle-2027-melenchon-contre-trump-riner-tente-relancer-campagne?at_medium=display&at_campaign=149",
+   "titre": "Présidentielle 2027 : Mélenchon contre Trump, Riner tente de relancer sa campagne",
+   "date": "2026-12-27"
+  },
+  {
+   "n": 19,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/economie/vol-du-patrimoine-francais-en-colere-et-tristes-le-bhv-emblematique-grand-magasin-parisien-a-ferme-ses-portes-apres-170-ans-d-existence-32043446.php",
+   "titre": "« Vol du patrimoine français », « en colère et tristes » : le BHV, emblématique grand magasin parisien, a fermé ses portes après 170 ans d’existence",
+   "date": "2026-12-27"
+  },
+  {
+   "n": 20,
+   "nom": "arabcanadanews.ca",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPN216NEdrdTJqTElSTm5CYVgxS3ljeTl6NUNHaU9xaUNuQ3VJMFd4NTVPRmpZSmVkT281a2RVdE80d3JKcVdldmRuRDBBWlBmLXNGOEFPMzYyMTF5c1VueFFhTmxMaWdHSDl6TjVjLVdvWEtjYVZ5Mk9SWmMwdkZ0ZklNYTZtalBUTjFSYUlmWWtWNVhsbE1mb2FBVkV6Z1ZiOEFhQkE1cHZ0YXNBaGhiVFpPTjdoQ1VkRFlvOEg4WklmZzlDZE53OG8tMTg3OWdicF9EZ2FoaXR1bnF3MElERW9BRV9qREZobzF4ek5zSQ?oc=5",
+   "titre": "Les manifestations à Tel Aviv se transforment en a...",
+   "date": "2026-12-27"
+  },
+  {
+   "n": 21,
+   "nom": "Maghreb Émergent",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTExIX3IwT1dNZm1SSkkzcjQ5bXBTeXpPY1dVZFBBdjFiTG8xR0V5enhPUjJxSGo2Qk9GUlNnbWl2eDdPOFgwZWgwLUc3cWV6M1p5bFR6NS1xWkFaNGdpVTlMY1ktMm9UVFdRV2NpRW9qZXJyMGdtY0dZcURxSks3aDdhLUxIaGRoSGVXdk9SZVhiQQ?oc=5",
+   "titre": "Vie chère et précarité, le Maghreb a grondé toute l’année",
+   "date": "2026-12-27"
+  },
+  {
+   "n": 22,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/international/moyen-orient/conteste-dans-la-rue-et-presse-par-ses-allies-eisenkot-court-contre-la-montre-20261227_5JTQ2R3RNZANVIY2GQ2FCHALI4/",
+   "titre": "Contesté dans la rue, et pressé par ses alliés, Eisenkot court contre la montre",
+   "date": "2026-12-27"
+  },
+  {
+   "n": 23,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/faits-divers/elle-etait-heureuse-pas-depressive-qui-est-joy-valentin-la-lyceenne-de-15-ans-disparue-en-meurthe-et-moselle-la-veille-de-noel_8346071.html#xtor=RSS-3-[lestitres]",
+   "titre": "\"Elle était heureuse, pas dépressive\" : qui est Joy Valentin, la lycéenne de 15 ans disparue en Meurthe-et-Moselle la veille de Noël ?",
+   "date": "2026-12-27"
+  },
+  {
+   "n": 24,
+   "nom": "Charente Libre",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQY1NUOVhBQ2FubzVRZmJvTWs3MkZBZmh6ZU5TNHh4RUlYbTc5LTFDR3BoajJETGF3REdqMFhxbFBqLVpUbG1NZGRqNGt2VmxGbTNJQ3VacXA0dzM5dk1mcGVSQjU1aTZJYW9Pd3JITFlvc2VpMWhjeVFfaHRrdGR4SllPanZMTmViU3BOTHVfZEVFV3lCcnIzSG5UVlVjZnF0WUxHWmhCQVdWYzNQMkFGZGlqR0JPejJmVFl3V3BGS0pacUhGcWxyWmJocjA0OVRyVGtCN0JadFVZOUJJ?oc=5",
+   "titre": "Manifestations à l’appel de Netanyahu et scènes de chaos à Tel-Aviv",
+   "date": "2026-12-27"
+  },
+  {
+   "n": 25,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/elections/presidentielle/presidentielle-2027-comment-les-principaux-candidats-a-la-presidentielle-comptent-s-adapter-au-rechauffement-climatique-32017792.php",
+   "titre": "Présidentielle 2027. Comment les principaux candidats à la présidentielle comptent s’adapter au réchauffement climatique",
+   "date": "2026-12-27"
+  },
+  {
+   "n": 26,
+   "nom": "وكالة سبأ",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5fX3hJRmpqNjlYZ1R1NE15eDVZMjJIRmdqRm0tRTc0cXNBUXZPa19EemJGeTdaYmR5NklTcFVCa21OamhRd2tmSmxiQjUzREE?oc=5",
+   "titre": "Deux marches et un rassemblement armé pour la mobilisation et l'état d'alerte dans le district de Bilad Al-Rus, à Sanaa",
+   "date": "2026-12-27"
+  },
+  {
+   "n": 27,
+   "nom": "franceinfo",
+   "url": "https://france3-regions.franceinfo.fr/hauts-de-france/somme/un-jeune-homme-de-17-ans-decede-lors-d-une-partie-de-chasse-dans-la-somme-3471917.html#xtor=RSS-3-[lestitres]",
+   "titre": "Décès d'un jeune de 17 ans lors d'une partie de chasse dans la Somme : \"ça plonge une famille et une communauté dans une profonde détresse\"",
+   "date": "2026-12-27"
+  },
+  {
+   "n": 28,
+   "nom": "RFI",
+   "url": "https://www.rfi.fr/fr/afrique/20261227-rdc-%C3%A0-beni-les-attaques-contre-les-structures-de-sant%C3%A9-fragilisent-la-riposte-contre-ebola",
+   "titre": "RDC: à Beni, les attaques contre les structures de santé fragilisent la riposte contre Ebola",
+   "date": "2026-12-27"
+  },
+  {
+   "n": 29,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/27/quand-jetais-petit-je-voulais-etre-inventeur-a-17-ans-il-fabrique-piece-par-piece-une-voiture-quil-pourra-piloter-avec-son-telephone-13708627.php",
+   "titre": "\"Quand j’étais petit, je voulais être inventeur\" : à 17 ans, il fabrique pièce par pièce une voiture qu’il pourra piloter avec son téléphone",
+   "date": "2026-12-27"
+  },
+  {
+   "n": 30,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/27/presidentielle-2027-un-double-medaille-olympique-un-petit-neveu-de-charles-de-gaulle-120-personnalites-publient-une-tribune-en-soutien-a-dominique-de-13721596.php",
+   "titre": "Présidentielle 2027 : un double médaillé olympique, un petit-neveu de Charles de Gaulle... 120 personnalités publient une tribune en soutien à Dominique de Villepin",
+   "date": "2026-12-27"
+  },
+  {
+   "n": 31,
+   "nom": "Le Figaro",
+   "url": "https://www.lefigaro.fr/international/pour-la-premiere-fois-en-six-mois-israel-bombarde-le-sud-de-beyrouth-20261227",
+   "titre": "Pour la première fois en six mois, Israël bombarde le sud de Beyrouth",
+   "date": "2026-12-27"
+  },
+  {
+   "n": 32,
+   "nom": "Courrier international",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWDNaQlM3QnUwNi10anotSjZoYXJiUHFsaE1ZUTU5UXp3Vy01MGdwMDVHWm03MDA5NnhWYUdjOHkzT3l3UjhKOENQODFtdlFjTjdvZGdKQ0ZQVloxRFdzR1VSUE8wdGZMNXFpYzJJeXE4TmtDVXhVZERFbEo2ZVZNX2RmOGFfVnZBUDNJM21wTjVsQVBuYmprRVBUWEdwc1BaWGFPcGpGdE5BZ2ZXbXkxd2dmX2FIUWlXVnZ2U1RDTGNGdUF4eVlTMVRlYWRVR0pCWl8tYVhtSlpCdw?oc=5",
+   "titre": "Les manifestations dégénèrent à nouveau en Israël : “C’était le bruit de la guerre”",
+   "date": "2026-12-27"
+  },
+  {
+   "n": 33,
+   "nom": "Le Figaro",
+   "url": "https://www.lefigaro.fr/actualite-france/violence-sociale-alerte-aux-manifestations-sauvages-dans-paris-la-prefecture-de-police-sur-le-qui-vive-20261227",
+   "titre": "Violences : alerte aux manifestations sauvages dans Paris, la préfecture de police sur le qui-vive",
+   "date": "2026-12-27"
+  },
+  {
+   "n": 34,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/politique/dominique-de-villepin/presidentielle-2027-un-projet-serieux-ambitieux-et-realiste-120-personnalites-appellent-les-maires-a-parrainer-dominique-de-villepin-dans-une-tribune-32041171.php",
+   "titre": "Présidentielle 2027 : « Un projet sérieux, ambitieux et réaliste », 120 personnalités appellent les maires à parrainer Dominique de Villepin dans une tribune",
+   "date": "2026-12-27"
+  },
+  {
+   "n": 35,
+   "nom": "Zamin.uz",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOX0pkalA4SEdEVjNTUHVCaEFYbl90ZmNfUUM1dFBmQ3VqYTFGdHhrckpxWmR5blI0X1dDcTVpUWRScjZxQ2tDSy0tU3BmN3lWb2JURlcta0M2ZEtGbEJQenpaU3lraUc4azRtaE5oRUFienRHUjJGd3ZfUUtBdk1yU3I4Zkt0ejhmZjhKVVpyUndwcjA5bG92UDdKUVFDdThpRVVxelJLWVpzT3hzdzdHbE4yME5zR0E2aEFsd0tkbmxzQkJF?oc=5",
+   "titre": "À Tel-Aviv, une manifestation des partisans de Netanyahou dégénère en affrontements (vidéo)",
+   "date": "2026-12-27"
+  },
+  {
+   "n": 36,
+   "nom": "20 Minutes",
+   "url": "https://www.20minutes.fr/societe/4272210-20261227-partie-marseille-plus-mois-marche-contre-racisme-doit-arriver-trappes-dimanche?at_medium=display&at_campaign=149",
+   "titre": "Partie de Marseille il y a plus d’un mois, la marche contre le racisme doit arriver à Trappes ce dimanche",
+   "date": "2026-12-27"
+  },
+  {
+   "n": 37,
+   "nom": "JForum",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPY0lxMUxacUtNS09zSnliYnFFTDljdmM3SzNXaW5ZTzJGbjA4TnZ5QmVIWUJHakNuZUo4QTJNaVJ2cVlTZ21TUktJcU9qZkc4SE5qVmlwRHpHY3ZRMjFwNDhMamx2bnNIaElNeHlwUHdwMTRKeVFJUGJ4MXlSY2Q1MkdUU2FnUWEwMUZNUXhRa25WZw?oc=5",
+   "titre": "Y. Golan réprime avec brutalité et interdit les manifestations",
+   "date": "2026-12-27"
+  },
+  {
+   "n": 38,
+   "nom": "وكالة سبأ",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5sYzdFUk1paWdVUEZDZ3I2WnFpYmdCdGFkSjhMd0dXYVFmd2xuZENURm10b3JGekx5VFltRElQa0l4Y3B3Y0h3LUNTckZtTGs?oc=5",
+   "titre": "Lancement des activités et des manifestations commémorant l'anniversaire annuel du Martyr du Coran à Raymah",
+   "date": "2026-12-27"
+  },
+  {
+   "n": 39,
+   "nom": "وكالة سبأ",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9rXzd0UjZwMjV0MXFPcWJub09CMnJVX0NjRHlBNThFZXpLRGJFczNFaXJJTnNiTDlIdnFDTENNb2p3bGtTUHcxUmJuVUJkM2c?oc=5",
+   "titre": "Manifestation du bureau de la Santé dans la capitale en commémoration de la fête du vendredi de Rajab",
+   "date": "2026-12-27"
+  },
+  {
+   "n": 40,
+   "nom": "Le Parisien",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQQUY3MmpMdDlkM2JyUjVtd2s4SlVoaFRrVzF2TExodkR6SmJvSXNKa1pBM3VtXzdMVmRUakhGWmlFYWJCVGJnRFhiMjgtWkVabjdYRFlSZGtQeEUyUUM4VExMR1c3bENaODFXZlRSQ2NhMFVZczgwdGNvbFBKcDQ2VEJGMktENmpyZ1RFejhIZ1NCRV9BZlRwSFNwNXNSTTBpeW94ODZPMlUxTl9SN0JPRzNoVlZMZzBwbWZsbHpqU2NLQWlfWEJfNnNMaTFWTThwdmo1VS1jZ0lvUUNjd19GTTRuMHNhVDA4Um9kSmRZQWtpbDFBcHIyWm04cDZtc1FMRTVN?oc=5",
+   "titre": "« Quand je ne sais pas, je ne parle pas » : Paul Seixas reste prudent sur la présidentielle 2027",
+   "date": "2026-12-27"
+  },
+  {
+   "n": 41,
+   "nom": "IsraJ",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOempSUlZZcUZaY3NhZ0RWdWIwWjVOYTRXb0F5RnFjY3lpcmxLQUtZQ3R6UXY5c1hRZEEybXZMOThmY0kzaTMxSGVobjJSMVpzTW1fNXVuRzFTTThNZnVmOGNxRzVRSlZHeUoybjFlN3puUUgxOTRZaUY0VWgwclk5V3lYQjNFV3FIVkVCa0IyMEpvLW1zaUxQZUk0cjk?oc=5",
+   "titre": "Manifestation à Tel Aviv : Smotrich désavoue les violences",
+   "date": "2026-12-27"
+  },
+  {
+   "n": 42,
+   "nom": "Head Topics",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOa200TFNDU0g2Yld4SGVTWEh4RjNrRG4tTG40Wl9NNzJNaDZWZnpfV2pjaC1tMlJWS2otckZ0Z1liYzc4R2NDWHdSOW01X1JJTDVUNXpYVXdDd1J2czAwYkxtN1p6ZkZHS2IwalJpWVRLWlc0SDlydDk3aUNabERZcVJITEhhTlRsalZXMW5tanJQUFhOYVE?oc=5",
+   "titre": "Israël : manifestations massives à Tel-Aviv contre le gouvernement",
+   "date": "2026-12-27"
+  },
+  {
+   "n": 43,
+   "nom": "20 Minutes",
+   "url": "https://www.20minutes.fr/politique/4272206-20261227-presidentielle-2027-120-personnalites-dont-29-maires-publient-tribune-soutien-dominique-villepin?at_medium=display&at_campaign=149",
+   "titre": "Présidentielle 2027 : 120 personnalités, dont 29 maires, publient une tribune en soutien à Dominique de Villepin",
+   "date": "2026-12-27"
+  },
+  {
+   "n": 44,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/international/cuba-est-ce-que-les-etats-unis-sont-prets-a-faire-face-a-une-vague-migratoire-et-a-nourrir-10-millions-de-cubains-sinterroge-regis-le-sommier-1264270?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "Cuba : «Est-ce que les États-Unis sont prêts à faire face à une vague migratoire et à nourrir 10 millions de Cubains ?», s'interroge Régis Le Sommier",
+   "date": "2026-12-27"
+  },
+  {
+   "n": 45,
+   "nom": "وكالة سبأ",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5INkFURlZOODc0dXBhTGZsQkw3Sm1pbzU2dWxNUWZtVFJLQ0pmSktPc3Q2MUYwNWxnTHVFTk02TkJ0eWZfeWRDaXNYY19aRmc?oc=5",
+   "titre": "Poursuite des manifestations populaires au Liban contre le pouvoir, avec des blocages de routes à Beyrouth et dans le Sud",
+   "date": "2026-12-27"
+  },
+  {
+   "n": 46,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/monde/israel/plusieurs-milliers-de-manifestants-a-tel-aviv-pour-une-nouvelle-mobilisation-antigouvernementale-a-l-appel-de-benyamin-netanyahou_8345474.html#xtor=RSS-3-[lestitres]",
+   "titre": "Plusieurs milliers de manifestants à Tel-Aviv pour une nouvelle mobilisation antigouvernementale à l'appel de Benyamin Nétanyahou, 31 policiers blessés",
+   "date": "2026-12-27"
+  },
+  {
+   "n": 47,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/27/israel-des-milliers-de-personnes-manifestent-a-tel-aviv-contre-le-gouvernement-apres-lappel-de-benyamin-netanyahu-29-interpellations-et-31-policiers-13721480.php",
+   "titre": "Israël : des milliers de personnes manifestent à Tel-Aviv contre le gouvernement après l'appel de Benyamin Netanyahu, 29 interpellations et 31 policiers blessés",
+   "date": "2026-12-27"
+  },
+  {
+   "n": 48,
+   "nom": "IsraJ",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVFJtaXJ0UFg4aDhEQWh0SFFzeXBvdFM5Ri1SVTM2Y2lNN3RmR2hUUTZsRmFQdk5sZ2VUbGpPVzUtcUxSS25HazFhYUtFWTZBeWs4dWdPbkxkOENPLU5VcGJMVmpEbjV6ZjA3VTRtM3pmZWdSUHhRQUR3OTExZHpfcVViUE9wR2h3dXhmVDZaMGRQX0Q5U2tkMEU1RmhYSEQ4YXFDcjB6SDd4ZmNrRklWeldxSk1aTWJSQmpr?oc=5",
+   "titre": "Manifestations contre le gouvernement: 123 blessés, une centaine d'interpellations",
+   "date": "2026-12-27"
+  },
+  {
+   "n": 49,
+   "nom": "La Libre.be",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPRTZhMTdocXdMQmZkSkZxc1lKYkR4c21HcloydUpIUUExckRGVmtremVHSE1TbG9lbW01UDhyaFgzdFg2cVlaMnlUd2g5NGF0R1g4M3M4T0kwbmZDNktCTEttT2tUZ2JnekJsZ0N5Z2hVY3RPVzRoU2lBcXFzWHJnSVJFU3h6OXVFLUE4aWkyb3B3Vl9fbDgxSlpBc0pHRVR2NXVRZU93c2RKZjhxVGM2OWJReDZOZjRjWUI0RXowelZCckNsZDN4MzBneEpTRzE3OC1lSlJkbGdUNlJYRVBfOENFOG4?oc=5",
+   "titre": "Israël: 31 policiers blessés et 29 manifestants interpellés à Tel-Aviv",
+   "date": "2026-12-27"
+  },
+  {
+   "n": 50,
+   "nom": "Tunisie Numérique",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQWVtelRRenV0VVN2aTVpSnBNYWd2WHhkNVAyS00zWEtsaEljZk02UzMzbEpkMkpfbUlEMjNvVTVYNkU5VkJRcHRyZkZWcXFFa05DWVpWd2hpZ2s1cXdtSWZKcjdSSTg4blJ4UVpfS3NJZU1sLVRmeGtvakhsWHlrbFFmdnREbkExZlhJWGNiT3VHWUV2X3JnZ1JCcURkTVBHNUdyRW5kUExjQXVXaGdtd0FMdk5EbFhLblJGTGYxMjU5cmctOVdaWA?oc=5",
+   "titre": "Mobilisation antigouvernementale à Tel-Aviv: 31 policiers blessés et 29 manifestants interpellés",
+   "date": "2026-12-27"
+  },
+  {
+   "n": 51,
+   "nom": "Anadolu Ajansı",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQaUc0YVlXV0YzREhOSGdJRGlYaEFOZENpNDZlc1NpLTJsdTdzUDA3VTB3dERVV24wVVNfbi0wbjNvdktyQzJ6SWlkZ183WDRibGhSSmhIRTRjV2FBSndjUWY4QlN3a19xR0J6cjQyenEtNnZLRGNCV1Nmb1pLem1zbE5wLXdkdFRwQXdFVzYtRVFwTzJ3YloyZFdtczBFSW1POGlNR2cxaFhHajllbDdtTVBzZzQxMWpLMXh4cnBuSDVoeWtQZWxKVGhJdTlneGhtQlEzUk9BZ3BnM1kwZ1hkUzVmRE1YeFB0VW43Rm5paGdnUkNxdGJKLXMxTml5dw?oc=5",
+   "titre": "Israël : 13 policiers blessés et 10 manifestants interpellés lors d’une manifestation antigouvernementale à Tel-Aviv",
+   "date": "2026-12-27"
+  },
+  {
+   "n": 52,
+   "nom": "maville.com",
+   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQekpFZkladUl2Y25qNk1majRsM3RNMUJxYVdJSEN2SUU2dGdLb0hIMl9YeE43VTVrRW11ZGJ5elJPWnpfMlJjM3czTTFmWGJsWUFqS2xnSW4tWEcyTXljOFJ0NkwwN2NyMGlaMFJ0eVBxVlI3dkx3SWhPRFREd0xGdjh4OXdCVUpQYnVwMXNOYV8zUEp1U3EzUjJrcVJ5U003alh6R2NKOUZkdVRZUl85ZTR1T0pNWkR2WU8wcnZSYmtqVmhZN1NKQlZrNThZTUhxbERYbFNlSlpfeG1Hcjh6ZXpzS2lsbHRJbXhRVUNjWUJCSG1jYTJmR3dUZEpZSUhiWmo0OWJnMnZiRjRQdUFFbGRGMzhhdDBhUjNOaEp3VjA?oc=5",
+   "titre": "Des milliers de personnes manifestent à Tel-Aviv contre le gouvernement à l’appel de Benyamin Netanyahou, 31 policiers blessés",
+   "date": "2026-12-27"
+  },
+  {
+   "n": 53,
+   "nom": "Facebook",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPSEtyTW15aXkxMkpJaU9ZNEdFbmExTkJsb1ZLVEg5ZExScDY4c282dHpJaGpoWURoY09tTVJuRFBEd1lWcXRCUXRWSlRodXFsMnNNNkVreERDYkJoM2xJY0Niby0wSFd6TS1XNWJnZ2cwTHFnQkt1cTAwUzRMZVRpM1YtUlJHRnlzWWpoNnpEYkVaYlNESVpOR3pEQm9udFVEclgzWWVhNjZwMTh4ZTJZQXBNRWZzMWwxOWVXRE02dUV0U2F5M281bVg1a1VLaG9zUVd6RkxNR1NsdzgyVHZPdTRhREZVWXZfeGkyVm95UC1CenVBSWNXRE5rM3JydThZTDhWcnMtdmxnQQ?oc=5",
+   "titre": "La soirée de samedi a été très agitée en Israël comme au Liban, théâtres de manifestations contre les gouvernements en place. À Tel-Aviv, 31 policiers ont été blessés, selon la police israélienne. À Beyrouth, des partisans du Hezbollah ont coupé les accès à l'aéroport. 👉 Retrouvez l'article complet : https://c-de.co/KhZXt",
+   "date": "2026-12-27"
+  }
+ ],
+ "genere": "2026-12-28T10:15:12.092437+00:00"
+}
