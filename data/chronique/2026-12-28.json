@@ -1,0 +1,377 @@
+{
+ "titre": "Lundi 28 décembre : ce que dit la presse",
+ "chapeau": "45 articles ont parlé du mouvement ce jour-là ; aucun chiffre n’a pu être recoupé par des médias de bords différents.",
+ "chiffres": [],
+ "points": [],
+ "recit": [
+  {
+   "texte": "Selon Libération, Lycéen éborgné par un tir de LBD à Tours : «J’ai eu tort de ne pas prendre la peur de mes élèves au sérieux».",
+   "sources": [
+    27
+   ],
+   "theme": "Répression"
+  },
+  {
+   "texte": "Selon Les Dernières Nouvelles d'Alsace, Centre-Alsace. Pourquoi le mouvement de contestation lycéenne n’a pas pris à Sélestat ?. Selon BFMTV, Frappes sur Cuba: des miliers de manifestants se rassemblent dans les capitales européenne pour dénoncer l'attaque américaine. Selon BFMTV, Frappes à Cuba: le président cubain présent à une manifestation devant l'ambassade américaine. Selon Europe 1, «Nous serons tous libres» : à Miami, les exilés Cubains célèbrent les frappes américaines contre le régime de La Havane.",
+   "sources": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "theme": "Le mouvement"
+  },
+  {
+   "texte": "Selon Business AM, D'ici 2027, le Royaume-Uni devrait payer davantage d'intérêts sur sa dette publique que les autres pays du G7.",
+   "sources": [
+    32
+   ],
+   "theme": "Argent et crise"
+  },
+  {
+   "texte": "Selon Sud Ouest, Présidentielle 2027 : le très libéral David Lisnard propose le retour du septennat, renouvelable une fois (repris par 3 médias). Selon Le Figaro, Présidentielle 2027 : face à la poussée de David Lisnard, Jean-Luc Mélenchon prépare une rentrée tambour battant. Selon La Dépêche, Présidentielle 2027 : en cas de victoire, David Lisnard n'exclut pas de démissionner de son poste de Président s'il n'obtient pas la majorité absolue à l'Assemblée. Selon RFI, Présidentielle 2027: Le Pen et Mélenchon en tête, Lisnard s'invite, Philippe décroche à trois mois du premier tour.",
+   "sources": [
+    1,
+    6,
+    14,
+    19
+   ],
+   "theme": "Politique"
+  }
+ ],
+ "a_suivre": {
+  "texte": "Le prochain rendez-vous du mouvement est le samedi suivant ; les chiffres de chaque journée sont mis à jour au Baromètre.",
+  "sources": []
+ },
+ "date": "2026-12-28",
+ "numero": 88,
+ "jour_long": "lundi 28 décembre",
+ "acte": "",
+ "auteur": "automatique",
+ "essais_ia": 1,
+ "sources": [
+  {
+   "n": 1,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/ile-de-france/paris/presidentielle-2027-le-tres-liberal-david-lisnard-propose-le-retour-du-septennat-renouvelable-une-fois-32045766.php",
+   "titre": "Présidentielle 2027 : le très libéral David Lisnard propose le retour du septennat, renouvelable une fois",
+   "date": "2026-12-28"
+  },
+  {
+   "n": 2,
+   "nom": "Les Dernières Nouvelles d'Alsace",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSklxQm9lUmExWHZqY01uUDZ0eVQ2NVVFaks1YTVTYkhFS0JXZThqbEdKcEd4c203RS15OXpNZTdQRTZFRkZwaDBWbmlUcjcxVkpIbG5UZENXNEhhSG9NbGdjRllpMUprOGNoblkyYXl2TTgtM19sblRXNUtFVG1vVDZlU09LRldQWHFvbzBhcmk2R0xuSlJkbVhMSjc0NUV5elo2cnlFemhzc3ZzQTlZ?oc=5",
+   "titre": "Centre-Alsace. Pourquoi le mouvement de contestation lycéenne n’a pas pris à Sélestat ?",
+   "date": "2026-12-28"
+  },
+  {
+   "n": 3,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/donald-trump/frappes-sur-cuba-des-miliers-de-manifestants-se-rassemblent-dans-les-capitales-europeenne-pour-denoncer-l-attaque-americaine_AD-202612280519.html",
+   "titre": "Frappes sur Cuba: des miliers de manifestants se rassemblent dans les capitales européenne pour dénoncer l'attaque américaine",
+   "date": "2026-12-28"
+  },
+  {
+   "n": 4,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-frappes-a-cuba-le-president-cubain-present-a-une-manifestation-devant-l-ambassade-americaine_VN-202612280507.html",
+   "titre": "Frappes à Cuba: le président cubain présent à une manifestation devant l'ambassade américaine",
+   "date": "2026-12-28"
+  },
+  {
+   "n": 5,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/international/nous-serons-tous-libres-a-miami-les-exiles-cubains-celebrent-les-frappes-americaines-contre-le-regime-de-la-havane-1264939?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "«Nous serons tous libres» : à Miami, les exilés Cubains célèbrent les frappes américaines contre le régime de La Havane",
+   "date": "2026-12-28"
+  },
+  {
+   "n": 6,
+   "nom": "Le Figaro",
+   "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-face-a-la-poussee-de-david-lisnard-jean-luc-melenchon-prepare-une-rentree-tambour-battant-20261228",
+   "titre": "Présidentielle 2027 : face à la poussée de David Lisnard, Jean-Luc Mélenchon prépare une rentrée tambour battant",
+   "date": "2026-12-28"
+  },
+  {
+   "n": 7,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/societe/pourquoi-laisse-t-on-faire-trump-a-paris-des-centaines-de-soutiens-a-cuba-apres-les-frappes-americaines-20261228_6L6UEPBXFJHMBMIPSZ2FTCN7M4/",
+   "titre": "«Pourquoi laisse-t-on faire Trump ?» : à Paris, des centaines de soutiens à Cuba après les frappes américaines",
+   "date": "2026-12-28"
+  },
+  {
+   "n": 8,
+   "nom": "Virgule.lu",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQkVxWUdaU1hsY3JRNDAybmtkeERSMkJZNFdSTUduV3E0bms1TEE2cUlUamVIbzRQSFpSbTl0bkZnYmVSUUVWTlAxV3VfT1BiLTFJMjhZV0x0bnE5Wk9SMUZGMWZvQ2tyS1pUWlVKUlR1RnM0TmFfMDN2ZENZQ3QtakhqZWtVOUdIZF95OVBPclU0LXFCM3JmZ3hybHhVTEVsZFJiRzhOVFdHNEdSZ19rVmozODNKSE9yVExPdWZxRzIxTVJ6TUpzcFQyMDBiek1iOTlmeDVhWWhvY2lSZXpkclRn?oc=5",
+   "titre": "Une manifestation de solidarité avec Cuba s’est tenue devant l'ambassade des États-Unis au Luxembourg",
+   "date": "2026-12-28"
+  },
+  {
+   "n": 9,
+   "nom": "Le Figaro",
+   "url": "https://www.lefigaro.fr/international/cuba-des-milliers-de-manifestants-defilent-dans-les-capitales-europeennes-contre-l-agression-americaine-20261228",
+   "titre": "Cuba : des milliers de manifestants défilent dans les capitales européennes contre l’agression américaine",
+   "date": "2026-12-28"
+  },
+  {
+   "n": 10,
+   "nom": "The Times of Israël",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZ2xRTzlpX0J6dmxZUWVsN0FaRTBkWmIxRWFERTFzUGo1dk1TdDVpamgza0swZ2dBNF9PYXhoZTF2ckFEeW03bElQckJQM254ZWpseG8xaDVfRmhZQzUzSTFLQUZKSGNidnNnUTBtWUR0MFE2QjFremllS1dyU0RJWTNpV0Zjc0ltR0Q2enpoTngzYmtvbWROTzZ3dW4zZl8wU2poUjFTT3rSAa4BQVVfeXFMTzB0Ylphc3ZYaEloTUt5Szg4UDlTaHdUUlQ5TW9LWlAxbHIwNmJac0t4TXR0cUl2MjVxdHktVEdjNmF0ajNhZ1lkT1owbU5SRUxodmhXZkN4M0g0aGJQYnp4bzFoYnNqQTQtakMwSEZyYUZTZWNiRVNoMzdlSnZCVFJINVh6djlwUzYtckc1TktqX3dtd3hxVjlVVTlfM0pmT0JUc3ByZ0xQTUk4dWhR?oc=5",
+   "titre": "Netanyahu maintient la pression en appelant à poursuivre les manifestations",
+   "date": "2026-12-28"
+  },
+  {
+   "n": 11,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/la-france-insoumise/video-frappes-americaines-a-cuba-il-n-y-a-aucune-raison-militaire-d-attaquer-cuba-lance-jean-luc-melenchon_VN-202612280446.html",
+   "titre": "Frappes américaines à Cuba: \"Il n'y a aucune raison militaire d'attaquer Cuba\", lance Jean-Luc Mélenchon",
+   "date": "2026-12-28"
+  },
+  {
+   "n": 12,
+   "nom": "L'Yonne Républicaine",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMHBNRFNwWUxzeGYyZEI1SnhCa0cyZ2RsdjlSR0E3TUJyNDQwbVRxYnB3ankwTjlaWGVsYUNJTVFWbzU3cUJRdXRUaS0tN29GNzVlMlZHOEZkbGNnTXVpRGdnY3ZFWnZ2bjVMYUlsd0dDTjR2UjluVzJycHc4emNGcGZDbFRTa2lJRVc0cUlRUmdnTjF1a0hpLUUyTUhRb1c3aHBnTDNfNXd5WlFjZEFwaUpPbmt3WGtKRkxya0hGS2pYWTQ4cUdJNGhVOEM0NzRIdy1CTFZ5VkprNTA?oc=5",
+   "titre": "À Sens, une quarantaine de personnes manifestent contre l’ingérence des États-Unis à Cuba",
+   "date": "2026-12-28"
+  },
+  {
+   "n": 13,
+   "nom": "Bourse Direct",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOdnA4cnRtMEVpZGx0MGtrNWtldTZGMFplZl9WM3JsaVhmdXZxNUJXWWoyVzFqaWlKMGpCZUhEQ1Vqd2JzU3hrUzFERzlJV3hCRWNNYzNSMHdOSFVTMU5XNVdSLTFLM29femFiZUtXcXF3WG03eGNLMWRGY1VZR2ZlcjJ6S09vSlYtNXE5Y0JOZzZGT2FMRktIaWlsMkNRMWkwWk1WMzJYNVRRVHB1Y2sxdG9Td1pQcEo2eFNxeTFIRVNyRmhoVGo1LXdkUzR2OEEweEFaSkVwTVhCY3BOZmNyUV9TYkxTWGV2bGpjemU5ZlBlbF9nTkZHNE1CTl8tSDQ2eFN4NFZzR3BNQQ?oc=5",
+   "titre": "Plusieurs centaines de manifestants à Paris en soutien à la \"résistance\" cubaine",
+   "date": "2026-12-28"
+  },
+  {
+   "n": 14,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/28/presidentielle-2027-en-cas-de-victoire-david-lisnard-nexclut-pas-de-demissionner-de-son-poste-de-president-sil-nobtient-pas-la-majorite-absolue-a-13723081.php",
+   "titre": "Présidentielle 2027 : en cas de victoire, David Lisnard n'exclut pas de démissionner de son poste de Président s'il n'obtient pas la majorité absolue à l'Assemblée",
+   "date": "2026-12-28"
+  },
+  {
+   "n": 15,
+   "nom": "France 24",
+   "url": "https://www.france24.com/fr/france/20261228-plusieurs-rassemblements-en-france-pour-d%C3%A9noncer-l-attaque-am%C3%A9ricaine-%C3%A0-cuba",
+   "titre": "Plusieurs rassemblements en France pour dénoncer l'attaque américaine à Cuba",
+   "date": "2026-12-28"
+  },
+  {
+   "n": 16,
+   "nom": "Programme TV Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNVEFMNlkwUTZnWXhwMGR1aUNlVXFJOW5YTHJFcnA2dnVteGVndWpNZzJ5eEM4V2s2UTBKMXdZeUNBT3Jkc0I2REJpV2h2blc2R2tITjByT3gxOWhKdURHR2FCZ29tOUItOG1fQWQtU2JKb0txQk1TRGtfYmZNUWVuU1MyQ1VPbVhaYU50bjJKSVd5aGtsRlhUNGRrZmp2bjJHaTlzNDdfc1d1eldWbUZIalZaTU1zODg2ekNwTXVSS01OSjNLSWpiLS1Zdl8zWVJvN1VaaTJtWFlBaXJNakZFMkxiSmV5Z0NzNGhOSlQ3OFlieFpYVkEzUnhyYmhHUQ?oc=5",
+   "titre": "L'Invité(e) des matins, \"Hyperpolitique\" : du climat aux lycéens, des mobilisations sans lendemain ? : résumé",
+   "date": "2026-12-28"
+  },
+  {
+   "n": 17,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/28/hugo-apprenti-agricole-de-20-ans-convoque-a-la-gendarmerie-deux-ans-apres-les-manifestations-la-cr-47-mobilisee-autour-du-jeune-homme-13723059.php",
+   "titre": "Hugo, apprenti agricole de 20 ans, convoqué à la gendarmerie deux ans après les manifestations : la CR 47 mobilisée autour du jeune homme",
+   "date": "2026-12-28"
+  },
+  {
+   "n": 18,
+   "nom": "Radio Totem",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNY2h5eVBDcXFiUFJxeUhick5rVUNiTllFZ2pId2ZfX0FlZVl1UG1nem1iTzdKeFlRLUpHQ093OVl0MTAzekZxMzNtemlhUk43VVVzRzdkNGNmMGxYOE1oRkV0UTRxZ21BLWx0NThoQ0x6Z3JuQ21pRXpERnZvQVJkOFNmd3VSQzk3bWF3?oc=5",
+   "titre": "Montauban : une centaine de manifestants en soutien à Cuba",
+   "date": "2026-12-28"
+  },
+  {
+   "n": 19,
+   "nom": "RFI",
+   "url": "https://www.rfi.fr/fr/france/20261228-pr%C3%A9sidentielle-2027-le-pen-et-m%C3%A9lenchon-en-t%C3%AAte-lisnard-s-invite-philippe-d%C3%A9croche-%C3%A0-trois-mois-du-premier-tour",
+   "titre": "Présidentielle 2027: Le Pen et Mélenchon en tête, Lisnard s'invite, Philippe décroche à trois mois du premier tour",
+   "date": "2026-12-28"
+  },
+  {
+   "n": 20,
+   "nom": "La Croix",
+   "url": "https://www.la-croix.com/politique/presidentielle-2027-david-lisnard-ses-reseaux-et-ses-soutiens-20261228",
+   "titre": "Présidentielle 2027 : David Lisnard, ses réseaux et ses soutiens",
+   "date": "2026-12-28"
+  },
+  {
+   "n": 21,
+   "nom": "Le Café pédagogique",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQR3gxelowTVp3WWJuLS1CRS13LXpDS1VqV3lkajE2LU0wSVFFOHlIbUl1ZmF4TlFDUnR3RWRhNW5KeFlUc191TWt2TGpDSnVUeWJSdXdNb3BsZTRjY1RoN0xDYzVKcVlLSm5ZQloyemdGZ1hTUHhRTkdoUENQWEZxVVZKVDNoN190eXVQb3N4dWVEeTJTcnBRUFFvTEpXcGpMb0c2dVhxSFlOTVFpYnFfQ25pTTd6TWtLUWdOemhzTGxVZnZMU2c?oc=5",
+   "titre": "CSE : les élections des représentants lycéens se tiendront du 22 mars au 5 avril 2027",
+   "date": "2026-12-28"
+  },
+  {
+   "n": 22,
+   "nom": "Le Figaro",
+   "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-raphael-glucksmann-toujours-en-quete-d-un-sursaut-pour-dissiper-l-ombre-de-francois-hollande-20261228",
+   "titre": "Présidentielle 2027 : Raphaël Glucksmann toujours en quête d’un sursaut pour dissiper l’ombre de François Hollande",
+   "date": "2026-12-28"
+  },
+  {
+   "n": 23,
+   "nom": "Le Figaro",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQUHFSZDlQOHgwbjBXMDFlMldaM3U5MU00bC1ZNkx6bGp4YTFVOUtJUjRUVHBhaVBTZWw3YlF6cWhTSTlldldZLVNlcjc4a0JfY2diVWk3RHotWTZWd2VDLUV0T0ZwSGtYWUYzT0trc2NvaGhja0MxWWhta0FRajNfcG9nWVoyekc1VkVnTkZvWmN3Tndyc3BmR1hRUXBwcTJybXFmWEpyQ0g0S1E1NkR0Z21tZVBYSElvVG85Y3AyU0E4cHVCdHg2SDMzQmEtRnRfSG9vR3JUa3pUYmwza0I3cE1B?oc=5",
+   "titre": "Israël : Netanyahou appelle à poursuivre les manifestations contre le gouvernement «sans aucune violence»",
+   "date": "2026-12-28"
+  },
+  {
+   "n": 24,
+   "nom": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQUnBEQ0haVEZFOE1qa0UzRUhLNFF6dXhkUVBsWDBtWGpPM1Q5bmlwaUhpYnJiOXNlSTZfVEo4RC1qTWc4ZXlYRkRnRUpsQlVtdXg0REtaSHdsclQ2MmltQnFDYk94Qy0xbi01WXU1VFh3Y3haNndtSC1LYVZmblhZaEFLd25OdU14QU12Zm1xMGdyZWlZYUVCNjJmbXpZT0R3SUZiQkxCeFhMZnlSMlo4Rk9SeDZiSnBOc0NUZjh1emNsS21taUl2dUdVZGZzVmlMeExNYTc0eWwzODZDWmQ5R05jUkpxdmoyNmNRTml3Sm11ZHpzV2RNOGszMnFOOHFEaWR0NjBlTnkzZDFOVVp1dmNVQVJVdXdBLTV2ckZsdVhyc3FYUDZsSQ?oc=5",
+   "titre": "À Caen, deux mobilisations organisées en solidarité avec Cuba après les frappes américaines",
+   "date": "2026-12-28"
+  },
+  {
+   "n": 25,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/international/afrique/plus-dune-vingtaine-de-morts-lors-dun-concert-de-tiakola-au-cameroun-lorganisation-et-des-militaires-mis-en-cause-20261228_UPVXCRUPFRHSDOUCXOCL2KFP3M/",
+   "titre": "Plus d’une vingtaine de morts lors d’un concert de Tiakola au Cameroun : l’organisation et des militaires mis en cause",
+   "date": "2026-12-28"
+  },
+  {
+   "n": 26,
+   "nom": "BruxellesToday",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQUp2VVVBZHZTU1JkNW9lZFI5NUktODgxckRVd0o1TlJYbEJWVXJzWDBKWTBTUlRUR2NEZEpFUkJ2MEFQaU1GZExudUxGTXgwOGZUVUJwVE5HbTJNZEVweUJXME14NkRiRVJMSU1ielp0VmJSRjY4SXZlZE5yc1VqQUt3VWNPcmdZYjBrdHhWZ2JHLWNyQWpQQ2NhREVnVkE?oc=5",
+   "titre": "Mobilisation ce lundi à Bruxelles pour condamner les frappes américaines sur Cuba",
+   "date": "2026-12-28"
+  },
+  {
+   "n": 27,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/idees-et-debats/lyceen-eborgne-par-un-tir-de-lbd-a-tours-jai-eu-tort-de-ne-pas-prendre-la-peur-des-eleves-au-serieux-20261228_C6EUM3LM7VBVXKXOK73C6T3PLQ/",
+   "titre": "Lycéen éborgné par un tir de LBD à Tours : «J’ai eu tort de ne pas prendre la peur de mes élèves au sérieux»",
+   "date": "2026-12-28"
+  },
+  {
+   "n": 28,
+   "nom": "وكالة سبأ",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ESHlBSkNwSVU5OUN4VGE5ZkRfYkpDVk9pdW9zSkdPVU5LMG5rMmd4MEd3cHVuYkdsOHQwZFNLUERGMnVrRWVQbGhJZW4tWHc?oc=5",
+   "titre": "Rassemblement tribal armé dans le district de Sanaa Al-Jadidah pour proclamer le soulèvement et la mobilisation",
+   "date": "2026-12-28"
+  },
+  {
+   "n": 29,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/28/presidentielle-2027-je-vais-devoir-prendre-part-a-ce-match-affirme-francois-hollande-sans-pour-autant-annoncer-sa-candidature_6826061_6205049.html",
+   "titre": "Présidentielle 2027 : « Je vais devoir prendre part à ce match », affirme François Hollande sans pour autant annoncer sa candidature",
+   "date": "2026-12-28"
+  },
+  {
+   "n": 30,
+   "nom": "Frontières",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYThEMmh6Qm1KcUdqWmlsYW0ydXF1QlcxcnVnSTFlOXlRLWhjdHNkdzZIa3ZYVXh0dlpZZmgwSTVZU1piYl9zaGlidHlaWWJfLTJBd3RpT25aM3ZJTDIyN25wMG1EdGpuYXY3LTJsdHY1ZldtbzZDOUpycXJkVTVKZ3lwOWo5dk9qSHhVeHNuLXdpZ0hfYll6YVlMY3Y3RnpRbUk1cU4tVHhmeW1nUFE?oc=5",
+   "titre": "Colère des agriculteurs : la FNSEA appelle à une mobilisation nationale les 9 et 10 décembre",
+   "date": "2026-12-28"
+  },
+  {
+   "n": 31,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/politique/presidentielle-2027-les-dates-limites-pour-s-inscrire-sur-les-listes-electorales-avancees-au-5-mars-32046497.php",
+   "titre": "Présidentielle 2027 : les dates limites pour s’inscrire sur les listes électorales avancées au 5 mars",
+   "date": "2026-12-28"
+  },
+  {
+   "n": 32,
+   "nom": "Business AM",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTjRkbHliTDVFUVd2YmIzdzhnU2I0NUFUV25lblliTjB3WmxoakFZekxQRmxhaFFxbzlWejFCYTBwakRQSUpMYzl4RkF6UnB6aEYxaEFiSkVJLWV6LWJBLU1XU212a284RUt1TmlwV0JqSXpXSjRmS01GWldQU0lqeXNWRi0yUk5FbTQ0M0phNFl1Y3dIT3RVdW51X3BFc19BeUU4d1N4MlpKTy1BUDAxOXJxSFN4SG5aeklSUmowSmNyQzdMRTNMZWRWekw?oc=5",
+   "titre": "D'ici 2027, le Royaume-Uni devrait payer davantage d'intérêts sur sa dette publique que les autres pays du G7",
+   "date": "2026-12-28"
+  },
+  {
+   "n": 33,
+   "nom": "Rhône FM",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNX3VDX2VtUzlic3pqRkRUUjVUNl9RZXI3SDlSUXV3Z2txSDhlM2lEZmJDT1BMZlZaQlptTUcyZmRtdTBfQW1qeW9PbEZydk93MDhCS3JWVlZheEkyMUdieUJOWTNhSFBlRlcyb2xwdGtTOXZUZThsNlBCSWVDb0dZaDBrS05wRzJtUGZvdVd3?oc=5",
+   "titre": "Entre 100 et 150 manifestants pour Cuba à Genève",
+   "date": "2026-12-28"
+  },
+  {
+   "n": 34,
+   "nom": "Angers Info",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQd2lQaDJvOWZVdm1oNUVjd2VPckVJMTVYWG5ONWp2ZWxBamV3Y2ljX2NKdmYwRllIZG9JR09zM2JFUGFZMW0tMUc3Z1VGYTFQMDgtSnMwV1czM1VNeGQzS081SjNUVG4xLTA5RlhSN0t6ZzBUbS1xS3VXT1pIUHdiRzR2VWsxcDNJdWFSVnlteHJGNEFBd056c0taVm10Qmk1UXpoRExFS2VXSVNibDVGX3BQc09nZ9IBuwFBVV95cUxNMTh3TkNKbnB2Ny04WFh6RGtvT0FyeERsMnBSSmM2UENRVW5maE51UnhjNXh6dkJhM21SdjRiYUowRUJBdGU0UXlxaThYTTZKRWVoWkhiVnFid004UGMxV3JMZlRwZ2JRbGxTOXNMT3RUbFI4YlR6cGV4aVZtSTQ3OFVubV9pUjRYSHM1bjA2WVNhVEx3ZkRaMDdvRkN1RUlISlE2am80Z1dYaTctYlRxSEc3ZXRxbElwLUVR?oc=5",
+   "titre": "Sarthe : une nouvelle manifestation annoncée pour défendre les urgences de Mamers",
+   "date": "2026-12-28"
+  },
+  {
+   "n": 35,
+   "nom": "RFI",
+   "url": "https://www.rfi.fr/fr/moyen-orient/20261228-liban-apr%C3%A8s-les-frappes-isra%C3%A9liennes-le-hezbollah-reprend-sa-mobilisation",
+   "titre": "Liban: après les frappes israéliennes, le Hezbollah reprend sa mobilisation",
+   "date": "2026-12-28"
+  },
+  {
+   "n": 36,
+   "nom": "Virgule.lu",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdTN6bEJqXzg2cDBNNHBhZzhkdncyeGx1WjVlOWloRkNtMUtESHlqNUFfSlQxdDN3TXBsVVlIemh4V2RzMTFRaVhlaFY3b2tZcmVWVGhQWDdIamVxQjVSNk50SXN2ZzVoQnJ5ZzFUem1VaV9wNzV5SGtyUVNPcVhNZk5QU2pJd0ktZXFtRWR5ZVRCTVBEZXd0NVV1UkJYNGRVTXVtVWhFS21ybnVoQ1JNZUphY1Q1YmtWaHYyWGpvWTE1d2JZSDZ6RGNlZ2FNMDMyaWx6cmNvZms?oc=5",
+   "titre": "Aéroport de Charleroi: un automobiliste fonce sur des manifestants et blesse deux personnes",
+   "date": "2026-12-28"
+  },
+  {
+   "n": 37,
+   "nom": "tendanceouest.com",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONVoydlhWQTVuamdCTTVBcmloZlNyalVDdko4R3JvOUVRdlIyVW1wd0FKbmk4VEU0YUtpbnFjR2ZYRU9IOWpLZHJleHFxZE5MTWxIVTJvTUJZbGZMWmpoZzJNaTRXcDZRSWFxeUQ2MEN0aHlmQjZFc2NnTkFPME93YTN4cVNSbi1URWluRGFjR0VIMmpFS2tPbGg4aWRvQnhNSWFpUnRSOE53QUYwLWNtcDB3bVNHRVBRQ1gyUkJOSDRrQmRvcnNLVjVLU3k?oc=5",
+   "titre": "Le Havre. Clavicule cassée après une intervention de la police : un lycéen porte plainte",
+   "date": "2026-12-28"
+  },
+  {
+   "n": 38,
+   "nom": "Lebrief",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTmVzVTJBME9CdEtyTmNPeHRad1E2elRWOVIzT3dudUtEb0tzempVTlJnRlhhaFgtZVhyNndUSDhLUkpuelpoaUxGMXJiVk8wV09jblZWRUJFeEozbTA4YUdRdGxfaDV5eDJ3SkZhVC0xNUFtOXc1Q2s3MTVaMkZld1NxRDI4c0d3NkV4TU5ZVXFGY09JMW5ablZOdG43OW9GbmZJWXNvMExVejhVLUNWRE1GMUFsYlps?oc=5",
+   "titre": "Israël : une nouvelle manifestation antigouvernementale vire aux violences à Tel-Aviv",
+   "date": "2026-12-28"
+  },
+  {
+   "n": 39,
+   "nom": "RFI",
+   "url": "https://www.rfi.fr/fr/afrique/20261228-s%C3%A9n%C3%A9gal-mobilisation-contre-la-condamnation-%C3%A0-mort-d-une-ressortissante-pour-meurtre-en-arabie-saoudite",
+   "titre": "Sénégal: mobilisation contre la condamnation à mort d’une ressortissante pour meurtre en Arabie saoudite",
+   "date": "2026-12-28"
+  },
+  {
+   "n": 40,
+   "nom": "IsraJ",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVmZCRWxURW9JbnZFWmZfM0ZMMVlOaUZveDNqc24yYXF2VTM0aEx3TFUzOVVqdWdNRG1UZkVla0UxUXRfZmwwcHdNZ3p3NU5BVVVWQ21VRkQtTjhWX3VxWjlCV0xWRXNrckpCQWdDa1RCR0J6ZXlmM0o3N3czZWZMeVhkMGZnVGhTUkREQWJzMjJ1OGRaV0JfSEZiUTNURmNlcVVPQkhqbllJZzN4TXdqQjNKMFEtd0k?oc=5",
+   "titre": "Débats mouvementés à la Knesset autour des violences dans les manifestations",
+   "date": "2026-12-28"
+  },
+  {
+   "n": 41,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/28/direct-presidentielle-2027-emmanuel-macron-va-presenter-ses-derniers-voeux-aux-francais-en-tant-que-president-ce-jeudi-31-decembre-13722366.php",
+   "titre": "DIRECT. Présidentielle 2027 : Emmanuel Macron va présenter ses derniers vœux aux Français en tant que président, ce jeudi 31 décembre",
+   "date": "2026-12-28"
+  },
+  {
+   "n": 42,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2026/12/28/presidentielle-2027-je-ne-peux-pas-rester-spectateur-de-ce-qui-se-prepare-aujourdhui-francois-hollande-laisse-encore-planer-le-doute-sur-sa-13722396.php",
+   "titre": "Présidentielle 2027 : \"Je ne peux pas rester spectateur de ce qui se prépare aujourd’hui\" François Hollande laisse encore planer le doute sur sa candidature",
+   "date": "2026-12-28"
+  },
+  {
+   "n": 43,
+   "nom": "20 Minutes",
+   "url": "https://www.20minutes.fr/politique/4272378-20261228-direct-presidentielle-2027-lisnard-veut-retour-septennat-macron-prepare-derniers-voeux-francais?at_medium=display&at_campaign=149",
+   "titre": "EN DIRECT Présidentielle 2027 : Lisnard veut le retour du septennat, Macron prépare ses derniers vœux aux Français...",
+   "date": "2026-12-28"
+  },
+  {
+   "n": 44,
+   "nom": "RFI",
+   "url": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-international/20261228-en-iran-la-population-a-%C3%A9t%C3%A9-sacrifi%C3%A9e-d%C3%A9plore-fariba-hachtroud-un-an-apr%C3%A8s-les-manifestations",
+   "titre": "En Iran, «la population a été sacrifiée», déplore Fariba Hachtroud, un an après les manifestations",
+   "date": "2026-12-28"
+  },
+  {
+   "n": 45,
+   "nom": "www.prudencia.media",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVjdja2FRRl96QWYtUDNWR2dXR3EwNU55NFNkYkJMdjZMQ3hIRXFUTldYVkt2eHVwcGJ2bDhmb2p3bDVodGJCZldEVEcxdGpoSHJxNS1EOThzdHBGLWc4MlA0N2dTNFZUOTY1TERhVTItUnhvYUxyWXhWSTlZRVpYS1Z6S2xRWkIxX19iR2w0Vy1RR0xwTW5Ed2ZjS284ZGl1TVhRRnFqMWlza045VUhOS1BrM3phVVF4SHdB?oc=5",
+   "titre": "Des violences éclatent lors d’une manifestation pro-Netanyahou à Tel-Aviv",
+   "date": "2026-12-28"
+  },
+  {
+   "n": 46,
+   "nom": "Le Média en 4-4-2",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPYUJoUjNITVFNQlhLR0xaT0liNmZQUmcxcmFsODNYMkFZU3ByUDV6WXk5aWFlYURITHdUREdqZm42UEtCTFJzazRpRTljZE5CNVNja0VQOVkwbF93SHZuSThNREtzRWgyMzl0Qlc3Uk8yUU1tNEF1SmZwak8wUDNxSzV4QTlSeFIzdlVlOEs1QW95bGc4bWVqM1RuWEVLWkJKU2JEUkh4d3EzVTFZSGdhLS1Wdi1iRGY4TTJ3b0hzSTJBd3djUzBLa3pqT1NXNU9MNWZrN2hPbllZcTRlOUE?oc=5",
+   "titre": "Israël au bord de l’explosion : 31 policiers blessés et 29 arrestations lors d’une manifestation des partisans de Netanyahou",
+   "date": "2026-12-28"
+  }
+ ],
+ "genere": "2026-12-29T12:17:57.244806+00:00"
+}
