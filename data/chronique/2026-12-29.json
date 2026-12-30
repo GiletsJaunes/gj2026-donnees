@@ -7,34 +7,34 @@
   {
    "texte": "Selon L'Humanité, Répression du mouvement lycéen : les académies autorisées à sanctionner les élèves sans l’aval des proviseurs. Selon Mediapart, Keziah Nuissier, militant anti-chlordécone: «Nos territoires dits d’outre-mer sont des laboratoires». Selon RFI, Bangladesh: «On ne peut pas interdire un parti qui a mené l’indépendance», estime le fils de Sheikh Hasina.",
    "sources": [
-    14,
-    25,
-    33
+    15,
+    26,
+    34
    ],
    "theme": "Répression"
   },
   {
-   "texte": "Selon CNews, Blocus des lycées : attention à ce qui va changer pour les conseils de discipline. Selon Le Club de Mediapart, Mouvement lycéen : des élèves tiraillés entre l'envie de manifester et la peur de prendre du retard. Selon ici.fr, \"Pas touche à Cuba\" : plus de 200 manifestants rassemblés devant la préfecture de Perpignan. Selon franceinfo, L’actualité de 2026, c'était quoi qui a marqué les adolescents ?.",
+   "texte": "Selon CNews, Blocus des lycées : attention à ce qui va changer pour les conseils de discipline. Selon franceinfo, Mobilisation des lycéens : les directeurs académiques pourront engager une procédure disciplinaire à l'encontre des élèves à la place des proviseurs. Selon Le Club de Mediapart, Mouvement lycéen : des élèves tiraillés entre l'envie de manifester et la peur de prendre du retard. Selon ici.fr, \"Pas touche à Cuba\" : plus de 200 manifestants rassemblés devant la préfecture de Perpignan.",
    "sources": [
     2,
-    4,
-    8,
-    12
+    3,
+    5,
+    9
    ],
    "theme": "Le mouvement"
   },
   {
    "texte": "Selon Andlil, Dette de la France après 1945 : fondue par l’inflation. Selon La Dépêche, TÉMOIGNAGE. Frappes américaines sur Cuba : \"C'est le calme avant la tempête…\" À La Havane, une médecin raconte la peur et la colère des habitants.",
    "sources": [
-    10,
-    11
+    11,
+    12
    ],
    "theme": "Colère sociale"
   },
   {
    "texte": "Selon Europe 1, Dette publique : pourquoi le gouvernement fait appel à quatre économistes indépendants.",
    "sources": [
-    6
+    7
    ],
    "theme": "Argent et crise"
   },
@@ -42,9 +42,9 @@
    "texte": "Selon franceinfo, En Espagne, le chef de la droite, Alberto Nuñez Feijoo, chargé de former un gouvernement. Selon Le Monde, Présidentielle 2027 : « La violence politique est un poison pour la démocratie ». Selon BFMTV, Sébastien Lecornu estime que la \"lutte contre la crise du logement\" doit être au cœur de la campagne présidentielle. Selon franceinfo, Sébastien Lecornu souhaite que la question du logement soit au cœur de la campagne présidentielle.",
    "sources": [
     1,
-    3,
-    5,
-    7
+    4,
+    6,
+    8
    ],
    "theme": "Politique"
   }
@@ -58,7 +58,7 @@
  "jour_long": "mardi 29 décembre",
  "acte": "",
  "auteur": "automatique",
- "essais_ia": 1,
+ "essais_ia": 2,
  "sources": [
   {
    "n": 1,
@@ -76,275 +76,275 @@
   },
   {
    "n": 3,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/mobilisation-des-lyceens-les-directeurs-academiques-pourront-engager-une-procedure-disciplinaire-a-l-encontre-des-eleves-a-la-place-des-proviseurs_8348339.html#xtor=RSS-3-[lestitres]",
+   "titre": "Mobilisation des lycéens : les directeurs académiques pourront engager une procédure disciplinaire à l'encontre des élèves à la place des proviseurs",
+   "date": "2026-12-29"
+  },
+  {
+   "n": 4,
    "nom": "Le Monde",
    "url": "https://www.lemonde.fr/idees/article/2026/12/29/presidentielle-2027-la-violence-politique-est-un-poison-pour-la-democratie_6826198_3232.html",
    "titre": "Présidentielle 2027 : « La violence politique est un poison pour la démocratie »",
    "date": "2026-12-29"
   },
   {
-   "n": 4,
+   "n": 5,
    "nom": "Le Club de Mediapart",
    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUjBSTnIzelMyZXM2VEMybTNtSU15ZUNLdlo5ZW8tZUVrMU5WazYtOGM1dXdSVW5rVmdQTnN6UzV5V2tIRmF4MUl5NjdiYkd1T1JYZGFrZDd4eExZSDlwY3c1NnlYeWJhVjJSTzM3ZVNkS1ZaQmk1UW9wdEo2Wlc1Q2p6R1RiNGJvcl9CVm9Fd2hVLWxHZDZ0aGVheDE2UWg2c0xHT1d3UlM2UnhmOVBqY1hycEZYZzhoeFVBOG9tSklkb1Ezc3hTbV9MWjBnNHdtZkJUUUtHRHZBRnBYXzNhcVBWWQ?oc=5",
    "titre": "Mouvement lycéen : des élèves tiraillés entre l'envie de manifester et la peur de prendre du retard",
    "date": "2026-12-29"
   },
   {
-   "n": 5,
+   "n": 6,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/politique/gouvernement/sebastien-lecornu-estime-que-la-lutte-contre-la-crise-du-logement-doit-etre-au-c-ur-de-la-campagne-presidentielle_AD-202612290514.html",
    "titre": "Sébastien Lecornu estime que la \"lutte contre la crise du logement\" doit être au cœur de la campagne présidentielle",
    "date": "2026-12-29"
   },
   {
-   "n": 6,
+   "n": 7,
    "nom": "Europe 1",
    "url": "https://www.europe1.fr/economie/dette-publique-pourquoi-le-gouvernement-fait-appel-a-quatre-economistes-independants-1265548?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
    "titre": "Dette publique : pourquoi le gouvernement fait appel à quatre économistes indépendants",
    "date": "2026-12-29"
   },
   {
-   "n": 7,
+   "n": 8,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/economie/immobilier/immobilier-indigne/sebastien-lecornu-souhaite-que-la-question-du-logement-soit-au-c-ur-de-la-campagne-presidentielle_8349005.html#xtor=RSS-3-[lestitres]",
    "titre": "Sébastien Lecornu souhaite que la question du logement soit au cœur de la campagne présidentielle",
    "date": "2026-12-29"
   },
   {
-   "n": 8,
+   "n": 9,
    "nom": "ici.fr",
    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxONllEN3ViUnotWFM0NlVZRC1YUWNwenI4bzl2bVhxQ0xVNGdpWjllX2xpajBhVldzWUxSQWxEdmpoam80a1B4TW1LVkVqaXNKRXdLV0x4bEhPNGlHeEsyV2ZMelJJQ1hWSHE3aExfMEJvLW5SRVd2ZDZzRWxLNDBZcE1NOVBQZVpXYV9UTjl6NW1QNk1zVzZoS0tlUTh1WnBHY0liZURuUzZQbFBsTklEdE5taVlGa1VyZkFJMkt6UG1SWEV3NUFhdUZlS0N6Y05ROENhblVkSjRaTVcxV245ZnRWQ1RwYkVMVENUTTJ3?oc=5",
    "titre": "\"Pas touche à Cuba\" : plus de 200 manifestants rassemblés devant la préfecture de Perpignan",
    "date": "2026-12-29"
   },
   {
-   "n": 9,
+   "n": 10,
    "nom": "RFI",
    "url": "https://www.rfi.fr/fr/france/20261229-pr%C3%A9sidentielle-2027-pour-marine-le-pen-une-nouvelle-ann%C3%A9e-entre-justice-et-campagne-%C3%A9lectorale",
    "titre": "Présidentielle 2027: pour Marine Le Pen, une nouvelle année entre justice et campagne électorale",
    "date": "2026-12-29"
   },
   {
-   "n": 10,
+   "n": 11,
    "nom": "Andlil",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1hWDE4aGhOLV9aVGMtLVB5enZJRVRJVGxqSk5vRTlFTFUzSHV1bDNiclA5QUtKR3FFZVFPNUMyTEJRWEhlT1FveDRWVXpMbG9SNmhkQUFoRHFSZVZRbmxfZ08yNWxQRS1qNDVPQm9Hc1M2am5oWF80?oc=5",
    "titre": "Dette de la France après 1945 : fondue par l’inflation",
    "date": "2026-12-29"
   },
   {
-   "n": 11,
+   "n": 12,
    "nom": "La Dépêche",
    "url": "https://www.ladepeche.fr/2026/12/29/temoignage-frappes-americaines-sur-cuba-cest-le-calme-avant-la-tempete-a-la-havane-une-medecin-raconte-la-peur-et-la-colere-des-habitants-13724203.php",
    "titre": "TÉMOIGNAGE. Frappes américaines sur Cuba : \"C'est le calme avant la tempête…\" À La Havane, une médecin raconte la peur et la colère des habitants",
    "date": "2026-12-29"
   },
   {
-   "n": 12,
+   "n": 13,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/l-actu-pour-les-jeunes/l-actualite-de-2026-c-etait-quoi-qui-a-marque-les-adolescents_8340293.html#xtor=RSS-3-%5Bsociete%5D",
    "titre": "L’actualité de 2026, c'était quoi qui a marqué les adolescents ?",
    "date": "2026-12-29"
   },
   {
-   "n": 13,
+   "n": 14,
    "nom": "France 24",
    "url": "https://www.france24.com/fr/france/20261229-images-comment-jeunesse-fran%C3%A7aise-r%C3%A9veill%C3%A9-gen-z-europ%C3%A9enne-r%C3%A9tro-2026",
    "titre": "En images : comment la jeunesse française a réveillé la Gen Z européenne",
    "date": "2026-12-29"
   },
   {
-   "n": 14,
+   "n": 15,
    "nom": "L'Humanité",
    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOWFRVSzFLSmFQZzF4NWFza3ktU0M1OTNQbnhJTkg5dldPRk5PQUw5MUctVTJIOUZKZDNJcGwzeVBhWTVkc3diZzRsNmdvYnJuUTcyX3F4eDlRYmgycjI4TlJ1ZWMxNlplZkJiWkpMWEF2dHh6akFHRnFzZ0lNTGJZeU5sWmdRVTY3R0hZcV9aSFFhajFXSFltWnhVdmhSRmZfd0R5YnBoNXBmT254ZmxOU1ZOZ1dUX3huU0x4bmRERUI2T0VqcEFDZEFJRGZkT0R2aHhad2wwWThXeUI3dHVwNzBrZjk2cWVWc1ZZU0RxWQ?oc=5",
    "titre": "Répression du mouvement lycéen : les académies autorisées à sanctionner les élèves sans l’aval des proviseurs",
    "date": "2026-12-29"
   },
   {
-   "n": 15,
+   "n": 16,
    "nom": "La Croix",
    "url": "https://www.la-croix.com/a-vif/presidentielle-2027-algorithmes-et-ia-vont-ils-dicter-nos-votes-20261229",
    "titre": "Présidentielle 2027 : algorithmes et IA vont-ils dicter nos votes ?",
    "date": "2026-12-29"
   },
   {
-   "n": 16,
+   "n": 17,
    "nom": "La Dépêche",
    "url": "https://www.ladepeche.fr/2026/12/29/tribune-le-logement-aurait-du-etre-au-coeur-du-compromis-budgetaire-et-politique-estime-le-premier-ministre-sebastien-lecornu-13723986.php",
    "titre": "TRIBUNE. Sébastien Lecornu : \"Le logement aurait dû être au cœur du compromis budgétaire et politique\", regrette le Premier ministre",
    "date": "2026-12-29"
   },
   {
-   "n": 17,
+   "n": 18,
    "nom": "Libération",
    "url": "https://www.liberation.fr/international/europe/legislatives-en-espagne-charge-de-former-un-gouvernement-alberto-nunez-feijoo-devrait-etre-investi-mi-janvier-20261229_PI453KRB5JFJREHWK3GBBTHHL4/",
    "titre": "Législatives en Espagne : chargé de former un gouvernement, Alberto Nuñez Feijoo devrait être investi mi-janvier",
    "date": "2026-12-29"
   },
   {
-   "n": 18,
+   "n": 19,
    "nom": "Libération",
    "url": "https://www.liberation.fr/idees-et-debats/alessandro-pignocchi-en-cas-de-victoire-de-la-gauche-nous-devons-tout-faire-pour-que-2027-ressemble-plus-a-1936-qua-1981-20261230_LPAKASIZJ5AUTEGLFILKWHAWEQ/",
    "titre": "Alessandro Pignocchi : «En cas de victoire de la gauche, nous devons tout faire pour que 2027 ressemble plus à 1936 qu’à 1981»",
    "date": "2026-12-29"
   },
   {
-   "n": 19,
+   "n": 20,
    "nom": "France 24",
    "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-cuba-nous-n-engageons-pas-de-dialogue-sous-la-pression",
    "titre": "Cuba : \"Nous n'engageons pas de dialogue sous la pression\"",
    "date": "2026-12-29"
   },
   {
-   "n": 20,
+   "n": 21,
    "nom": "La Croix",
    "url": "https://www.la-croix.com/politique/presidentielle-2027-ces-anciens-tweets-qui-embarrassent-les-candidats-20261229",
    "titre": "Présidentielle 2027 : ces anciens tweets qui embarrassent les candidats",
    "date": "2026-12-29"
   },
   {
-   "n": 21,
+   "n": 22,
    "nom": "La Dépêche",
    "url": "https://www.ladepeche.fr/2026/12/29/presidentielle-2027-jean-luc-melenchon-veut-remplacer-les-conges-paternite-et-maternite-par-un-conge-daccueil-de-lenfant-dune-duree-de-20-semaines-et-13724138.php",
    "titre": "Présidentielle 2027 : Jean-Luc Mélenchon veut remplacer les congés paternité et maternité par un congé d'accueil de l’enfant d’une durée de 20 semaines et obligatoire",
    "date": "2026-12-29"
   },
   {
-   "n": 22,
+   "n": 23,
    "nom": "La Croix",
    "url": "https://www.la-croix.com/a-vif/construction-de-deux-reacteurs-nucleaires-epr2-sur-le-site-du-blayais-la-haute-gironde-a-gagne-son-pari-20261229",
    "titre": "Construction de deux réacteurs nucléaires EPR2 sur le site du Blayais : « La Haute Gironde a gagné son pari »",
    "date": "2026-12-29"
   },
   {
-   "n": 23,
+   "n": 24,
    "nom": "Sud Ouest",
    "url": "https://www.sudouest.fr/politique/sebastien-lecornu/crise-du-logement-sebastien-lecornu-appelle-a-en-faire-un-sujet-majeur-de-l-election-presidentielle-32057284.php",
    "titre": "Crise du logement : Sébastien Lecornu appelle à en faire un sujet majeur de l’élection présidentielle",
    "date": "2026-12-29"
   },
   {
-   "n": 24,
+   "n": 25,
    "nom": "RFI",
    "url": "https://www.rfi.fr/fr/france/20261229-france-en-premi%C3%A8re-ligne-pour-soutenir-cuba-jean-luc-m%C3%A9lenchon-rappelle-son-admiration-pour-fidel-castro",
    "titre": "France: en première ligne pour soutenir Cuba, Jean-Luc Mélenchon rappelle son admiration pour Fidel Castro",
    "date": "2026-12-29"
   },
   {
-   "n": 25,
+   "n": 26,
    "nom": "Mediapart",
    "url": "https://www.mediapart.fr/journal/ecologie/291226/keziah-nuissier-militant-anti-chlordecone-nos-territoires-dits-d-outre-mer-sont-des-laboratoires",
    "titre": "Keziah Nuissier, militant anti-chlordécone: «Nos territoires dits d’outre-mer sont des laboratoires»",
    "date": "2026-12-29"
   },
   {
-   "n": 26,
+   "n": 27,
    "nom": "RFI",
    "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-international/20261229-gaza-le-blocus-emp%C3%AAche-les-humanitaires-de-faire-entrer-du-mat%C3%A9riel-pour-aider-%C3%A0-la-population",
    "titre": "Gaza: «Le blocus empêche les humanitaires de faire entrer du matériel pour aider à la population»",
    "date": "2026-12-29"
   },
   {
-   "n": 27,
+   "n": 28,
    "nom": "20 Minutes",
    "url": "https://www.20minutes.fr/politique/4272591-20261229-presidentielle-2027-face-harcelement-candidats-maire-dordogne-annonce-parrainera-personne?at_medium=display&at_campaign=149",
    "titre": "Présidentielle 2027 : Face au « harcèlement » des candidats, ce maire de Dordogne annonce qu’il ne parrainera personne",
    "date": "2026-12-29"
   },
   {
-   "n": 28,
+   "n": 29,
    "nom": "NVO",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTEhuRlJ6RFlLZlE4Z0l1Q0dBUFNCV1JZRzNiTlBVSFU1OXljRHBGU0hiRVlKdS1oWW92cGtHb2tGWWRTaGJjRjFVLTJyZnJtTUVEa2dFcUgyTFdNR2t3Y1Jld0F4U3lXY2xjRGduUDNBdWxLVTFiZTBTalJVQnlVQ2psOGd2eEs4TThGT04zSzVlVG1rY0RGYUt2cWFlTENaQ09ROGRCUnJNUjIyTVhFYzJRSC1SdjQzNzRFSHFndXQ?oc=5",
    "titre": "« C'est beau de les voir relever la tête » : derrière le mouvement lycéen, des parents d’élèves fiers et en colère",
    "date": "2026-12-29"
   },
   {
-   "n": 29,
+   "n": 30,
    "nom": "Basta Media",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa3NORnhnZEhMdG5QQWVyUkRFTDhpSHRfUmRqUnB1eF96aE15YUVjZ1VhOGxieV9KN21pYVV2ZkNxalNxUVVKekFLeXkzTVRyZzJVRGRPWGx1U3FsQnRGdF9WbTlEc3RzeUswWVZOX0FVSUQzZE95X2l0NFcwdmZwcDlzb256OXFJUzZwdEtoUmFzbFJjeFd2TA?oc=5",
    "titre": "Jessy, manifestant lynché par la police puis emprisonné 21 jours pour rien",
    "date": "2026-12-29"
   },
   {
-   "n": 30,
+   "n": 31,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/societe/le-canon-francais/les-avocats-du-canon-francais-deposent-plainte-contre-x-apres-les-evenements-survenus-lors-du-banquet-basque-a-biarritz_8348591.html#xtor=RSS-3-%5Bsociete%5D",
    "titre": "Les avocats du Canon Français déposent plainte contre X après les \"événements\" survenus lors du \"banquet basque\" à Biarritz",
    "date": "2026-12-29"
   },
   {
-   "n": 31,
+   "n": 32,
    "nom": "www.prudencia.media",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOLXA0TzdkM2U5b3d2SnJhOTNvLXpvYWw4SWRtRFNwNjFMazlMTlNUb2NpQXRQenZ0d1hDNzBqRk80ZVo1ZHBUTmU1VHhhaGVvenV2SjVKanBZZEdTdmt2M2hHbzlJQnlwLURiQ1NqWWdGTTNBVlFSLVl0Y2VwNzhrQW4zamFocl9uUUVmcTRTRFRqV1pvZFZidjZudUZzT2JQblQ2YVVGekRscnJCRlVBYkNvM2VHaTJtU29STg?oc=5",
    "titre": "Les Dasen peuvent engager des procédures disciplinaires contre des lycéens",
    "date": "2026-12-29"
   },
   {
-   "n": 32,
+   "n": 33,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/societe/armee-securite-defense/le-plan-vigipirate-maintenu-a-son-niveau-intermediaire-vigilance-renforcee-jusqu-a-la-presidentielle_8348513.html#xtor=RSS-3-[lestitres]",
    "titre": "Le plan Vigipirate maintenu à son niveau intermédiaire \"vigilance renforcée\" jusqu'à la présidentielle",
    "date": "2026-12-29"
   },
   {
-   "n": 33,
+   "n": 34,
    "nom": "RFI",
    "url": "https://www.rfi.fr/fr/asie-pacifique/20261229-bangladesh-on-ne-peut-pas-interdire-un-parti-qui-a-men%C3%A9-l-ind%C3%A9pendance-estime-le-fils-de-sheikh-hasina",
    "titre": "Bangladesh: «On ne peut pas interdire un parti qui a mené l’indépendance», estime le fils de Sheikh Hasina",
    "date": "2026-12-29"
   },
   {
-   "n": 34,
+   "n": 35,
    "nom": "La Dépêche",
    "url": "https://www.ladepeche.fr/2026/12/29/direct-presidentielle-2027-emmanuel-macron-sapprete-a-faire-son-bilan-devant-les-francais-pour-ses-derniers-voeux-je-serai-jusqua-la-derniere-seconde-13723634.php",
    "titre": "DIRECT. Présidentielle 2027 : Emmanuel Macron s'apprête à faire son bilan devant les Français pour ses derniers vœux : \"Je serai, jusqu’à la dernière seconde, au travail\"",
    "date": "2026-12-29"
   },
   {
-   "n": 35,
+   "n": 36,
    "nom": "Le Monde",
    "url": "https://www.lemonde.fr/societe/article/2026/12/29/vigipirate-sebastien-lecornu-annonce-le-maintien-des-niveaux-d-alerte-actuels-cette-posture-marque-l-effort-sur-la-securisation-des-grandes-fetes-religieuses-et-des-echeances-electorales-nationales-du-printemps_6826240_3224.html",
    "titre": "Vigipirate : Sébastien Lecornu annonce le maintien des niveaux d’alerte actuels : « Cette posture marque l’effort sur la sécurisation des grandes fêtes religieuses et des échéances électorales nationales du printemps »",
    "date": "2026-12-29"
   },
   {
-   "n": 36,
+   "n": 37,
    "nom": "Les Dernières Nouvelles d'Alsace",
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNnBvZDRrRWxyM3F4c09jYUxzcTk2ejNHLW5zMXl1cGlzUEJiVm5KdmhCUW96S0x3bXRTMHlXZ1p1RkhVYWZYUi12Y255LTR3LWhDSkplQXB6SzhQaXNaMEdZS3ZpQTNranpZNkg2RUQ2bE1tSGFLRlBsTVlIa1FvT25sbVk2VGhrQWtfMzhUYy1ERXZ2ODZnc1dPXy1wYmJ2cTJlVGp2TkdydmdMZFRFa0dleFowVVdkRnNheHhiU1RuYjYtNk5xMTBDQkc3UGNXWS1GQnhFX2x6VHJ3V0s2djV5TU4?oc=5",
    "titre": "Horaires d’entrée, temps de pause… le lycée Schweisguth adapte son fonctionnement après la mobilisation lycéenne",
    "date": "2026-12-29"
   },
   {
-   "n": 37,
+   "n": 38,
    "nom": "Sud Ouest",
    "url": "https://www.sudouest.fr/justice/securite-les-niveaux-d-alerte-actuels-seront-maintenus-jusqu-a-l-election-presidentielle-annonce-matignon-32054862.php",
    "titre": "Sécurité : les niveaux d’alerte actuels seront maintenus jusqu’à l’élection présidentielle, annonce Matignon",
    "date": "2026-12-29"
   },
   {
-   "n": 38,
+   "n": 39,
    "nom": "Europe 1",
    "url": "https://www.europe1.fr/politique/plan-vigipirate-sebastien-lecornu-maintient-les-niveaux-dalerte-jusqua-la-presidentielle-1265182?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
    "titre": "Plan Vigipirate : Sébastien Lecornu maintient les niveaux d'alerte jusqu'à la présidentielle",
    "date": "2026-12-29"
   },
   {
-   "n": 39,
+   "n": 40,
    "nom": "Le Figaro",
    "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-soutien-de-david-lisnard-guillaume-kasbarian-fixe-une-ligne-rouge-au-ralliement-de-sarah-knafo-20261229",
    "titre": "Présidentielle 2027 : soutien de David Lisnard, Guillaume Kasbarian fixe «une ligne rouge» au ralliement de Sarah Knafo",
    "date": "2026-12-29"
   },
   {
-   "n": 40,
+   "n": 41,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/monde/cuba/il-faut-qu-on-resiste-c-est-tout-cuba-un-pays-asphyxie-par-la-crise_8336844.html#xtor=RSS-3-[lestitres]",
    "titre": "Tourisme à l'arrêt, pénurie d'essence… Cuba, un pays asphyxié par la crise et les sanctions américaines",
-   "date": "2026-12-29"
-  },
-  {
-   "n": 41,
-   "nom": "franceinfo",
-   "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/mobilisation-des-lyceens-les-directeurs-academiques-pourront-engager-une-procedure-disciplinaire-a-l-encontre-des-eleves-a-la-place-des-proviseurs_8348339.html#xtor=RSS-3-[lestitres]",
-   "titre": "Mobilisation des lycéens : les directeurs académiques pourront engager une procédure disciplinaire à l'encontre des élèves à la place des proviseurs",
    "date": "2026-12-29"
   },
   {
@@ -376,5 +376,5 @@
    "date": "2026-12-29"
   }
  ],
- "genere": "2026-12-30T09:12:28.732294+00:00"
+ "genere": "2026-12-30T17:14:40.916077+00:00"
 }
