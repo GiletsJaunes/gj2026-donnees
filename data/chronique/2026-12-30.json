@@ -7,18 +7,18 @@
   {
    "texte": "Selon franceinfo, Les mobilisations sociales et lycéennes, ça dit quoi ?. Selon Libération, Didier Lallement nommé «expert en sécurité publique» dans la nouvelle commission de qualification des émeutes.",
    "sources": [
-    6,
-    29
+    8,
+    30
    ],
    "theme": "Répression"
   },
   {
-   "texte": "Selon ladepeche.fr, À Toulouse, les manifestations revendicatives non déclarées sont interdites dans le centre-ville pour le Nouvel An et les jours suivants (repris par 3 médias). Selon franceinfo, \"Il a le profil parfait pour cette fonction\" : l'ancien préfet de police de Paris, Didier Lallement, nommé à la commission de qualification des émeutes. Selon Ouest-France, QUIZ. Pollution, municipales, mobilisation lycéenne… Avez-vous bien suivi l’actualité de l’année 2026 de La Roche-sur-Yon ?. Selon franceinfo, \"Ils ont pris du retard, on essaie de le pallier\" : la FCPE d'Ivry-sur-Seine organise des séances de soutien scolaire à destination des lycéens.",
+   "texte": "Selon ladepeche.fr, À Toulouse, les manifestations revendicatives non déclarées sont interdites dans le centre-ville pour le Nouvel An et les jours suivants (repris par 3 médias). Selon Le Monde, Mouvement lycéen : après les menaces de mort adressées à Nathanaël Combary, visage médiatique de la mobilisation, plusieurs enquêtes ouvertes (repris par 3 médias). Selon Europe 1, Garantie émeutes : l'ex-préfet de police de Paris Didier Lallement nommé expert. Selon franceinfo, \"Il a le profil parfait pour cette fonction\" : l'ancien préfet de police de Paris, Didier Lallement, nommé à la commission de qualification des émeutes.",
    "sources": [
     1,
     2,
     3,
-    5
+    4
    ],
    "theme": "Le mouvement"
   },
@@ -27,17 +27,17 @@
    "sources": [
     16,
     17,
-    34
+    35
    ],
    "theme": "Colère sociale"
   },
   {
    "texte": "Selon Europe 1, Face à une vague de cyberattaques «sans précédent», Lecornu veut «accélérer». Selon France 24, Cyberattaques : la France à la merci des pirates ?. Selon Europe 1, Le Conseil constitutionnel valide l'essentiel de la loi élargissant l'indemnisation des victimes des essais nucléaires français. Selon Mediapart, «Trop facile»: l’Assemblée nationale piratée en quelques minutes.",
    "sources": [
-    4,
-    12,
-    14,
-    21
+    6,
+    13,
+    15,
+    22
    ],
    "theme": "Politique"
   }
@@ -51,7 +51,7 @@
  "jour_long": "mercredi 30 décembre",
  "acte": "",
  "auteur": "automatique",
- "essais_ia": 1,
+ "essais_ia": 2,
  "sources": [
   {
    "n": 1,
@@ -62,100 +62,100 @@
   },
   {
    "n": 2,
-   "nom": "franceinfo",
-   "url": "https://www.franceinfo.fr/faits-divers/police/il-a-le-profil-parfait-pour-cette-fonction-l-ancien-prefet-de-police-de-paris-didier-lallement-nomme-a-la-commission-de-qualification-des-emeutes_8350076.html#xtor=RSS-3-[lestitres]",
-   "titre": "\"Il a le profil parfait pour cette fonction\" : l'ancien préfet de police de Paris, Didier Lallement, nommé à la commission de qualification des émeutes",
-   "date": "2026-12-30"
-  },
-  {
-   "n": 3,
-   "nom": "Ouest-France",
-   "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNTk5nSGxreHRyUnRIbmo5YVJTMHpSSnVxRHFmRUhibGJFRV80RHVGUVZGSVNrQ0FWNjNhVEtORmlmc2wzcEtXVFFhX3JPUUdOTUxHOG5TaEg0ZU9wajk1dnFfNGpVT3NwdEdMZ2Z3aWFPTGw2aGNtenNoWDlmZVdYSlN5SkNoOVM2dHBFd0NjSlM0RkdUZW02LU80ZDk0LVduX0hTb3ppdGtlMURvQk83SEZsTHVlVlNoY1hkaUZlT0Ywd3ptbHlteXpLWm1CZ050eTgzVHdLNG5uNnJDMm4zS2NjX3k3dU9GLVE0VWkxR29LMFpFMENfZWpSVjcxeGd6cXp1SWU4RWducG1sWGctb0d5bFhrWTBNU0o5OTc2NTluZ28xR3pLTE1ELUR4NFhOaVNYUG5YR1BnY0F1Wm92aVV3?oc=5",
-   "titre": "QUIZ. Pollution, municipales, mobilisation lycéenne… Avez-vous bien suivi l’actualité de l’année 2026 de La Roche-sur-Yon ?",
-   "date": "2026-12-30"
-  },
-  {
-   "n": 4,
-   "nom": "Europe 1",
-   "url": "https://www.europe1.fr/politique/face-a-une-vague-de-cyberattaques-sans-precedent-lecornu-veut-accelerer-1265986?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
-   "titre": "Face à une vague de cyberattaques «sans précédent», Lecornu veut «accélérer»",
-   "date": "2026-12-30"
-  },
-  {
-   "n": 5,
-   "nom": "franceinfo",
-   "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPaWcwRlJOX1M3Q3phN2MxTVQ0aG1WRDlXVm80WXlpM1gtam1DWGJ1b3pOMlotSDV1RWNhcmlnZncxbWxFS2lPOGZwRnBYYkNGUERtNkhfQW02c2l5N1J4bjdXMU0zemFpTFpWNmw5eDlEZ0QzWlZndlR2YWttTmtkbmpnNjJjbzZNMk9lSG5wZldZcW5iUGRXM0p6Wk1IaE1RNEEweFBGSkQwX3Nwc25ZRFpWbkVDS0xJSFdJR3Zha2RSWlFGaWpGbGYtRjFZM011eEtLb0pObXhfNlpEOWRoUW1jZnQtVzRRem1fLXdXSjdMYU83RUZkbG5oZ2MzLS1PN2RVM3RrbVVnLXB0TTNqenhKWGJQNTJsT01wXzdLMzJROG5xaEFqR0xCNDZ2SEtlY09NaXRLVTdFenJ3dXFyYTdNdVRvZTlFV2xKX3VqZG95SG1GQmVBc281TzhyTzMzNHZtWHFhMl8?oc=5",
-   "titre": "\"Ils ont pris du retard, on essaie de le pallier\" : la FCPE d'Ivry-sur-Seine organise des séances de soutien scolaire à destination des lycéens",
-   "date": "2026-12-30"
-  },
-  {
-   "n": 6,
-   "nom": "franceinfo",
-   "url": "https://www.franceinfo.fr/replay-radio/ca-dit-quoi/les-mobilisations-sociales-et-lyceennes-ca-dit-quoi_8342081.html#xtor=RSS-3-%5Bsociete%5D",
-   "titre": "Les mobilisations sociales et lycéennes, ça dit quoi ?",
-   "date": "2026-12-30"
-  },
-  {
-   "n": 7,
-   "nom": "ladepeche.fr",
-   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPeG9VZk9Id3JoMmtLU1lha3AxYVJ4UXF2RENjT2M2Uy1KdmYya1NxWnlLT3dFYVcyVTBzNTBuaWlnMy1aSk9HYTFOV2tNelZBNThtTmJBZnFfUElEY09zNlJmYndWeGtlOGtMZTVUMFp3U2hPOF9BRk5QU1E3RnNlODNTajJkTEpPd0JMbUhIVjVSSy1kbjUwVnU3Z2p4QXRfZnppdS1XSDIxSksxSmpHazU0UVRrQ1JrOE9GemdLeElEUHRxMENFM0tPVjRqcXNfVDR3R0ZOdXh5aVB3SlJfZl94a1JjMzNzUl9NS3lfek9hWkhwWVh6elZhalpyRUhnZzNyUHBmd01yZXotLU5tX2drT3dCXzFOTlE4b00tb0FoQ1kxaXc?oc=5",
-   "titre": "Blocus des lycées, mobilisation des agriculteurs et manifestations contre la vie chère : retour sur une année 2026 riche en mouvements sociaux en Tarn-et-Garonne",
-   "date": "2026-12-30"
-  },
-  {
-   "n": 8,
    "nom": "Le Monde",
    "url": "https://www.lemonde.fr/societe/article/2026/12/30/mouvement-lyceen-apres-les-menaces-de-mort-adressees-a-nathanael-combary-visage-mediatique-de-la-mobilisation-plusieurs-enquetes-ouvertes_6826613_3224.html",
    "titre": "Mouvement lycéen : après les menaces de mort adressées à Nathanaël Combary, visage médiatique de la mobilisation, plusieurs enquêtes ouvertes",
    "date": "2026-12-30"
   },
   {
+   "n": 3,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/police-justice/garantie-emeutes-lex-prefet-de-police-de-paris-didier-lallement-nomme-expert-1266232?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "Garantie émeutes : l'ex-préfet de police de Paris Didier Lallement nommé expert",
+   "date": "2026-12-30"
+  },
+  {
+   "n": 4,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/faits-divers/police/il-a-le-profil-parfait-pour-cette-fonction-l-ancien-prefet-de-police-de-paris-didier-lallement-nomme-a-la-commission-de-qualification-des-emeutes_8350076.html#xtor=RSS-3-[lestitres]",
+   "titre": "\"Il a le profil parfait pour cette fonction\" : l'ancien préfet de police de Paris, Didier Lallement, nommé à la commission de qualification des émeutes",
+   "date": "2026-12-30"
+  },
+  {
+   "n": 5,
+   "nom": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNTk5nSGxreHRyUnRIbmo5YVJTMHpSSnVxRHFmRUhibGJFRV80RHVGUVZGSVNrQ0FWNjNhVEtORmlmc2wzcEtXVFFhX3JPUUdOTUxHOG5TaEg0ZU9wajk1dnFfNGpVT3NwdEdMZ2Z3aWFPTGw2aGNtenNoWDlmZVdYSlN5SkNoOVM2dHBFd0NjSlM0RkdUZW02LU80ZDk0LVduX0hTb3ppdGtlMURvQk83SEZsTHVlVlNoY1hkaUZlT0Ywd3ptbHlteXpLWm1CZ050eTgzVHdLNG5uNnJDMm4zS2NjX3k3dU9GLVE0VWkxR29LMFpFMENfZWpSVjcxeGd6cXp1SWU4RWducG1sWGctb0d5bFhrWTBNU0o5OTc2NTluZ28xR3pLTE1ELUR4NFhOaVNYUG5YR1BnY0F1Wm92aVV3?oc=5",
+   "titre": "QUIZ. Pollution, municipales, mobilisation lycéenne… Avez-vous bien suivi l’actualité de l’année 2026 de La Roche-sur-Yon ?",
+   "date": "2026-12-30"
+  },
+  {
+   "n": 6,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/politique/face-a-une-vague-de-cyberattaques-sans-precedent-lecornu-veut-accelerer-1265986?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "Face à une vague de cyberattaques «sans précédent», Lecornu veut «accélérer»",
+   "date": "2026-12-30"
+  },
+  {
+   "n": 7,
+   "nom": "franceinfo",
+   "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPaWcwRlJOX1M3Q3phN2MxTVQ0aG1WRDlXVm80WXlpM1gtam1DWGJ1b3pOMlotSDV1RWNhcmlnZncxbWxFS2lPOGZwRnBYYkNGUERtNkhfQW02c2l5N1J4bjdXMU0zemFpTFpWNmw5eDlEZ0QzWlZndlR2YWttTmtkbmpnNjJjbzZNMk9lSG5wZldZcW5iUGRXM0p6Wk1IaE1RNEEweFBGSkQwX3Nwc25ZRFpWbkVDS0xJSFdJR3Zha2RSWlFGaWpGbGYtRjFZM011eEtLb0pObXhfNlpEOWRoUW1jZnQtVzRRem1fLXdXSjdMYU83RUZkbG5oZ2MzLS1PN2RVM3RrbVVnLXB0TTNqenhKWGJQNTJsT01wXzdLMzJROG5xaEFqR0xCNDZ2SEtlY09NaXRLVTdFenJ3dXFyYTdNdVRvZTlFV2xKX3VqZG95SG1GQmVBc281TzhyTzMzNHZtWHFhMl8?oc=5",
+   "titre": "\"Ils ont pris du retard, on essaie de le pallier\" : la FCPE d'Ivry-sur-Seine organise des séances de soutien scolaire à destination des lycéens",
+   "date": "2026-12-30"
+  },
+  {
+   "n": 8,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/replay-radio/ca-dit-quoi/les-mobilisations-sociales-et-lyceennes-ca-dit-quoi_8342081.html#xtor=RSS-3-%5Bsociete%5D",
+   "titre": "Les mobilisations sociales et lycéennes, ça dit quoi ?",
+   "date": "2026-12-30"
+  },
+  {
    "n": 9,
+   "nom": "ladepeche.fr",
+   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPeG9VZk9Id3JoMmtLU1lha3AxYVJ4UXF2RENjT2M2Uy1KdmYya1NxWnlLT3dFYVcyVTBzNTBuaWlnMy1aSk9HYTFOV2tNelZBNThtTmJBZnFfUElEY09zNlJmYndWeGtlOGtMZTVUMFp3U2hPOF9BRk5QU1E3RnNlODNTajJkTEpPd0JMbUhIVjVSSy1kbjUwVnU3Z2p4QXRfZnppdS1XSDIxSksxSmpHazU0UVRrQ1JrOE9GemdLeElEUHRxMENFM0tPVjRqcXNfVDR3R0ZOdXh5aVB3SlJfZl94a1JjMzNzUl9NS3lfek9hWkhwWVh6elZhalpyRUhnZzNyUHBmd01yZXotLU5tX2drT3dCXzFOTlE4b00tb0FoQ1kxaXc?oc=5",
+   "titre": "Blocus des lycées, mobilisation des agriculteurs et manifestations contre la vie chère : retour sur une année 2026 riche en mouvements sociaux en Tarn-et-Garonne",
+   "date": "2026-12-30"
+  },
+  {
+   "n": 10,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-new-york-texas-nouvelles-manifestations-anti-trump-30-12_VN-202612300549.html",
    "titre": "New York, Texas : nouvelles manifestations anti-Trump - 30/12",
    "date": "2026-12-30"
   },
   {
-   "n": 10,
+   "n": 11,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/police-justice/video-liberation-par-erreur-d-un-narcotrafiquant-il-y-a-eu-manifestement-un-dysfonctionnement-explique-natacha-aubeneau-presidente-de-l-union-syndicale-des-magistrats_VN-202612300538.html",
    "titre": "Libération par erreur d'un narcotrafiquant: \"Il y a eu manifestement un dysfonctionnement\", explique Natacha Aubeneau, présidente de l'Union syndicale des magistrats",
    "date": "2026-12-30"
   },
   {
-   "n": 11,
+   "n": 12,
    "nom": "Midi Libre",
    "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOVFBTNUlRZjFUSmMzQnhpa3dJVVhab1QzaGJNbHFBVWs3aUtTektMbHIwLUlDeEF6VUJ2N3JPZTNtLTZ4UGd6WEs2UnBNZklDcVgtYkJZVFRpZzc4eG95QnN6MW5BWkI2SWhKb1ZPa0RPV0pwMDUwZ2l3UHNOLThiYjRwRG4wNWRCYmlJYnY5aEdEdm01c042N2JTVmV1czhlb2U2cjQ1Tm9FWm1aZWhaaS1GdUFwVTltUFV2azF1RGpuVkdiOHdRVUVFWFhyVTVVWVhxbURGaWRfRUR4WlZaTV9IWURNT1c5dXQ2SzN4a3NrV3Q1Y0Y2WE1FTkNsdkRtcm9kQ1JqckpnN053Rk5ydk9NelJVbm9nZm9FemFwaw?oc=5",
    "titre": "\"Je retourne aujourd’hui à la vie civile\" : marquée par la crise lycéenne, Sabrina Roubache, ministre déléguée à l’Enseignement professionnel, démissionne",
    "date": "2026-12-30"
   },
   {
-   "n": 12,
+   "n": 13,
    "nom": "France 24",
    "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261230-cyberattaques-la-france-%C3%A0-la-merci-des-pirates",
    "titre": "Cyberattaques : la France à la merci des pirates ?",
    "date": "2026-12-30"
   },
   {
-   "n": 13,
+   "n": 14,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/politique/gouvernement/sabrina-roubache-ministre-deleguee-a-l-enseignement-professionnel-quitte-le-gouvernement_AN-202612300519.html",
    "titre": "Sabrina Roubache, ministre déléguée à l'Enseignement professionnel, a remis sa lettre de démission à Emmanuel Macron",
    "date": "2026-12-30"
   },
   {
-   "n": 14,
+   "n": 15,
    "nom": "Europe 1",
    "url": "https://www.europe1.fr/societe/le-conseil-constitutionnel-valide-lessentiel-de-la-loi-elargissant-lindemnisation-des-victimes-des-essais-nucleaires-francais-1266253?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
    "titre": "Le Conseil constitutionnel valide l'essentiel de la loi élargissant l'indemnisation des victimes des essais nucléaires français",
-   "date": "2026-12-30"
-  },
-  {
-   "n": 15,
-   "nom": "Europe 1",
-   "url": "https://www.europe1.fr/police-justice/garantie-emeutes-lex-prefet-de-police-de-paris-didier-lallement-nomme-expert-1266232?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
-   "titre": "Garantie émeutes : l'ex-préfet de police de Paris Didier Lallement nommé expert",
    "date": "2026-12-30"
   },
   {
@@ -174,200 +174,200 @@
   },
   {
    "n": 18,
+   "nom": "Midi Libre",
+   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOd1FaNkF2SUdkcUwzVE1PbUhhbnVxbnVsb09tTklyYXYwWWFmSXFQREdTSzdIck40N2hLb1dhdDJDcjlNQmEwU2xsTU1EVWxHeWI2N2FRamt5eUpZTHJlblVtM3Q0ZmlpSVFmWW01MVZNbjJVZGFGY21uMl9oZEI1ZkljdEtJT2p0MDVIaDNNZGdPTnVWSkZxS2N4MXZWTHhPUjZkT2w4R1QzMWNrQmUtYno3VndZbFFtN0stSGRKZTAxV3pNN2s1OGRDY0Q3c2RZVFlmOVpmNzZLUkd0UEZIMkRma0o3VHN3SmJid2ZvU3NORWFtdndLcUEtSkswVkpSQWJyb2tGcFhZTVc5MXp4ZE5pa1k2ZHlzbjdncw?oc=5",
+   "titre": "\"Je ne pensais pas survivre\" : citoyens arabes attaqués, véhicules de police incendiés… En Israël, les manifestations anti-gouvernementales s’embrasent",
+   "date": "2026-12-30"
+  },
+  {
+   "n": 19,
    "nom": "Ouest-France",
    "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQbjQ4TS1QUkFadlZPTXhzWWxrRFY4MjFZMzVLSDdiSUtMZDNvOEM3T3VuUHJTN05pbTZZa2xNVE1FR1RuLURlV3pSdTRfQzlPYmJtMnhZMkg2N0FaeUJGaVBoSVY3NVZuNUlQNU5SdElBZTVfb1doRDV6cWh3T2VqdTZSSkZRQ1FvRkxBNWx2djVudElRQmRqNHY5eENFd3VHNlFqMjkxSmp2REIzNmpVVWNxWm1nVUxlNmZXVzhpMFRPQlRJUElHQm1kZ3FtTTczMGRiMHVRbE80alZEZVNfQUJaZnBGYU83RlFMbjhoVEZidlJaakNiMm1Ca2pRanhFaVRLWWw3TVB3XzNaWkVuSlJyZ2ZFVXQ2SG1WQXkyUGVOWTlHdWc?oc=5",
    "titre": "Les gilets jaunes appellent au premier rassemblement de l’année 2027 samedi 2 janvier après-midi à Angers",
    "date": "2026-12-30"
   },
   {
-   "n": 19,
+   "n": 20,
    "nom": "Mediapart",
    "url": "https://www.mediapart.fr/journal/france/301226/feminicides-l-indifference-mortifere-de-la-macronie",
    "titre": "Féminicides: l’indifférence mortifère de la macronie",
    "date": "2026-12-30"
   },
   {
-   "n": 20,
+   "n": 21,
    "nom": "Objectif Gard",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWUMxM1ZLa2lsdVA5YW5kandWRkFVVXMzQXNQVDJNbWMwSlh5Vng4YkpWM0gtdHB0VTlCSWsxTVMxcVF3ZFlzMEJtZHl2UG96RTJaNUlJU0ZDMF9acUhGWWRveVR5ZFdkT0ZpMVluZjA0MWIxUjlpOTY5bmtDSDZQZzRobXhiVnR2UnNZWWgwNEd4M1NDSHNOWWdXU0d3blZRTWE1TVpMajNsa010c0p4SUpuOTZqNjYyZ3ZHdmJ1dnFLZ2Fvdk9aWUZ3bW9pY2s?oc=5",
    "titre": "RÉTRO 2026 Septembre : les lycéens en colère, le RN au Sénat et perquisitions chez Casas",
    "date": "2026-12-30"
   },
   {
-   "n": 21,
+   "n": 22,
    "nom": "Mediapart",
    "url": "https://www.mediapart.fr/journal/politique/301226/trop-facile-l-assemblee-nationale-piratee-en-quelques-minutes",
    "titre": "«Trop facile»: l’Assemblée nationale piratée en quelques minutes",
    "date": "2026-12-30"
   },
   {
-   "n": 22,
+   "n": 23,
    "nom": "La Dépêche",
    "url": "https://www.ladepeche.fr/2026/12/30/presidentielle-2027-cest-une-fille-intelligente-et-directe-une-influenceuse-va-animer-un-podcast-produit-par-cyril-hanouna-et-recevoir-les-candidats-13725591.php",
    "titre": "Présidentielle 2027 : \"C'est une fille intelligente et directe\", une influenceuse va animer un podcast produit par Cyril Hanouna et recevoir les candidats",
    "date": "2026-12-30"
   },
   {
-   "n": 23,
+   "n": 24,
    "nom": "Le Figaro",
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMEpLM0VYLW1KMEw1WkVhOThpYjh0ZDBwcGIxeV9kX2NIdTRVTGpablp1akFYUElMbE1STXdaazZGV2FLdjAwRWQyZWduekhpV0FDcU5oejRaYV9GNjNwcE5sZWFXVC1aWGlRU3RJOXFTWmxHZGt6ZE5ySk84ZVYtVVdDUWFUUE5rdXBQZ19TdnBGTG52OTh5YzZIZjU5VGxvNXNja3Z0T1ljVkZ3WTYySHl1eVpoSFdWanQxaWZPMmxmbXNnRG9JcTVFeFAzNDNmVUZxelVWM0VLc3dJUlhV?oc=5",
    "titre": "« On m’a menacée de me sabrer la tête » : ces figures du mouvement lycéen visées par des intimidations",
    "date": "2026-12-30"
   },
   {
-   "n": 24,
+   "n": 25,
    "nom": "Europe 1",
    "url": "https://www.europe1.fr/societe/cest-la-seule-fois-ou-jai-manifeste-de-ma-vie-pascal-praud-se-confie-sur-un-engagement-de-jeunesse-1266103?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
    "titre": "«C'est la seule fois où j'ai manifesté de ma vie» : Pascal Praud se confie sur un engagement de jeunesse",
    "date": "2026-12-30"
   },
   {
-   "n": 25,
+   "n": 26,
    "nom": "France 24",
    "url": "https://www.france24.com/fr/am%C3%A9riques/20261230-frappes-cuba-mar-a-lago-trump-obtient-soutien-mitig%C3%A9-ses-alli%C3%A9s-am%C3%A9rique-latine",
    "titre": "Après les frappes contre Cuba, Trump n'obtient qu'un soutien mitigé de ses alliés d'Amérique latine",
    "date": "2026-12-30"
   },
   {
-   "n": 26,
+   "n": 27,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/societe/drogue/l-inspection-generale-de-la-justice-saisie-apres-la-remise-en-liberte-par-erreur-d-un-narcotrafiquant-annonce-le-garde-des-sceaux-gerald-darmanin_8350268.html#xtor=RSS-3-[lestitres]",
    "titre": "Des \"faits incompréhensibles\" : les conclusions de l'Inspection générale de la justice sur la remise en liberté par \"erreur\" d'un narcotrafiquant \"seront rendues publiques\"",
    "date": "2026-12-30"
   },
   {
-   "n": 27,
+   "n": 28,
    "nom": "Courrier international",
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQlRxNjB5d052Nk1oZEpuMHNLVHg0WmVxQklhRl95TTVhdllOYVJ2SG1JcmRRY2Y1bWYzaWROdllTMGZkaVVHVWRsZmpPOEFFc0FYQThzRW9aMWt3WjBQRzZSN012LXhYcWYtcDdPaF9WdExpc1lqTV9XSmltUjdTcmx5Yl84X3FvdDhfSWpvOFpPRVBsTldmQ01FcUE1VXBFNWFlRFA0SUhMSlk4MjJtOWtzS2owUnRQUC15cHBKVEVOT2dkN3VJUW5UaDdaRVhnUUhaTnF3?oc=5",
    "titre": "Face aux manifestants pro-Nétanyahou, Eisenkot veut “faire baisser la température”",
    "date": "2026-12-30"
   },
   {
-   "n": 28,
+   "n": 29,
    "nom": "La Dépêche",
    "url": "https://www.ladepeche.fr/2026/12/30/en-images-les-photos-de-la-depeche-du-midi-qui-ont-marque-lannee-2026-en-haute-garonne-13725184.php",
    "titre": "EN IMAGES. Les photos de La Dépêche du Midi qui ont marqué l'année 2026 en Haute-Garonne",
    "date": "2026-12-30"
   },
   {
-   "n": 29,
+   "n": 30,
    "nom": "Libération",
    "url": "https://www.liberation.fr/societe/police-justice/didier-lallement-nomme-expert-en-securite-publique-dans-la-nouvelle-commission-de-qualification-des-emeutes-20261230_NZI4SYBM65AWXPDMONTYPRQ7WE/",
    "titre": "Didier Lallement nommé «expert en sécurité publique» dans la nouvelle commission de qualification des émeutes",
    "date": "2026-12-30"
   },
   {
-   "n": 30,
+   "n": 31,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/sante/cancer/prix-disponibilite-esperance-de-vie-quatre-questions-sur-le-rasonque-ce-traitement-contre-le-cancer-du-pancreas-qui-vient-d-obtenir-le-feu-vert-de-la-haute-autorite-de-sante_8349677.html#xtor=RSS-3-[lestitres]",
    "titre": "Prix, disponibilité, espérance de vie... Quatre questions sur le Rasonque, ce traitement contre le cancer du pancréas qui vient d'obtenir le feu vert de la Haute Autorité de santé",
    "date": "2026-12-30"
   },
   {
-   "n": 31,
+   "n": 32,
    "nom": "JForum",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1MSElwVHNHRmFBa29mbHFlX1UtSnpzdVlQdUpNNGRpZXJxd09MYlI0aVl2b2FmMzdMdkxlSW5ibmNFZzV4RjZHTFA1M0Y3RXhoSndmQnlnS0hKb0Y1NktFV0g0Qlc5VUdTckJ3?oc=5",
    "titre": "La vérité sur les manifestations",
    "date": "2026-12-30"
   },
   {
-   "n": 32,
+   "n": 33,
    "nom": "RFI",
    "url": "https://www.rfi.fr/fr/france/20261230-en-france-la-mobilisation-des-lyc%C3%A9ens-et-des-%C3%A9tudiants-a-marqu%C3%A9-la-fin-de-l-ann%C3%A9e-2026",
    "titre": "En France, la mobilisation des lycéens et des étudiants a marqué la fin de l'année 2026",
    "date": "2026-12-30"
   },
   {
-   "n": 33,
+   "n": 34,
    "nom": "France 24",
    "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-frappes-sur-cuba-les-cubains-sont-ils-toujours-fid%C3%A8les-aux-castro",
    "titre": "Frappes sur Cuba : les Cubains sont-ils toujours fidèles aux Castro ?",
    "date": "2026-12-30"
   },
   {
-   "n": 34,
+   "n": 35,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/economie/transports/on-est-oblige-d-utiliser-ces-routes-la-en-alsace-l-instauration-de-l-ecotaxe-poids-lourds-fait-grimacer-les-chauffeurs_8349977.html#xtor=RSS-3-%5Bsociete%5D",
    "titre": "\"On est obligé d'utiliser ces routes-là\" : en Alsace, l'instauration de l'écotaxe poids lourds fait grimacer les chauffeurs",
    "date": "2026-12-30"
   },
   {
-   "n": 35,
+   "n": 36,
    "nom": "Le Monde",
    "url": "https://www.lemonde.fr/politique/article/2026/12/30/pour-lutter-contre-la-vague-de-cyberattaques-sans-precedent-et-les-menaces-de-l-ia-sebastien-lecornu-veut-accelerer-la-securisation-des-systemes-informatiques_6826594_823448.html",
    "titre": "Après « une vague de cyberattaques d’une intensité sans précédent », le gouvernement veut « accélérer » la sécurisation des systèmes informatiques",
    "date": "2026-12-30"
   },
   {
-   "n": 36,
+   "n": 37,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/societe/religion/un-enfant-de-11-ans-intronise-leader-spirituel-bouddhiste-en-mongolie_8349983.html#xtor=RSS-3-%5Bsociete%5D",
    "titre": "Un enfant de 11 ans intronisé leader spirituel bouddhiste en Mongolie",
    "date": "2026-12-30"
   },
   {
-   "n": 37,
+   "n": 38,
    "nom": "Libération",
    "url": "https://www.liberation.fr/economie/economie-numerique/cyberattaques-lecornu-previent-quil-va-falloir-accepter-des-interruptions-temporaires-de-services-de-letat-20261230_EMFJOWPNRJBW7FERBW25ARW2UE/",
    "titre": "Cyberattaques : Lecornu prévient qu’il va falloir «accepter des interruptions temporaires» de services de l’Etat",
    "date": "2026-12-30"
   },
   {
-   "n": 38,
+   "n": 39,
    "nom": "lanouvellerepublique.fr",
    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQcjNOOWpKenREWHZTeDRHamxJVXJmcjdTR295WGdPeDR6RE1vY2FNaGdqZVRaVlhuRk9HeHQtSC16NEVxVXlxLWljUmRvcUU1dFBQYkJZWGFCZjY5T0VjQUhwWmRwLW1ySWlMRV90Z0NHSXQ5eS1sdHR5RnZSUnhRSWk2Z3VQdWUtT3A0SUNPdExKa0FQdE9VWkZMNm9PR0FIT2NmYU9VcWJxS3A1dHhtWFAxNlJTSVZ0azhQaFhZMkFRdjFETHVTbG1CYTJZMDl4YjFTUlcwS2ZxQVdQakJsckNXdk9mTHNOdGZXM0dmQQ?oc=5",
    "titre": "DIAPORAMA. Manifestations contre la vie chère, canicules, Miss France… 2026, dans la Vienne, vue par notre photographe",
    "date": "2026-12-30"
   },
   {
-   "n": 39,
+   "n": 40,
    "nom": "Le Figaro",
    "url": "https://www.lefigaro.fr/secteur/high-tech/cyberattaques-sebastien-lecornu-va-sommer-ses-ministres-d-accelerer-la-securisation-des-systemes-informatiques-de-l-etat-20261230",
    "titre": "Cyberattaques : Sébastien Lecornu va sommer ses ministres d’accélérer la «sécurisation des systèmes informatiques de l’État»",
    "date": "2026-12-30"
   },
   {
-   "n": 40,
+   "n": 41,
    "nom": "France 24",
    "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-pr%C3%A9sidentielle-2027-les-candidats-%C3%A0-la-recherche-des-500-parrainages",
    "titre": "Présidentielle 2027 : les candidats à la recherche des 500 parrainages",
    "date": "2026-12-30"
   },
   {
-   "n": 41,
+   "n": 42,
    "nom": "Dosya Haber",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeXMxU2JMNDBodHlzMG93Rk0ycGJoaDdCWEdQdDhqUzBPU1hLT0tzWTI3b1lhYkp3WnU2RUQ2bnRRLW43OWVqVk5wbUstZ1dDYW9jVWVvX3U4Sk1vcHI1SjFTMW05SzhXNU5BQldyUEJTTm5BMENuYXZsVlZxUFd1NW9Kam4wWjBsbTl4a3lYelBtU25WUktXMVEyZHVmWHNIQ0gwemd3?oc=5",
    "titre": "Nantes : un appel à manifester le 31 décembre circule en ligne",
    "date": "2026-12-30"
   },
   {
-   "n": 42,
+   "n": 43,
    "nom": "Le Monde",
    "url": "https://www.lemonde.fr/idees/article/2026/12/30/presidentielle-2027-l-inquietante-offensive-contre-la-constitution-et-le-conseil-constitutionnel_6826577_3232.html",
    "titre": "Présidentielle 2027 : l’inquiétante offensive contre la Constitution et le Conseil constitutionnel",
    "date": "2026-12-30"
   },
   {
-   "n": 43,
+   "n": 44,
    "nom": "Actu.fr",
    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPZHliRlNFdjhkdVhmeWR6X0tDVk1wRWpNZVYzdWNrREFpd29YQnZYaXBMUkdoaGFuWFZ2VW1VajRDSlg5WW5teGZPNDhuQUNmT013cThuRVdHZEd1X2oyX3dYZEk3eVFHSnVnNjM0c3ZwSURYNl9pdkExWTczcWxOSEJ6THR5VTJSZmVpQXpaR0E1NElMQTlkT25sUzNoUGdERWxkSmpiMFJkdHY0MkltQ2pXRWJKbExDUVI4T1dkWkdBdUY3Z3JrWE5yWXJWS2VuekFPLUxlRE9BNzRPeG14TUVxMHpXTVJHM0ZxUWxhSXpnUQ?oc=5",
    "titre": "Mobilisation lycéenne à Nantes : un appel à manifester lors du Nouvel An lancé sur les réseaux sociaux",
    "date": "2026-12-30"
   },
   {
-   "n": 44,
+   "n": 45,
    "nom": "Libération",
    "url": "https://www.liberation.fr/plus/numeros-speciaux/les-morts-marquantes-de-lannee-2026-ginette-kolinka-dolly-parton-edgar-morin-catherine-ringer-20261230_5F7UTHZYJBH2BLYW3RHMRVETNA/",
    "titre": "Les morts marquantes de l’année 2026 : Ginette Kolinka, Dolly Parton, Edgar Morin, Catherine Ringer, Clint Eastwood…",
    "date": "2026-12-30"
-  },
-  {
-   "n": 45,
-   "nom": "La Dépêche",
-   "url": "https://www.ladepeche.fr/2026/12/30/presidentielle-2027-teddy-riner-la-grosse-chute-le-judoka-star-et-candidat-a-lelection-perd-57-places-au-classement-des-personnalites-preferees-des-13725017.php",
-   "titre": "Présidentielle 2027 : Teddy Riner, la grosse chute ! Le judoka star et candidat à l'élection perd 57 places au classement des personnalités préférées des Français",
-   "date": "2026-12-30"
   }
  ],
- "genere": "2026-12-31T12:07:11.891435+00:00"
+ "genere": "2026-12-31T20:08:06.440404+00:00"
 }
