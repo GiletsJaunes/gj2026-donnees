@@ -1,0 +1,422 @@
+{
+ "titre": "Jeudi 31 décembre : ce que dit la presse",
+ "chapeau": "Le mouvement continue : 93 000 manifestants en France selon Laurent Nuñez (non recoupé à ce stade), et la presse suit les suites de la journée.",
+ "chiffres": [
+  {
+   "valeur": "93 000",
+   "libelle": "manifestants en France",
+   "detail": "selon Laurent Nuñez (non recoupé à ce stade)",
+   "sources": [
+    46,
+    47,
+    48
+   ]
+  }
+ ],
+ "points": [],
+ "recit": [
+  {
+   "texte": "Selon ladepeche.fr, Didier Lallement, l'ancien préfet figure de la répression contre les Gilets Jaunes, nommé expert dans la commission de qualification des émeutes : Jean-Luc Mélenchon s'insurge. Selon Sud Ouest, Saint-Sylvestre : 93 000 policiers et gendarmes mobilisés, annonce Nuñez. Selon Libération, A Strasbourg, la cathédrale évacuée après qu’un homme a crié «Allah akbar», le suspect interpellé. Selon BFMTV, Homme interpellé après avoir crié \"Allah Akbar\" dans la cathédrale de Strasbourg: Laurent Nuñez assure qu'une enquête est en cours.",
+   "sources": [
+    6,
+    9,
+    23,
+    25
+   ],
+   "theme": "Répression"
+  },
+  {
+   "texte": "Selon BFMTV, \"On va être là pour te retrouver\": des enquêtes ouvertes après des menaces de mort contre Nathanaël Combary, figure du mouvement lycéen (repris par 6 médias). Selon Le Figaro, Plusieurs enquêtes ouvertes après des menaces de mort contre l’un des leaders du mouvement lycéen (repris par 5 médias). Selon Europe 1, Cyberattaque : le site de traitement des permis de conduire suspendu préventivement, annonce Laurent Nuñez (repris par 5 médias). Selon franceinfo, Le site de traitement des permis de conduire temporairement suspendu après une suspicion de cyberattaque (repris par 3 médias).",
+   "sources": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "theme": "Le mouvement"
+  },
+  {
+   "texte": "Selon BFMTV, Présidentielle 2027: Emmanuel Macron appelle à préférer \"l'avenir aux rancœurs du passé et aux colères du présent\".",
+   "sources": [
+    16
+   ],
+   "theme": "Colère sociale"
+  },
+  {
+   "texte": "Selon BFMTV, Après le vote du budget, le Premier ministre Sébastien Lecornu en déplacement en Guyane pour le réveillon. Selon Le Monde, Taxation des indemnités de rupture des contrats de travail : Sébastien Lecornu demande aux impôts de faire « preuve de bienveillance ». Selon Europe 1, Bilan économique d'Emmanuel Macron : «Il a été aussi impuissant que les autres», estime le journaliste Gilles Boutin. Selon La Croix, Le site impots.gouv.fr débranché préventivement jusqu’au 4 janvier.",
+   "sources": [
+    13,
+    20,
+    34,
+    37
+   ],
+   "theme": "Argent et crise"
+  },
+  {
+   "texte": "Selon Europe 1, Tempête Éric : Lecornu appelle à la «plus grande prudence», «notamment lors des retours de réveillon». Selon BFMTV, Sébastien Lecornu en Guyane pour le réveillon - 31/12. Selon BFMTV, Tempête Éric: Sébastien Lecornu appelle à \"la plus grande prudence\" et à \"limiter les déplacements dans les départements concernés\". Selon BFMTV, Présidentielle 2027: \"N'oublions jamais que le vote est un acte de résistance\", déclare Emmanuel Macron.",
+   "sources": [
+    5,
+    12,
+    14,
+    15
+   ],
+   "theme": "Politique"
+  }
+ ],
+ "a_suivre": {
+  "texte": "Le prochain rendez-vous du mouvement est le samedi suivant ; les chiffres de chaque journée sont mis à jour au Baromètre.",
+  "sources": []
+ },
+ "date": "2026-12-31",
+ "numero": 91,
+ "jour_long": "jeudi 31 décembre",
+ "acte": "",
+ "auteur": "automatique",
+ "essais_ia": 1,
+ "sources": [
+  {
+   "n": 1,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/police-justice/on-va-etre-la-pour-te-retrouver-des-enquetes-ouvertes-apres-des-menaces-de-mort-contre-nathanael-combary-figure-du-mouvement-lyceen_AD-202612310485.html",
+   "titre": "\"On va être là pour te retrouver\": des enquêtes ouvertes après des menaces de mort contre Nathanaël Combary, figure du mouvement lycéen",
+   "date": "2026-12-31"
+  },
+  {
+   "n": 2,
+   "nom": "Le Figaro",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNdXhrTk14Y0pnTkFYdVFmNTRZM1hpYnV2VTFTM3RhREtWMHh0bWI5T3ktZXdiV0tTbUhaeXpQQUlyRmluRlduSmlKeVBQelY4WkhmcFpTR3V4SC1BT1dDajhiU2JPazR4NGxxc2x1eERKV3JNLTUxTXV5U016RnoxOUhjTEJ5SzFqeERXQlA5blVJdmtxWkhGNmFNZl9PZTJTbmVrVWt2Yk9kNWRycG9mZXZFVzk4SEZaMm1kSWpNcXc1blBrYkNjSC1VN0toTTV6aHMwcVZkYUNmcDVPUEsxMw?oc=5",
+   "titre": "Plusieurs enquêtes ouvertes après des menaces de mort contre l’un des leaders du mouvement lycéen",
+   "date": "2026-12-31"
+  },
+  {
+   "n": 3,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/societe/cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-annonce-laurent-nunez-1266499?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "Cyberattaque : le site de traitement des permis de conduire suspendu préventivement, annonce Laurent Nuñez",
+   "date": "2026-12-31"
+  },
+  {
+   "n": 4,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-site-de-traitement-des-permis-de-conduire-suspendu-apres-une-suspicion-de-cyberattaque_8351030.html#xtor=RSS-3-[lestitres]",
+   "titre": "Le site de traitement des permis de conduire temporairement suspendu après une suspicion de cyberattaque",
+   "date": "2026-12-31"
+  },
+  {
+   "n": 5,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/politique/tempete-eric-lecornu-appelle-a-la-plus-grande-prudence-notamment-lors-des-retours-de-reveillon-1266685?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "Tempête Éric : Lecornu appelle à la «plus grande prudence», «notamment lors des retours de réveillon»",
+   "date": "2026-12-31"
+  },
+  {
+   "n": 6,
+   "nom": "ladepeche.fr",
+   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOd1ZHbllpYWtwaC02NUZmYjRJME1tdWkzaVpqTW40Y0xGQ0ZvaG9wN19zbGJpblRhYWtZQjBkVjJkZW9JT0hzclpCOWw5RFpuc3lfMmlyOGhuMlN1dS0xX2tWZm1iVXBuVnlVLWM1U3FPSzhBS0x1Zm93LV95cGF5cktLNDZhbmFmSUR1QmNaaGJjdUt0NzlPeVlpbGx1STJYa3RwQ05iSXcwUGs2eUlkcEtIU05vMEUtbnlWOTZZdFRHdWhmR0JTQXN2Nlh2b0NMUGlNSk1YZjRkRjd5WmFqeDhTUkdETzhhRVZtWWxLN2RUc3pyaU05TTE5aGZueFNLUlN5RUpGN0FnWVhoYlVDQmlaWS10d2N1MVdTSmZ3N0JJR040TkE?oc=5",
+   "titre": "Didier Lallement, l'ancien préfet figure de la répression contre les Gilets Jaunes, nommé expert dans la commission de qualification des émeutes : Jean-Luc Mélenchon s'insurge",
+   "date": "2026-12-31"
+  },
+  {
+   "n": 7,
+   "nom": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNOWZLNTJrdVhqZ3R4V2NPNDQwSGVxTWU2cUNKdTl4Q084Qm9vUVM1ZG1Wc184bm8tTXZlb0NFMzBnT0xTM1VMMF9TZ3VhVms2MU15TnBVR2QtSXI5N2RTSElJSmlaM1ZTMVY1d1lkMEgyMkNvUjZxNWFVUDctU2pmdDFJdjZNNFdfS2stNHNVNWV3RGtWNXhOYXN3aG54VXMydmNwQndITkJkd0ExaHZrbFVQQnJVa3pCWkh1MmQxYjVjMzAtSVhlOXdJUW5LX1JaVVRObWVta3pIbFJtaFpuZERnSk1PWXNVOXBqTDJCbDYyWGVQM3ZrZVNrRXdUWDVURlZ1YzVEMTRpOGJZNzRqazlGMFppaTc3cXFNd3lyZmVuLWd6NC1iQm9aZWpJWHJLWlBOOGppY2tveTVfeDFpY1BpUQ?oc=5",
+   "titre": "Mobilisation lycéenne, 140 ans du théâtre, médecins juniors… Il s’est passé quoi dans le pays de Fougères entre juillet et décembre 2026 ?",
+   "date": "2026-12-31"
+  },
+  {
+   "n": 8,
+   "nom": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQdVdVTXlvcUFZdzBZTmJ6bmNyZXdoRWxsclQ0djJGaFhfTk1ZNmdnbWVkajZqeXZELURwN1lMX1RhanlveFRtLXhzRFB1UEs4dzJSM3RJbFN2OGVkbGtycy1FSFlZSUFGcm5xSUZCdy1EcDdhU1l6TEJPUWZReGp0alMtRHFFM2s4d1pGWFhrdzJUZlNGYlFMU09aZi12SGZVaFhMdGs4ZjIxTlpubzlUc1V2OEFWWmN6TW1zRWI4OHNSV0RrenllN0VGUlFtSzRic2RsbzgxNWVHSGNVYkQ3WEduMXMwbElyMDhwSjVFa1YzWXNlNHNwR2hXaFVGR1M5ZnNzZ1A3WEJwc3ZiR3BsNUQwNVd0aFQxdURrVnRPQU9NRWdPTGx1MkltWWtwcnJBQ1ozT1Jsd0dfTm82R0E?oc=5",
+   "titre": "Températures folles et canicules, manifestations tendues, arrivée d’Ikea… ces informations qui ont marqué l’année 2026 au Mans",
+   "date": "2026-12-31"
+  },
+  {
+   "n": 9,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/societe/defense/saint-sylvestre-93-000-policiers-et-gendarmes-mobilises-annonce-nunez-32069842.php",
+   "titre": "Saint-Sylvestre : 93 000 policiers et gendarmes mobilisés, annonce Nuñez",
+   "date": "2026-12-31"
+  },
+  {
+   "n": 10,
+   "nom": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNMC1uM0RydllWc2NJQTNPQmpUYWJ1SGMwbVN0NjN1OVE5RGhVS3dSdUFTalFaaXA4dFl4V2JDQXVkcmVYVmRac0UtWHJsRllzREtGNG1QRzNqZGY5aTNHTEUtakxYLXNfQUNJYm1PZGhranpVMUdjVWZvdDN0QWwwRl9Pb2VfZVdCWlduSkJyUEdFb3BycXVPVzdDS0NyVG1tVGRNbGZ1YW9xMHBCZUk3Q0VhNTJ4MGNOUGFlRHIxV2sxN0ZjTkFESUlDRGU2WXU1SWp0OTJfbU1vZ3hnRkpQYVdvUzZVRWpkNVUycFdkaWlILWFPWjU4cl9aUEVRWDdVbWFnZ0VOUkhjWVMyUm9ldktndnZKLXd5NmpkSURfOXJWOW1nMWFwWXZ5b1d6QktQWnJWUkllelNMdw?oc=5",
+   "titre": "Octobre 2026 dans le rétroviseur : après celles de lycéens, les manifestations, c’est chaque samedi, sur un rond-point à Quimperlé",
+   "date": "2026-12-31"
+  },
+  {
+   "n": 11,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/31/bismillah-c-est-les-tenebres-du-balai-les-fachos-a-montreuil-la-deuxieme-vie-des-pancartes-du-mouvement-lyceen_6826854_4500055.html",
+   "titre": "« Bismillah, c’est les ténèbres », « Du balai les fachos »… A Montreuil, la deuxième vie des pancartes du mouvement lycéen",
+   "date": "2026-12-31"
+  },
+  {
+   "n": 12,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-sebastien-lecornu-en-guyane-pour-le-reveillon-31-12_VN-202612310514.html",
+   "titre": "Sébastien Lecornu en Guyane pour le réveillon - 31/12",
+   "date": "2026-12-31"
+  },
+  {
+   "n": 13,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/video-apres-le-vote-du-budget-le-premier-ministre-sebastien-lecornu-en-deplacement-en-guyane-pour-le-reveillon_VN-202612310504.html",
+   "titre": "Après le vote du budget, le Premier ministre Sébastien Lecornu en déplacement en Guyane pour le réveillon",
+   "date": "2026-12-31"
+  },
+  {
+   "n": 14,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/gouvernement/tempete-eric-sebastien-lecornu-appelle-a-la-plus-grande-prudence-et-a-limiter-les-deplacements-dans-les-departements-concernes_AN-202612310483.html",
+   "titre": "Tempête Éric: Sébastien Lecornu appelle à \"la plus grande prudence\" et à \"limiter les déplacements dans les départements concernés\"",
+   "date": "2026-12-31"
+  },
+  {
+   "n": 15,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-n-oublions-jamais-que-le-vote-est-un-acte-de-resistance-declare-emmanuel-macron_VN-202612310479.html",
+   "titre": "Présidentielle 2027: \"N'oublions jamais que le vote est un acte de résistance\", déclare Emmanuel Macron",
+   "date": "2026-12-31"
+  },
+  {
+   "n": 16,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/video-presidentielle-2027-emmanuel-macron-appelle-a-preferer-l-avenir-aux-ranc-urs-du-passe-et-aux-coleres-du-present_VN-202612310464.html",
+   "titre": "Présidentielle 2027: Emmanuel Macron appelle à préférer \"l'avenir aux rancœurs du passé et aux colères du présent\"",
+   "date": "2026-12-31"
+  },
+  {
+   "n": 17,
+   "nom": "The Times of Israël",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNWNzeTFKXzNZdENtUzcwc0xWU3habVFCeWRCMzZoVXdRYTlsR0pwaTN2eTVvT19IMkpKcDFIczFZVDVZNlFYbm5qWUtVekdBTnFRZUotdGlZS0xJUFltWnBMQmJRbEw4Z1pXTGRYQnpuRXUtT3VBckZEb1JnT0NiRXgzS3h3S2VzMmliSFMzR3dxeUpyRF9HcXFfREdMeHprdGI0QlBqWXVoN0lzMjRSM2RMQdIBuAFBVV95cUxPdnRCRDRSMEs5aDdfaTlUcW5HTnM5LVllTE9icXh0Y1J3MWxOdGZVMll3VWtpdFFsLThPc0hnZVgyOUZVQzB5WV9BOTh5T0RIejF2Z0pEWlVITHZ6bTdpYnA5MHotU0N2VW95ck91N3JSOXozSExIN0o2MG9ENEpjX0FXS3RJMi1SVmZYeTh4Ql9aR1hQR01oTzJ1aW0yMUpSVllpVy0wOFhCQS01dkQzVzBrdGoxcDdr?oc=5",
+   "titre": "Deux mineurs inculpés pour des feux de poubelles après une manifestation à Tel Aviv",
+   "date": "2026-12-31"
+  },
+  {
+   "n": 18,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/monde/nouvel-an-2026/direct-nouvel-an-la-republique-des-kiribati-et-la-nouvelle-zelande-parmi-les-premiers-pays-a-avoir-bascule-en-2027_8351315.html#xtor=RSS-3-[lestitres]",
+   "titre": "Nouvel An : \"la plus grande prudence s’impose\" avec la tempête Eric, alerte Sébastien Lecornu",
+   "date": "2026-12-31"
+  },
+  {
+   "n": 19,
+   "nom": "i24NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMEhuWWc5ZnBzd1hPN2RsaHJDUC1hamY4UlNHSWw3LXFUMjVIdF9jbzlBbWlPSjkwNzliYWxDU25JMHRadWQ1UGR1V3h2WF9tYVh5R2Q5RkhhdUJOLUpFVWRibmZPVnoyX0xWMWRlTEFyUVFkZTFBVHJ2c0R2S0xoZjFZMTBpUFE3YWdfWnk0THpHbHFhYUVQRm1uaVEwUVhvUWJJNG5ZNUpQbDZ6dGNyRXZxTzVyOXBlYVRVbV91T0RWQnpSTndYejREWQ?oc=5",
+   "titre": "Benjamin Netanyahou appelle à une nouvelle manifestation contre le gouvernement Eisenkot",
+   "date": "2026-12-31"
+  },
+  {
+   "n": 20,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/31/taxation-des-indemnites-de-rupture-des-contrats-de-travail-sebastien-lecornu-demande-aux-impots-de-faire-preuve-de-bienveillance_6827011_823448.html",
+   "titre": "Taxation des indemnités de rupture des contrats de travail : Sébastien Lecornu demande aux impôts de faire « preuve de bienveillance »",
+   "date": "2026-12-31"
+  },
+  {
+   "n": 21,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/societe/education/blocages-et-manifestations-des-etudiants-a-paris-les-rassemblements-interdits-pres-des-lycees-et-universites-lors-de-la-rentree-20261231_LAZW777MT5B7HFYRLRVLPE2GKY/",
+   "titre": "Blocages et manifestations des étudiants : à Paris, les rassemblements interdits près des lycées et universités lors de la rentrée",
+   "date": "2026-12-31"
+  },
+  {
+   "n": 22,
+   "nom": "Le HuffPost",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOdnpWdUt3bDhKYnJYMExERG5qNkVTY2Z5MUlJOV9Id3JscW1ITTFoWGJ1MVdEcDAyVWtwZFJoUWNKX21ObXF6Z0ViTW5ual93bUpVOWxQMTVxXzlzekhNeFpKaTJKQ3I4S0JKZWZucWNLdVVYOWVFY1ppcDV3VWU5OEdkMldVWko0dEEzcEh0YlYyWTFzTkpCanZmYW9zUnk4NWMweDFDc3V4WFp1SU9hQXlGeFNUaTF2VlNpRklGcldzXzdHa3BTXy1sREZRNUhNT1RFUjYwRWh1YVY4b3ByRmZTV09rTkQ1eEh4cUQyWVdNeDVseVlRNXpn?oc=5",
+   "titre": "Trois enquêtes ouvertes après des menaces de mort contre Nathanaël Combary, visage de la mobilisation lycéenne",
+   "date": "2026-12-31"
+  },
+  {
+   "n": 23,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/societe/a-strasbourg-la-cathedrale-evacuee-apres-quun-homme-a-crie-allah-akbar-le-suspect-interpelle-20261231_5BMVQSYOTRHUPAJEQY4HLJMWNE/",
+   "titre": "A Strasbourg, la cathédrale évacuée après qu’un homme a crié «Allah akbar», le suspect interpellé",
+   "date": "2026-12-31"
+  },
+  {
+   "n": 24,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/police-justice/video-cyberattaque-le-site-france-titres-ex-ants-sera-ferme-pendant-les-trois-prochains-jours-annonce-laurent-nunez_VN-202612310410.html",
+   "titre": "Cyberattaque: le site France Titres (ex-ANTS) sera fermé pendant les trois prochains jours, annonce Laurent Nuñez",
+   "date": "2026-12-31"
+  },
+  {
+   "n": 25,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/video-homme-interpelle-apres-avoir-crie-allah-akbar-dans-la-cathedrale-de-strasbourg-laurent-nunez-assure-qu-une-enquete-est-en-cours_VN-202612310404.html",
+   "titre": "Homme interpellé après avoir crié \"Allah Akbar\" dans la cathédrale de Strasbourg: Laurent Nuñez assure qu'une enquête est en cours",
+   "date": "2026-12-31"
+  },
+  {
+   "n": 26,
+   "nom": "La Croix",
+   "url": "https://www.la-croix.com/societe/cyberattaques-en-2026-le-nombre-d-incidents-a-explose-en-france-20261231",
+   "titre": "Cyberattaques : en 2026, le nombre d’incidents a explosé en France",
+   "date": "2026-12-31"
+  },
+  {
+   "n": 27,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/31/a-strasbourg-un-homme-interpelle-apres-avoir-crie-allahou-akbar-dans-la-cathedrale-aucun-objet-dangereux-decouvert_6827004_3224.html",
+   "titre": "A Strasbourg, un homme interpellé après avoir crié « Allahou akbar ! » dans la cathédrale ; aucun objet dangereux découvert",
+   "date": "2026-12-31"
+  },
+  {
+   "n": 28,
+   "nom": "RFI",
+   "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261231-argentine-les-chaleurs-extr%C3%AAmes-de-la-semaine-de-no%C3%ABl-ont-fait-des-dizaines-des-morts-au-nord-ouest-du-pays",
+   "titre": "Argentine: les chaleurs extrêmes de la semaine de Noël ont fait des dizaines des morts au nord-ouest du pays",
+   "date": "2026-12-31"
+  },
+  {
+   "n": 29,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/elections/presidentielle/videos-presidentielle-2027-ce-que-souhaitent-les-personnalites-politiques-pour-la-nouvelle-annee-32073533.php",
+   "titre": "Vidéos. Présidentielle 2027 : « changement », « sursaut », « apaisement », ce que souhaitent les personnalités politiques pour la nouvelle année",
+   "date": "2026-12-31"
+  },
+  {
+   "n": 30,
+   "nom": "20 Minutes",
+   "url": "https://www.20minutes.fr/politique/4272942-20261231-presidentielle-2027-toujours-financement-campagne-marine-pen?at_medium=display&at_campaign=149",
+   "titre": "Présidentielle 2027 : Toujours pas de financement pour la campagne de Marine Le Pen",
+   "date": "2026-12-31"
+  },
+  {
+   "n": 31,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-de-l-interieur-confirme-que-des-donnees-a-caractere-personnel-ont-pu-etre-derobees-apres-la-cyberattaque-de-france-titres_8351525.html#xtor=RSS-3-[lestitres]",
+   "titre": "Après différentes cyberattaques, tous les sites ouverts au public du ministère de l'Intérieur\" fermés durant trois jours \"pour effectuer les vérifications nécessaires\"",
+   "date": "2026-12-31"
+  },
+  {
+   "n": 32,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/ile-de-france/paris/parcoursup-le-site-d-information-vise-par-une-cyberattaque-les-donnees-des-candidats-preservees-32072674.php",
+   "titre": "Parcoursup : le site d’information visé par une cyberattaque, les données des candidats préservées",
+   "date": "2026-12-31"
+  },
+  {
+   "n": 33,
+   "nom": "BFM",
+   "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNb3VkMW5sanJ3UXBjd0hkaVV5SE5ZVTNIeXFZVDBxMmM5bTNkRHF2X0VmbG5zVDUyTXkxYXFnaEZLcTJuZm1RWDdrYXl6M3JWa0ItOU9JdTl6RHBnaEpKWjhuai1YczBXVUQ0ZGx5bXVwSW9XVUFHTW1YU3JaRWViX3FfNkV3Y283M3NPMnV5OHEtTldPNExad2d5SEpSa2JwMURqSURQeTBQTkdZY1Jael9mYjQ4ZjVMcDJIMDFVeHZHX0RlQktZYXNvS1g0M3ZwSEVucllUdGxMeEk0c1N3dExnQ01uSFB0ZjhEWHRfSnQ4eWxDQmNhanRfR0hTRWNHdjRWMEFkVFJaeUV3WFYzNnZ1anNOSDFYcGRKNmZsQ3FxOWRwRVlVSHg0QXBfNFNTbkE?oc=5",
+   "titre": "L'ex-préfet de police de Paris Didier Lallement nommé expert d'une commission sur les émeutes, Laurent Nuñez défend un profil \"particulièrement qualifié\"",
+   "date": "2026-12-31"
+  },
+  {
+   "n": 34,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/politique/bilan-economique-demmanuel-macron-il-a-ete-aussi-impuissant-que-les-autres-estime-le-journaliste-gilles-boutin-1266616?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "Bilan économique d'Emmanuel Macron : «Il a été aussi impuissant que les autres», estime le journaliste Gilles Boutin",
+   "date": "2026-12-31"
+  },
+  {
+   "n": 35,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/31/presidentielle-2027-marine-le-pen-n-a-toujours-pas-decroche-d-emprunt-bancaire-pour-financer-sa-campagne_6826981_3234.html",
+   "titre": "Présidentielle 2027 : Marine Le Pen n’a toujours pas décroché d’emprunt bancaire pour financer sa campagne",
+   "date": "2026-12-31"
+  },
+  {
+   "n": 36,
+   "nom": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-pr%C3%A9sidentielle-2027-le-temps-des-parrainages",
+   "titre": "Présidentielle 2027 : le temps des parrainages",
+   "date": "2026-12-31"
+  },
+  {
+   "n": 37,
+   "nom": "La Croix",
+   "url": "https://www.la-croix.com/economie/le-site-impotsgouvfr-debranche-preventivement-jusqu-au-4-janvier-20261231",
+   "titre": "Le site impots.gouv.fr débranché préventivement jusqu’au 4 janvier",
+   "date": "2026-12-31"
+  },
+  {
+   "n": 38,
+   "nom": "Le Café pédagogique",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWHZXU1BGVW9ia3RCSXFmeVFLVUNFRkxpenZveGhzZm1xUHphWW9Qd1IyOTY0VWt4TTcxSFlMaDh0YnJadG1GOENGNnhvejNVaURFU2JIYV92TW9jN09la1JzaWhIdWVfRHE3OWozSy1veFZVRGg1SnZXanBwY19DX2pGZ0F4OWR0WWdNNHhfSE56em9wN1NCbHV0QlRMSVVGNXExdDBfZ082QXhYN21KSWRDUEh2SjdPOG5FM0c5SUhGZXUwZ2c?oc=5",
+   "titre": "La ministre Sabrina Roubache démissionne à cause de la gestion de la crise lycéenne ?",
+   "date": "2026-12-31"
+  },
+  {
+   "n": 39,
+   "nom": "Actu.fr",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPcXdQbTRkbWxtb0xlOWpHdklNYkJsZG9KZFdCbkRfZXI1NFN6c1VCUlBWSGV5T01zNU1xQlFzTnk1WGhoeVdUQnFULTNZYXMtSEVfZk5NX2dzWk5vZUFWVTBXNkM5NWtWYTNTZEFmT21fVGNKZ0hUbEdpdzFrQk12VUpGeDBKdXhaSUJoUnRYNXprYzFNM2hmU2J2WHFOU2twSW8wSFFQdGpFMDJuTVltUEdTWHB0eDVtanhSUWFmTzBuX2ltS0xxWkpkaURBMVhmdk5vaFZSZ1NEOUpRdDFvcG5teklyT2NWd3ljbzkyLVlyOE5ScUtBUTBpbURGZw?oc=5",
+   "titre": "Nouvel An : deux rassemblements sauvages annoncés, la préfecture interdit les manifestations non déclarées à Toulouse",
+   "date": "2026-12-31"
+  },
+  {
+   "n": 40,
+   "nom": "Actu.fr",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNejZPTVV5Y2JnVndyVmQ1Qkl0dTRBSTVqUllQcFpadDZ3bDM4bWNvY09fNnhkTzN0U0RFMEZoMGg0SkgySFFYUC1zdGdYNmtzY2cza2NJWnM4RzM4a0pocmZKM1ljempybkdSdEJqNmJONW92d0pScEhvQ1VDZWhONFlkSnZqQVM3bG5CTUwyQmxtTml1MHp6cGd1dkFOdWttS0kyZEdZWXlkVVByVkpGd1hiWFlaa0pOV1JrMlc4TEZmRTNNUWp5WEl6cEN3UENLNy05YlI3bEd1TmF2MHJ1R1F0eU1BU2ZaOFRSZUkza0ozcTRDYkZWXzRDMkF6RU1iNjRBdnJNVVJSeUhmXzVr?oc=5",
+   "titre": "Appel à manifester la nuit du réveillon à Marseille : la préfecture serre la vis, voici toutes les interdictions",
+   "date": "2026-12-31"
+  },
+  {
+   "n": 41,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/pixels/article/2026/12/31/cyberattaques-le-site-des-impots-ferme-jusqu-au-4-janvier-a-titre-preventif_6826975_4408996.html",
+   "titre": "Cyberattaques : le site des impôts fermé jusqu’au 4 janvier à titre préventif",
+   "date": "2026-12-31"
+  },
+  {
+   "n": 42,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/economie/economie-numerique/cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-annonce-nunez-20261231_KFOHPSUN3FD2DJUTQVRUXDYWW4/",
+   "titre": "Cyberattaques : le site des impôts suspendu jusqu’au 4 janvier, celui du traitement des permis de conduire également touché",
+   "date": "2026-12-31"
+  },
+  {
+   "n": 43,
+   "nom": "Corbeau News Centrafrique",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQU2swY1ctcEg0WmZEb1g3U3ItUkZqUThOSVlqTkRnaWVmM0xsVlE1dlg2dU5sZ0p6Rktjd3pxV0pzRkJtc2dQSEJkTVpfdmc1R0tiVXVtZDlaeU5iTFJkU1ZnRXRNeVNtaGpKS3FsNmhxaDZLRl9kdW96ZVVvaEtmME1qU3lZeVVhR3dWRGZhMlhhbnVTdXVLY1dKbW9VS3lGSE5ZZC1yQlZ4Q3pXVUF2YkZzeXA3NDl5X2hEay16Y3phS0xGZHZER0JOSzNvNXVWdnJKRkU4WlZ2UVJSWVJZMlhDWE12aVBWaTh2elJXMFE2TzJIVmM1Q2JmZ0RJak0?oc=5",
+   "titre": "« Même sous Bokassa, on n’avait jamais vu une manifestation contre des journalistes » : Ziguélé fustige les atteintes à la liberté de presse",
+   "date": "2026-12-31"
+  },
+  {
+   "n": 44,
+   "nom": "Actu.fr",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxONVVOcmFKUnVadThsS0t2RUJqLXdZN3JQbWxselA2bllVRWc4Z2ZRWko2RHEydkVsd2l0a0hVcnZwOXpwN3VwQ05UMHR0ZmFTaThpSi1UWm5YOXlHMmZjb0JuNEY0cmJ5ZHRPaTFVd3BrYk5VMjZEMHpvMVFMenBoaFZ6YWRsRE5adDI1V2hjMFRYLTUzUEJqTGt3MnBmMmIxZmsyVERHdDlzRUVYZnBtc1M3UjIzeGM0SENmbFU0ZzJnREU1Tkh2VDlWTnpJalNhNG5LZUl5YUp1RV82T1lBT1FkcjdyYjVKRnF0RDRpRDc5NEU3dDg3TGFn?oc=5",
+   "titre": "\"C’est une inquiétude permanente\" : ce collectif de commerçants interpelle la mairie après les manifestations à Rennes",
+   "date": "2026-12-31"
+  },
+  {
+   "n": 45,
+   "nom": "L'Humanité",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTXJOczZNdlJHLVNndHRWRHF6emY3REpXTFFxMjdzOExHaE5fZ1ZoMmM5bEdkTU93Qk14SEF5U0hBazYtS0hrUkQ4b2Juems2QTN6cWYyMlpselpFdFdvRk4xNU5xWnVrZXVvZ0ZDNmJoWXNWRzdNN0pqakZlV3drMm9RalJQa1R6UGZLcDhJcFNaYmZtM1NPQWVqelNWLUhST0VUd1RUQWVBS3N4U1NZa3Zrck1Cb1FqR0hHaUVLTUZtY2dLX3dzQXZRdWZSN2h0dFp2M3VtbzhrWHhl?oc=5",
+   "titre": "Démission de Sabrina Roubache : dix mois au gouvernement et un départ sur fond de mouvement lycéen",
+   "date": "2026-12-31"
+  },
+  {
+   "n": 46,
+   "nom": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/31/reveillon-du-nouvel-an-93-000-membres-des-forces-de-securite-mobilises-annonce-laurent-nunez_6826956_823448.html",
+   "titre": "Réveillon du Nouvel An : 93 000 membres des forces de sécurité mobilisés, annonce Laurent Nuñez",
+   "date": "2026-12-31"
+  },
+  {
+   "n": 47,
+   "nom": "La Croix",
+   "url": "https://www.la-croix.com/societe/saint-sylvestre-93-000-policiers-et-gendarmes-mobilises-annonce-nunez-20261231",
+   "titre": "Saint-Sylvestre : 93 000 policiers et gendarmes mobilisés, annonce Laurent Nuñez",
+   "date": "2026-12-31"
+  },
+  {
+   "n": 48,
+   "nom": "Le Parisien",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQRzZFbFZTWUFRRlM0dE1SZ214YnRvSWpJRFk4eTlmUEktenllY2J3dHFhVzRsTk4yUzR4RVhQNWVZV1RSR215LTRlRlhTOU5JME9FakdsckJGbmpySU5UbnRjTUVkRkVfVjEwVjRzYVR6YVVZQVhZb0tjRUJJNVVoR2xVWHZMYXZ5TzRqaERlTlJieVpGeFFtMDFaZkpsTG13ODhXX2o5SWRKbWloRUVVdkVseWtuS2hGQ0lDTmVyRUJzampEVXB0Y25CWlM1eWxyLXdkVmxwamJvMFBBaVNkV1R5ZV85bGxSX3huSG42UGRKZkd0?oc=5",
+   "titre": "Réveillon du Nouvel An : 93 000 policiers et gendarmes mobilisés en France ce jeudi soir, annonce Laurent Nuñez",
+   "date": "2026-12-31"
+  },
+  {
+   "n": 49,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/police-justice/reveillon-du-nouvel-an-93000-policiers-et-gendarmes-mobilises-face-aux-risques-de-violences-1266133?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "Réveillon du Nouvel An : 93.000 policiers et gendarmes mobilisés face aux risques de violences",
+   "date": "2026-12-31"
+  }
+ ],
+ "genere": "2027-01-01T09:37:06.592566+00:00"
+}
