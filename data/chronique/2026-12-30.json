@@ -51,7 +51,7 @@
  "jour_long": "mercredi 30 décembre",
  "acte": "",
  "auteur": "automatique",
- "essais_ia": 2,
+ "essais_ia": 3,
  "sources": [
   {
    "n": 1,
@@ -369,5 +369,5 @@
    "date": "2026-12-30"
   }
  ],
- "genere": "2026-12-31T20:08:06.440404+00:00"
+ "genere": "2027-01-01T01:35:10.030065+00:00"
 }
