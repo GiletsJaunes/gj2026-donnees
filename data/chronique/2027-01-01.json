@@ -1,0 +1,388 @@
+{
+ "titre": "Vendredi 1 janvier : ce que dit la presse",
+ "chapeau": "45 articles ont parlé du mouvement ce jour-là ; aucun chiffre n’a pu être recoupé par des médias de bords différents.",
+ "chiffres": [],
+ "points": [],
+ "recit": [
+  {
+   "texte": "Selon 20 Minutes, Cyberattaque : Le site de la ville de Bourges piraté, le hacker « 0xRuby » interpelle Laurent Nuñez. Selon Le Figaro, Nouvel an : 821 voitures brûlées et des violences urbaines lors de la nuit du réveillon. Selon Libération, «Salut Laurent Nuñez, c’est ici que tu as grandi ?» : le pirate à l’origine des attaques sur des sites gouvernementaux hacke celui de la ville de Bourges. Selon Actu.fr, L’événement de 2026 au pays d’Alençon : un mouvement lycéen inédit par son ampleur et son niveau de répression.",
+   "sources": [
+    7,
+    15,
+    21,
+    28
+   ],
+   "theme": "Répression"
+  },
+  {
+   "texte": "Selon La Libre.be, Bangladesh: un manifestant tué dans le fief de l'ex-Première ministre Hasina. Selon The Times of Israël, Manifestations du Hezbollah au Liban : plus de 20 blessés, l’armée promet fermeté. Selon وكالة سبأ, Les employés du Bureau des travaux publics de Dhamar manifestent pour affirmer leur détermination à mettre fin à l'agression et au blocus. Selon Gayvox, Les stars des « Gilets jaunes » Jasmin Savoy Brown et Liv Hewson parlent de la vie après le sauvetage.",
+   "sources": [
+    2,
+    4,
+    8,
+    9
+   ],
+   "theme": "Le mouvement"
+  },
+  {
+   "texte": "Selon Europe 1, Pouvoir d'achat : les Français vont-ils enfin retrouver des marges de manœuvre en 2027 ? La réponse de l'économiste Philippe Crevel. Selon La Croix, Concert du Nouvel An 2027 à Vienne : le choix d’un chef d’orchestre russe crée la polémique.",
+   "sources": [
+    37,
+    38
+   ],
+   "theme": "Colère sociale"
+  },
+  {
+   "texte": "Selon Europe 1, Cyberattaques : la vulnérabilité de la dépendance au tout numérique.",
+   "sources": [
+    11
+   ],
+   "theme": "Argent et crise"
+  },
+  {
+   "texte": "Selon franceinfo, \"Il est possible que le pire quinquennat de la Ve République soit le prochain\" : depuis la Guyane, Sébastien Lecornu défend le bilan d'Emmanuel Macron (repris par 3 médias). Selon BFMTV, Le Premier ministre Sébastien Lecornu prépare un remaniement gouvernemental à la fin du mois de février. Selon BFMTV, Présidentielle 2027: Sébastien Lecornu avertit qu'\"il est possible que le pire quinquennat de la Ve République soit le prochain\". Selon franceinfo, Sébastien Lecornu présidera une cellule interministérielle de crise sur les cyberattaques lundi matin.",
+   "sources": [
+    1,
+    3,
+    5,
+    6
+   ],
+   "theme": "Politique"
+  }
+ ],
+ "a_suivre": {
+  "texte": "Le prochain rendez-vous du mouvement est le samedi suivant ; les chiffres de chaque journée sont mis à jour au Baromètre.",
+  "sources": []
+ },
+ "date": "2027-01-01",
+ "numero": 92,
+ "jour_long": "vendredi 1 janvier",
+ "acte": "",
+ "auteur": "automatique",
+ "essais_ia": 1,
+ "sources": [
+  {
+   "n": 1,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/elections/il-est-possible-que-le-pire-quinquennat-de-la-ve-republique-soit-le-prochain-depuis-la-guyane-sebastien-lecornu-defend-le-bilan-d-emmanuel-macron_8352197.html#xtor=RSS-3-[lestitres]",
+   "titre": "\"Il est possible que le pire quinquennat de la Ve République soit le prochain\" : depuis la Guyane, Sébastien Lecornu défend le bilan d'Emmanuel Macron",
+   "date": "2027-01-01"
+  },
+  {
+   "n": 2,
+   "nom": "La Libre.be",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcWlIc1VCam5YdG1LQjRkLUF5RFVHZWdWeFpOSWMwSVN6c2VWdVhua2Z1eTZ4eURHOGFONDRYZFluQVlGRm9hNlR5Ung5Q1lqQmQ3eEN4aW8xODNzRWtQUVQwUDczYWFtRUpYQ0gzVUlKZ0twZ0hFVmZUSzhiQXVjY1M1eHBxWVBmWUxvRE1ydHpMSFdmYWFLVDRjTl9yS2daNjJlUS1tTHRHUVRSc21kWkpWRlpfU1RKb1NheXNuZ2ozUlI0TlV2ams4ajFhQkFFY0d3UFZjajNja0laNlRTUVBZRW1oRzNOaHRn?oc=5",
+   "titre": "Bangladesh: un manifestant tué dans le fief de l'ex-Première ministre Hasina",
+   "date": "2027-01-01"
+  },
+  {
+   "n": 3,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/gouvernement/le-premier-ministre-sebastien-lecornu-prepare-un-remaniement-gouvernemental-a-la-fin-du-mois-de-fevrier_AN-202701010312.html",
+   "titre": "Le Premier ministre Sébastien Lecornu prépare un remaniement gouvernemental à la fin du mois de février",
+   "date": "2027-01-01"
+  },
+  {
+   "n": 4,
+   "nom": "The Times of Israël",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOakRtRkxhTldUdFFweF9CY1kwTmczM3hpU2NJUnM4TU9hanBWdmJuZHhFMFZ6NWpJZzY4UkZZSlc1X04xcDIyRzJwNzREMTRpalEzVGEzVU1tTzdKN0RiY2VuRGo0eGRBYm56RHBleDhZcXVCUzhWc0huUExWVlA1T3dveFdaSGxVRGEzZjcwNGFuM1VzUUV1aHNtZ2dYeDVMXzNudTZyOW91bk3SAbABQVVfeXFMUDg5cVR1c2gtejBpVjdhenIzclR5ejBqUUpmQ1ZGT3k5UVBYM1NXV0wtZ2lSekIzRUV2c2FwblUxZ2sxUktkWkpnT0FVUEdMR1FHNDFQMDBHU1dQRHhVRHM2d01zbUdMRkN2YkNiZ3pTZzhNUWtoSGRDNzdJdnM1UE5TMDdlWkRmZ19UbWRRRGV6S3hubjUtZmtrZEpSXzVscDROc2ZFZWx6Z2FRQ0dnOTY?oc=5",
+   "titre": "Manifestations du Hezbollah au Liban : plus de 20 blessés, l’armée promet fermeté",
+   "date": "2027-01-01"
+  },
+  {
+   "n": 5,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-sebastien-lecornu-avertit-qu-il-est-possible-que-le-pire-quinquennat-de-la-ve-republique-soit-le-prochain_AD-202701010121.html",
+   "titre": "Présidentielle 2027: Sébastien Lecornu avertit qu'\"il est possible que le pire quinquennat de la Ve République soit le prochain\"",
+   "date": "2027-01-01"
+  },
+  {
+   "n": 6,
+   "nom": "franceinfo",
+   "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/sebastien-lecornu-presidera-une-cellule-interministerielle-de-crise-sur-les-cyberattaques-lundi-matin_8352227.html#xtor=RSS-3-[lestitres]",
+   "titre": "Sébastien Lecornu présidera une cellule interministérielle de crise sur les cyberattaques lundi matin",
+   "date": "2027-01-01"
+  },
+  {
+   "n": 7,
+   "nom": "20 Minutes",
+   "url": "https://www.20minutes.fr/high-tech/4272983-20270101-cyberattaque-site-ville-bourges-pirate-hacker-0xruby-interpelle-laurent-nunez?at_medium=display&at_campaign=149",
+   "titre": "Cyberattaque : Le site de la ville de Bourges piraté, le hacker « 0xRuby » interpelle Laurent Nuñez",
+   "date": "2027-01-01"
+  },
+  {
+   "n": 8,
+   "nom": "وكالة سبأ",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1KR2pYdEFsZFpIS0ZVT3FGYXhzenRxTlhVRVpabTF3dlZpZjZmQjZSMXpzR3JqSFVVaE9tTHJDZjRWYUlVZ0dvdW9Fcl96VEU?oc=5",
+   "titre": "Les employés du Bureau des travaux publics de Dhamar manifestent pour affirmer leur détermination à mettre fin à l'agression et au blocus",
+   "date": "2027-01-01"
+  },
+  {
+   "n": 9,
+   "nom": "Gayvox",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTDhJbWUxZ2ZnZlgzZk9MMTNzbHlTbnpPdDQxa1p1ZGRWMURreG5xUkd4NVhSZE9aa1llWEozMGtyX2pDSUhRM1Vpd2FiR2pOWlZfNjZXQnVleUFHSkg1Mnl3N0pSaUdHT1gxZkZpUktkNXJwTFlkdDB6MGdfSUxHYjZJRGJHWU1iaGgzRUdZcUxwa1ppZ1FHR3dpRnE0NDNlbHZGZHBCcFlMakhBcWlmV1ZMcEctZnR4QUNB?oc=5",
+   "titre": "Les stars des « Gilets jaunes » Jasmin Savoy Brown et Liv Hewson parlent de la vie après le sauvetage",
+   "date": "2027-01-01"
+  },
+  {
+   "n": 10,
+   "nom": "Indymedia Nantes",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOd08wcW0yajJnbHI5LURLQzBKdWt1RDFwR19iS25wbGNMajNTYXFaZWowT3MtcTFQRXd5SFI5dG02R2wwVkJ2c0NJcFNqU2N5czdJT0lzV0tvT3YtY2ZNeUJ4QjdWZ0tBSjZHQjBuZ3dUUE1nMGU1TEg3S0FvVHA4LXQzVjY5OUMzNGctaGpRU1VMN3lSSTVWUlZiYk9lMC04TV8wUU5hc3Z6Skw1aG9aQVJXRG5ZWk9hX2R4TVlqalF4Yk16ZXYyN19LdGRQdw?oc=5",
+   "titre": "[Le Lion d’Angers (49)] Manifestation contre la reprise du Café des sports par l’extrême droite",
+   "date": "2027-01-01"
+  },
+  {
+   "n": 11,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/police-justice/cyberattaques-la-vulnerabilite-de-la-dependance-au-tout-numerique-1267363?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "Cyberattaques : la vulnérabilité de la dépendance au tout numérique",
+   "date": "2027-01-01"
+  },
+  {
+   "n": 12,
+   "nom": "Le Figaro",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbEtxaDd5SWQyNG8ybDZoUmstSkJ2bG1JeTFFLXZLUWJ5WXQ4S3VtTlR0aDVnN2w0ak4xY2JQX2NwZ0VCZWM1WUxRLW1RZGdEczJHeGxvb3BVZmo0NTNwUjhTd0Rka1lXN2JzdDk3TW5Kb3AzenFIeGN2T0NFdWxZSmtHOVluQkxFSWpPcXJ5cW5VOG5JMkdYS0t2R29fQ2RXaEFNb1BJalBicjFOSVQtX3FkTjhqQ3JqN1NuNHFaMUQ2dzRiX3FHcTVBT254WDlF?oc=5",
+   "titre": "Iran : 33 personnes arrêtées pour violences présumées lors des manifestations de janvier 2026",
+   "date": "2027-01-01"
+  },
+  {
+   "n": 13,
+   "nom": "Le Figaro",
+   "url": "https://www.lefigaro.fr/elections/presidentielles/un-remaniement-du-gouvernement-lecornu-renvoye-a-fin-fevrier-20270101",
+   "titre": "Un remaniement du gouvernement Lecornu renvoyé à fin février",
+   "date": "2027-01-01"
+  },
+  {
+   "n": 14,
+   "nom": "Orange Actualités",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPeDBtSS1QUjZuamhiY1pKUjBNTk9WTDNhdU9PeEo2M3JwNE1sOUJlQ29wWjZ3c29aQ05uOHJqNmlyeU1jSmdpYVRjcnNNU0hXcldxdFI3NUxtZnhxLXlrN2dyRFgxSW51VkpXUzZtbWVYRkgwc0ZKTTVpMmFtVXJPT2diV2ZvMEhwdGNtbDUxTFktSnplZUhtU0RNWEd4STllenhuUTV4NDN1anRJOG5FR3dta1RqYXhvMUpuZW5LUEE2UWhfbFNKRU1PNzBDUjltZU5hNkFUOTNObkNMUm5TaEFyU1cyNDdMbFVuX1dXTHJZZ2VuR0tRbnpLNzY4dnAxR3BNNUU3aDMyQQ?oc=5",
+   "titre": "Mobilisation des lycéens : craintes de blocages… quelle situation attendre pour la rentrée du lundi 4 janvier",
+   "date": "2027-01-01"
+  },
+  {
+   "n": 15,
+   "nom": "Le Figaro",
+   "url": "https://www.lefigaro.fr/actualite-france/nouvel-an-821-voitures-brulees-et-des-violences-urbaines-lors-de-la-nuit-du-reveillon-20270101",
+   "titre": "Nouvel an : 821 voitures brûlées et des violences urbaines lors de la nuit du réveillon",
+   "date": "2027-01-01"
+  },
+  {
+   "n": 16,
+   "nom": "RFI",
+   "url": "https://www.rfi.fr/fr/moyen-orient/20270101-l-iran-resserre-son-blocus-sur-le-d%C3%A9troit-d-ormuz-contre-les-navires-transitant-par-isra%C3%ABl",
+   "titre": "L'Iran resserre son blocus sur le détroit d'Ormuz contre les navires transitant par Israël",
+   "date": "2027-01-01"
+  },
+  {
+   "n": 17,
+   "nom": "Actu.fr",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPSGlNb3NiOUlPLUh5X0NQcU0yTWNxLWRhejVqbjNqMUlST0FzVEo3MVI5NkV6OHB5VGlWRUxRa2FJT0F0cnowT05Jak9reThyUUFKaXVtYjNkY3JvRzdnajl2OU5mN2IxMTM0N0EyQ2lmbWFXYW1GUWI0RExWQjRXSHk4Z2Z0VXk4bEN5T0ZGcmp6Vzc5a1oxVTBxMlRTNUhDLVJlYnBlMnpxR3RDNzBPOUdJNU1leXBFS2dDeVVxbk94bjdUMjc4OF9pM3FyMEliYjZTTkhYcTdhWEI3YlNIQW1aYlFkb25tZHRBS2oxV0VPQTdoUmxTNkFqVk5OaGpXVm42LXd6ck4tWWItbU9UVQ?oc=5",
+   "titre": "\"Mon client a failli être éborgné\": l’avocat dénonce la riposte des policiers victimes de jet de pierres à Saint-Nazaire",
+   "date": "2027-01-01"
+  },
+  {
+   "n": 18,
+   "nom": "France 3 Régions",
+   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQTkJBYTdoeXRENGVDNVZsamtkQ1ZLWWp5MTRldWJEbmRFcVJLLWZEdngxYzdJWTdUdlFiakpJXzItaXNwUGpvUm81bjlWWWxaLXEteUFoZ0tYM3AxTWROZGhySkxiMjhFQTQzWTJyQXlGSjR1dDJqRG1xcF9fQThPdlY1MFEtWFExQ0hYN3dlNXlmTXg3Z1V6T0tHUzU5Q0k4Zm5MQkZ2T19tblBzN1pnTE9rSFo3VGNwT1MwaHRWYXpWQW8xSnJ6eHVQQkw2WEo1Mzg3REV0elRfLW9FaTdtRThHT01sTXl1N3lkU1prb0gzR2k3NEdkOEdyUUxDYUYwd05ETnJvWE0xZzhBQ1JvczhYR2FOajJUS2xzSlo3Yw?oc=5",
+   "titre": "Mobilisation lycéenne et étudiante : nouvelles interdictions de rassemblements non déclarés sur 35 sites, dès la rentrée",
+   "date": "2027-01-01"
+  },
+  {
+   "n": 19,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/police-justice/paris-la-prefecture-de-police-interdit-les-rassemblements-pres-de-lycees-et-sites-universitaires-des-lundi-1267309?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "Paris : la préfecture de police interdit les rassemblements près de lycées et sites universitaires dès lundi",
+   "date": "2027-01-01"
+  },
+  {
+   "n": 20,
+   "nom": "Actu.fr",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMGdSbm9pWWFDbW45SEtFZTAwTjl6YkZDamlqWjdjaFpKZzBDaTZpTllERTBrYWU5V3o3RWlMS0NpcHowd28ySFJETHlLZVY5MEJTX0NJdkJFLUh2dEx0MWthTFYzRTBxaGkyLXNpM0l0b2trQWczOGlQamdJeTZDbDFQdndDQVRKRWY5ZXVwOUgzOVFIbVJCMmZlOXBsUTYtMTFlMkdiSXNfdUJCSGtPSFo5WVhqUEwtVm5UMG1PbUhvMVFoSEdPUlpWdjhUQVRVeXpkdE1sTzROVW1meEQ4MkRGd2xyU09BMVZj?oc=5",
+   "titre": "Catastrophe aérienne, gilet jaune éborgné, rue des Rosiers... Les grands procès attendus à Paris en 2027",
+   "date": "2027-01-01"
+  },
+  {
+   "n": 21,
+   "nom": "Libération",
+   "url": "https://www.liberation.fr/economie/economie-numerique/salut-laurent-nunez-cest-ici-que-tu-as-grandi-le-pirate-a-lorigine-des-attaques-sur-des-sites-gouvernementaux-hacke-celui-de-la-ville-de-bourges-20270101_VXQZWU5SV5DELM4FY4CLZBJLK4/",
+   "titre": "«Salut Laurent Nuñez, c’est ici que tu as grandi ?» : le pirate à l’origine des attaques sur des sites gouvernementaux hacke celui de la ville de Bourges",
+   "date": "2027-01-01"
+  },
+  {
+   "n": 22,
+   "nom": "La Croix",
+   "url": "https://www.la-croix.com/a-vif/la-sainte-famille-herode-et-nous-20270101",
+   "titre": "La Sainte Famille, Hérode et nous",
+   "date": "2027-01-01"
+  },
+  {
+   "n": 23,
+   "nom": "وكالة سبأ",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BRnU2Y3MybGw5Ui00Q1FLaW15a0F5VmwyMzBEUVJVeTFJR0tiZGVIeUlWQy1ZeDR4eXlqVWNkaFczZ2xsemU4ZWZMZHptNG5wR0h1RHI1aUQzT1E?oc=5",
+   "titre": "Manifestations armées à Sa'da : condamnation de l'agression saoudienne et soutien aux forces armées",
+   "date": "2027-01-01"
+  },
+  {
+   "n": 24,
+   "nom": "www.lamarseillaise.fr",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRGw1Vk9SVUZ4ajRnMzdsY2J1UlZvUl9wVnJlbU5COFJRbTRmWGgyRTI5ZGRLeDNma3h0UGNTTHVpS1BxSElEQXhLNW84dmV0UzVPTjlqSS1qTWphLWZGNVRRTmRhbVlOaGNsN25JZDVWcDNMaGJoX0xpYW1MdlVsMGd0dzhqUHhtdTBMb0M2c0stRDhqbzdhdk5nMVVNcU1UTEJTTlhhMGx1QXFnMGlFdjNWNVJibnZ2dzRzdFNQRkQ?oc=5",
+   "titre": "[Rétro 206] Jeunesse. Des blocus à la rue, des lycéens qui refusent de se taire",
+   "date": "2027-01-01"
+  },
+  {
+   "n": 25,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2027/01/01/presidentielle-2027-melenchon-na-jamais-ete-aussi-haut-dans-les-sondages-a-3-mois-de-lelection-une-dynamique-absolument-incroyable-selon-un-celebre-13727304.php",
+   "titre": "Présidentielle 2027 : Mélenchon n'a jamais été aussi haut dans les sondages à 3 mois de l'élection, \"une dynamique absolument incroyable\", selon un célèbre sondeur",
+   "date": "2027-01-01"
+  },
+  {
+   "n": 26,
+   "nom": "DAKARACTU.COM",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSHd4eWExQ0RiU3g5S0JTRlZQYnN1bE1lQzF4VVliTDB2TkVKNDNHUmxFUDE2alVDRDcwQ0dpbWJOSk1pSGV0MVAxaGpTVHhPQmI1YVdWNUJTaHJqSzNVUklDajVycDl2dEEycWhES0pwcEtOMEZiWldjdi1idENUWGpsMUMzeWdkd09VMkJKUzRkQUYyZXVES0xQU09TbTVKZlhKdTR0bkhxdld5RjFQUUY3VlNadlF2dm9DNA?oc=5",
+   "titre": "Istanbul : des dizaines de milliers de manifestants se mobilisent en soutien à Gaza",
+   "date": "2027-01-01"
+  },
+  {
+   "n": 27,
+   "nom": "Le Média en 4-4-2",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZMEtHZXgyVjlTdUFPN2tELXlJb2RHaW9TdkhLeG1jLVFTVGhHTlVRQkV4WnZpc3M4NXVXaFpMMlZ4RklrWDhfeTZTWThlek5HR0pneWVmVHJTV3dxbUNTcGhDaU9BdWR4UE9Udm9nMk9JaWFPRTAtMi1iaE44TEE?oc=5",
+   "titre": "Gilets jaunes, Stade de France : Laurent Nuñez recase Didier Lallement à la commission des émeutes",
+   "date": "2027-01-01"
+  },
+  {
+   "n": 28,
+   "nom": "Actu.fr",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQeWFkMHpSaTJfdGU2U29YX1FuZDhQLXp6aGNkaVhfaGgtZDdqVDl0WC0yd0h5Ui1SMFlkVnRxcXZOalFoRHpFcFlERXhlMnlyc2hPNGQxSVkyM2V1VkpKX0RjQU9iYmZWVi1LZ29LNmdhdTFUa3I1NnB4dTY5QmRQblh2V1hzRERwVXBkeVd1VURDcHhYdFhPZXZKdWpNc2ZKRnFYMnJGZXV1Qzdfd1B4eG5wT1VWRFplMWpfQ3hLRDVzWnNpb0x0V2lnZGpMdlEyV0wyalU0dFd4WU5hMEYtS3c2bzcyNFg5aEhlQVpzQ25RUQ?oc=5",
+   "titre": "L’événement de 2026 au pays d’Alençon : un mouvement lycéen inédit par son ampleur et son niveau de répression",
+   "date": "2027-01-01"
+  },
+  {
+   "n": 29,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2027/01/01/presidentielle-2027-sondage-deux-tiers-des-francais-redoutent-que-jean-luc-melenchon-ne-fasse-que-deteriorer-la-situation-du-pays-sil-est-elu-selon-13727245.php",
+   "titre": "Présidentielle 2027 - Sondage : deux tiers des Français redoutent que Jean-Luc Mélenchon ne fasse que \"détériorer\" la situation du pays s’il est élu, selon une enquête",
+   "date": "2027-01-01"
+  },
+  {
+   "n": 30,
+   "nom": "letarnlibre.com",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSzB0cnRyeGdLVHczWVJXcTFDdlFOTlozS25reHpjMzVCdV9CR0VGU3RIYzE4QjZXUDRKaERzR2Z0dWxFRU55YTVIWDZha1E2bFhTSnVkeldNRi1xZFdkS3VSSS1sbWdkQTV2Qk1UTlV3aEZjQUhxSmc5SUl4akZNODJ2M3RXazFlVmc?oc=5",
+   "titre": "TARN. Social : 2026, l'odyssée des lycéens",
+   "date": "2027-01-01"
+  },
+  {
+   "n": 31,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2027/01/01/cyberattaques-jai-ete-cible-cest-un-peu-un-defi-laurent-nunez-repond-a-0xruby-qui-a-revendique-le-piratage-du-site-de-bourges-la-ville-ou-le-ministre-13727235.php",
+   "titre": "Cyberattaques : \"J’ai été ciblé, c’est un peu un défi...\" Laurent Nuñez répond à 0xRuby, qui a revendiqué le piratage du site de Bourges, la ville où le ministre de l'Intérieur est né",
+   "date": "2027-01-01"
+  },
+  {
+   "n": 32,
+   "nom": "i24NEWS",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOak5vNldDX25LQ2FJRkpWNE1vU3U4RFhKUE1KSWtMcFRaV2tsQ1E1MUFrSjgyVVFRQlQyYjB2cV9TMTExZWxLamRKNzByM0xkLUxRMFZBM2ZKRmZ0MVRrNktXZGFwY2JaM0hONklBZlhvUllRVkxCR3V1NU9rTUw1WldyZ3h3Q1pqNDRSYlFTYXA0OTVRb3I1VVQ1a0wxTUNZVFRGMm5fdWVmV180Zk1qekZmN2dJTkVsNHpRQWJOQQ?oc=5",
+   "titre": "Turquie : Manifestation De Masse À Istanbul En Soutien À Gaza",
+   "date": "2027-01-01"
+  },
+  {
+   "n": 33,
+   "nom": "La Dépêche",
+   "url": "https://www.ladepeche.fr/2027/01/01/recit-nous-noublierons-pas-cette-enorme-solidarite-apres-cinq-jours-de-recherches-dans-le-tarn-la-chienne-star-retrouvee-morte-pres-des-voies-ferrees-13727181.php",
+   "titre": "RÉCIT. \"Nous n’oublierons pas cette énorme solidarité\"... Après cinq jours de recherches dans le Tarn, la chienne Star retrouvée morte près des voies ferrées",
+   "date": "2027-01-01"
+  },
+  {
+   "n": 34,
+   "nom": "Lyon Mag",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaDRwdjJkNGJNRVZTQXVGVUxuYm4teXQxWl9wX0hlVGNtbkduVDItNExXUERrR2FXUFU5Vi1BUU03cmpzeGZGRHhQa0Nsc2t3dnUyYzFSOXpfY3Z5SnZDMzhoQVREMjlYMVZ0NkVYQlZQT3JqMUJxNGM5MEZZVWx0SzQwRDVBakhjWklSSmVhLXNzNzBka0FNNDM0TTZFS2Z6Yi1EUzBfei1ER21RLUpkWlpFWmtka3R1dm1tdA?oc=5",
+   "titre": "Hommage à Quentin Deranque à Lyon : les antifascistes lancent un appel à la mobilisation européenne",
+   "date": "2027-01-01"
+  },
+  {
+   "n": 35,
+   "nom": "وكالة سبأ",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE84YmxfVG04dTBoSmx4TmhiSHMySUNPMmgyaGJMOFBQVlVoNm8wVy1TRUJyWEw2dEVXRXNsSVFid2FiMEozQ0dBYUs0RXhCc2JvbHJpRTNVd21rMkk?oc=5",
+   "titre": "Lahj – Manifestations à Al-Qabbaytah contre l'agression et le blocus et en soutien aux forces armées",
+   "date": "2027-01-01"
+  },
+  {
+   "n": 36,
+   "nom": "Libnanews",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMGpyWGhGbjNRMzZlZ1N6Q1gyRkRUX1ZQQW5SblRXVTQ4UjZGdkVjOWtlUWphN2RPclBtdXZfWmlzRlFMQlBVZk11Q285czdFUWx0UUVucU54YWRhbk5HUGZpWk1EdFNkX3NBYzNBeE85UEgyWjVlZTlpcklsY0RiUlh6X1JEeWJNcnNCWkxoVC13RTk2VDNCZXhySHlsZzFDZEpTNEo0NA?oc=5",
+   "titre": "Beyrouth : l’armée dément la mort d’un militaire lors des manifestations du réveillon",
+   "date": "2027-01-01"
+  },
+  {
+   "n": 37,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/economie/pouvoir-dachat-les-francais-vont-ils-enfin-retrouver-des-marges-de-manoeuvre-en-2027-la-reponse-de-leconomiste-philippe-crevel-1267099?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "Pouvoir d'achat : les Français vont-ils enfin retrouver des marges de manœuvre en 2027 ? La réponse de l'économiste Philippe Crevel",
+   "date": "2027-01-01"
+  },
+  {
+   "n": 38,
+   "nom": "La Croix",
+   "url": "https://www.la-croix.com/culture/concert-du-nouvel-an-2027-a-vienne-le-choix-d-un-chef-dorchestre-russe-cree-la-polemique-20270101",
+   "titre": "Concert du Nouvel An 2027 à Vienne : le choix d’un chef d’orchestre russe crée la polémique",
+   "date": "2027-01-01"
+  },
+  {
+   "n": 39,
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/societe/presidentielle-2027-pourquoi-vote-t-on-toujours-un-dimanche-de-printemps-en-france-1260479?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "Présidentielle 2027 : pourquoi vote-t-on toujours un dimanche de printemps en France ?",
+   "date": "2027-01-01"
+  },
+  {
+   "n": 40,
+   "nom": "Sud Ouest",
+   "url": "https://www.sudouest.fr/politique/sebastien-lecornu/sebastien-lecornu-reveillonne-en-guyane-avec-les-militaires-et-prepare-les-derniers-mois-avant-la-presidentielle-32077643.php",
+   "titre": "Sébastien Lecornu réveillonne en Guyane avec les militaires et prépare les derniers mois avant la présidentielle",
+   "date": "2027-01-01"
+  },
+  {
+   "n": 41,
+   "nom": "Le Figaro",
+   "url": "https://www.lefigaro.fr/elections/presidentielles/candidats/presidentielle-2027-francois-hollande-finira-par-rejoindre-raphael-glucksmann-assure-le-depute-socialiste-boris-vallaud-20270101",
+   "titre": "Présidentielle 2027 : François Hollande «finira par rejoindre» Raphaël Glucksmann, assure le député socialiste Boris Vallaud",
+   "date": "2027-01-01"
+  },
+  {
+   "n": 42,
+   "nom": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-les-enjeux-qui-sont-devant-nous-vont-etre-existentiels-pour-la-france-affirme-thierry-breton-ancien-commissaire-europeen-ancien-ministre-de-l-economie_VN-202701010150.html",
+   "titre": "Présidentielle 2027: \"Les enjeux qui sont devant nous vont être existentiels pour la France\", affirme Thierry Breton, ancien Commissaire européen, ancien ministre de l'Économie",
+   "date": "2027-01-01"
+  },
+  {
+   "n": 43,
+   "nom": "actu-locale.fr",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSnlBN1RTb2JGb0Q2aVFqQnVSb1VBWnMwQ3pqbmItWTBMeTkxLUVrZDR2bS1meWo4RlFBaWZBZl9yV1d6dkpfQlVpV2hSbF90TGRUMGt1aFF1TUtSS1RBNEhUc3BKTm5HbDlkZkdHNl96WnJOQURrLTVMZThWcFREUXFLOTZhLVVFUDAxc1dnUjVFM1VRTTVBMm9IQ0REUUp4LS1B?oc=5",
+   "titre": "Manifestations à Toulouse : la contestation face à la vie chère perdure",
+   "date": "2027-01-01"
+  },
+  {
+   "n": 44,
+   "nom": "Actu.fr",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdVlMb2JkQnRpdi1UODR4Q0JhaGVfQW1VRDg2YnczTzhJR3h0RV8yUEhENTZZMS1FV1pweFVZdmNNNkIzRVNCT3RkbVpQaGx4RmRvOUxHeUxaSlRlTGhzclpVb3VHdHVzVjh1T0ZYcjBCSUdIUW5sZEpWZFhoN2szZUJ6dkp4TzZNcm5TNnZUTFJKVDVRRmhaM2lRUnF0cUhKUllDTjZoUy1JU1hLNFV0X3V1ajdiaEFOSU0zSTdGYzJ3eXNxQTNBYm9ydGlzSU5xckFOdVBTeVY1eEVMTmhjQlBoX2hWdw?oc=5",
+   "titre": "Mouvement lycéen : la préfecture de police de Paris prend une nouvelle mesure contre les blocages",
+   "date": "2027-01-01"
+  },
+  {
+   "n": 45,
+   "nom": "L'Express",
+   "url": "https://www.lexpress.fr/economie/high-tech/vague-de-cyberattaques-sans-precedent-en-france-derriere-lalerte-de-sebastien-lecornu-les-chantiers-5PP4BUPTGJCGJLYPAXWRQTJ6NQ/",
+   "titre": "Vague de cyberattaques \"sans précédent\" en France : derrière l’alerte de Sébastien Lecornu, les chantiers urgents du pays",
+   "date": "2027-01-01"
+  },
+  {
+   "n": 46,
+   "nom": "DHnet",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNOWhQODM1VEZIbU42ekNYYVRQdV9CSnJlVlpYLWRkQThtRWllTFNQb3BVQWxYME5RdmtMMW5RVVJBNFBKbjVBeVhQUDRJLUIzRUNKaGxaY0lHWTRQQzhQdjd6TXlHZ3ZnUExQMDNGYmZpU2w4MkZxMUljX2VQX2c4TldvanVmVDc1WmhCQmZSdUN0MklVTVNkTEpGc2c1ZV91UDNQNGpXQTVmc2FhQWlZNGxycXdva20tamhobXhJLTJVdU1RQTJuTUttdjlUaWVqTjZrUDVpbXozZXRWU3AzQnF0anI5QkI3?oc=5",
+   "titre": "Bangladesh: un manifestant tué dans le fief de l'ex-Première ministre Hasina",
+   "date": "2027-01-01"
+  }
+ ],
+ "genere": "2027-01-02T06:58:31.485563+00:00"
+}
