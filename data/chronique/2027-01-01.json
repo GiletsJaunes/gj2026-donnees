@@ -7,7 +7,7 @@
   {
    "texte": "Selon 20 Minutes, Cyberattaque : Le site de la ville de Bourges piraté, le hacker « 0xRuby » interpelle Laurent Nuñez. Selon Le Figaro, Nouvel an : 821 voitures brûlées et des violences urbaines lors de la nuit du réveillon. Selon Libération, «Salut Laurent Nuñez, c’est ici que tu as grandi ?» : le pirate à l’origine des attaques sur des sites gouvernementaux hacke celui de la ville de Bourges. Selon Actu.fr, L’événement de 2026 au pays d’Alençon : un mouvement lycéen inédit par son ampleur et son niveau de répression.",
    "sources": [
-    7,
+    8,
     15,
     21,
     28
@@ -15,11 +15,11 @@
    "theme": "Répression"
   },
   {
-   "texte": "Selon La Libre.be, Bangladesh: un manifestant tué dans le fief de l'ex-Première ministre Hasina. Selon The Times of Israël, Manifestations du Hezbollah au Liban : plus de 20 blessés, l’armée promet fermeté. Selon وكالة سبأ, Les employés du Bureau des travaux publics de Dhamar manifestent pour affirmer leur détermination à mettre fin à l'agression et au blocus. Selon Gayvox, Les stars des « Gilets jaunes » Jasmin Savoy Brown et Liv Hewson parlent de la vie après le sauvetage.",
+   "texte": "Selon La Libre.be, Bangladesh: un manifestant tué dans le fief de l'ex-Première ministre Hasina. Selon Le Figaro, Iran : 33 personnes arrêtées pour violences présumées lors des manifestations de janvier 2026. Selon The Times of Israël, Manifestations du Hezbollah au Liban : plus de 20 blessés, l’armée promet fermeté. Selon وكالة سبأ, Les employés du Bureau des travaux publics de Dhamar manifestent pour affirmer leur détermination à mettre fin à l'agression et au blocus.",
    "sources": [
     2,
     4,
-    8,
+    5,
     9
    ],
    "theme": "Le mouvement"
@@ -35,7 +35,7 @@
   {
    "texte": "Selon Europe 1, Cyberattaques : la vulnérabilité de la dépendance au tout numérique.",
    "sources": [
-    11
+    12
    ],
    "theme": "Argent et crise"
   },
@@ -44,8 +44,8 @@
    "sources": [
     1,
     3,
-    5,
-    6
+    6,
+    7
    ],
    "theme": "Politique"
   }
@@ -59,7 +59,7 @@
  "jour_long": "vendredi 1 janvier",
  "acte": "",
  "auteur": "automatique",
- "essais_ia": 1,
+ "essais_ia": 2,
  "sources": [
   {
    "n": 1,
@@ -84,65 +84,65 @@
   },
   {
    "n": 4,
+   "nom": "Le Figaro",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbEtxaDd5SWQyNG8ybDZoUmstSkJ2bG1JeTFFLXZLUWJ5WXQ4S3VtTlR0aDVnN2w0ak4xY2JQX2NwZ0VCZWM1WUxRLW1RZGdEczJHeGxvb3BVZmo0NTNwUjhTd0Rka1lXN2JzdDk3TW5Kb3AzenFIeGN2T0NFdWxZSmtHOVluQkxFSWpPcXJ5cW5VOG5JMkdYS0t2R29fQ2RXaEFNb1BJalBicjFOSVQtX3FkTjhqQ3JqN1NuNHFaMUQ2dzRiX3FHcTVBT254WDlF?oc=5",
+   "titre": "Iran : 33 personnes arrêtées pour violences présumées lors des manifestations de janvier 2026",
+   "date": "2027-01-01"
+  },
+  {
+   "n": 5,
    "nom": "The Times of Israël",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOakRtRkxhTldUdFFweF9CY1kwTmczM3hpU2NJUnM4TU9hanBWdmJuZHhFMFZ6NWpJZzY4UkZZSlc1X04xcDIyRzJwNzREMTRpalEzVGEzVU1tTzdKN0RiY2VuRGo0eGRBYm56RHBleDhZcXVCUzhWc0huUExWVlA1T3dveFdaSGxVRGEzZjcwNGFuM1VzUUV1aHNtZ2dYeDVMXzNudTZyOW91bk3SAbABQVVfeXFMUDg5cVR1c2gtejBpVjdhenIzclR5ejBqUUpmQ1ZGT3k5UVBYM1NXV0wtZ2lSekIzRUV2c2FwblUxZ2sxUktkWkpnT0FVUEdMR1FHNDFQMDBHU1dQRHhVRHM2d01zbUdMRkN2YkNiZ3pTZzhNUWtoSGRDNzdJdnM1UE5TMDdlWkRmZ19UbWRRRGV6S3hubjUtZmtrZEpSXzVscDROc2ZFZWx6Z2FRQ0dnOTY?oc=5",
    "titre": "Manifestations du Hezbollah au Liban : plus de 20 blessés, l’armée promet fermeté",
    "date": "2027-01-01"
   },
   {
-   "n": 5,
+   "n": 6,
    "nom": "BFMTV",
    "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-sebastien-lecornu-avertit-qu-il-est-possible-que-le-pire-quinquennat-de-la-ve-republique-soit-le-prochain_AD-202701010121.html",
    "titre": "Présidentielle 2027: Sébastien Lecornu avertit qu'\"il est possible que le pire quinquennat de la Ve République soit le prochain\"",
    "date": "2027-01-01"
   },
   {
-   "n": 6,
+   "n": 7,
    "nom": "franceinfo",
    "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/sebastien-lecornu-presidera-une-cellule-interministerielle-de-crise-sur-les-cyberattaques-lundi-matin_8352227.html#xtor=RSS-3-[lestitres]",
    "titre": "Sébastien Lecornu présidera une cellule interministérielle de crise sur les cyberattaques lundi matin",
    "date": "2027-01-01"
   },
   {
-   "n": 7,
+   "n": 8,
    "nom": "20 Minutes",
    "url": "https://www.20minutes.fr/high-tech/4272983-20270101-cyberattaque-site-ville-bourges-pirate-hacker-0xruby-interpelle-laurent-nunez?at_medium=display&at_campaign=149",
    "titre": "Cyberattaque : Le site de la ville de Bourges piraté, le hacker « 0xRuby » interpelle Laurent Nuñez",
    "date": "2027-01-01"
   },
   {
-   "n": 8,
+   "n": 9,
    "nom": "وكالة سبأ",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1KR2pYdEFsZFpIS0ZVT3FGYXhzenRxTlhVRVpabTF3dlZpZjZmQjZSMXpzR3JqSFVVaE9tTHJDZjRWYUlVZ0dvdW9Fcl96VEU?oc=5",
    "titre": "Les employés du Bureau des travaux publics de Dhamar manifestent pour affirmer leur détermination à mettre fin à l'agression et au blocus",
    "date": "2027-01-01"
   },
   {
-   "n": 9,
+   "n": 10,
    "nom": "Gayvox",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTDhJbWUxZ2ZnZlgzZk9MMTNzbHlTbnpPdDQxa1p1ZGRWMURreG5xUkd4NVhSZE9aa1llWEozMGtyX2pDSUhRM1Vpd2FiR2pOWlZfNjZXQnVleUFHSkg1Mnl3N0pSaUdHT1gxZkZpUktkNXJwTFlkdDB6MGdfSUxHYjZJRGJHWU1iaGgzRUdZcUxwa1ppZ1FHR3dpRnE0NDNlbHZGZHBCcFlMakhBcWlmV1ZMcEctZnR4QUNB?oc=5",
    "titre": "Les stars des « Gilets jaunes » Jasmin Savoy Brown et Liv Hewson parlent de la vie après le sauvetage",
    "date": "2027-01-01"
   },
   {
-   "n": 10,
+   "n": 11,
    "nom": "Indymedia Nantes",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOd08wcW0yajJnbHI5LURLQzBKdWt1RDFwR19iS25wbGNMajNTYXFaZWowT3MtcTFQRXd5SFI5dG02R2wwVkJ2c0NJcFNqU2N5czdJT0lzV0tvT3YtY2ZNeUJ4QjdWZ0tBSjZHQjBuZ3dUUE1nMGU1TEg3S0FvVHA4LXQzVjY5OUMzNGctaGpRU1VMN3lSSTVWUlZiYk9lMC04TV8wUU5hc3Z6Skw1aG9aQVJXRG5ZWk9hX2R4TVlqalF4Yk16ZXYyN19LdGRQdw?oc=5",
    "titre": "[Le Lion d’Angers (49)] Manifestation contre la reprise du Café des sports par l’extrême droite",
    "date": "2027-01-01"
   },
   {
-   "n": 11,
+   "n": 12,
    "nom": "Europe 1",
    "url": "https://www.europe1.fr/police-justice/cyberattaques-la-vulnerabilite-de-la-dependance-au-tout-numerique-1267363?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
    "titre": "Cyberattaques : la vulnérabilité de la dépendance au tout numérique",
-   "date": "2027-01-01"
-  },
-  {
-   "n": 12,
-   "nom": "Le Figaro",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbEtxaDd5SWQyNG8ybDZoUmstSkJ2bG1JeTFFLXZLUWJ5WXQ4S3VtTlR0aDVnN2w0ak4xY2JQX2NwZ0VCZWM1WUxRLW1RZGdEczJHeGxvb3BVZmo0NTNwUjhTd0Rka1lXN2JzdDk3TW5Kb3AzenFIeGN2T0NFdWxZSmtHOVluQkxFSWpPcXJ5cW5VOG5JMkdYS0t2R29fQ2RXaEFNb1BJalBicjFOSVQtX3FkTjhqQ3JqN1NuNHFaMUQ2dzRiX3FHcTVBT254WDlF?oc=5",
-   "titre": "Iran : 33 personnes arrêtées pour violences présumées lors des manifestations de janvier 2026",
    "date": "2027-01-01"
   },
   {
@@ -384,5 +384,5 @@
    "date": "2027-01-01"
   }
  ],
- "genere": "2027-01-02T06:58:31.485563+00:00"
+ "genere": "2027-01-02T14:23:32.721775+00:00"
 }
