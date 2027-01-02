@@ -26,7 +26,7 @@
    "theme": "Répression"
   },
   {
-   "texte": "Selon BFMTV, \"On va être là pour te retrouver\": des enquêtes ouvertes après des menaces de mort contre Nathanaël Combary, figure du mouvement lycéen (repris par 6 médias). Selon Le Figaro, Plusieurs enquêtes ouvertes après des menaces de mort contre l’un des leaders du mouvement lycéen (repris par 5 médias). Selon Europe 1, Cyberattaque : le site de traitement des permis de conduire suspendu préventivement, annonce Laurent Nuñez (repris par 5 médias). Selon franceinfo, Le site de traitement des permis de conduire temporairement suspendu après une suspicion de cyberattaque (repris par 3 médias).",
+   "texte": "Selon BFMTV, \"On va être là pour te retrouver\": des enquêtes ouvertes après des menaces de mort contre Nathanaël Combary, figure du mouvement lycéen (repris par 6 médias). Selon Europe 1, Cyberattaque : le site de traitement des permis de conduire suspendu préventivement, annonce Laurent Nuñez (repris par 6 médias). Selon Le Figaro, Plusieurs enquêtes ouvertes après des menaces de mort contre l’un des leaders du mouvement lycéen (repris par 5 médias). Selon franceinfo, Le site de traitement des permis de conduire temporairement suspendu après une suspicion de cyberattaque (repris par 3 médias).",
    "sources": [
     1,
     2,
@@ -73,7 +73,7 @@
  "jour_long": "jeudi 31 décembre",
  "acte": "",
  "auteur": "automatique",
- "essais_ia": 2,
+ "essais_ia": 3,
  "sources": [
   {
    "n": 1,
@@ -84,16 +84,16 @@
   },
   {
    "n": 2,
-   "nom": "Le Figaro",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNdXhrTk14Y0pnTkFYdVFmNTRZM1hpYnV2VTFTM3RhREtWMHh0bWI5T3ktZXdiV0tTbUhaeXpQQUlyRmluRlduSmlKeVBQelY4WkhmcFpTR3V4SC1BT1dDajhiU2JPazR4NGxxc2x1eERKV3JNLTUxTXV5U016RnoxOUhjTEJ5SzFqeERXQlA5blVJdmtxWkhGNmFNZl9PZTJTbmVrVWt2Yk9kNWRycG9mZXZFVzk4SEZaMm1kSWpNcXc1blBrYkNjSC1VN0toTTV6aHMwcVZkYUNmcDVPUEsxMw?oc=5",
-   "titre": "Plusieurs enquêtes ouvertes après des menaces de mort contre l’un des leaders du mouvement lycéen",
+   "nom": "Europe 1",
+   "url": "https://www.europe1.fr/societe/cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-annonce-laurent-nunez-1266499?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+   "titre": "Cyberattaque : le site de traitement des permis de conduire suspendu préventivement, annonce Laurent Nuñez",
    "date": "2026-12-31"
   },
   {
    "n": 3,
-   "nom": "Europe 1",
-   "url": "https://www.europe1.fr/societe/cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-annonce-laurent-nunez-1266499?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
-   "titre": "Cyberattaque : le site de traitement des permis de conduire suspendu préventivement, annonce Laurent Nuñez",
+   "nom": "Le Figaro",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNdXhrTk14Y0pnTkFYdVFmNTRZM1hpYnV2VTFTM3RhREtWMHh0bWI5T3ktZXdiV0tTbUhaeXpQQUlyRmluRlduSmlKeVBQelY4WkhmcFpTR3V4SC1BT1dDajhiU2JPazR4NGxxc2x1eERKV3JNLTUxTXV5U016RnoxOUhjTEJ5SzFqeERXQlA5blVJdmtxWkhGNmFNZl9PZTJTbmVrVWt2Yk9kNWRycG9mZXZFVzk4SEZaMm1kSWpNcXc1blBrYkNjSC1VN0toTTV6aHMwcVZkYUNmcDVPUEsxMw?oc=5",
+   "titre": "Plusieurs enquêtes ouvertes après des menaces de mort contre l’un des leaders du mouvement lycéen",
    "date": "2026-12-31"
   },
   {
@@ -419,5 +419,5 @@
    "date": "2026-12-31"
   }
  ],
- "genere": "2027-01-01T18:04:53.403184+00:00"
+ "genere": "2027-01-02T00:00:34.998584+00:00"
 }
